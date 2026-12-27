@@ -1,0 +1,2345 @@
+{
+ "title": {
+  "zh": "生技醫療",
+  "en": "Biotech and Healthcare"
+ },
+ "tagline": {
+  "zh": "一顆藥、一台儀器，怎麼走到病人身邊",
+  "en": "How a drug or a device makes its way to patients"
+ },
+ "intro": {
+  "zh": "從實驗室的一個分子，到醫院裡使用的藥品與儀器，中間要經過研發、試驗、審查、生產與配送。本館用生物反應器與五個園區場景，帶你認識各層分工與公司。內容僅供教學，不是醫療建議，也不構成投資建議。",
+  "en": "Between a molecule in the lab and the drugs and devices used in hospitals lie research, trials, review, manufacturing and delivery. A bioreactor and five campus scenes show who does what. Educational only: not medical advice and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "discovery",
+   "name": {
+    "zh": "新藥研發",
+    "en": "Drug discovery and development"
+   },
+   "summary": {
+    "zh": "研發端要找出作用目標與候選藥物，再經實驗室與動物試驗累積資料，才能申請人體試驗。藥物大致分成化學合成的小分子藥，以及用活細胞生產的生物藥，兩者的製法與檢驗方式差異很大。",
+    "en": "Developers pick a biological target, find candidate drugs and build laboratory and animal data before asking to test in people. Drugs fall broadly into chemically synthesised small molecules and biologics made in living cells, which are produced and tested very differently."
+   },
+   "segments": [
+    {
+     "id": "small-molecule",
+     "name": {
+      "zh": "小分子藥",
+      "en": "Small-molecule drugs"
+     },
+     "note": {
+      "zh": "分子量小、多以化學合成製造，不少可做成口服劑型。",
+      "en": "Low-molecular-weight compounds, mostly made by chemical synthesis; many can be taken by mouth."
+     },
+     "companies": [
+      {
+       "id": "4162",
+       "role": {
+        "zh": "開發抗癌新藥，微脂體藥物安能得已在多國上市",
+        "en": "Develops cancer drugs; its liposomal product ONIVYDE is marketed in several countries"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "4157",
+       "role": {
+        "zh": "開發抗感染等新藥，抗生素太捷信已在臺灣上市",
+        "en": "Develops anti-infectives and other new drugs; its antibiotic Taigexyn is marketed in Taiwan"
+       },
+       "src": [
+        "a11"
+       ]
+      },
+      {
+       "id": "6576",
+       "role": {
+        "zh": "長效針劑已獲多國核准；小分子藥在第二期（2026 年 11 月資料）",
+        "en": "Long-acting injectable approved in several countries; a small molecule is in Phase 2 (November 2026 data)"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "MRK",
+       "role": {
+        "zh": "研發小分子藥等多種類型的新藥與疫苗",
+        "en": "Develops small-molecule drugs and other modalities, plus vaccines"
+       },
+       "src": [
+        "a13"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "biologics",
+     "name": {
+      "zh": "生物藥",
+      "en": "Biologics"
+     },
+     "note": {
+      "zh": "蛋白質、抗體等由細胞或微生物生產的大分子藥品。",
+      "en": "Large molecules such as proteins and antibodies produced by cells or microbes."
+     },
+     "companies": [
+      {
+       "id": "6446",
+       "role": {
+        "zh": "研發生產長效型干擾素，Besremi 已獲美國核准",
+        "en": "Develops and makes a long-acting interferon; BESREMi is US-approved"
+       },
+       "src": [
+        "a14",
+        "a49"
+       ]
+      },
+      {
+       "id": "4147",
+       "role": {
+        "zh": "研發抗體藥，Trogarzo 於 2018 年獲美國核准",
+        "en": "Develops antibody drugs; Trogarzo was US-approved in 2018"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "6541",
+       "role": {
+        "zh": "開發生物相似藥並提供生物藥代工，Nypozi 2024 年獲美國核准",
+        "en": "Develops biosimilars and offers biologics CDMO services; Nypozi was US-approved in 2024"
+       },
+       "src": [
+        "a16",
+        "a17",
+        "a51"
+       ]
+      },
+      {
+       "id": "AMGN",
+       "role": {
+        "zh": "研發並生產以活細胞製造的生物藥",
+        "en": "Discovers and makes biologic medicines produced with living cells"
+       },
+       "src": [
+        "a18"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "name": {
+    "zh": "臨床試驗與法規服務",
+    "en": "Clinical trials and regulatory services"
+   },
+   "summary": {
+    "zh": "藥品要上市，必須依序取得安全性與療效的證據，並送主管機關審查。受託研究機構協助執行臨床前與臨床試驗、整理資料；法規顧問則協助規畫開發策略、準備申請文件並與審查單位溝通。",
+    "en": "Before approval a drug needs stepwise safety and efficacy evidence reviewed by regulators. Contract research organisations help run preclinical and clinical studies and handle data; regulatory consultants help plan development, prepare submissions and talk with reviewers."
+   },
+   "segments": [
+    {
+     "id": "cro",
+     "name": {
+      "zh": "受託研究（CRO）",
+      "en": "Contract research (CRO)"
+     },
+     "note": {
+      "zh": "接受藥廠委託，執行臨床前安全性試驗、檢測或人體臨床試驗。",
+      "en": "Runs preclinical safety studies, testing or clinical trials on behalf of drug sponsors."
+     },
+     "companies": [
+      {
+       "id": "3118",
+       "role": {
+        "zh": "提供藥物與醫材的臨床前安全性評估服務",
+        "en": "Provides preclinical safety assessment for drugs and medical devices"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "6662",
+       "role": {
+        "zh": "供應實驗動物，並提供病理毒理判讀服務",
+        "en": "Supplies laboratory animals and pathology and toxicology reading services"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "6939",
+       "role": {
+        "zh": "提供細胞庫鑑定、病毒清除研究等生物藥檢測",
+        "en": "Tests biologics, including cell bank characterisation and viral clearance studies"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "IQV",
+       "role": {
+        "zh": "受託執行臨床試驗並提供資料分析服務",
+        "en": "Runs clinical trials for sponsors and provides data analytics"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "MEDP",
+       "role": {
+        "zh": "提供第一至第四期臨床開發的受託研究服務",
+        "en": "Provides Phase I–IV clinical development services"
+       },
+       "src": [
+        "a23"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "regulatory-service",
+     "name": {
+      "zh": "法規服務",
+      "en": "Regulatory services"
+     },
+     "note": {
+      "zh": "協助擬定開發與查驗登記策略、撰寫送件資料、與主管機關溝通。",
+      "en": "Helps plan development and registration, write submissions and communicate with authorities."
+     },
+     "companies": [
+      {
+       "id": "vcro",
+       "role": {
+        "zh": "提供臨床研究受託、醫藥法規與送件服務",
+        "en": "Provides clinical research, regulatory affairs and submission support"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "ICLR",
+       "role": {
+        "zh": "臨床受託研究公司，另提供法規事務顧問服務",
+        "en": "A clinical research organisation that also offers regulatory affairs consulting"
+       },
+       "src": [
+        "a25"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdmo",
+   "name": {
+    "zh": "委託開發與生產",
+    "en": "Contract development and manufacturing"
+   },
+   "summary": {
+    "zh": "許多藥廠把製程開發與生產交給專業代工廠。這一層涵蓋用細胞生產抗體等生物藥、用化學方法合成原料藥，以及在無菌環境把藥液分裝到瓶子或針筒的充填作業，全程要符合藥品優良製造規範。",
+    "en": "Many drug companies outsource process development and production. This layer covers making biologics in cells, synthesising active ingredients chemically and filling liquids into vials or syringes under sterile conditions, all under good manufacturing practice."
+   },
+   "segments": [
+    {
+     "id": "biologics-cdmo",
+     "name": {
+      "zh": "生物藥代工",
+      "en": "Biologics CDMO"
+     },
+     "note": {
+      "zh": "以細胞或微生物培養生產蛋白質藥物，再經純化。",
+      "en": "Produces protein drugs by cell or microbial culture followed by purification."
+     },
+     "companies": [
+      {
+       "id": "6589",
+       "role": {
+        "zh": "以哺乳動物與微生物系統受託開發生產生物藥",
+        "en": "Develops and makes biologics for clients in mammalian and microbial systems"
+       },
+       "src": [
+        "a26",
+        "a50"
+       ]
+      },
+      {
+       "id": "4726",
+       "role": {
+        "zh": "受託開發生物製劑與生物相似藥並生產原料藥",
+        "en": "Contract development and drug substance manufacturing for biologics and biosimilars"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "207940.KS",
+       "role": {
+        "zh": "提供生物藥開發、生產與無菌充填代工",
+        "en": "Provides biologics development, manufacturing and aseptic fill-finish"
+       },
+       "src": [
+        "a28"
+       ]
+      },
+      {
+       "id": "LONN.SW",
+       "role": {
+        "zh": "受託開發與生產哺乳動物細胞表現的生物藥",
+        "en": "Contract development and manufacturing of mammalian-cell biologics"
+       },
+       "src": [
+        "a29"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "small-molecule-cdmo",
+     "name": {
+      "zh": "小分子與原料藥代工",
+      "en": "Small-molecule and API CDMO"
+     },
+     "note": {
+      "zh": "以化學合成或發酵製造原料藥與中間體。",
+      "en": "Makes active ingredients and intermediates by chemical synthesis or fermentation."
+     },
+     "companies": [
+      {
+       "id": "4746",
+       "role": {
+        "zh": "生產原料藥，並提供合成、發酵等委託開發生產",
+        "en": "Makes APIs and offers contract synthesis and fermentation"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "1789",
+       "role": {
+        "zh": "生產原料藥，並提供胜肽等委託研製服務",
+        "en": "Makes APIs and provides contract development, including peptides"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "4119",
+       "role": {
+        "zh": "生產原料藥與中間體，並接受客製化生產",
+        "en": "Makes APIs and intermediates, including custom manufacturing"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "SFZN.SW",
+       "role": {
+        "zh": "受託開發與生產原料藥及多種劑型藥品",
+        "en": "Contract development and manufacturing of drug substances and dosage forms"
+       },
+       "src": [
+        "a33"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fill-finish",
+     "name": {
+      "zh": "製劑與無菌充填",
+      "en": "Drug product and aseptic fill-finish"
+     },
+     "note": {
+      "zh": "把藥液做成可使用的成品，注射劑須在無菌條件下分裝與密封。",
+      "en": "Turns drug substance into finished products; injectables are filled and sealed aseptically."
+     },
+     "companies": [
+      {
+       "id": "6472",
+       "role": {
+        "zh": "受託生產口服固體、液劑與無菌注射劑等藥品",
+        "en": "Contract manufacturer of oral solids, liquids and sterile injectables"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "4746",
+       "role": {
+        "zh": "設有針劑廠，提供注射劑受託製造服務",
+        "en": "Runs an injectable plant offering contract manufacturing"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "vetter",
+       "role": {
+        "zh": "專做無菌充填與包裝的受託開發生產公司",
+        "en": "A CDMO specialising in aseptic filling and packaging"
+       },
+       "src": [
+        "a35"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "channel",
+   "name": {
+    "zh": "製劑、通路與醫療服務",
+    "en": "Finished drugs, channels and healthcare services"
+   },
+   "summary": {
+    "zh": "藥品做成成品後，經製藥公司銷售、物流商配送、藥局與醫療用品門市供應，最後到達醫院與病人手上。這一層也包含協助醫院後勤、血液透析等醫療服務的業者。",
+    "en": "Finished medicines are sold by drug makers, moved by distributors and supplied through pharmacies and medical stores to hospitals and patients. This layer also includes firms providing hospital logistics, dialysis-related and other healthcare services."
+   },
+   "segments": [
+    {
+     "id": "generic-otc",
+     "name": {
+      "zh": "學名藥與製劑",
+      "en": "Generics and finished drugs"
+     },
+     "note": {
+      "zh": "生產處方藥、學名藥、指示藥與保健品的製藥公司。",
+      "en": "Drug makers producing prescription, generic and over-the-counter products and supplements."
+     },
+     "companies": [
+      {
+       "id": "1795",
+       "role": {
+        "zh": "開發、生產與銷售學名藥等藥品，行銷多國",
+        "en": "Develops, makes and sells generics and other medicines in many markets"
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "3705",
+       "role": {
+        "zh": "以藥品為核心，生產原料藥、處方藥與保健品",
+        "en": "A pharma group making APIs, prescription drugs and health products"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "1752",
+       "role": {
+        "zh": "以注射劑為主力，生產輸注液與各類針劑",
+        "en": "Focuses on injectables, including infusion solutions and injections"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "SDZ.SW",
+       "role": {
+        "zh": "供應全球市場的學名藥與生物相似藥",
+        "en": "Supplies generic and biosimilar medicines to global markets"
+       },
+       "src": [
+        "a41"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "distribution",
+     "name": {
+      "zh": "藥品流通與藥局",
+      "en": "Distribution and pharmacies"
+     },
+     "note": {
+      "zh": "藥品經銷、倉儲物流，以及藥局與醫療用品零售。",
+      "en": "Drug distribution, warehousing and logistics, and pharmacy and medical-supply retail."
+     },
+     "companies": [
+      {
+       "id": "6469",
+       "role": {
+        "zh": "經營連鎖藥局，銷售藥品與健康用品",
+        "en": "Runs a pharmacy chain selling medicines and health goods"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "4173",
+       "role": {
+        "zh": "提供藥品行銷推廣、經銷物流與倉儲服務",
+        "en": "Provides drug marketing, distribution, logistics and warehousing"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "zuellig",
+       "role": {
+        "zh": "在亞洲從事醫療產品配送與商業化服務",
+        "en": "Distributes and commercialises healthcare products in Asia"
+       },
+       "src": [
+        "a45"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "healthcare-service",
+     "name": {
+      "zh": "醫療服務與後勤",
+      "en": "Healthcare services and support"
+     },
+     "note": {
+      "zh": "支援醫療院所營運的服務，如衛材供應、儀器租賃與透析相關服務。",
+      "en": "Services that support providers, such as supplies, equipment leasing and dialysis-related work."
+     },
+     "companies": [
+      {
+       "id": "8403",
+       "role": {
+        "zh": "提供醫院後勤服務，含藥品衛材供應與健康管理",
+        "en": "Provides hospital support services including supplies and health management"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "4104",
+       "role": {
+        "zh": "代理血液透析設備耗材，經營醫療服務通路",
+        "en": "Distributes dialysis equipment and consumables and runs healthcare service channels"
+       },
+       "src": [
+        "a47"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "support-vessel",
+   "view": "machine",
+   "name": {
+    "zh": "不鏽鋼支撐桶與夾套",
+    "en": "Stainless support vessel and jacket"
+   },
+   "what": {
+    "zh": "包在一次性袋體外面的不鏽鋼桶，撐住裝滿培養液的軟袋。桶壁做成夾層，讓溫控液體在裡面循環，替培養液加熱或降溫。",
+    "en": "A stainless steel container around the single-use bag that holds up the liquid-filled film. Its wall is jacketed so temperature-controlled fluid can circulate to warm or cool the culture."
+   },
+   "why": {
+    "zh": "薄膜袋本身撐不住大量液體，需要外殼固定形狀。細胞對溫度很敏感，夾套讓大體積的培養液能維持穩定的培養溫度。",
+    "en": "A thin film bag cannot bear a large volume of liquid on its own. Cells are sensitive to temperature, and the jacket keeps a large culture at a steady set point."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "支撐桶材質（Biostat STR）",
+      "en": "Holder material (Biostat STR)"
+     },
+     "value": {
+      "zh": "AISI 304L 不鏽鋼",
+      "en": "AISI 304L stainless steel"
+     },
+     "src": [
+      "a1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "操作溫度範圍（HyPerforma）",
+      "en": "Operating range (HyPerforma)"
+     },
+     "value": {
+      "zh": "室溫至攝氏 40 度",
+      "en": "Ambient to 40 °C"
+     },
+     "src": [
+      "a2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "single-use-bag",
+   "view": "machine",
+   "name": {
+    "zh": "一次性袋體",
+    "en": "Single-use bag"
+   },
+   "what": {
+    "zh": "真正盛裝細胞與培養液的多層塑膠薄膜袋，管路、濾器與感測器接頭預先接好，出廠前完成滅菌。培養結束後整袋卸下丟棄。",
+    "en": "The multilayer plastic film bag that actually holds cells and medium. Tubing, filters and sensor ports come pre-attached and it is sterilised before delivery. After the run the whole bag is discarded."
+   },
+   "why": {
+    "zh": "接觸產品的部分每批換新，可省去不鏽鋼槽的清洗與蒸氣滅菌作業，降低批次之間交叉污染的機會，換產品也較快。",
+    "en": "Replacing every product-contact surface each batch removes the cleaning and steam sterilisation of steel tanks, lowers the chance of carry-over between batches and speeds up changeovers."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "袋體高徑比（Flexsafe STR）",
+      "en": "Bag height/diameter (Flexsafe STR)"
+     },
+     "value": {
+      "zh": "1.8 比 1",
+      "en": "1.8 to 1"
+     },
+     "src": [
+      "a1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "出廠滅菌方式（HyPerforma）",
+      "en": "Sterilisation (HyPerforma)"
+     },
+     "value": {
+      "zh": "伽瑪射線照射",
+      "en": "Gamma irradiation"
+     },
+     "src": [
+      "a2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "接觸層材質（XDR）",
+      "en": "Contact layer (XDR)"
+     },
+     "value": {
+      "zh": "低密度聚乙烯",
+      "en": "Low-density polyethylene"
+     },
+     "src": [
+      "a3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "impeller",
+   "view": "machine",
+   "name": {
+    "zh": "攪拌槳",
+    "en": "Impeller"
+   },
+   "what": {
+    "zh": "裝在袋內的塑膠葉片，轉動時帶動培養液循環，讓養分、氧氣與溫度分布均勻，也把分布器送出的氣泡打散到整槽液體中。",
+    "en": "Plastic blades inside the bag. As they turn they circulate the medium, even out nutrients, oxygen and temperature, and disperse bubbles from the sparger through the liquid."
+   },
+   "why": {
+    "zh": "混合不足時，局部會缺氧或酸鹼失衡；攪得太猛又可能傷害沒有細胞壁的動物細胞。葉片形狀與轉速要兼顧兩者。",
+    "en": "Poor mixing leaves pockets short of oxygen or with drifting pH, while harsh stirring can damage animal cells that have no cell wall. Blade shape and speed must balance the two."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "槳徑與袋徑比（Flexsafe STR）",
+      "en": "Impeller/bag diameter (Flexsafe STR)"
+     },
+     "value": {
+      "zh": "0.38",
+      "en": "0.38"
+     },
+     "src": [
+      "a1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "最高轉速（Biostat STR）",
+      "en": "Top speed (Biostat STR)"
+     },
+     "value": {
+      "zh": "200 L 型 150 rpm；2,000 L 型 70 rpm",
+      "en": "200 L: 150 rpm; 2,000 L: 70 rpm"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drive",
+   "view": "machine",
+   "name": {
+    "zh": "馬達與磁力耦合",
+    "en": "Motor and magnetic coupling"
+   },
+   "what": {
+    "zh": "提供攪拌動力的裝置。一種做法是在槽底用磁力隔著袋子帶動葉輪，軸不必穿過袋壁；另一類機型則由馬達接傳動軸伸入袋內軸承座。",
+    "en": "The source of stirring power. One design drives the impeller from below by magnets through the bag, so no shaft pierces the film; other systems use a motor and drive shaft fitted into a bearing port."
+   },
+   "why": {
+    "zh": "培養必須長時間保持無菌。磁力耦合沒有旋轉軸封，少了一個可能滲漏或污染的位置；轉速穩定則關係到混合是否一致。",
+    "en": "Cultures must stay sterile for long periods. Magnetic coupling needs no rotating seal, removing one place where leaks or contamination could start, and steady speed keeps mixing consistent."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "XDR 的傳動方式",
+      "en": "XDR drive"
+     },
+     "value": {
+      "zh": "底部磁力耦合、無軸封",
+      "en": "Seal-less, bottom magnetic"
+     },
+     "src": [
+      "a3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "HyPerforma 的傳動方式",
+      "en": "HyPerforma drive"
+     },
+     "value": {
+      "zh": "馬達經傳動軸直接驅動",
+      "en": "Direct drive via shaft"
+     },
+     "src": [
+      "a2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sparger",
+   "view": "machine",
+   "name": {
+    "zh": "氣體分布器",
+    "en": "Sparger"
+   },
+   "what": {
+    "zh": "位在袋底的出氣元件，把空氣、氧氣等混合氣體變成氣泡送進培養液，同時帶走細胞代謝產生的二氧化碳；另有液面上方的表面通氣管路。",
+    "en": "A gas outlet near the bottom of the bag that turns air, oxygen and other gases into bubbles in the medium and helps strip carbon dioxide; a separate overlay line supplies the headspace."
+   },
+   "why": {
+    "zh": "氧氣難溶於水，細胞密度愈高耗氧愈多。氣泡越小接觸面積越大，但泡沫與剪切力也需要控制，因此常搭配不同孔徑使用。",
+    "en": "Oxygen dissolves poorly in water and dense cultures consume more of it. Small bubbles give more surface area, but foam and shear must be managed, so different hole sizes are often combined."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "分布器型式（Biostat STR）",
+      "en": "Sparger types (Biostat STR)"
+     },
+     "value": {
+      "zh": "環形、微孔或複合式",
+      "en": "Ring, micro or combi"
+     },
+     "src": [
+      "a1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "總通氣量上限（Biostat STR）",
+      "en": "Max total gassing (Biostat STR)"
+     },
+     "value": {
+      "zh": "每分鐘 0.2 倍液體體積",
+      "en": "0.2 vvm"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sensors",
+   "view": "machine",
+   "name": {
+    "zh": "溶氧與酸鹼感測",
+    "en": "Dissolved oxygen and pH sensors"
+   },
+   "what": {
+    "zh": "貼附或插入袋內的探頭，連續量測培養液的溶氧、酸鹼值與溫度，把讀數傳給控制系統。一次性款式隨袋體出廠，不必另外滅菌。",
+    "en": "Probes built into or inserted through the bag that continuously read dissolved oxygen, pH and temperature for the control system. Single-use versions ship with the bag and need no separate sterilisation."
+   },
+   "why": {
+    "zh": "細胞不斷耗氧並排出代謝物，環境一直在變。要有即時讀數，控制系統才能調整通氣、攪拌與加鹼，維持批次之間的一致。",
+    "en": "Cells keep consuming oxygen and releasing metabolites. Only with live readings can the system adjust gas, stirring and base addition and keep batches consistent."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "拋棄式溶氧感測（Flexsafe STR）",
+      "en": "Single-use DO (Flexsafe STR)"
+     },
+     "value": {
+      "zh": "光學式",
+      "en": "Optical"
+     },
+     "src": [
+      "a1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "光學溶氧原理",
+      "en": "Optical DO principle"
+     },
+     "value": {
+      "zh": "氧使螢光淬滅、壽命縮短",
+      "en": "Oxygen quenches luminescence"
+     },
+     "src": [
+      "a4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "拋棄式光學 pH 量測範圍（Biostat STR）",
+      "en": "Single-use optical pH range (Biostat STR)"
+     },
+     "value": {
+      "zh": "pH 6.0 至 8.0",
+      "en": "pH 6.0 to 8.0"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gas-control",
+   "view": "machine",
+   "name": {
+    "zh": "氣體混合與流量控制",
+    "en": "Gas mixing and flow control"
+   },
+   "what": {
+    "zh": "把不同氣體按比例混合並計量的模組，由質量流量控制器調節每一路的流量，再分送到分布器與液面上方管路。",
+    "en": "A module that blends and meters gases. Mass flow controllers set the flow of each line before it goes to the sparger or the headspace overlay."
+   },
+   "why": {
+    "zh": "改變氧氣比例可調整供氧，加減二氧化碳則能影響酸鹼值。流量控制準確，才能讓同一套培養條件在不同批次重現。",
+    "en": "Changing the oxygen share adjusts oxygen supply and carbon dioxide affects pH. Accurate flow control lets the same culture conditions be reproduced from batch to batch."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "混合氣體（Biostat STR）",
+      "en": "Gases (Biostat STR)"
+     },
+     "value": {
+      "zh": "氧、氮、二氧化碳、空氣",
+      "en": "O2, N2, CO2 and air"
+     },
+     "src": [
+      "a1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "質量流量控制器",
+      "en": "Mass flow controllers"
+     },
+     "value": {
+      "zh": "6 組，精度全幅 ±1%",
+      "en": "Six, ±1% full scale"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feed-harvest",
+   "view": "machine",
+   "name": {
+    "zh": "補料與收穫管路",
+    "en": "Feed and harvest lines"
+   },
+   "what": {
+    "zh": "連接袋體的軟管與泵，培養期間依設定補入營養液、鹼液與消泡劑，結束時把含有產物的培養液從袋底送往下游純化。",
+    "en": "Tubing and pumps connected to the bag. During culture they add nutrient feed, base and antifoam; at the end they send the product-containing broth from the bottom of the bag to purification."
+   },
+   "why": {
+    "zh": "分次補料可避免養分耗盡，是常見的饋料批次培養方式。管路以無菌接頭連接，讓加料與取樣時維持封閉。",
+    "en": "Feeding in portions keeps nutrients from running out, the basis of fed-batch culture. Aseptic connectors keep the system closed during additions and sampling."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "內建泵（Biostat STR）",
+      "en": "Built-in pumps (Biostat STR)"
+     },
+     "value": {
+      "zh": "最多 3 具，另可外接",
+      "en": "Up to three, plus external"
+     },
+     "src": [
+      "a1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "收穫出口（Flexsafe STR）",
+      "en": "Harvest outlet (Flexsafe STR)"
+     },
+     "value": {
+      "zh": "袋底排放管路",
+      "en": "Bottom-drain line"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exhaust-filter",
+   "view": "machine",
+   "name": {
+    "zh": "排氣濾器與冷凝器",
+    "en": "Exhaust filter and condenser"
+   },
+   "what": {
+    "zh": "袋頂的排氣出口裝有疏水性除菌濾器，讓氣體出去、微生物進不來。冷凝器或濾器加熱套用來處理排氣中的水氣。",
+    "en": "The exhaust outlet on top carries a hydrophobic sterilising filter that lets gas out while keeping microbes away. A condenser or filter heater deals with moisture in the off-gas."
+   },
+   "why": {
+    "zh": "持續通氣就要持續排氣。濾膜若被水滴或泡沫堵住，袋內壓力會升高；先除水或保溫，可維持排氣順暢並保護無菌邊界。",
+    "en": "Continuous gassing needs continuous venting. A filter blocked by droplets or foam raises pressure in the bag; removing water or warming the filter keeps flow open and protects the sterile boundary."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "濾膜材質（HyPerforma）",
+      "en": "Membrane (HyPerforma)"
+     },
+     "value": {
+      "zh": "疏水性 PVDF",
+      "en": "Hydrophobic PVDF"
+     },
+     "src": [
+      "a2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "2000 L 濾器標稱孔徑",
+      "en": "Nominal pore size at 2000 L"
+     },
+     "value": {
+      "zh": "0.2 微米",
+      "en": "0.2 µm"
+     },
+     "src": [
+      "a2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "濾器加熱預設溫度",
+      "en": "Filter heater preset"
+     },
+     "value": {
+      "zh": "攝氏 40 至 50 度",
+      "en": "40 to 50 °C"
+     },
+     "src": [
+      "a2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "control-tower",
+   "view": "machine",
+   "name": {
+    "zh": "控制台",
+    "en": "Control tower"
+   },
+   "what": {
+    "zh": "整套反應器的操作與控制中心，接收感測器讀數，指揮攪拌、溫度、氣體與泵，並記錄每一批次的資料供品質單位審查。",
+    "en": "The operating and control centre of the reactor. It takes sensor readings, commands stirring, temperature, gases and pumps, and records batch data for quality review."
+   },
+   "why": {
+    "zh": "藥品生產要求每批可追溯。自動控制減少人工調整的差異，完整紀錄讓偏差發生時能查出時間點與原因。",
+    "en": "Drug manufacturing requires every batch to be traceable. Automation reduces operator-to-operator variation and complete records help locate when and why a deviation happened."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "操作螢幕（Biostat STR）",
+      "en": "Screen (Biostat STR)"
+     },
+     "value": {
+      "zh": "22 吋彩色觸控",
+      "en": "22-inch colour touch"
+     },
+     "src": [
+      "a1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "資料介接方式",
+      "en": "Data interfaces"
+     },
+     "value": {
+      "zh": "支援 OPC UA 等",
+      "en": "OPC UA and others"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "screening-lab",
+   "view": "campus",
+   "name": {
+    "zh": "篩選實驗室",
+    "en": "Screening lab"
+   },
+   "what": {
+    "zh": "用自動化機械手臂與微孔盤，把大量化合物逐一加到細胞或蛋白質測試系統中，再以偵測儀讀取反應，挑出值得進一步研究的分子。",
+    "en": "Robotic arms and microplates add large numbers of compounds to cell or protein assays; detectors read the responses to pick molecules worth further study."
+   },
+   "why": {
+    "zh": "一開始通常不知道哪個分子有用。自動化篩選能在相同條件下快速比較大量候選物，挑出的只是起點，後面還有多年的驗證。",
+    "en": "At the start nobody knows which molecule will work. Automated screening compares many candidates under the same conditions; hits are only a starting point for years of further testing."
+   },
+   "layer": "discovery",
+   "segments": [
+    "small-molecule",
+    "biologics"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "微孔盤格式（NCGC 平台）",
+      "en": "Plate format (NCGC platform)"
+     },
+     "value": {
+      "zh": "每盤 1,536 孔",
+      "en": "1,536 wells per plate"
+     },
+     "src": [
+      "a5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "定量高通量篩選",
+      "en": "Quantitative HTS"
+     },
+     "value": {
+      "zh": "每個化合物測多個濃度",
+      "en": "Multiple concentrations each"
+     },
+     "src": [
+      "a5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinical-ward",
+   "view": "campus",
+   "name": {
+    "zh": "臨床試驗中心",
+    "en": "Clinical trial unit"
+   },
+   "what": {
+    "zh": "依照審查通過的試驗計畫書，招募受試者、取得知情同意、給予研究用藥並定期追蹤，由研究醫師與研究護理師記錄各項資料。",
+    "en": "Following an approved protocol, investigators and study nurses recruit participants, obtain informed consent, give the study drug, follow participants and record the data."
+   },
+   "why": {
+    "zh": "藥物在人體是否安全、是否有預期效果，只能透過臨床試驗回答。分期逐步擴大人數，可以先控制風險，再蒐集較完整的證據。",
+    "en": "Only clinical trials can show whether a drug is safe in people and does what is expected. Enlarging the numbers phase by phase limits risk while building fuller evidence."
+   },
+   "layer": "clinical",
+   "segments": [
+    "cro"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "第一期常見受試人數（美國 FDA）",
+      "en": "Typical Phase 1 enrolment (US FDA)"
+     },
+     "value": {
+      "zh": "20 至 100 人",
+      "en": "20 to 100"
+     },
+     "src": [
+      "a6"
+     ]
+    },
+    {
+     "label": {
+      "zh": "第三期常見受試人數（美國 FDA）",
+      "en": "Typical Phase 3 enrolment (US FDA)"
+     },
+     "value": {
+      "zh": "300 至 3,000 人",
+      "en": "300 to 3,000"
+     },
+     "src": [
+      "a6"
+     ]
+    },
+    {
+     "label": {
+      "zh": "優良臨床試驗指引版本",
+      "en": "Good clinical practice guideline"
+     },
+     "value": {
+      "zh": "ICH E6(R3)",
+      "en": "ICH E6(R3)"
+     },
+     "src": [
+      "a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bioreactor-hall",
+   "view": "campus",
+   "name": {
+    "zh": "生物反應器廳",
+    "en": "Bioreactor hall"
+   },
+   "what": {
+    "zh": "放置多座培養槽的潔淨廠房。細胞先在小容器擴增，再逐級接種到更大的反應器，於控制好的條件下生產抗體等蛋白質。",
+    "en": "A clean production hall with several culture vessels. Cells are expanded in small containers and seeded stepwise into larger reactors, where they make antibodies and other proteins under controlled conditions."
+   },
+   "why": {
+    "zh": "生物藥的產量來自活細胞，擴增需要時間，任何污染都可能讓整批作廢。廠房的分區、人流物流與紀錄都是為了保護培養。",
+    "en": "Biologics output comes from living cells, which take time to expand, and contamination can scrap a whole batch. Zoning, personnel and material flows and records all protect the culture."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "台康哺乳動物培養反應器",
+      "en": "EirGenix mammalian bioreactors"
+     },
+     "value": {
+      "zh": "一次性，200 至 2,000 公升",
+      "en": "Single-use, 200 to 2,000 L"
+     },
+     "src": [
+      "a50"
+     ]
+    },
+    {
+     "label": {
+      "zh": "一次性反應器規格範圍（Biostat STR）",
+      "en": "Single-use vessel range (Biostat STR)"
+     },
+     "value": {
+      "zh": "50 至 2,000 公升",
+      "en": "50 to 2,000 L"
+     },
+     "src": [
+      "a1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chromatography",
+   "view": "campus",
+   "name": {
+    "zh": "層析純化",
+    "en": "Chromatography purification"
+   },
+   "what": {
+    "zh": "讓收穫液流過裝填樹脂的管柱，利用分子與樹脂結合力的差異，抓住目標蛋白、洗掉雜質，再改變緩衝液條件把產物洗下來。",
+    "en": "Harvested liquid passes through resin-packed columns. Differences in binding let the target protein stick while impurities wash away; a change of buffer then releases the product."
+   },
+   "why": {
+    "zh": "培養液裡混有宿主細胞蛋白、DNA 與培養基成分，必須逐步去除。抗體常先用蛋白質 A 管柱捕捉，再接其他層析與過濾步驟。",
+    "en": "The broth holds host-cell proteins, DNA and medium components that must be removed step by step. Antibodies are commonly captured on protein A, followed by further chromatography and filtration."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "biologics-cdmo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "抗體捕捉常用配基",
+      "en": "Common capture ligand"
+     },
+     "value": {
+      "zh": "蛋白質 A",
+      "en": "Protein A"
+     },
+     "src": [
+      "a8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "人類 IgG 動態結合容量（MabSelect SuRe LX）",
+      "en": "Human IgG dynamic binding capacity (MabSelect SuRe LX)"
+     },
+     "value": {
+      "zh": "滯留 6 分鐘約 60 g/L",
+      "en": "About 60 g/L at 6 min residence"
+     },
+     "src": [
+      "a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fill-line",
+   "view": "campus",
+   "name": {
+    "zh": "無菌充填線",
+    "en": "Aseptic filling line"
+   },
+   "what": {
+    "zh": "在高潔淨度隔離區內，把過濾除菌後的藥液分裝進小瓶或針筒，立即加塞封蓋，之後做外觀檢查、貼標與包裝。",
+    "en": "In a high-grade clean zone, sterile-filtered solution is filled into vials or syringes, stoppered and capped at once, then inspected, labelled and packed."
+   },
+   "why": {
+    "zh": "注射藥品直接進入人體，多數蛋白質藥又不耐高溫、無法在裝瓶後滅菌，只能靠無菌環境、設備與人員訓練守住品質。",
+    "en": "Injectables go straight into the body, and most protein drugs cannot survive heat sterilisation after filling, so quality depends on sterile environments, equipment and trained staff."
+   },
+   "layer": "cdmo",
+   "segments": [
+    "fill-finish"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "歐盟 A 級區 ≥0.5 µm 微粒上限",
+      "en": "EU Grade A limit, particles ≥0.5 µm"
+     },
+     "value": {
+      "zh": "每立方公尺 3,520 顆",
+      "en": "3,520 per cubic metre"
+     },
+     "src": [
+      "a9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "單向氣流風速（指引值）",
+      "en": "Unidirectional air speed"
+     },
+     "value": {
+      "zh": "每秒 0.36 至 0.54 公尺",
+      "en": "0.36 to 0.54 m/s"
+     },
+     "src": [
+      "a9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "無菌製程模擬頻率",
+      "en": "Aseptic process simulation"
+     },
+     "value": {
+      "zh": "原則上每半年一次",
+      "en": "Normally twice a year"
+     },
+     "src": [
+      "a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "support-vessel",
+   "text": {
+    "zh": "旅程從主機外殼開始。這個不鏽鋼桶撐住整袋培養液，夾層裡的溫控液體讓細胞待在合適的溫度。",
+    "en": "We start with the outer shell. This steel vessel holds up the bag of medium, while fluid in its jacket keeps the cells at a suitable temperature."
+   }
+  },
+  {
+   "part": "single-use-bag",
+   "text": {
+    "zh": "桶裡是一次性袋體，細胞只接觸這層薄膜。管路與接頭出廠前接好並滅菌，一批用完就整袋更換。",
+    "en": "Inside is the single-use bag, the only surface the cells touch. Ports and tubing arrive attached and sterile, and the whole bag is replaced after one batch."
+   }
+  },
+  {
+   "part": "impeller",
+   "text": {
+    "zh": "袋裡的攪拌槳緩緩轉動，把養分與氧氣帶到每個角落。轉太慢混合不勻，轉太快又可能傷到細胞。",
+    "en": "The impeller turns gently, carrying nutrients and oxygen everywhere. Too slow and mixing suffers; too fast and cells may be damaged."
+   }
+  },
+  {
+   "part": "sparger",
+   "text": {
+    "zh": "袋底冒出的氣泡替細胞供應氧氣，也帶走部分二氧化碳。氣泡大小與流量是培養控制的重點。",
+    "en": "Bubbles rising from the bottom supply oxygen and carry away some carbon dioxide. Their size and flow are key settings in the culture."
+   }
+  },
+  {
+   "part": "sensors",
+   "text": {
+    "zh": "感測器就像反應器的眼睛，持續讀取溶氧與酸鹼值，讓控制系統能依讀數調整氣體與補料。",
+    "en": "Sensors are the eyes of the reactor, reading oxygen and pH so the control system can adjust gas and feeding."
+   }
+  },
+  {
+   "part": "feed-harvest",
+   "text": {
+    "zh": "培養期間營養液分次加入；時間到了，含有產物的培養液會從袋底送往下游，準備進行純化。",
+    "en": "Nutrients are fed in portions during the run; when it ends, the broth carrying the product leaves from the bottom for purification."
+   }
+  },
+  {
+   "part": "screening-lab",
+   "text": {
+    "zh": "走出主機回到源頭。篩選實驗室用機械手臂與微孔盤比較大量化合物，找出值得深入研究的起點。",
+    "en": "Back to the beginning: robots and microplates in the screening lab compare many compounds to find starting points worth pursuing."
+   }
+  },
+  {
+   "part": "fill-line",
+   "text": {
+    "zh": "純化後的藥液來到無菌充填線，在高潔淨度的空間裝瓶封蓋，全程盡量避免人手接近開口容器。",
+    "en": "Purified drug reaches the aseptic line, where it is filled and capped in a very clean space with hands kept away from open containers."
+   }
+  },
+  {
+   "part": "mri-room",
+   "text": {
+    "zh": "園區另一端是磁振造影室，這裡的儀器用強磁場與無線電波取得體內影像，不使用游離輻射。",
+    "en": "Elsewhere on campus, the MRI room uses a strong magnetic field and radio waves to image the body without ionising radiation."
+   }
+  },
+  {
+   "part": "cell-cleanroom",
+   "text": {
+    "zh": "最後一站是細胞製備潔淨室。細胞本身就是產品，不能高溫滅菌，每一步操作都要保持無菌並可追溯。",
+    "en": "Last stop, the cell-processing cleanroom. The cells themselves are the product and cannot be heat sterilised, so every step must be aseptic and traceable."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "一次性生物反應器的袋子外面，為什麼要有不鏽鋼支撐桶？",
+    "en": "Why does a single-use bioreactor bag sit inside a steel vessel?"
+   },
+   "options": [
+    {
+     "zh": "讓培養液完全隔絕外界光線",
+     "en": "To shut all light out of the medium"
+    },
+    {
+     "zh": "讓整袋培養液能用高溫滅菌",
+     "en": "To heat-sterilise the filled bag"
+    },
+    {
+     "zh": "撐住軟袋中液體的重量與形狀",
+     "en": "To support the weight and shape of the bag"
+    },
+    {
+     "zh": "讓細胞直接附著在金屬表面",
+     "en": "To let cells attach to the metal"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "薄膜袋撐不住大量液體，支撐桶固定形狀，夾套同時負責控溫。",
+    "en": "A film bag cannot hold a large volume by itself; the vessel supports it and its jacket controls temperature."
+   }
+  },
+  {
+   "q": {
+    "zh": "氣體分布器在細胞培養中的主要作用是什麼？",
+    "en": "What does the sparger mainly do in cell culture?"
+   },
+   "options": [
+    {
+     "zh": "把氣體化成氣泡送進培養液",
+     "en": "Bubbles gas into the medium"
+    },
+    {
+     "zh": "把培養液中的細胞過濾出來",
+     "en": "Filters cells out of the medium"
+    },
+    {
+     "zh": "把抗體從培養液中抓取出來",
+     "en": "Captures antibodies from the medium"
+    },
+    {
+     "zh": "把培養液加熱到接近沸騰",
+     "en": "Heats the medium to near boiling"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "分布器讓氣體以氣泡形式進入液體，供應氧氣並協助排出二氧化碳。",
+    "en": "The sparger releases bubbles that supply oxygen and help remove carbon dioxide."
+   }
+  },
+  {
+   "q": {
+    "zh": "抗體藥物生產中，蛋白質 A 層析常用來做什麼？",
+    "en": "What is protein A chromatography commonly used for in antibody production?"
+   },
+   "options": [
+    {
+     "zh": "提供細胞生長所需的養分",
+     "en": "Feeding the growing cells"
+    },
+    {
+     "zh": "測量培養液中的溶氧濃度",
+     "en": "Measuring dissolved oxygen"
+    },
+    {
+     "zh": "把藥液分裝到無菌小瓶中",
+     "en": "Filling drug into sterile vials"
+    },
+    {
+     "zh": "從收穫液中專一捕捉抗體",
+     "en": "Selectively capturing antibody from harvest"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "蛋白質 A 會與抗體結合，讓多數雜質流走，再改變緩衝液條件把抗體洗下。",
+    "en": "Protein A binds antibodies while most impurities flow through; changing the buffer then releases them."
+   }
+  },
+  {
+   "q": {
+    "zh": "和第一期相比，新藥的第三期臨床試驗通常有什麼特徵？",
+    "en": "Compared with Phase 1, what usually characterises a Phase 3 trial?"
+   },
+   "options": [
+    {
+     "zh": "只在培養皿的細胞上進行",
+     "en": "It is done only on cultured cells"
+    },
+    {
+     "zh": "受試者更多，追蹤時間更長",
+     "en": "More participants and longer follow-up"
+    },
+    {
+     "zh": "只招募少數幾位健康志願者",
+     "en": "Only a few healthy volunteers"
+    },
+    {
+     "zh": "等藥品上市多年後才開始",
+     "en": "It starts years after marketing"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "依美國 FDA 說明，第三期常見 300 至 3,000 人、歷時 1 至 4 年，用來確認效益並觀察不良反應。",
+    "en": "The FDA describes Phase 3 as typically 300 to 3,000 people over 1 to 4 years, to confirm benefit and monitor adverse reactions."
+   }
+  },
+  {
+   "q": {
+    "zh": "CDMO 公司主要提供哪一類服務？",
+    "en": "What kind of service does a CDMO mainly provide?"
+   },
+   "options": [
+    {
+     "zh": "代替醫院替病人看診開藥",
+     "en": "Seeing patients and prescribing for hospitals"
+    },
+    {
+     "zh": "在街邊門市零售保健食品",
+     "en": "Retailing supplements in shops"
+    },
+    {
+     "zh": "受託開發製程並代為生產",
+     "en": "Developing processes and manufacturing for clients"
+    },
+    {
+     "zh": "審查並核准藥品上市申請",
+     "en": "Reviewing and approving drug applications"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "CDMO 是委託開發暨製造組織，替藥廠開發製程並生產原料藥或成品。",
+    "en": "A contract development and manufacturing organisation develops processes and makes drug substance or products for clients."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "生物反應器",
+    "en": "Bioreactor"
+   },
+   "def": {
+    "zh": "在控制溫度、氣體與酸鹼值的條件下培養細胞或微生物的容器。",
+    "en": "A vessel that grows cells or microbes under controlled temperature, gas and pH."
+   }
+  },
+  {
+   "term": {
+    "zh": "CHO 細胞",
+    "en": "CHO cells"
+   },
+   "def": {
+    "zh": "中國倉鼠卵巢細胞株，常用來生產抗體等蛋白質藥物。",
+    "en": "Chinese hamster ovary cell lines, widely used to make antibodies and other protein drugs."
+   }
+  },
+  {
+   "term": {
+    "zh": "單株抗體",
+    "en": "Monoclonal antibody"
+   },
+   "def": {
+    "zh": "由同一細胞株產生、辨認特定目標的一致抗體分子。",
+    "en": "Identical antibody molecules from one cell line that recognise a specific target."
+   }
+  },
+  {
+   "term": {
+    "zh": "饋料批次培養",
+    "en": "Fed-batch culture"
+   },
+   "def": {
+    "zh": "培養期間分次補入養分，結束時一次收穫的生產方式。",
+    "en": "A method that adds nutrients during the run and harvests once at the end."
+   }
+  },
+  {
+   "term": {
+    "zh": "層析",
+    "en": "Chromatography"
+   },
+   "def": {
+    "zh": "利用分子與填充材料作用力不同來分離物質的方法。",
+    "en": "Separating substances by how differently they interact with a packing material."
+   }
+  },
+  {
+   "term": {
+    "zh": "CDMO",
+    "en": "CDMO"
+   },
+   "def": {
+    "zh": "委託開發暨製造組織，替藥廠開發製程並代工生產。",
+    "en": "Contract development and manufacturing organisation that develops processes and produces for drug companies."
+   }
+  },
+  {
+   "term": {
+    "zh": "CRO",
+    "en": "CRO"
+   },
+   "def": {
+    "zh": "受託研究機構，替委託者執行臨床前或臨床研究與資料處理。",
+    "en": "Contract research organisation that runs preclinical or clinical studies and data work for sponsors."
+   }
+  },
+  {
+   "term": {
+    "zh": "GCP",
+    "en": "GCP"
+   },
+   "def": {
+    "zh": "優良臨床試驗規範，保護受試者並確保試驗資料可信。",
+    "en": "Good clinical practice: standards that protect participants and keep trial data credible."
+   }
+  },
+  {
+   "term": {
+    "zh": "生物相似藥",
+    "en": "Biosimilar"
+   },
+   "def": {
+    "zh": "與已核准生物藥高度相似、經比較性資料審查後核准的藥品。",
+    "en": "A biologic highly similar to an approved one, authorised after comparative evidence is reviewed."
+   }
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "每年核准的新藥件數",
+    "en": "New drug approvals each year"
+   },
+   "text": {
+    "zh": "美國 FDA 藥品評估暨研究中心每年公布首次核准的新藥清單，2025 年共 46 項。件數只反映當年通過審查的數量，不代表個別藥品的效果高低。",
+    "en": "The FDA’s Center for Drug Evaluation and Research lists each year’s novel drugs; there were 46 in 2025. The count shows how many passed review that year, not how well any one of them works."
+   },
+   "src": [
+    "a48"
+   ]
+  },
+  {
+   "title": {
+    "zh": "臨床試驗規範的更新",
+    "en": "Updates to trial rules"
+   },
+   "text": {
+    "zh": "國際醫藥法規協和會的 GCP 指引 E6(R3)，在歐盟分兩段實施：原則與附件一於 2025 年 7 月 23 日生效，附件二訂於 2027 年 1 月 15 日生效。",
+    "en": "The ICH good clinical practice guideline E6(R3) applies in the EU in two steps: the principles and Annex 1 from 23 July 2025, and Annex 2 from 15 January 2027."
+   },
+   "src": [
+    "a7"
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "id": "4162",
+   "name": {
+    "zh": "智擎",
+    "en": "PharmaEngine"
+   },
+   "market": "TPEX",
+   "ticker": "4162",
+   "country": "TW",
+   "url": "https://www.pharmaengine.com"
+  },
+  {
+   "id": "4157",
+   "name": {
+    "zh": "太景",
+    "en": "TaiGen Biotechnology"
+   },
+   "market": "TPEX",
+   "ticker": "4157",
+   "country": "TW",
+   "url": "http://www.taigenbiotech.com"
+  },
+  {
+   "id": "6576",
+   "name": {
+    "zh": "逸達",
+    "en": "Foresee Pharmaceuticals"
+   },
+   "market": "TPEX",
+   "ticker": "6576",
+   "country": "TW",
+   "url": "https://www.foreseepharma.com"
+  },
+  {
+   "id": "MRK",
+   "name": {
+    "zh": "默沙東",
+    "en": "Merck & Co. (MSD)"
+   },
+   "market": "US",
+   "ticker": "MRK",
+   "country": "US",
+   "url": "https://www.merck.com"
+  },
+  {
+   "id": "6446",
+   "name": {
+    "zh": "藥華藥",
+    "en": "PharmaEssentia"
+   },
+   "market": "TWSE",
+   "ticker": "6446",
+   "country": "TW",
+   "url": "https://www.pharmaessentia.com"
+  },
+  {
+   "id": "4147",
+   "name": {
+    "zh": "中裕",
+    "en": "TaiMed Biologics"
+   },
+   "market": "TPEX",
+   "ticker": "4147",
+   "country": "TW",
+   "url": "https://www.taimedbiologics.com"
+  },
+  {
+   "id": "6541",
+   "name": {
+    "zh": "泰福",
+    "en": "Tanvex BioPharma"
+   },
+   "market": "TWSE",
+   "ticker": "6541",
+   "country": "TW",
+   "url": "https://www.tanvex.com"
+  },
+  {
+   "id": "AMGN",
+   "name": {
+    "zh": "安進",
+    "en": "Amgen"
+   },
+   "market": "US",
+   "ticker": "AMGN",
+   "country": "US",
+   "url": "https://www.amgen.com"
+  },
+  {
+   "id": "3118",
+   "name": {
+    "zh": "進階",
+    "en": "Level Biotechnology"
+   },
+   "market": "TPEX",
+   "ticker": "3118",
+   "country": "TW",
+   "url": "https://www.level.com.tw"
+  },
+  {
+   "id": "6662",
+   "name": {
+    "zh": "樂斯科",
+    "en": "BioLASCO Taiwan"
+   },
+   "market": "TPEX",
+   "ticker": "6662",
+   "country": "TW",
+   "url": "https://www.biolasco.com.tw"
+  },
+  {
+   "id": "6939",
+   "name": {
+    "zh": "啟弘生技",
+    "en": "TFBS Bioscience"
+   },
+   "market": "ESB",
+   "ticker": "6939",
+   "country": "TW",
+   "url": "https://www.tfbsbio.com"
+  },
+  {
+   "id": "IQV",
+   "name": {
+    "zh": "艾昆緯",
+    "en": "IQVIA"
+   },
+   "market": "US",
+   "ticker": "IQV",
+   "country": "US",
+   "url": "https://www.iqvia.com"
+  },
+  {
+   "id": "MEDP",
+   "name": {
+    "zh": "Medpace",
+    "en": "Medpace"
+   },
+   "market": "US",
+   "ticker": "MEDP",
+   "country": "US",
+   "url": "https://www.medpace.com"
+  },
+  {
+   "id": "vcro",
+   "name": {
+    "zh": "維州生技",
+    "en": "VCRO (Virginia Contract Research Organization)"
+   },
+   "market": "PRIVATE",
+   "ticker": "",
+   "country": "TW",
+   "url": "https://www.vcro.com.tw"
+  },
+  {
+   "id": "ICLR",
+   "name": {
+    "zh": "ICON",
+    "en": "ICON plc"
+   },
+   "market": "US",
+   "ticker": "ICLR",
+   "country": "IE",
+   "url": "https://www.iconplc.com"
+  },
+  {
+   "id": "6589",
+   "name": {
+    "zh": "台康生技",
+    "en": "EirGenix"
+   },
+   "market": "TWSE",
+   "ticker": "6589",
+   "country": "TW",
+   "url": "https://www.eirgenix.com"
+  },
+  {
+   "id": "4726",
+   "name": {
+    "zh": "永昕",
+    "en": "Mycenax Biotech"
+   },
+   "market": "TPEX",
+   "ticker": "4726",
+   "country": "TW",
+   "url": "https://www.mycenax.com"
+  },
+  {
+   "id": "207940.KS",
+   "name": {
+    "zh": "三星生物製劑",
+    "en": "Samsung Biologics"
+   },
+   "market": "KR",
+   "ticker": "207940.KS",
+   "country": "KR",
+   "url": "https://samsungbiologics.com"
+  },
+  {
+   "id": "LONN.SW",
+   "name": {
+    "zh": "龍沙",
+    "en": "Lonza"
+   },
+   "market": "EU",
+   "ticker": "LONN.SW",
+   "country": "CH",
+   "url": "https://www.lonza.com"
+  },
+  {
+   "id": "4746",
+   "name": {
+    "zh": "台耀",
+    "en": "Formosa Laboratories"
+   },
+   "market": "TWSE",
+   "ticker": "4746",
+   "country": "TW",
+   "url": "https://www.formosalab.com"
+  },
+  {
+   "id": "1789",
+   "name": {
+    "zh": "神隆",
+    "en": "ScinoPharm Taiwan"
+   },
+   "market": "TWSE",
+   "ticker": "1789",
+   "country": "TW",
+   "url": "https://www.scinopharm.com"
+  },
+  {
+   "id": "4119",
+   "name": {
+    "zh": "旭富",
+    "en": "Sci Pharmtech"
+   },
+   "market": "TWSE",
+   "ticker": "4119",
+   "country": "TW",
+   "url": "https://www.sci-pharmtech.com.tw"
+  },
+  {
+   "id": "SFZN.SW",
+   "name": {
+    "zh": "Siegfried",
+    "en": "Siegfried"
+   },
+   "market": "EU",
+   "ticker": "SFZN.SW",
+   "country": "CH",
+   "url": "https://www.siegfried.ch"
+  },
+  {
+   "id": "6472",
+   "name": {
+    "zh": "保瑞",
+    "en": "Bora Pharmaceuticals"
+   },
+   "market": "TWSE",
+   "ticker": "6472",
+   "country": "TW",
+   "url": "https://bora-corp.com"
+  },
+  {
+   "id": "vetter",
+   "name": {
+    "zh": "Vetter",
+    "en": "Vetter Pharma"
+   },
+   "market": "PRIVATE",
+   "ticker": "",
+   "country": "DE",
+   "url": "https://www.vetter-pharma.com"
+  },
+  {
+   "id": "1795",
+   "name": {
+    "zh": "美時",
+    "en": "Lotus Pharmaceutical"
+   },
+   "market": "TWSE",
+   "ticker": "1795",
+   "country": "TW",
+   "url": "https://www.lotuspharm.com"
+  },
+  {
+   "id": "3705",
+   "name": {
+    "zh": "永信",
+    "en": "YungShin Global Holding"
+   },
+   "market": "TWSE",
+   "ticker": "3705",
+   "country": "TW",
+   "url": "https://www.yungshingroup.com"
+  },
+  {
+   "id": "1752",
+   "name": {
+    "zh": "南光",
+    "en": "Nang Kuang Pharmaceutical"
+   },
+   "market": "TWSE",
+   "ticker": "1752",
+   "country": "TW",
+   "url": "https://www.nangkuang.com.tw"
+  },
+  {
+   "id": "SDZ.SW",
+   "name": {
+    "zh": "山德士",
+    "en": "Sandoz"
+   },
+   "market": "EU",
+   "ticker": "SDZ.SW",
+   "country": "CH",
+   "url": "https://www.sandoz.com"
+  },
+  {
+   "id": "6469",
+   "name": {
+    "zh": "大樹",
+    "en": "Great Tree Pharmacy"
+   },
+   "market": "TPEX",
+   "ticker": "6469",
+   "country": "TW",
+   "url": "https://www.greattree.com.tw"
+  },
+  {
+   "id": "4173",
+   "name": {
+    "zh": "久裕",
+    "en": "Arich Enterprise"
+   },
+   "market": "TPEX",
+   "ticker": "4173",
+   "country": "TW",
+   "url": "https://www.arich.com.tw"
+  },
+  {
+   "id": "zuellig",
+   "name": {
+    "zh": "裕利",
+    "en": "Zuellig Pharma"
+   },
+   "market": "PRIVATE",
+   "ticker": "",
+   "country": "SG",
+   "url": "https://www.zuelligpharma.com"
+  },
+  {
+   "id": "8403",
+   "name": {
+    "zh": "盛弘",
+    "en": "Share Hope Medicine"
+   },
+   "market": "TPEX",
+   "ticker": "8403",
+   "country": "TW",
+   "url": "https://www.share-hope.com"
+  },
+  {
+   "id": "4104",
+   "name": {
+    "zh": "佳醫",
+    "en": "Excelsior Medical"
+   },
+   "market": "TWSE",
+   "ticker": "4104",
+   "country": "TW",
+   "url": "https://www.excelsiormedical.com.tw"
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "Biostat STR Generation 3 Bioreactors and Flexsafe STR Bags (Product Datasheet)",
+   "publisher": "Sartorius",
+   "url": "https://www.sartorius.hr/media/z03b0y0w/biostat-str-flexsafe-datasheet-en-b-2580438-sartorius.pdf",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "HyPerforma 5:1 Single-Use Bioreactor User’s Guide",
+   "publisher": "Thermo Fisher Scientific",
+   "url": "https://assets.thermofisher.com/TFS-Assets/BPD/manuals/5to1-single-use-bioreactor-users-guide.pdf",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "Xcellerex XDR-50 to 2000 single-use stirred-tank bioreactors",
+   "publisher": "Cytiva",
+   "url": "https://www.cytivalifesciences.com/en/us/products/items/xcellerex-xdr-50-to-2000-single-use-stirred-tank-bioreactors-p-06177",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "Optical Dissolved Oxygen Sensors & Principles of Operation",
+   "publisher": "Hamilton Company",
+   "url": "https://www.hamiltoncompany.com/process-analytics/dissolved-oxygen-knowledge/oxygen-measurement-principles/optical-dissolved-oxygen-sensors-principles-of-operation",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "A Robotic Platform for Quantitative High-Throughput Screening (Assay and Drug Development Technologies, 2008)",
+   "publisher": "NIH Chemical Genomics Center / PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2651822",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "Step 3: Clinical Research",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "ICH E6 Good clinical practice - Scientific guideline",
+   "publisher": "European Medicines Agency",
+   "url": "https://www.ema.europa.eu/en/ich-e6-good-clinical-practice-scientific-guideline",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "Dynamic binding capacity study on MabSelect SuRe LX for capturing high-titer monoclonal antibodies (Application note)",
+   "publisher": "Cytiva",
+   "url": "https://cdn.cytivalifesciences.com/api/public/content/digi-15746-pdf",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "EU GMP Annex 1: Manufacture of Sterile Medicinal Products (2022)",
+   "publisher": "European Commission",
+   "url": "https://health.ec.europa.eu/system/files/2022-08/20220825_gmp-an1_en_0.pdf",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "安能得® ONIVYDE®｜產品與研發",
+   "publisher": "智擎生技製藥",
+   "url": "https://www.pharmaengine.com/product/index/8",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "太捷信®（奈諾沙星）產品頁",
+   "publisher": "太景生物科技",
+   "url": "http://www.taigenbiotech.com/tw/product/detail/%E5%A4%AA%E6%8D%B7%E4%BF%A1%E5%A5%88%E8%AB%BE%E6%B2%99%E6%98%9F",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Pipeline Overview (as of November 2026)",
+   "publisher": "Foresee Pharmaceuticals",
+   "url": "https://www.foreseepharma.com/en/rd/overview",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Our therapeutic modalities",
+   "publisher": "Merck & Co.",
+   "url": "https://www.merck.com/research/areas-of-innovation/our-therapeutic-modalities/",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "Our Company",
+   "publisher": "PharmaEssentia",
+   "url": "https://www.pharmaessentia.com/about/our-company",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "Manufacturing",
+   "publisher": "PharmaEssentia",
+   "url": "https://www.pharmaessentia.com/products/manufacturing",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "Trogarzo®",
+   "publisher": "TaiMed Biologics",
+   "url": "https://www.taimedbiologics.com/article_d.php?lang=en&tb=2&id=1760",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "Product Development and Manufacturing",
+   "publisher": "Tanvex BioPharma",
+   "url": "https://www.tanvex.com/development.php",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Approval Package for BLA 761126 NYPOZI (filgrastim-txid), June 28, 2024",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/761126Orig1s000Approv.pdf",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "About Amgen",
+   "publisher": "Amgen",
+   "url": "https://www.amgen.com/about",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "臨床前試驗安全評估",
+   "publisher": "進階生物科技",
+   "url": "https://www.level.com.tw/service_tw_1.php",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "病理毒理判讀服務",
+   "publisher": "樂斯科生物科技",
+   "url": "https://www.biolasco.com.tw/product/%E7%97%85%E7%90%86%E6%AF%92%E7%90%86%E5%88%A4%E8%AE%80%E6%9C%8D%E5%8B%99/",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Testing",
+   "publisher": "TFBS Bioscience（啟弘生技）",
+   "url": "https://www.tfbsbio.com/tests",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "Clinical Research & Development Solutions",
+   "publisher": "IQVIA",
+   "url": "https://www.iqvia.com/solutions/research-and-development",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "Global, Full-Service Contract Research Organization (CRO)",
+   "publisher": "Medpace",
+   "url": "https://www.medpace.com/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "VCRO 維州生物科技：服務範圍",
+   "publisher": "維州生物科技",
+   "url": "https://www.vcro.com.tw/tw/",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "About ICON",
+   "publisher": "ICON plc",
+   "url": "https://www.iconplc.com/about",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "EirGenix 台康生技官方網站",
+   "publisher": "EirGenix",
+   "url": "https://www.eirgenix.com/",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "MYCENAX: CDMO Services",
+   "publisher": "Mycenax Biotech（永昕）",
+   "url": "https://www.mycenax.com/",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "Samsung Biologics: Global CDMO",
+   "publisher": "Samsung Biologics",
+   "url": "https://samsungbiologics.com/",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "Mammalian Biopharmaceutical Services",
+   "publisher": "Lonza",
+   "url": "https://www.lonza.com/biologics/mammalian",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "CDMO",
+   "publisher": "Formosa Laboratories（台耀）",
+   "url": "https://www.formosalab.com/cdmo-service-list",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "委託研製｜產品與服務",
+   "publisher": "台灣神隆",
+   "url": "https://www.scinopharm.com/tw/products/CDMO/",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "旭富製藥科技官方網站：公司簡介與產品",
+   "publisher": "旭富製藥科技",
+   "url": "https://www.sci-pharmtech.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "A global CDMO partner to the pharma industry",
+   "publisher": "Siegfried",
+   "url": "https://www.siegfried.ch/",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "Our Business",
+   "publisher": "Bora Pharmaceuticals（保瑞）",
+   "url": "https://bora-corp.com/our-business/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "Aseptic Filling & Packaging CDMO",
+   "publisher": "Vetter",
+   "url": "https://www.vetter-pharma.com/en",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "Product Overview",
+   "publisher": "Lotus Pharmaceutical（美時）",
+   "url": "https://www.lotuspharm.com/en/products",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "永信國際投資控股官方網站",
+   "publisher": "永信國際投資控股",
+   "url": "https://www.yungshingroup.com/",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "公司介紹",
+   "publisher": "南光化學製藥",
+   "url": "https://www.nangkuang.com.tw/?route=article%2Farticle&article_id=1",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "Sandoz: generic and biosimilar medicines",
+   "publisher": "Sandoz",
+   "url": "https://www.sandoz.com/",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "投資人專區：公司基本資料",
+   "publisher": "大樹醫藥",
+   "url": "https://www.greattree.com.tw/article-page/investor",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "久裕企業官方網站：產品與服務",
+   "publisher": "久裕企業",
+   "url": "https://www.arich.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "Zuellig Pharma: Integrated Healthcare Solutions in Asia",
+   "publisher": "Zuellig Pharma",
+   "url": "https://www.zuelligpharma.com/",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "公司介紹",
+   "publisher": "盛弘醫藥",
+   "url": "https://www.share-hope.com/zh/%E9%97%9C%E6%96%BC%E7%9B%9B%E5%BC%98/%E5%85%AC%E5%8F%B8%E4%BB%8B%E7%B4%B9",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "關於佳醫",
+   "publisher": "佳醫健康事業",
+   "url": "https://www.excelsiormedical.com.tw/about/about-excelsior-medical/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "Novel Drug Approvals for 2025",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "Biologics Manufacturing Facilities & Capacity",
+   "publisher": "EirGenix",
+   "url": "https://www.eirgenix.com/facilities-and-capacities",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "Tanvex BioPharma Completes Acquisition of Bora Biologics (January 2025)",
+   "publisher": "Bora Pharmaceuticals",
+   "url": "https://bora-corp.com/tanvex-acquisition-bora-biologics/",
+   "checked": "2026-12-27"
+  }
+ }
+}

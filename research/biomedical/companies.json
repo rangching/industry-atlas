@@ -1,0 +1,772 @@
+[
+ {
+  "id": "4162",
+  "name": {
+   "zh": "智擎",
+   "en": "PharmaEngine"
+  },
+  "market": "TPEX",
+  "ticker": "4162",
+  "country": "TW",
+  "url": "https://www.pharmaengine.com"
+ },
+ {
+  "id": "4157",
+  "name": {
+   "zh": "太景",
+   "en": "TaiGen Biotechnology"
+  },
+  "market": "TPEX",
+  "ticker": "4157",
+  "country": "TW",
+  "url": "http://www.taigenbiotech.com"
+ },
+ {
+  "id": "6576",
+  "name": {
+   "zh": "逸達",
+   "en": "Foresee Pharmaceuticals"
+  },
+  "market": "TPEX",
+  "ticker": "6576",
+  "country": "TW",
+  "url": "https://www.foreseepharma.com"
+ },
+ {
+  "id": "MRK",
+  "name": {
+   "zh": "默沙東",
+   "en": "Merck & Co. (MSD)"
+  },
+  "market": "US",
+  "ticker": "MRK",
+  "country": "US",
+  "url": "https://www.merck.com"
+ },
+ {
+  "id": "6446",
+  "name": {
+   "zh": "藥華藥",
+   "en": "PharmaEssentia"
+  },
+  "market": "TWSE",
+  "ticker": "6446",
+  "country": "TW",
+  "url": "https://www.pharmaessentia.com"
+ },
+ {
+  "id": "4147",
+  "name": {
+   "zh": "中裕",
+   "en": "TaiMed Biologics"
+  },
+  "market": "TPEX",
+  "ticker": "4147",
+  "country": "TW",
+  "url": "https://www.taimedbiologics.com"
+ },
+ {
+  "id": "6541",
+  "name": {
+   "zh": "泰福",
+   "en": "Tanvex BioPharma"
+  },
+  "market": "TWSE",
+  "ticker": "6541",
+  "country": "TW",
+  "url": "https://www.tanvex.com"
+ },
+ {
+  "id": "AMGN",
+  "name": {
+   "zh": "安進",
+   "en": "Amgen"
+  },
+  "market": "US",
+  "ticker": "AMGN",
+  "country": "US",
+  "url": "https://www.amgen.com"
+ },
+ {
+  "id": "3118",
+  "name": {
+   "zh": "進階",
+   "en": "Level Biotechnology"
+  },
+  "market": "TPEX",
+  "ticker": "3118",
+  "country": "TW",
+  "url": "https://www.level.com.tw"
+ },
+ {
+  "id": "6662",
+  "name": {
+   "zh": "樂斯科",
+   "en": "BioLASCO Taiwan"
+  },
+  "market": "TPEX",
+  "ticker": "6662",
+  "country": "TW",
+  "url": "https://www.biolasco.com.tw"
+ },
+ {
+  "id": "6939",
+  "name": {
+   "zh": "啟弘生技",
+   "en": "TFBS Bioscience"
+  },
+  "market": "ESB",
+  "ticker": "6939",
+  "country": "TW",
+  "url": "https://www.tfbsbio.com"
+ },
+ {
+  "id": "IQV",
+  "name": {
+   "zh": "艾昆緯",
+   "en": "IQVIA"
+  },
+  "market": "US",
+  "ticker": "IQV",
+  "country": "US",
+  "url": "https://www.iqvia.com"
+ },
+ {
+  "id": "MEDP",
+  "name": {
+   "zh": "Medpace",
+   "en": "Medpace"
+  },
+  "market": "US",
+  "ticker": "MEDP",
+  "country": "US",
+  "url": "https://www.medpace.com"
+ },
+ {
+  "id": "vcro",
+  "name": {
+   "zh": "維州生技",
+   "en": "VCRO (Virginia Contract Research Organization)"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.vcro.com.tw"
+ },
+ {
+  "id": "ICLR",
+  "name": {
+   "zh": "ICON",
+   "en": "ICON plc"
+  },
+  "market": "US",
+  "ticker": "ICLR",
+  "country": "IE",
+  "url": "https://www.iconplc.com"
+ },
+ {
+  "id": "6589",
+  "name": {
+   "zh": "台康生技",
+   "en": "EirGenix"
+  },
+  "market": "TWSE",
+  "ticker": "6589",
+  "country": "TW",
+  "url": "https://www.eirgenix.com"
+ },
+ {
+  "id": "4726",
+  "name": {
+   "zh": "永昕",
+   "en": "Mycenax Biotech"
+  },
+  "market": "TPEX",
+  "ticker": "4726",
+  "country": "TW",
+  "url": "https://www.mycenax.com"
+ },
+ {
+  "id": "207940.KS",
+  "name": {
+   "zh": "三星生物製劑",
+   "en": "Samsung Biologics"
+  },
+  "market": "KR",
+  "ticker": "207940.KS",
+  "country": "KR",
+  "url": "https://samsungbiologics.com"
+ },
+ {
+  "id": "LONN.SW",
+  "name": {
+   "zh": "龍沙",
+   "en": "Lonza"
+  },
+  "market": "EU",
+  "ticker": "LONN.SW",
+  "country": "CH",
+  "url": "https://www.lonza.com"
+ },
+ {
+  "id": "4746",
+  "name": {
+   "zh": "台耀",
+   "en": "Formosa Laboratories"
+  },
+  "market": "TWSE",
+  "ticker": "4746",
+  "country": "TW",
+  "url": "https://www.formosalab.com"
+ },
+ {
+  "id": "1789",
+  "name": {
+   "zh": "神隆",
+   "en": "ScinoPharm Taiwan"
+  },
+  "market": "TWSE",
+  "ticker": "1789",
+  "country": "TW",
+  "url": "https://www.scinopharm.com"
+ },
+ {
+  "id": "4119",
+  "name": {
+   "zh": "旭富",
+   "en": "Sci Pharmtech"
+  },
+  "market": "TWSE",
+  "ticker": "4119",
+  "country": "TW",
+  "url": "https://www.sci-pharmtech.com.tw"
+ },
+ {
+  "id": "SFZN.SW",
+  "name": {
+   "zh": "Siegfried",
+   "en": "Siegfried"
+  },
+  "market": "EU",
+  "ticker": "SFZN.SW",
+  "country": "CH",
+  "url": "https://www.siegfried.ch"
+ },
+ {
+  "id": "6472",
+  "name": {
+   "zh": "保瑞",
+   "en": "Bora Pharmaceuticals"
+  },
+  "market": "TWSE",
+  "ticker": "6472",
+  "country": "TW",
+  "url": "https://bora-corp.com"
+ },
+ {
+  "id": "vetter",
+  "name": {
+   "zh": "Vetter",
+   "en": "Vetter Pharma"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://www.vetter-pharma.com"
+ },
+ {
+  "id": "1795",
+  "name": {
+   "zh": "美時",
+   "en": "Lotus Pharmaceutical"
+  },
+  "market": "TWSE",
+  "ticker": "1795",
+  "country": "TW",
+  "url": "https://www.lotuspharm.com"
+ },
+ {
+  "id": "3705",
+  "name": {
+   "zh": "永信",
+   "en": "YungShin Global Holding"
+  },
+  "market": "TWSE",
+  "ticker": "3705",
+  "country": "TW",
+  "url": "https://www.yungshingroup.com"
+ },
+ {
+  "id": "1752",
+  "name": {
+   "zh": "南光",
+   "en": "Nang Kuang Pharmaceutical"
+  },
+  "market": "TWSE",
+  "ticker": "1752",
+  "country": "TW",
+  "url": "https://www.nangkuang.com.tw"
+ },
+ {
+  "id": "SDZ.SW",
+  "name": {
+   "zh": "山德士",
+   "en": "Sandoz"
+  },
+  "market": "EU",
+  "ticker": "SDZ.SW",
+  "country": "CH",
+  "url": "https://www.sandoz.com"
+ },
+ {
+  "id": "6469",
+  "name": {
+   "zh": "大樹",
+   "en": "Great Tree Pharmacy"
+  },
+  "market": "TPEX",
+  "ticker": "6469",
+  "country": "TW",
+  "url": "https://www.greattree.com.tw"
+ },
+ {
+  "id": "4173",
+  "name": {
+   "zh": "久裕",
+   "en": "Arich Enterprise"
+  },
+  "market": "TPEX",
+  "ticker": "4173",
+  "country": "TW",
+  "url": "https://www.arich.com.tw"
+ },
+ {
+  "id": "zuellig",
+  "name": {
+   "zh": "裕利",
+   "en": "Zuellig Pharma"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "SG",
+  "url": "https://www.zuelligpharma.com"
+ },
+ {
+  "id": "8403",
+  "name": {
+   "zh": "盛弘",
+   "en": "Share Hope Medicine"
+  },
+  "market": "TPEX",
+  "ticker": "8403",
+  "country": "TW",
+  "url": "https://www.share-hope.com"
+ },
+ {
+  "id": "4104",
+  "name": {
+   "zh": "佳醫",
+   "en": "Excelsior Medical"
+  },
+  "market": "TWSE",
+  "ticker": "4104",
+  "country": "TW",
+  "url": "https://www.excelsiormedical.com.tw"
+ },
+ {
+  "id": "GEHC",
+  "name": {
+   "zh": "奇異醫療",
+   "en": "GE HealthCare"
+  },
+  "market": "US",
+  "ticker": "GEHC",
+  "country": "US",
+  "url": "https://www.gehealthcare.com"
+ },
+ {
+  "id": "SHL.DE",
+  "name": {
+   "zh": "西門子醫療",
+   "en": "Siemens Healthineers"
+  },
+  "market": "EU",
+  "ticker": "SHL.DE",
+  "country": "DE",
+  "url": "https://www.siemens-healthineers.com"
+ },
+ {
+  "id": "6796",
+  "name": {
+   "zh": "晉弘",
+   "en": "Medimaging Integrated Solution"
+  },
+  "market": "TWSE",
+  "ticker": "6796",
+  "country": "TW",
+  "url": "https://www.miis.com.tw"
+ },
+ {
+  "id": "6527",
+  "name": {
+   "zh": "明達醫",
+   "en": "Crystalvue Medical"
+  },
+  "market": "TPEX",
+  "ticker": "6527",
+  "country": "TW",
+  "url": "http://www.crystalvue.com.tw"
+ },
+ {
+  "id": "4129",
+  "name": {
+   "zh": "聯合",
+   "en": "United Orthopedic"
+  },
+  "market": "TPEX",
+  "ticker": "4129",
+  "country": "TW",
+  "url": "https://tw.unitedorthopedic.com"
+ },
+ {
+  "id": "6767",
+  "name": {
+   "zh": "台微醫",
+   "en": "Wiltrom"
+  },
+  "market": "TPEX",
+  "ticker": "6767",
+  "country": "TW",
+  "url": "https://www.wiltrom.com.tw"
+ },
+ {
+  "id": "4163",
+  "name": {
+   "zh": "鐿鈦",
+   "en": "Intai Technology"
+  },
+  "market": "TPEX",
+  "ticker": "4163",
+  "country": "TW",
+  "url": "https://www.intai.com.tw"
+ },
+ {
+  "id": "SYK",
+  "name": {
+   "zh": "史賽克",
+   "en": "Stryker"
+  },
+  "market": "US",
+  "ticker": "SYK",
+  "country": "US",
+  "url": "https://www.stryker.com"
+ },
+ {
+  "id": "4126",
+  "name": {
+   "zh": "太醫",
+   "en": "Pacific Hospital Supply"
+  },
+  "market": "TPEX",
+  "ticker": "4126",
+  "country": "TW",
+  "url": "https://www.pahsco.com.tw"
+ },
+ {
+  "id": "4107",
+  "name": {
+   "zh": "邦特",
+   "en": "Bioteque"
+  },
+  "market": "TPEX",
+  "ticker": "4107",
+  "country": "TW",
+  "url": "https://www.bioteq.com.tw"
+ },
+ {
+  "id": "ISRG",
+  "name": {
+   "zh": "直覺手術",
+   "en": "Intuitive Surgical"
+  },
+  "market": "US",
+  "ticker": "ISRG",
+  "country": "US",
+  "url": "https://www.intuitive.com"
+ },
+ {
+  "id": "4116",
+  "name": {
+   "zh": "明基醫",
+   "en": "BenQ Medical Technology"
+  },
+  "market": "TPEX",
+  "ticker": "4116",
+  "country": "TW",
+  "url": "https://www.benqmedicaltech.com"
+ },
+ {
+  "id": "6499",
+  "name": {
+   "zh": "益安",
+   "en": "Medeon Biodesign"
+  },
+  "market": "TPEX",
+  "ticker": "6499",
+  "country": "TW",
+  "url": "https://www.medeonbiodesign.com"
+ },
+ {
+  "id": "1565",
+  "name": {
+   "zh": "精華",
+   "en": "St. Shine Optical"
+  },
+  "market": "TPEX",
+  "ticker": "1565",
+  "country": "TW",
+  "url": "http://www.stshine.com.tw"
+ },
+ {
+  "id": "6491",
+  "name": {
+   "zh": "晶碩",
+   "en": "Pegavision"
+  },
+  "market": "TWSE",
+  "ticker": "6491",
+  "country": "TW",
+  "url": "https://www.pegavision.com"
+ },
+ {
+  "id": "4736",
+  "name": {
+   "zh": "泰博",
+   "en": "TaiDoc Technology"
+  },
+  "market": "TWSE",
+  "ticker": "4736",
+  "country": "TW",
+  "url": "https://www.taidoc.com/tw/"
+ },
+ {
+  "id": "4737",
+  "name": {
+   "zh": "華廣",
+   "en": "Bionime"
+  },
+  "market": "TWSE",
+  "ticker": "4737",
+  "country": "TW",
+  "url": "https://www.bionime.com"
+ },
+ {
+  "id": "ROG.SW",
+  "name": {
+   "zh": "羅氏",
+   "en": "Roche"
+  },
+  "market": "EU",
+  "ticker": "ROG.SW",
+  "country": "CH",
+  "url": "https://www.roche.com"
+ },
+ {
+  "id": "4171",
+  "name": {
+   "zh": "瑞基",
+   "en": "GeneReach Biotechnology"
+  },
+  "market": "TPEX",
+  "ticker": "4171",
+  "country": "TW",
+  "url": "https://www.genereach.com"
+ },
+ {
+  "id": "4117",
+  "name": {
+   "zh": "普生",
+   "en": "General Biologicals"
+  },
+  "market": "ESB",
+  "ticker": "4117",
+  "country": "TW",
+  "url": "https://www.gbc.com.tw"
+ },
+ {
+  "id": "ILMN",
+  "name": {
+   "zh": "因美納",
+   "en": "Illumina"
+  },
+  "market": "US",
+  "ticker": "ILMN",
+  "country": "US",
+  "url": "https://www.illumina.com"
+ },
+ {
+  "id": "4160",
+  "name": {
+   "zh": "訊聯基因",
+   "en": "GGA Corp."
+  },
+  "market": "TPEX",
+  "ticker": "4160",
+  "country": "TW",
+  "url": "https://www.gga.asia"
+ },
+ {
+  "id": "6879",
+  "name": {
+   "zh": "大江基因",
+   "en": "TCI Gene"
+  },
+  "market": "ESB",
+  "ticker": "6879",
+  "country": "TW",
+  "url": "https://www.tci-gene.com"
+ },
+ {
+  "id": "8409",
+  "name": {
+   "zh": "商之器",
+   "en": "EBM Technologies"
+  },
+  "market": "TPEX",
+  "ticker": "8409",
+  "country": "TW",
+  "url": "https://www.ebmtech.com"
+ },
+ {
+  "id": "6841",
+  "name": {
+   "zh": "長佳智能",
+   "en": "Ever Fortune.AI"
+  },
+  "market": "TPEX",
+  "ticker": "6841",
+  "country": "TW",
+  "url": "https://www.everfortuneai.com.tw"
+ },
+ {
+  "id": "6857",
+  "name": {
+   "zh": "宏碁智醫",
+   "en": "Acer Medical"
+  },
+  "market": "ESB",
+  "ticker": "6857",
+  "country": "TW",
+  "url": "https://www.acer-medical.com"
+ },
+ {
+  "id": "7803",
+  "name": {
+   "zh": "雲象科技-創",
+   "en": "aetherAI"
+  },
+  "market": "TWSE",
+  "ticker": "7803",
+  "country": "TW",
+  "url": "https://www.aetherai.com"
+ },
+ {
+  "id": "6794",
+  "name": {
+   "zh": "向榮生技",
+   "en": "UnicoCell Biomed"
+  },
+  "market": "TWSE",
+  "ticker": "6794",
+  "country": "TW",
+  "url": "https://www.unicocell.com"
+ },
+ {
+  "id": "6712",
+  "name": {
+   "zh": "長聖",
+   "en": "Ever Supreme Bio Technology"
+  },
+  "market": "TPEX",
+  "ticker": "6712",
+  "country": "TW",
+  "url": "https://www.ever-supreme.com.tw"
+ },
+ {
+  "id": "6891",
+  "name": {
+   "zh": "樂迦再生",
+   "en": "Locus Cell"
+  },
+  "market": "ESB",
+  "ticker": "6891",
+  "country": "TW",
+  "url": "https://www.locus-cell.com"
+ },
+ {
+  "id": "6892",
+  "name": {
+   "zh": "台寶生醫",
+   "en": "Taiwan Bio Therapeutics"
+  },
+  "market": "ESB",
+  "ticker": "6892",
+  "country": "TW",
+  "url": "http://www.twbio-thera.com"
+ },
+ {
+  "id": "7729",
+  "name": {
+   "zh": "仲恩生醫",
+   "en": "Steminent Biotherapeutics"
+  },
+  "market": "ESB",
+  "ticker": "7729",
+  "country": "TW",
+  "url": "http://www.steminent.com"
+ },
+ {
+  "id": "1784",
+  "name": {
+   "zh": "訊聯",
+   "en": "BIONET"
+  },
+  "market": "TPEX",
+  "ticker": "1784",
+  "country": "TW",
+  "url": "https://www.bionetcorp.com"
+ },
+ {
+  "id": "4724",
+  "name": {
+   "zh": "宣捷幹細胞",
+   "en": "Meribank Biotech"
+  },
+  "market": "ESB",
+  "ticker": "4724",
+  "country": "TW",
+  "url": "https://www.meribank.com.tw"
+ },
+ {
+  "id": "NVS",
+  "name": {
+   "zh": "諾華",
+   "en": "Novartis"
+  },
+  "market": "US",
+  "ticker": "NVS",
+  "country": "CH",
+  "url": "https://www.novartis.com"
+ },
+ {
+  "id": "GILD",
+  "name": {
+   "zh": "吉立亞",
+   "en": "Gilead Sciences"
+  },
+  "market": "US",
+  "ticker": "GILD",
+  "country": "US",
+  "url": "https://www.gilead.com"
+ }
+]

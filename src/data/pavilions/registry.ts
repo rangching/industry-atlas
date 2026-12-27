@@ -22,6 +22,6 @@ export const PAVILIONS: PavilionEntry[] = [
   { slug: 'drone', ready: false, name: b('無人機', 'Drones'), machine: b('多旋翼機', 'Multirotor'), campus: b('製造試飛場', 'Build and flight range'), lab: b('滯空時間', 'Endurance') },
   { slug: 'quantum', ready: true, name: b('量子計算', 'Quantum computing'), machine: b('稀釋冷凍機', 'Dilution refrigerator'), campus: b('量子運算中心', 'Quantum center'), lab: b('閘錯誤率', 'Gate errors'), load: () => import('./quantum.json') as never },
   { slug: 'defense', ready: true, name: b('軍工國防', 'Defense'), machine: b('教練機與引擎', 'Trainer jet and engine'), campus: b('航太與造船', 'Aerospace and shipyard'), lab: b('雷達距離', 'Radar range'), load: () => import('./defense.json') as never },
-  { slug: 'biomedical', ready: false, name: b('生技醫療', 'Biomedical'), machine: b('生物反應器', 'Bioreactor'), campus: b('生技園區', 'Biotech park'), lab: b('血中濃度', 'Drug concentration') },
+  { slug: 'biomedical', ready: true, name: b('生技醫療', 'Biomedical'), machine: b('生物反應器', 'Bioreactor'), campus: b('生技園區', 'Biotech park'), lab: b('血中濃度', 'Drug concentration'), load: () => import('./biomedical.json') as never, notice: b('教學用，不是醫療建議。', 'For teaching only. Not medical advice.'), extra: { title: b('新藥怎麼上市、法規怎麼走、產值怎麼算', 'How drugs reach the market, how the rules work, how output is counted'), nav: b('上市與法規', 'Approval and rules'), load: () => import('../../features/biomedical/Extra') } },
 ]
 export const entryOf = (slug: string) => PAVILIONS.find(p => p.slug === slug)

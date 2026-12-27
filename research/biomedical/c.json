@@ -1,0 +1,659 @@
+{
+ "layers": [
+  {
+   "id": "regenerative",
+   "name": {
+    "zh": "再生醫療與細胞治療",
+    "en": "Regenerative medicine and cell therapy"
+   },
+   "summary": {
+    "zh": "以細胞、基因及其衍生物製成製劑或技術，修復或替換人體的細胞與組織。這一層包含細胞製劑的研發與委託製造，以及細胞和臍帶血的保存服務。",
+    "en": "Products and techniques built from cells, genes and their derivatives to repair or replace human cells and tissue. This layer covers cell product developers, contract manufacturers, and cell and cord blood banks."
+   },
+   "segments": [
+    {
+     "id": "cell-therapy",
+     "name": {
+      "zh": "細胞治療",
+      "en": "Cell therapy"
+     },
+     "note": {
+      "zh": "研發或代工細胞製劑。研發中的產品依所列日期標示階段，不代表已上市。",
+      "en": "Developers and contract makers of cell products. Pipeline stages are as of the date shown and do not imply marketing approval."
+     },
+     "companies": [
+      {
+       "id": "6794",
+       "role": {
+        "zh": "幹細胞製劑與代工；膝關節附款許可審查中（2026/12）",
+        "en": "Adipose stem cell products and contract manufacturing; knee product under conditional approval review (Dec 2026)"
+       },
+       "src": [
+        "c1",
+        "c2"
+       ]
+      },
+      {
+       "id": "6712",
+       "role": {
+        "zh": "研發免疫與幹細胞製劑（第 IIa 期等，2026/12）",
+        "en": "Develops immune and stem cell products; CAR001 in Phase IIa (checked Dec 2026)"
+       },
+       "src": [
+        "c3"
+       ]
+      },
+      {
+       "id": "6891",
+       "role": {
+        "zh": "提供細胞治療產品的委託開發與製造服務",
+        "en": "Contract development and manufacturing for cell therapy products"
+       },
+       "src": [
+        "c4"
+       ]
+      },
+      {
+       "id": "6892",
+       "role": {
+        "zh": "研發細胞新藥（二、三期階段，2026/06）並接受委託開發",
+        "en": "Cell drug candidates in Phase II and III (June 2026); also offers contract development"
+       },
+       "src": [
+        "c5",
+        "c6"
+       ]
+      },
+      {
+       "id": "7729",
+       "role": {
+        "zh": "研發脂肪幹細胞新藥；日本申請中、未上市（2026/12）",
+        "en": "Stem cell drug candidate filed in Japan, not yet marketed (Dec 2026)"
+       },
+       "src": [
+        "c7",
+        "c20"
+       ]
+      },
+      {
+       "id": "NVS",
+       "role": {
+        "zh": "製造基因改造 T 細胞產品 Kymriah（美國已核准）",
+        "en": "Makes Kymriah, a gene-modified T cell therapy approved in the US"
+       },
+       "src": [
+        "c8",
+        "c21"
+       ]
+      },
+      {
+       "id": "GILD",
+       "role": {
+        "zh": "旗下 Kite 製造 Yescarta（美國已核准）",
+        "en": "Its Kite unit makes Yescarta, a US-approved CAR-T therapy"
+       },
+       "src": [
+        "c8",
+        "c22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cell-bank",
+     "name": {
+      "zh": "細胞保存與細胞庫",
+      "en": "Cell banking"
+     },
+     "note": {
+      "zh": "在超低溫下保存臍帶血、組織或細胞，供日後依法規使用；保存不代表日後一定能用於治療。",
+      "en": "Cryopreservation of cord blood, tissue or cells for later regulated use. Banking does not guarantee a future treatment."
+     },
+     "companies": [
+      {
+       "id": "1784",
+       "role": {
+        "zh": "提供臍帶血與臍帶間質幹細胞的儲存服務",
+        "en": "Stores umbilical cord blood and cord mesenchymal stem cells"
+       },
+       "src": [
+        "c9"
+       ]
+      },
+      {
+       "id": "4724",
+       "role": {
+        "zh": "幹細胞儲存；細胞新藥獲准臨床試驗、未上市（2024/6）",
+        "en": "Stem cell banking; drug candidate cleared for clinical trials, not marketed (June 2024)"
+       },
+       "src": [
+        "c10",
+        "c24"
+       ]
+      },
+      {
+       "id": "6794",
+       "role": {
+        "zh": "建置脂肪幹細胞來源的異體細胞庫，供研發使用",
+        "en": "Maintains an allogeneic adipose stem cell bank for product development"
+       },
+       "src": [
+        "c12"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "cell-cleanroom",
+   "view": "campus",
+   "name": {
+    "zh": "細胞製備潔淨室",
+    "en": "Cell processing cleanroom"
+   },
+   "what": {
+    "zh": "分級控管的潔淨空間，人員穿著無菌衣，在生物安全櫃或隔離裝置內分離、培養與分裝細胞，並持續監測微粒、微生物與溫濕度。",
+    "en": "A graded clean environment where gowned staff isolate, culture and aliquot cells inside safety cabinets or isolators, while particles, microbes, temperature and humidity are monitored."
+   },
+   "why": {
+    "zh": "活細胞製品無法用高溫滅菌或一般過濾除菌，品質只能靠乾淨的環境、無菌操作與完整紀錄守住，也要避免不同批次與提供者之間混淆或交叉污染。",
+    "en": "Living cell products cannot be heat sterilised or sterile filtered, so quality rests on a clean environment, aseptic handling and full records, and on preventing mix-ups or cross-contamination between batches and donors."
+   },
+   "layer": "regenerative",
+   "segments": [
+    "cell-therapy"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "歐盟 GMP A 級區微粒上限（≥0.5 µm）",
+      "en": "EU GMP Grade A limit (≥0.5 µm)"
+     },
+     "value": {
+      "zh": "每立方公尺 3,520 顆",
+      "en": "3,520 particles per cubic metre"
+     },
+     "src": [
+      "c13"
+     ]
+    },
+    {
+     "label": {
+      "zh": "歐盟 GMP 單向氣流風速指引值",
+      "en": "EU GMP unidirectional airflow"
+     },
+     "value": {
+      "zh": "每秒 0.36–0.54 公尺",
+      "en": "0.36–0.54 m/s (guidance)"
+     },
+     "src": [
+      "c13"
+     ]
+    },
+    {
+     "label": {
+      "zh": "台灣細胞操作許可效期",
+      "en": "Taiwan cell processing licence"
+     },
+     "value": {
+      "zh": "三年，可申請展延",
+      "en": "Three years, renewable"
+     },
+     "src": [
+      "c14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cryo-storage",
+   "view": "campus",
+   "name": {
+    "zh": "液態氮儲存",
+    "en": "Liquid nitrogen storage"
+   },
+   "what": {
+    "zh": "雙層真空絕熱的桶槽，細胞分裝在凍存袋或凍存管中，放在液態氮或其上方的低溫氣相裡，搭配液位、溫度監控與自動補充。",
+    "en": "Vacuum-insulated tanks holding cells in cryobags or vials, either in liquid nitrogen or in the cold vapour above it, with level and temperature monitoring and automatic refilling."
+   },
+   "why": {
+    "zh": "低溫讓細胞代謝近乎停止，才能長期保存；每一份都要能追溯到提供者與批次。液態氮汽化後體積大增，儲存室必須通風並監測氧氣濃度。",
+    "en": "Deep cold all but stops cell metabolism, allowing long storage, and every unit must be traceable to donor and batch. Evaporating nitrogen expands enormously, so storage rooms need ventilation and oxygen monitoring."
+   },
+   "layer": "regenerative",
+   "segments": [
+    "cell-bank"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "液態氮沸點（常壓）",
+      "en": "Boiling point of liquid nitrogen"
+     },
+     "value": {
+      "zh": "約 −196°C",
+      "en": "About −196°C"
+     },
+     "src": [
+      "c15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "氣相儲存蓋下溫度（某一型號）",
+      "en": "Under-lid temperature, one model"
+     },
+     "value": {
+      "zh": "低於 −130°C（加裝選配溫度套筒）",
+      "en": "Below −130°C with optional sleeve"
+     },
+     "src": [
+      "c15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "台灣細胞保存庫併存文件保存期間",
+      "en": "Taiwan cell bank file retention"
+     },
+     "value": {
+      "zh": "至少三十年",
+      "en": "At least 30 years"
+     },
+     "src": [
+      "c16"
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "依台灣法規，含基因、細胞及其衍生物、供人體使用的再生醫療製劑屬於哪一類？",
+    "en": "Under Taiwan law, a regenerative medicine preparation containing genes, cells or their derivatives is classed as what?"
+   },
+   "options": [
+    {
+     "zh": "藥事法的醫療器材",
+     "en": "A medical device"
+    },
+    {
+     "zh": "依食品法規的健康食品",
+     "en": "A health food"
+    },
+    {
+     "zh": "藥事法所稱的藥品",
+     "en": "A drug (pharmaceutical)"
+    },
+    {
+     "zh": "衛生法規的化粧品",
+     "en": "A cosmetic"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "《再生醫療製劑條例》明定，再生醫療製劑屬於藥事法第六條規定的藥品。",
+    "en": "The Regenerative Medicinal Products Act states that these preparations are drugs under Article 6 of the Pharmaceutical Affairs Act."
+   }
+  },
+  {
+   "q": {
+    "zh": "液態氮儲存室為什麼要注意通風與氧氣濃度？",
+    "en": "Why does a liquid nitrogen store need ventilation and oxygen monitoring?"
+   },
+   "options": [
+    {
+     "zh": "液態氮本身帶有強烈毒性",
+     "en": "Liquid nitrogen is highly toxic"
+    },
+    {
+     "zh": "汽化的氮氣會排擠氧氣",
+     "en": "Evaporated nitrogen displaces oxygen"
+    },
+    {
+     "zh": "液態氮遇到空氣容易起火",
+     "en": "Liquid nitrogen ignites in air"
+    },
+    {
+     "zh": "凍存細胞會放出有毒氣體",
+     "en": "Frozen cells release toxic gas"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "少量液態氮汽化就會變成大量氮氣，通風不足時空氣中的氧氣比例下降，有缺氧危險。",
+    "en": "A small volume of liquid becomes a large volume of gas; without ventilation the oxygen fraction of the air drops, creating an asphyxiation hazard."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "再生醫療製劑",
+    "en": "Regenerative medicinal product"
+   },
+   "def": {
+    "zh": "含有基因、細胞及其衍生物、供人體使用的製劑，在台灣屬於藥品，需依專法查驗登記。",
+    "en": "A preparation for human use containing genes, cells or their derivatives. In Taiwan it is a drug that must be registered under a dedicated act."
+   }
+  },
+  {
+   "term": {
+    "zh": "再生醫療技術",
+    "en": "Regenerative medical technique"
+   },
+   "def": {
+    "zh": "醫療機構在人體執行再生醫療的技術，須向衛生福利部申請核准。輸血、使用血液製劑、骨髓與周邊血造血幹細胞移植、人工生殖等不包含在內。",
+    "en": "A regenerative procedure performed by a medical institution with health ministry approval. Transfusion, blood products, bone marrow and peripheral blood stem cell transplants and assisted reproduction are excluded."
+   }
+  },
+  {
+   "term": {
+    "zh": "自體與異體",
+    "en": "Autologous and allogeneic"
+   },
+   "def": {
+    "zh": "自體指細胞取自病人本人；異體指細胞取自其他提供者，可事先製備與儲存。",
+    "en": "Autologous cells come from the patient; allogeneic cells come from another donor and can be prepared and stored in advance."
+   }
+  },
+  {
+   "term": {
+    "zh": "CAR-T 細胞治療",
+    "en": "CAR-T cell therapy"
+   },
+   "def": {
+    "zh": "取出 T 細胞後加入嵌合抗原受體基因，讓細胞能辨認特定目標，培養後再輸回體內。",
+    "en": "T cells are given a gene for a chimeric antigen receptor so they recognise a chosen target, then expanded and infused."
+   }
+  },
+  {
+   "term": {
+    "zh": "間質幹細胞",
+    "en": "Mesenchymal stem cell (MSC)"
+   },
+   "def": {
+    "zh": "可從脂肪、臍帶或骨髓等組織取得、能分化成多種細胞的幹細胞，是許多研發中細胞製劑的來源。",
+    "en": "Stem cells obtained from fat, umbilical cord or bone marrow that can become several cell types; a common starting material for products in development."
+   }
+  },
+  {
+   "term": {
+    "zh": "有附款許可",
+    "en": "Conditional approval (with conditions)"
+   },
+   "def": {
+    "zh": "針對危及生命或嚴重失能疾病，完成第二期臨床試驗並經審查後給予的限期許可，附有繼續驗證療效等條件。",
+    "en": "A time-limited approval for life-threatening or severely disabling diseases after Phase II and review, with conditions such as confirming efficacy."
+   }
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "再生醫療雙法的施行狀態",
+    "en": "Status of Taiwan's two regenerative medicine acts"
+   },
+   "text": {
+    "zh": "《再生醫療法》與《再生醫療製劑條例》於 2024 年 6 月 19 日公布，行政院定自 2026 年 1 月 1 日施行（查證日 2026 年 12 月 27 日）。可持續觀察子法修訂與核准結果。",
+    "en": "The Regenerative Medicine Act and the Regenerative Medicinal Products Act were promulgated on 19 June 2024 and took effect on 1 January 2026 (checked 27 December 2026). Watch for changes to subsidiary rules and for approvals."
+   },
+   "src": [
+    "c17",
+    "c18"
+   ]
+  },
+  {
+   "title": {
+    "zh": "再生醫療產業營業額",
+    "en": "Regenerative medicine industry revenue"
+   },
+   "text": {
+    "zh": "行政院資料顯示，再生醫療自 2024 年起單獨統計；2025 年營業額為新臺幣 77 億元，較 2024 年成長 16.67%。這是產業統計口徑，不等於任何單一公司的營收。",
+    "en": "Executive Yuan figures count regenerative medicine separately from 2024; 2025 revenue was NT$7.7 billion, up 16.67% on 2024. This is an industry statistic, not any single company's revenue."
+   },
+   "src": [
+    "c19"
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "id": "6794",
+   "name": {
+    "zh": "向榮生技",
+    "en": "UnicoCell Biomed"
+   },
+   "market": "TWSE",
+   "ticker": "6794",
+   "country": "TW",
+   "url": "https://www.unicocell.com"
+  },
+  {
+   "id": "6712",
+   "name": {
+    "zh": "長聖",
+    "en": "Ever Supreme Bio Technology"
+   },
+   "market": "TPEX",
+   "ticker": "6712",
+   "country": "TW",
+   "url": "https://www.ever-supreme.com.tw"
+  },
+  {
+   "id": "6891",
+   "name": {
+    "zh": "樂迦再生",
+    "en": "Locus Cell"
+   },
+   "market": "ESB",
+   "ticker": "6891",
+   "country": "TW",
+   "url": "https://www.locus-cell.com"
+  },
+  {
+   "id": "6892",
+   "name": {
+    "zh": "台寶生醫",
+    "en": "Taiwan Bio Therapeutics"
+   },
+   "market": "ESB",
+   "ticker": "6892",
+   "country": "TW",
+   "url": "http://www.twbio-thera.com"
+  },
+  {
+   "id": "7729",
+   "name": {
+    "zh": "仲恩生醫",
+    "en": "Steminent Biotherapeutics"
+   },
+   "market": "ESB",
+   "ticker": "7729",
+   "country": "TW",
+   "url": "http://www.steminent.com"
+  },
+  {
+   "id": "1784",
+   "name": {
+    "zh": "訊聯",
+    "en": "BIONET"
+   },
+   "market": "TPEX",
+   "ticker": "1784",
+   "country": "TW",
+   "url": "https://www.bionetcorp.com"
+  },
+  {
+   "id": "4724",
+   "name": {
+    "zh": "宣捷幹細胞",
+    "en": "Meribank Biotech"
+   },
+   "market": "ESB",
+   "ticker": "4724",
+   "country": "TW",
+   "url": "https://www.meribank.com.tw"
+  },
+  {
+   "id": "NVS",
+   "name": {
+    "zh": "諾華",
+    "en": "Novartis"
+   },
+   "market": "US",
+   "ticker": "NVS",
+   "country": "CH",
+   "url": "https://www.novartis.com"
+  },
+  {
+   "id": "GILD",
+   "name": {
+    "zh": "吉立亞",
+    "en": "Gilead Sciences"
+   },
+   "market": "US",
+   "ticker": "GILD",
+   "country": "US",
+   "url": "https://www.gilead.com"
+  }
+ ],
+ "sources": {
+  "c1": {
+   "title": "量產製程與CDMO",
+   "publisher": "向榮生醫科技",
+   "url": "https://www.unicocell.com/product/detail/418",
+   "checked": "2026-12-27"
+  },
+  "c2": {
+   "title": "向榮再生醫療細胞製劑送件 拚明年上半年取證（中央社 2026-12-23）",
+   "publisher": "中央社／PChome 新聞",
+   "url": "https://news.pchome.com.tw/finance/cna_business/20261223/index-17980288972733022003.html",
+   "checked": "2026-12-27"
+  },
+  "c3": {
+   "title": "新藥研發 研發進度",
+   "publisher": "長聖國際生技",
+   "url": "https://www.ever-supreme.com.tw/products2/all/1",
+   "checked": "2026-12-27"
+  },
+  "c4": {
+   "title": "關於樂迦再生",
+   "publisher": "樂迦再生科技",
+   "url": "https://www.locus-cell.com/home/about_us",
+   "checked": "2026-12-27"
+  },
+  "c5": {
+   "title": "台寶生醫法說會揭露 計劃跨足醫美外泌體CDMO市場（2026-06-09）",
+   "publisher": "自由財經",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5466513",
+   "checked": "2026-12-27"
+  },
+  "c6": {
+   "title": "TDM委託服務",
+   "publisher": "台寶生醫",
+   "url": "http://www.twbio-thera.com/tw/technology/tdm",
+   "checked": "2026-12-27"
+  },
+  "c7": {
+   "title": "仲恩小腦萎縮症新藥送件日本（2026-06-24）",
+   "publisher": "科技新報 TechNews",
+   "url": "https://technews.tw/2026/06/24/stemchymal-pmda/",
+   "checked": "2026-12-27"
+  },
+  "c8": {
+   "title": "Approved Cellular and Gene Therapy Products (content current as of 2026-12-22)",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+   "checked": "2026-12-27"
+  },
+  "c9": {
+   "title": "新生兒方案（臍帶血與臍帶間質幹細胞儲存）",
+   "publisher": "訊聯生技",
+   "url": "https://www.bionetcorp.com/article?ac_id=1&ac_sub_id=17",
+   "checked": "2026-12-27"
+  },
+  "c10": {
+   "title": "公司介紹",
+   "publisher": "宣捷幹細胞",
+   "url": "https://www.meribank.com.tw/about/company/",
+   "checked": "2026-12-27"
+  },
+  "c12": {
+   "title": "向榮異體幹細胞庫",
+   "publisher": "向榮生醫科技",
+   "url": "https://www.unicocell.com/product/detail/416",
+   "checked": "2026-12-27"
+  },
+  "c13": {
+   "title": "EU GMP Annex 1: Manufacture of Sterile Medicinal Products (2022)",
+   "publisher": "European Commission",
+   "url": "https://health.ec.europa.eu/system/files/2022-08/20220825_gmp-an1_en_0.pdf",
+   "checked": "2026-12-27"
+  },
+  "c14": {
+   "title": "再生醫療細胞操作管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020254",
+   "checked": "2026-12-27"
+  },
+  "c15": {
+   "title": "Model 740 Series Cryo Series Liquid Nitrogen Storage System Operating Manual",
+   "publisher": "Thermo Fisher Scientific",
+   "url": "https://knowledge1.thermofisher.com/@api/deki/files/38738/7000740-EN_-_Rev_09_-_Cryo_Series_Model_740_Series_Liquid_Nitrogen_Storage_System_Operating_Manual.pdf?revision=1",
+   "checked": "2026-12-27"
+  },
+  "c16": {
+   "title": "再生醫療細胞保存庫設置許可管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020255",
+   "checked": "2026-12-27"
+  },
+  "c17": {
+   "title": "再生醫療法 沿革",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020238",
+   "checked": "2026-12-27"
+  },
+  "c18": {
+   "title": "再生醫療製劑條例 沿革",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0030142",
+   "checked": "2026-12-27"
+  },
+  "c20": {
+   "title": "小腦萎縮症新藥拚2027台日取證 仲恩生醫預計明年元月中掛牌上市（2026-12-15）",
+   "publisher": "科技新報 TechNews",
+   "url": "https://finance.technews.tw/2026/12/15/spinocerebellar-ataxia-sca/",
+   "checked": "2026-12-27"
+  },
+  "c21": {
+   "title": "KYMRIAH (tisagenlecleucel) product page",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/kymriah-tisagenlecleucel",
+   "checked": "2026-12-27"
+  },
+  "c22": {
+   "title": "Kite Receives U.S. FDA Approval of Manufacturing Process Change for Yescarta (2024)",
+   "publisher": "Gilead Sciences",
+   "url": "https://www.gilead.com/news/news-details/2024/kite-receives-us-fda-approval-of-manufacturing-process-change-resulting-in-reduced-median-turnaround-time-for-yescarta-car-t-cell-therapy",
+   "checked": "2026-12-27"
+  },
+  "c19": {
+   "title": "行政院重要施政成果：生醫產業",
+   "publisher": "行政院",
+   "url": "https://www.ey.gov.tw/achievement/3906C00A86AC287C",
+   "checked": "2026-12-27"
+  },
+  "c24": {
+   "title": "宣捷幹細胞新藥 獲衛福部核准執行臨床一／二期試驗（2024-06）",
+   "publisher": "宣捷幹細胞",
+   "url": "https://www.meribank.com.tw/news-detail/NEWS20240604/",
+   "checked": "2026-12-27"
+  }
+ }
+}

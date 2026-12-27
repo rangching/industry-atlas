@@ -1,0 +1,1864 @@
+{
+ "pipeline": {
+  "intro": {
+   "zh": "一個新藥要經過多道關卡，多數候選藥會在途中停下。各來源的定義、期間與算法不同，以下數字並列呈現，不平均、不混用；時間與人數是常見範圍，個別藥品可能相差很大。",
+   "en": "A new medicine passes many gates and most candidates stop along the way. Sources differ in definitions, periods and methods, so figures are shown side by side, never averaged. Times and sizes are typical ranges only."
+  },
+  "stages": [
+   {
+    "id": "discovery",
+    "name": {
+     "zh": "探索",
+     "en": "Discovery"
+    },
+    "purpose": {
+     "zh": "了解疾病機制、找出可作用的目標，並從大量分子或生物製劑中篩出值得繼續研究的候選者，初步了解它在體內如何吸收與代謝。",
+     "en": "Understand the disease, pick a target, and screen many molecules or biologics for candidates worth further study, including early work on how they are absorbed and metabolised."
+    },
+    "facts": [
+     {
+      "kind": "scale",
+      "label": {
+       "zh": "早期候選數量",
+       "en": "Early candidates"
+      },
+      "value": {
+       "zh": "數以千計的化合物",
+       "en": "Thousands of compounds"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；原文指早期可能有數千個化合物成為潛在候選，之後只有少數值得再研究。",
+       "en": "US FDA public web page (content dated 2018); only a small number look promising after early testing."
+      },
+      "year": "2018",
+      "src": [
+       "x1"
+      ]
+     },
+     {
+      "kind": "success",
+      "label": {
+       "zh": "走完全部研發階段",
+       "en": "Reaching the market"
+      },
+      "value": {
+       "zh": "每 1 萬個約 1–2 個",
+       "en": "1–2 of every 10,000"
+      },
+      "note": {
+       "zh": "歐洲製藥工業協會聯合會（EFPIA）說法；分母是實驗室合成的物質，與臨床試驗成功率的分母不同。",
+       "en": "EFPIA statement; the denominator is substances synthesised in laboratories, unlike clinical success rates."
+      },
+      "year": "2026",
+      "src": [
+       "x6"
+      ]
+     },
+     {
+      "kind": "time",
+      "label": {
+       "zh": "合成到上市（全程）",
+       "en": "Synthesis to market"
+      },
+      "value": {
+       "zh": "平均 12–13 年",
+       "en": "12–13 years on average"
+      },
+      "note": {
+       "zh": "EFPIA 說法；從新活性物質首次合成起算到藥品上市，涵蓋全部階段。",
+       "en": "EFPIA statement; from first synthesis of the active substance to market, covering all stages."
+      },
+      "year": "2026",
+      "src": [
+       "x6"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "preclinical",
+    "name": {
+     "zh": "臨床前研究",
+     "en": "Preclinical research"
+    },
+    "purpose": {
+     "zh": "在進入人體前，用細胞實驗與動物實驗評估候選藥是否可能造成嚴重傷害，取得毒性與劑量範圍的資料，作為能否進行人體試驗的依據。",
+     "en": "Before human testing, laboratory and animal studies check whether a candidate could cause serious harm and provide toxicity and dose-range data to decide whether to test it in people."
+    },
+    "facts": [
+     {
+      "kind": "scale",
+      "label": {
+       "zh": "研究規模",
+       "en": "Study size"
+      },
+      "value": {
+       "zh": "通常不大",
+       "en": "Usually not very large"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；需提供詳細的劑量與毒性資訊。",
+       "en": "US FDA public web page (content dated 2018); must still give detailed dosing and toxicity information."
+      },
+      "year": "2018",
+      "src": [
+       "x2"
+      ]
+     },
+     {
+      "kind": "rule",
+      "label": {
+       "zh": "美國實驗室規範",
+       "en": "US laboratory rule"
+      },
+      "value": {
+       "zh": "須遵循 GLP（21 CFR 58）",
+       "en": "GLP required (21 CFR Part 58)"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；GLP 指優良實驗室操作規範，涵蓋人員、設施、書面流程與品質保證。",
+       "en": "US FDA public web page (content dated 2018); GLP covers personnel, facilities, written protocols and quality assurance."
+      },
+      "year": "2018",
+      "src": [
+       "x2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ind",
+    "name": {
+     "zh": "臨床試驗申請",
+     "en": "Trial application (IND)"
+    },
+    "purpose": {
+     "zh": "把動物試驗、製造資訊與試驗計畫送交主管機關與倫理審查會，確認受試者不會暴露在不合理的風險下，核准後才能開始人體試驗。",
+     "en": "Animal data, manufacturing information and the study plan go to the regulator and ethics board to check that participants face no unreasonable risk before trials start."
+    },
+    "facts": [
+     {
+      "kind": "time",
+      "label": {
+       "zh": "美國 IND 初次審查",
+       "en": "US initial IND review"
+      },
+      "value": {
+       "zh": "30 天",
+       "en": "30 days"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；審查團隊有 30 天審閱首次送件，可同意進行或下令暫停（clinical hold）。",
+       "en": "US FDA public web page (content dated 2018); the review team has 30 days, then lets the study proceed or places a clinical hold."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     },
+     {
+      "kind": "rule",
+      "label": {
+       "zh": "台灣人體試驗核准",
+       "en": "Taiwan trial approval"
+      },
+      "value": {
+       "zh": "審查通過並經中央核准",
+       "en": "Ethics review and ministry approval"
+      },
+      "note": {
+       "zh": "《醫療法》第 78 條：教學醫院（或經同意的醫療機構）施行人體試驗，須先經審查會審查並報衛生福利部核准；部分學名藥相等性研究另有規定。",
+       "en": "Medical Care Act Art. 78: trials need ethics review and ministry approval; certain generic bioequivalence studies are exempt from ministry approval."
+      },
+      "year": "2026",
+      "src": [
+       "x11"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phase1",
+    "name": {
+     "zh": "第一期臨床試驗",
+     "en": "Phase 1"
+    },
+    "purpose": {
+     "zh": "首次在少數人身上研究安全性：人體如何處理這個藥、能耐受的範圍與急性副作用，作為下一期試驗設計的依據。抗癌藥通常直接收治病人。",
+     "en": "First study in a small group of people: how the body handles the drug, what is tolerated and which acute side effects appear. Cancer drugs are usually tested directly in patients."
+    },
+    "facts": [
+     {
+      "kind": "scale",
+      "label": {
+       "zh": "受試者人數",
+       "en": "Participants"
+      },
+      "value": {
+       "zh": "20–100 人",
+       "en": "20–100 people"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；健康志願者或罹病者。",
+       "en": "US FDA public web page (content dated 2018); healthy volunteers or people with the condition."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     },
+     {
+      "kind": "time",
+      "label": {
+       "zh": "單一試驗期間",
+       "en": "Length of study"
+      },
+      "value": {
+       "zh": "數個月",
+       "en": "Several months"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；指試驗本身的期間。",
+       "en": "US FDA public web page (content dated 2018); length of the study itself."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     },
+     {
+      "kind": "time",
+      "label": {
+       "zh": "本階段平均時間",
+       "en": "Average time in phase"
+      },
+      "value": {
+       "zh": "2.3 年",
+       "en": "2.3 years"
+      },
+      "note": {
+       "zh": "2011–2020 年 6,151 次成功轉換的資料；只計順利進入下一步者在第一期所花時間。",
+       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase I by programs that advanced."
+      },
+      "year": "2021",
+      "src": [
+       "x7"
+      ]
+     },
+     {
+      "kind": "success",
+      "label": {
+       "zh": "進入下一期（FDA 網頁說法）",
+       "en": "Move to next phase (FDA)"
+      },
+      "value": {
+       "zh": "約 70%",
+       "en": "About 70%"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；網頁未說明資料期間與算法。",
+       "en": "US FDA public web page (content dated 2018); the page gives no data period or method."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phase2",
+    "name": {
+     "zh": "第二期臨床試驗",
+     "en": "Phase 2"
+    },
+    "purpose": {
+     "zh": "在罹患目標疾病的病人身上觀察初步療效與副作用，蒐集更多安全資料，並修正研究問題與方法，用來設計第三期試驗。",
+     "en": "In patients with the condition, look at early efficacy and side effects, collect more safety data and refine questions and methods for the Phase 3 design."
+    },
+    "facts": [
+     {
+      "kind": "scale",
+      "label": {
+       "zh": "受試者人數",
+       "en": "Participants"
+      },
+      "value": {
+       "zh": "最多數百人",
+       "en": "Up to several hundred"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；受試者為罹患該疾病的人。",
+       "en": "US FDA public web page (content dated 2018); people with the condition."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     },
+     {
+      "kind": "time",
+      "label": {
+       "zh": "單一試驗期間",
+       "en": "Length of study"
+      },
+      "value": {
+       "zh": "數個月至 2 年",
+       "en": "Several months to 2 years"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；指試驗本身的期間。",
+       "en": "US FDA public web page (content dated 2018); length of the study itself."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     },
+     {
+      "kind": "time",
+      "label": {
+       "zh": "本階段平均時間",
+       "en": "Average time in phase"
+      },
+      "value": {
+       "zh": "3.6 年",
+       "en": "3.6 years"
+      },
+      "note": {
+       "zh": "2011–2020 年 6,151 次成功轉換的資料；只計順利進入下一步者在第二期所花時間。",
+       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase II by programs that advanced."
+      },
+      "year": "2021",
+      "src": [
+       "x7"
+      ]
+     },
+     {
+      "kind": "success",
+      "label": {
+       "zh": "進入下一期（FDA 網頁說法）",
+       "en": "Move to next phase (FDA)"
+      },
+      "value": {
+       "zh": "約 33%",
+       "en": "About 33%"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；網頁未說明資料期間與算法。",
+       "en": "US FDA public web page (content dated 2018); the page gives no data period or method."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phase3",
+    "name": {
+     "zh": "第三期臨床試驗",
+     "en": "Phase 3"
+    },
+    "purpose": {
+     "zh": "以較大人數、較長時間確認對特定族群是否有治療上的益處，並監測較少見或長期才出現的不良反應，是上市申請的主要依據。",
+     "en": "Larger and longer studies test whether there is a treatment benefit in a defined population and watch for rarer or long-term adverse reactions; they underpin the marketing application."
+    },
+    "facts": [
+     {
+      "kind": "scale",
+      "label": {
+       "zh": "受試者人數",
+       "en": "Participants"
+      },
+      "value": {
+       "zh": "300–3,000 人",
+       "en": "300–3,000 people"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；受試者為罹患該疾病的人。",
+       "en": "US FDA public web page (content dated 2018); people with the condition."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     },
+     {
+      "kind": "time",
+      "label": {
+       "zh": "單一試驗期間",
+       "en": "Length of study"
+      },
+      "value": {
+       "zh": "1–4 年",
+       "en": "1–4 years"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；指試驗本身的期間。",
+       "en": "US FDA public web page (content dated 2018); length of the study itself."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     },
+     {
+      "kind": "time",
+      "label": {
+       "zh": "本階段平均時間",
+       "en": "Average time in phase"
+      },
+      "value": {
+       "zh": "3.3 年",
+       "en": "3.3 years"
+      },
+      "note": {
+       "zh": "2011–2020 年 6,151 次成功轉換的資料；只計順利進入下一步者在第三期所花時間。",
+       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase III by programs that advanced."
+      },
+      "year": "2021",
+      "src": [
+       "x7"
+      ]
+     },
+     {
+      "kind": "success",
+      "label": {
+       "zh": "進入下一期（FDA 網頁說法）",
+       "en": "Move to next phase (FDA)"
+      },
+      "value": {
+       "zh": "約 25–30%",
+       "en": "About 25–30%"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；網頁未說明資料期間與算法，和下方研究報告的口徑不同。",
+       "en": "US FDA public web page (content dated 2018); no data period or method is given; not comparable with the studies below."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "nda",
+    "name": {
+     "zh": "新藥查驗登記",
+     "en": "Marketing application"
+    },
+    "purpose": {
+     "zh": "廠商彙整臨床前到第三期的資料與仿單草案送審，主管機關判斷效益是否大於風險、製造品質是否可靠，再決定是否發給藥品許可證。",
+     "en": "The developer submits all data and draft labelling. The regulator weighs benefit against risk and checks manufacturing quality before deciding whether to grant a licence."
+    },
+    "facts": [
+     {
+      "kind": "time",
+      "label": {
+       "zh": "美國審查期間",
+       "en": "US review time"
+      },
+      "value": {
+       "zh": "6–10 個月",
+       "en": "6–10 months"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；受理完整的新藥申請（NDA）後的審查時間。",
+       "en": "US FDA public web page (content dated 2018); time to decide once a complete NDA is received."
+      },
+      "year": "2018",
+      "src": [
+       "x4"
+      ]
+     },
+     {
+      "kind": "rule",
+      "label": {
+       "zh": "美國標準審查目標",
+       "en": "US standard review goal"
+      },
+      "value": {
+       "zh": "受理期後 10 個月",
+       "en": "10 months after filing"
+      },
+      "note": {
+       "zh": "PDUFA 會計年度 2023–2027 目標：90% 的標準審查新分子新藥與原始生物製劑申請（original BLA），於 60 天受理期滿起 10 個月內作出決定（優先審查為 6 個月）。",
+       "en": "PDUFA FY2023–2027: act on 90% of standard new molecular entity NDAs and original BLAs within 10 months of the 60-day filing date (priority: 6 months)."
+      },
+      "year": "2023–2027",
+      "src": [
+       "x5"
+      ]
+     },
+     {
+      "kind": "time",
+      "label": {
+       "zh": "本階段平均時間",
+       "en": "Average time in stage"
+      },
+      "value": {
+       "zh": "1.3 年",
+       "en": "1.3 years"
+      },
+      "note": {
+       "zh": "2011–2020 年 6,151 次成功轉換的資料；只計順利進入下一步者在審查階段所花時間。",
+       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in the regulatory stage by programs that advanced."
+      },
+      "year": "2021",
+      "src": [
+       "x7"
+      ]
+     },
+     {
+      "kind": "rule",
+      "label": {
+       "zh": "台灣上市前要求",
+       "en": "Taiwan requirement"
+      },
+      "value": {
+       "zh": "取得許可證才能製造輸入",
+       "en": "Licence required first"
+      },
+      "note": {
+       "zh": "《藥事法》第 39 條：製造、輸入藥品須申請查驗登記，經核准發給藥品許可證後始得為之。",
+       "en": "Pharmaceutical Affairs Act Art. 39: drugs may be made or imported only after registration and licensing."
+      },
+      "year": "2026",
+      "src": [
+       "x12"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "postmarket",
+    "name": {
+     "zh": "上市後監測",
+     "en": "Post-market surveillance"
+    },
+    "purpose": {
+     "zh": "核准時的安全資料有限，上市後仍要持續蒐集不良反應與使用情形；主管機關可要求修改仿單、追加研究，必要時暫停販售或回收。",
+     "en": "Safety knowledge is incomplete at approval, so adverse reactions keep being collected; regulators can require label changes or more studies and, if needed, suspend sales or recall."
+    },
+    "facts": [
+     {
+      "kind": "scale",
+      "label": {
+       "zh": "第四期研究人數",
+       "en": "Phase 4 participants"
+      },
+      "value": {
+       "zh": "數千人",
+       "en": "Several thousand"
+      },
+      "note": {
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；核准後的研究，受試者為罹患該疾病的人。",
+       "en": "US FDA public web page (content dated 2018); post-approval studies in people with the condition."
+      },
+      "year": "2018",
+      "src": [
+       "x3"
+      ]
+     },
+     {
+      "kind": "rule",
+      "label": {
+       "zh": "台灣新藥定期安全報告",
+       "en": "Taiwan periodic safety reports"
+      },
+      "value": {
+       "zh": "發證起五年",
+       "en": "Five years from licensing"
+      },
+      "note": {
+       "zh": "《藥品安全監視管理辦法》第 8 條：第 1、2 年每六個月一期，其餘三年每年一期，期滿另交總結報告。",
+       "en": "Drug Safety Surveillance Regulations Art. 8: six-monthly in years 1–2, yearly in years 3–5, then a summary report."
+      },
+      "year": "2022",
+      "src": [
+       "x15"
+      ]
+     }
+    ]
+   }
+  ],
+  "studies": [
+   {
+    "id": "bio-2021",
+    "name": {
+     "zh": "BIO／Informa／QLS 報告（2011–2020）",
+     "en": "BIO, Informa and QLS report (2011–2020)"
+    },
+    "year": "2021",
+    "period": "2011-01-01 – 2020-11-30",
+    "scope": {
+     "zh": "分母為 Biomedtracker 資料庫中公司贊助、以美國 FDA 註冊為目標的研發案：9,704 個研發案、12,728 次階段轉換、1,779 家公司。各期分開算「進到下一步」的比例，整體值由各期相乘；「送審→核准」是送件到核准。",
+     "en": "Company-sponsored, FDA registration-enabling programs in Biomedtracker: 9,704 programs, 12,728 phase transitions, 1,779 companies. Phase-by-phase transition rates, multiplied for the overall figure; the last step is filing to approval."
+    },
+    "rates": {
+     "phase1": 52.0,
+     "phase2": 28.9,
+     "phase3": 57.8,
+     "nda": 90.6,
+     "overall": 7.9
+    },
+    "src": [
+     "x7"
+    ]
+   },
+   {
+    "id": "wong-2019",
+    "name": {
+     "zh": "Wong、Siah、Lo（2019）",
+     "en": "Wong, Siah and Lo (2019)"
+    },
+    "year": "2019",
+    "period": "2000-01-01 – 2015-10-31",
+    "scope": {
+     "zh": "產業贊助試驗、所有適應症；以「藥物—適應症」研發路徑追蹤並推補缺漏階段（path-by-path），共 41,040 條路徑、15,102 個藥物。全部原始資料（含非產業贊助）為 406,038 筆試驗紀錄、21,143 個化合物。第三期的數字直接算到核准（含審查），沒有單獨的送審成功率。採更正後的表格。",
+     "en": "Industry-sponsored trials, all indications, traced as drug–indication paths with missing phases imputed (path-by-path): 41,040 paths and 15,102 drugs. The full data set, including non-industry trials, had 406,038 entries and 21,143 compounds. The Phase 3 figure runs to approval, including review, so there is no separate filing rate. Corrected tables."
+    },
+    "rates": {
+     "phase1": 66.4,
+     "phase2": 58.3,
+     "phase3": 59.0,
+     "nda": null,
+     "overall": 13.8
+    },
+    "src": [
+     "x8",
+     "x9"
+    ]
+   },
+   {
+    "id": "hay-2014",
+    "name": {
+     "zh": "Hay 等人（2014）",
+     "en": "Hay et al. (2014)"
+    },
+    "year": "2014",
+    "period": "2003–2011",
+    "scope": {
+     "zh": "所有適應症、逐階段算法；835 家公司、4,451 個藥物的 7,372 條研發路徑、5,820 次階段轉換。數字取自 Wong 等人論文的表 1 與內文；第三期的數字直接算到核准，沒有單獨的送審成功率。",
+     "en": "All indications, phase-by-phase method: 835 companies, 7,372 development paths of 4,451 drugs and 5,820 phase transitions. Figures taken from Table 1 and the text of Wong et al.; the Phase 3 figure runs to approval, so there is no separate filing rate."
+    },
+    "rates": {
+     "phase1": 64.5,
+     "phase2": 32.4,
+     "phase3": 50.0,
+     "nda": null,
+     "overall": 10.4
+    },
+    "src": [
+     "x8",
+     "x10"
+    ]
+   }
+  ]
+ },
+ "regulation": {
+  "intro": {
+   "zh": "以下整理衛生福利部主管法規在全國法規資料庫的公開條文，查證日為 2026 年 12 月 27 日。這是學習用摘要，不是法律或醫療意見；實際申請請以主管機關公告與最新條文為準。",
+   "en": "A study summary of health ministry laws as published in the national law database, checked on 27 December 2026. It is not legal or medical advice; rely on official notices and the current text."
+  },
+  "checked": "2026-12-27",
+  "routes": [
+   {
+    "id": "drug",
+    "name": {
+     "zh": "藥品",
+     "en": "Drugs"
+    },
+    "summary": {
+     "zh": "新藥先經倫理審查與衛生福利部核准才能做人體試驗，試驗須遵守優良臨床試驗作業準則；完成後申請查驗登記取得藥品許可證，製造廠須符合藥物優良製造準則，上市後持續監視安全。",
+     "en": "A new drug needs ethics review and ministry approval before human trials, run under good clinical practice. A licence follows registration review, manufacturers must meet GMP, and safety is monitored after launch."
+    },
+    "steps": [
+     {
+      "name": {
+       "zh": "人體試驗申請與審查",
+       "en": "Trial application and review"
+      },
+      "text": {
+       "zh": "試驗計畫先經審查會審查通過，再報衛生福利部核准；受試者須先取得充分說明並書面同意。",
+       "en": "The protocol passes ethics review and then ministry approval; participants give informed written consent first."
+      },
+      "law": {
+       "zh": "《醫療法》第 78、79 條",
+       "en": "Medical Care Act Arts. 78–79"
+      },
+      "src": [
+       "x11"
+      ]
+     },
+     {
+      "name": {
+       "zh": "依臨床試驗規範執行",
+       "en": "Run the trial to GCP"
+      },
+      "text": {
+       "zh": "試驗主持人、委託者與審查會各負其責；嚴重且未預期的藥品不良反應須依期限通報。",
+       "en": "Investigators, sponsors and ethics boards each have duties; serious unexpected adverse reactions are reported within set deadlines."
+      },
+      "law": {
+       "zh": "《藥品優良臨床試驗作業準則》第 16、106 條",
+       "en": "Good Clinical Practice Regulations Arts. 16, 106"
+      },
+      "src": [
+       "x13"
+      ]
+     },
+     {
+      "name": {
+       "zh": "查驗登記",
+       "en": "Marketing registration"
+      },
+      "text": {
+       "zh": "檢附成分、製法、檢驗規格、標籤仿單與相關資料送審，核准並取得許可證後才能製造或輸入。",
+       "en": "Composition, manufacturing, test specifications, labelling and data are reviewed; a licence is needed before making or importing."
+      },
+      "law": {
+       "zh": "《藥事法》第 39 條；《藥品查驗登記審查準則》第 39 條",
+       "en": "Pharmaceutical Affairs Act Art. 39; Registration Review Regulations Art. 39"
+      },
+      "src": [
+       "x12",
+       "x14"
+      ]
+     },
+     {
+      "name": {
+       "zh": "製造許可",
+       "en": "Manufacturing licence"
+      },
+      "text": {
+       "zh": "製造廠的設施、人員、生產與品質管制須符合藥物優良製造準則，經檢查合格取得許可。",
+       "en": "Facilities, staff, production and quality control must meet GMP and pass inspection."
+      },
+      "law": {
+       "zh": "《藥事法》第 57 條",
+       "en": "Pharmaceutical Affairs Act Art. 57"
+      },
+      "src": [
+       "x12"
+      ]
+     },
+     {
+      "name": {
+       "zh": "上市後安全監視",
+       "en": "Post-market safety"
+      },
+      "text": {
+       "zh": "主管機關可指定監視期間；新藥自發證起五年內繳交定期安全性報告，期滿交總結報告。",
+       "en": "The regulator sets surveillance periods; new drugs file periodic safety reports for five years, then a summary."
+      },
+      "law": {
+       "zh": "《藥事法》第 45 條；《藥品安全監視管理辦法》第 8 條",
+       "en": "Pharmaceutical Affairs Act Art. 45; Safety Surveillance Regulations Art. 8"
+      },
+      "src": [
+       "x12",
+       "x15"
+      ]
+     }
+    ],
+    "laws": [
+     {
+      "name": {
+       "zh": "藥事法",
+       "en": "Pharmaceutical Affairs Act"
+      },
+      "status": "partial",
+      "date": "2026-03-04",
+      "effective": {
+       "zh": "大部分條文施行中；2026 年 3 月 4 日修正的第 27-2、27-3、96-1 條，施行日期由行政院定之，查證時尚未定。",
+       "en": "Largely in force; Arts. 27-2, 27-3 and 96-1 amended on 4 March 2026 await an Executive Yuan effective date."
+      },
+      "note": {
+       "zh": "藥品的定義、許可、製造、廣告與監督的基本法律。",
+       "en": "The basic law on drug definitions, licensing, manufacture, advertising and oversight."
+      },
+      "src": [
+       "x12"
+      ]
+     },
+     {
+      "name": {
+       "zh": "醫療法",
+       "en": "Medical Care Act"
+      },
+      "status": "in-force",
+      "date": "2026-09-23",
+      "effective": {
+       "zh": "施行中。",
+       "en": "In force."
+      },
+      "note": {
+       "zh": "其中第 78 至 80 條規範醫療機構施行人體試驗。",
+       "en": "Articles 78 to 80 govern human trials by medical institutions."
+      },
+      "src": [
+       "x11"
+      ]
+     },
+     {
+      "name": {
+       "zh": "藥品優良臨床試驗作業準則",
+       "en": "Regulations for Good Clinical Practice"
+      },
+      "status": "in-force",
+      "date": "2020-08-28",
+      "effective": {
+       "zh": "施行中。",
+       "en": "In force."
+      },
+      "note": {
+       "zh": "臨床試驗的受試者保護、各方責任與紀錄要求。",
+       "en": "Participant protection, responsibilities and records in drug trials."
+      },
+      "src": [
+       "x13"
+      ]
+     },
+     {
+      "name": {
+       "zh": "藥品查驗登記審查準則",
+       "en": "Regulations for Registration of Medicinal Products"
+      },
+      "status": "in-force",
+      "date": "2023-04-27",
+      "effective": {
+       "zh": "施行中。",
+       "en": "In force."
+      },
+      "note": {
+       "zh": "查驗登記與許可證變更、展延應檢附的資料與審查基準。",
+       "en": "Documents and criteria for registration, variation and renewal."
+      },
+      "src": [
+       "x14"
+      ]
+     },
+     {
+      "name": {
+       "zh": "藥品安全監視管理辦法",
+       "en": "Regulations for Drug Safety Surveillance"
+      },
+      "status": "in-force",
+      "date": "2022-04-15",
+      "effective": {
+       "zh": "2023 年 1 月 1 日起施行。",
+       "en": "In force since 1 January 2023."
+      },
+      "note": {
+       "zh": "上市後安全性資料蒐集、通報與定期報告。",
+       "en": "Post-market safety data collection, reporting and periodic reports."
+      },
+      "src": [
+       "x15",
+       "x16"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "device",
+    "name": {
+     "zh": "醫療器材",
+     "en": "Medical devices"
+    },
+    "summary": {
+     "zh": "醫療器材依風險分為三個等級。查驗登記或登錄之外，製造業者要建立品質管理系統並取得製造許可（公告免取得者除外）；有顯著風險的臨床試驗須經核准，上市後仍有監視與通報義務。",
+     "en": "Devices fall into three risk classes. Besides registration or listing, makers need a quality management system and manufacturing licence unless exempted; significant-risk trials need approval, and surveillance continues after launch."
+    },
+    "steps": [
+     {
+      "name": {
+       "zh": "判定分類分級",
+       "en": "Classify the device"
+      },
+      "text": {
+       "zh": "依功能、用途與工作原理找到品項；第一等級低風險、第二等級中風險、第三等級高風險。",
+       "en": "Find the item by function and use: Class 1 low, Class 2 medium, Class 3 high risk."
+      },
+      "law": {
+       "zh": "《醫療器材管理法》第 3 條；《分類分級管理辦法》第 3、4 條",
+       "en": "Medical Devices Act Art. 3; Classification Regulations Arts. 3–4"
+      },
+      "src": [
+       "x17",
+       "x19"
+      ]
+     },
+     {
+      "name": {
+       "zh": "必要時做臨床試驗",
+       "en": "Clinical trial where needed"
+      },
+      "text": {
+       "zh": "試驗計畫經審查會及中央主管機關核准後執行；經公告的無顯著風險情形免向中央申請。",
+       "en": "Trials run after ethics and central approval; listed non-significant-risk cases need no central application."
+      },
+      "law": {
+       "zh": "《醫療器材管理法》第 37 條；《優良臨床試驗管理辦法》第 4 條",
+       "en": "Medical Devices Act Art. 37; GCP Regulations for Devices Art. 4"
+      },
+      "src": [
+       "x17",
+       "x21"
+      ]
+     },
+     {
+      "name": {
+       "zh": "查驗登記或登錄",
+       "en": "Registration or listing"
+      },
+      "text": {
+       "zh": "取得許可證後才能製造、輸入；公告品項改以登錄方式辦理。第二、三等級所需資料較第一等級多。",
+       "en": "Licences come before making or importing; listed items use listing instead. Classes 2 and 3 need more evidence than Class 1."
+      },
+      "law": {
+       "zh": "《醫療器材管理法》第 25 條；《許可證核發與登錄及年度申報準則》第 5、6 條",
+       "en": "Medical Devices Act Art. 25; Licensing Regulations Arts. 5–6"
+      },
+      "src": [
+       "x17",
+       "x20"
+      ]
+     },
+     {
+      "name": {
+       "zh": "品質管理系統與製造許可",
+       "en": "Quality system and licence"
+      },
+      "text": {
+       "zh": "製造業者建立品質管理系統，經檢查合格取得製造許可；公告品項可免取得。",
+       "en": "Makers set up a quality management system and pass inspection for a manufacturing licence, except exempted items."
+      },
+      "law": {
+       "zh": "《醫療器材管理法》第 22 條",
+       "en": "Medical Devices Act Art. 22"
+      },
+      "src": [
+       "x17"
+      ]
+     },
+     {
+      "name": {
+       "zh": "上市後監視與通報",
+       "en": "Surveillance and reporting"
+      },
+      "text": {
+       "zh": "指定品項須執行安全監視；發現嚴重不良事件要通報，有危害之虞時採取矯正預防措施。",
+       "en": "Designated items need safety surveillance; serious adverse events are reported and hazards trigger corrective action."
+      },
+      "law": {
+       "zh": "《醫療器材管理法》第 47–49 條；《安全監視管理辦法》",
+       "en": "Medical Devices Act Arts. 47–49; Safety Surveillance Regulations"
+      },
+      "src": [
+       "x17",
+       "x22"
+      ]
+     }
+    ],
+    "laws": [
+     {
+      "name": {
+       "zh": "醫療器材管理法",
+       "en": "Medical Devices Act"
+      },
+      "status": "in-force",
+      "date": "2020-01-15",
+      "effective": {
+       "zh": "行政院定自 2021 年 5 月 1 日施行。",
+       "en": "In force from 1 May 2021 by Executive Yuan order."
+      },
+      "note": {
+       "zh": "醫療器材的定義、業者、許可、臨床試驗與上市後管理。",
+       "en": "Definitions, firms, licensing, trials and post-market control of devices."
+      },
+      "src": [
+       "x17",
+       "x18"
+      ]
+     },
+     {
+      "name": {
+       "zh": "醫療器材分類分級管理辦法",
+       "en": "Classification Regulations for Medical Devices"
+      },
+      "status": "in-force",
+      "date": "2023-08-22",
+      "effective": {
+       "zh": "施行中；附表部分品項另定施行日，最晚為 2026 年 8 月 22 日。",
+       "en": "In force; some listed items had later dates, the last being 22 August 2026."
+      },
+      "note": {
+       "zh": "風險分級原則與品項表。",
+       "en": "Risk classes and the item list."
+      },
+      "src": [
+       "x19"
+      ]
+     },
+     {
+      "name": {
+       "zh": "醫療器材許可證核發與登錄及年度申報準則",
+       "en": "Licensing, Listing and Annual Declaration Regulations"
+      },
+      "status": "in-force",
+      "date": "2023-11-27",
+      "effective": {
+       "zh": "施行中。",
+       "en": "In force."
+      },
+      "note": {
+       "zh": "查驗登記、登錄、展延與年度申報的資料與流程。",
+       "en": "Documents and steps for registration, listing, renewal and annual declaration."
+      },
+      "src": [
+       "x20"
+      ]
+     },
+     {
+      "name": {
+       "zh": "醫療器材優良臨床試驗管理辦法",
+       "en": "GCP Regulations for Medical Devices"
+      },
+      "status": "in-force",
+      "date": "2021-04-09",
+      "effective": {
+       "zh": "2021 年 5 月 1 日起施行。",
+       "en": "In force since 1 May 2021."
+      },
+      "note": {
+       "zh": "器材臨床試驗的申請、審查、受試者保護與通報。",
+       "en": "Application, review, participant protection and reporting for device trials."
+      },
+      "src": [
+       "x21"
+      ]
+     },
+     {
+      "name": {
+       "zh": "醫療器材安全監視管理辦法",
+       "en": "Medical Device Safety Surveillance Regulations"
+      },
+      "status": "in-force",
+      "date": "2021-04-28",
+      "effective": {
+       "zh": "2021 年 5 月 1 日起施行。",
+       "en": "In force since 1 May 2021."
+      },
+      "note": {
+       "zh": "指定品項的安全監視計畫與定期報告。",
+       "en": "Surveillance plans and periodic reports for designated items."
+      },
+      "src": [
+       "x22"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "regenerative",
+    "name": {
+     "zh": "再生醫療",
+     "en": "Regenerative medicine"
+    },
+    "summary": {
+     "zh": "2026 年起分兩條路：醫療機構執行「再生技術」依《再生醫療法》向衛福部申請核准；藥商製造的「再生製劑」依《再生醫療製劑條例》查驗登記。細胞來源、細胞操作與追蹤通報都有規範。",
+     "en": "Since 2026 there are two tracks: institutions seek ministry approval for regenerative techniques under the Regenerative Medicine Act, while firms register products under the Regenerative Medicinal Products Act. Donors, cell processing and follow-up are regulated."
+    },
+    "steps": [
+     {
+      "name": {
+       "zh": "提供者同意與合適性",
+       "en": "Donor consent and suitability"
+      },
+      "text": {
+       "zh": "取得組織、細胞前須告知並取得書面同意，也要確認提供者是否合適。",
+       "en": "Donors are informed and consent in writing before collection, and their suitability is checked."
+      },
+      "law": {
+       "zh": "《再生醫療法》第 17、19、20 條；《提供者合適性判定辦法》",
+       "en": "Regenerative Medicine Act Arts. 17, 19, 20; Donor Suitability Regulations"
+      },
+      "src": [
+       "x23",
+       "x30"
+      ]
+     },
+     {
+      "name": {
+       "zh": "細胞操作許可",
+       "en": "Cell processing licence"
+      },
+      "text": {
+       "zh": "執行細胞培養、處理與保存的機構須通過查核取得許可，效期三年，可申請展延。",
+       "en": "Facilities that culture, process and store cells must pass inspection; the licence lasts three years and is renewable."
+      },
+      "law": {
+       "zh": "《再生醫療法》第 14 條；《細胞操作管理辦法》第 9 條",
+       "en": "Regenerative Medicine Act Art. 14; Cell Processing Regulations Art. 9"
+      },
+      "src": [
+       "x23",
+       "x28"
+      ]
+     },
+     {
+      "name": {
+       "zh": "人體試驗",
+       "en": "Clinical trial"
+      },
+      "text": {
+       "zh": "醫療機構執行再生技術前原則上須完成人體試驗；治療危及生命或嚴重失能的疾病且國內尚無適當療法等法定情形可免。",
+       "en": "Institutions generally complete trials before offering a technique, with statutory exceptions such as life-threatening or severely disabling disease without a suitable alternative in Taiwan."
+      },
+      "law": {
+       "zh": "《再生醫療法》第 7、8 條",
+       "en": "Regenerative Medicine Act Arts. 7–8"
+      },
+      "src": [
+       "x23"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生技術：機構申請核准",
+       "en": "Technique track: approval"
+      },
+      "text": {
+       "zh": "醫療機構向衛福部申請核准，再向地方衛生主管機關登記後才能執行。",
+       "en": "A medical institution obtains ministry approval and registers locally before performing the technique."
+      },
+      "law": {
+       "zh": "《再生醫療法》第 12 條；《技術及指定製劑管理辦法》第 3 條",
+       "en": "Regenerative Medicine Act Art. 12; Techniques Regulations Art. 3"
+      },
+      "src": [
+       "x23",
+       "x27"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生製劑：查驗登記",
+       "en": "Product track: registration"
+      },
+      "text": {
+       "zh": "藥商申請藥品許可證；危及生命或嚴重失能疾病者，完成二期試驗並經審查可獲不超過五年的有附款許可。",
+       "en": "Firms apply for a licence; for life-threatening or disabling disease, conditional approval of up to five years is possible after Phase 2 and review."
+      },
+      "law": {
+       "zh": "《再生醫療製劑條例》第 6、9、10 條",
+       "en": "Regenerative Medicinal Products Act Arts. 6, 9, 10"
+      },
+      "src": [
+       "x25",
+       "x31"
+      ]
+     },
+     {
+      "name": {
+       "zh": "追蹤與通報",
+       "en": "Follow-up and reporting"
+      },
+      "text": {
+       "zh": "醫療機構建立長期追蹤機制並通報嚴重不良反應；指定的製劑由許可持有者執行安全監視。",
+       "en": "Institutions keep long-term follow-up and report serious reactions; licence holders run surveillance for designated products."
+      },
+      "law": {
+       "zh": "《再生醫療法》第 25 條；《再生醫療製劑條例》第 17 條",
+       "en": "Regenerative Medicine Act Art. 25; Regenerative Medicinal Products Act Art. 17"
+      },
+      "src": [
+       "x23",
+       "x25"
+      ]
+     }
+    ],
+    "laws": [
+     {
+      "name": {
+       "zh": "再生醫療法",
+       "en": "Regenerative Medicine Act"
+      },
+      "status": "in-force",
+      "date": "2024-06-19",
+      "effective": {
+       "zh": "行政院 2025 年 12 月 30 日令定自 2026 年 1 月 1 日施行。",
+       "en": "In force from 1 January 2026 (Executive Yuan order of 30 December 2025)."
+      },
+      "note": {
+       "zh": "再生醫療的人體試驗、技術執行、細胞管理與罰則。",
+       "en": "Trials, performance of techniques, cell management and penalties."
+      },
+      "src": [
+       "x23",
+       "x24"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生醫療製劑條例",
+       "en": "Regenerative Medicinal Products Act"
+      },
+      "status": "in-force",
+      "date": "2024-06-19",
+      "effective": {
+       "zh": "行政院 2025 年 12 月 30 日令定自 2026 年 1 月 1 日施行。",
+       "en": "In force from 1 January 2026 (Executive Yuan order of 30 December 2025)."
+      },
+      "note": {
+       "zh": "再生製劑的查驗登記、有附款許可與上市後管理。",
+       "en": "Registration, conditional approval and post-market control of products."
+      },
+      "src": [
+       "x25",
+       "x26"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生醫療技術及指定製劑管理辦法",
+       "en": "Regulations for Regenerative Techniques and Designated Products"
+      },
+      "status": "in-force",
+      "date": "2025-11-17",
+      "effective": {
+       "zh": "2026 年 1 月 1 日起施行；先前依特管辦法核准的細胞治療，可依原計畫做到核准期限屆滿。",
+       "en": "In force from 1 January 2026; cell therapy approvals under the earlier rules may run to their expiry."
+      },
+      "note": {
+       "zh": "機構執行技術與使用指定製劑的資格、申請與收費規定。",
+       "en": "Eligibility, applications and fee rules for institutions."
+      },
+      "src": [
+       "x27",
+       "x39"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生醫療細胞操作管理辦法",
+       "en": "Regulations for Regenerative Cell Processing"
+      },
+      "status": "in-force",
+      "date": "2025-12-02",
+      "effective": {
+       "zh": "2026 年 1 月 1 日起施行。",
+       "en": "In force from 1 January 2026."
+      },
+      "note": {
+       "zh": "細胞操作的設施、人員、品質與許可。",
+       "en": "Facilities, staff, quality and licensing for cell processing."
+      },
+      "src": [
+       "x28",
+       "x24"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生醫療細胞保存庫設置許可管理辦法",
+       "en": "Regulations for Regenerative Cell Banks"
+      },
+      "status": "in-force",
+      "date": "2025-12-02",
+      "effective": {
+       "zh": "2026 年 1 月 1 日起施行。",
+       "en": "In force from 1 January 2026."
+      },
+      "note": {
+       "zh": "細胞保存庫的設置資格、品質管理與查核。",
+       "en": "Eligibility, quality management and inspection of cell banks."
+      },
+      "src": [
+       "x29",
+       "x24"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生醫療技術組織細胞提供者合適性判定辦法",
+       "en": "Donor Suitability Regulations"
+      },
+      "status": "in-force",
+      "date": "2025-12-02",
+      "effective": {
+       "zh": "2026 年 1 月 1 日起施行。",
+       "en": "In force from 1 January 2026."
+      },
+      "note": {
+       "zh": "提供者的判定條件、篩選與檢測。",
+       "en": "Criteria, screening and testing of donors."
+      },
+      "src": [
+       "x30",
+       "x24"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生醫療製劑查驗登記及許可審查準則",
+       "en": "Registration Review Regulations for Regenerative Products"
+      },
+      "status": "in-force",
+      "date": "2025-12-04",
+      "effective": {
+       "zh": "2026 年 1 月 1 日起施行。",
+       "en": "In force from 1 January 2026."
+      },
+      "note": {
+       "zh": "製劑查驗登記應檢附的資料與審查規定。",
+       "en": "Required data and review rules for product registration."
+      },
+      "src": [
+       "x31",
+       "x26"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生醫療製劑安全監視管理辦法",
+       "en": "Safety Surveillance Regulations for Regenerative Products"
+      },
+      "status": "in-force",
+      "date": "2025-08-25",
+      "effective": {
+       "zh": "2026 年 1 月 1 日起施行。",
+       "en": "In force from 1 January 2026."
+      },
+      "note": {
+       "zh": "製劑的安全監視計畫、通報與定期報告。",
+       "en": "Surveillance plans, reporting and periodic reports for products."
+      },
+      "src": [
+       "x32",
+       "x26"
+      ]
+     },
+     {
+      "name": {
+       "zh": "特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法（特管辦法）",
+       "en": "Regulations on Specific Medical Techniques, Tests and Instruments"
+      },
+      "status": "in-force",
+      "date": "2025-12-31",
+      "effective": {
+       "zh": "2025 年 12 月 31 日修正條文自 2026 年 1 月 1 日施行；原細胞治療章節仍在條文中，並與再生醫療新制銜接。",
+       "en": "Amendments of 31 December 2025 took effect on 1 January 2026; the earlier cell therapy provisions remain in the text alongside the new transition rules."
+      },
+      "note": {
+       "zh": "2018 年起開放細胞治療技術的依據，也管理美容醫學與實驗室開發檢測。",
+       "en": "Basis for approved cell therapy techniques before 2026; also covers cosmetic procedures and laboratory developed tests."
+      },
+      "src": [
+       "x33",
+       "x27",
+       "x40"
+      ]
+     },
+     {
+      "name": {
+       "zh": "再生醫療法施行細則",
+       "en": "Enforcement Rules of the Regenerative Medicine Act"
+      },
+      "status": "unverified",
+      "date": null,
+      "effective": {
+       "zh": "未查證：母法第 34 條授權訂定；查證日全國法規資料庫的授權子法清單未列施行細則，也未找到官方發布公告。",
+       "en": "Unverified: authorised by Art. 34 of the Act; on the check date the national law database listed no enforcement rules among subsidiary rules, and no official promulgation notice was found."
+      },
+      "note": {
+       "zh": "母法的補充規定。",
+       "en": "Supplementary rules under the Act."
+      },
+      "src": [
+       "x23",
+       "x41"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "market": {
+  "intro": {
+   "zh": "各機關與團體對「生技」「生醫」的範圍、年度與算法不同。以下逐筆列出來源與定義，請不要相加，也不要把不同列連成趨勢。",
+   "en": "Agencies and associations define biotech and biomedical differently and use different years and methods. Each figure is shown with its source and definition; do not add them up or join rows into a trend."
+  },
+  "rows": [
+   {
+    "id": "ey-biomed-2025",
+    "metric": "revenue",
+    "label": {
+     "zh": "生醫產業營業額",
+     "en": "Biomedical industry revenue"
+    },
+    "value": {
+     "zh": "新臺幣 8,301 億元",
+     "en": "NT$830.1 billion"
+    },
+    "year": "2025",
+    "publisher": {
+     "zh": "行政院",
+     "en": "Executive Yuan"
+    },
+    "definition": {
+     "zh": "含製藥、醫療器材、應用生技、再生醫療、健康福祉與數位醫療六類；較 2024 年成長 7.05%。",
+     "en": "Pharma, devices, applied biotech, regenerative medicine, health and welfare, and digital health; up 7.05% on 2024."
+    },
+    "src": [
+     "x34"
+    ]
+   },
+   {
+    "id": "ey-btc-2025",
+    "metric": "revenue",
+    "label": {
+     "zh": "生技產業營業額（會議新聞稿）",
+     "en": "Biotech revenue (meeting release)"
+    },
+    "value": {
+     "zh": "新臺幣 8,050 億元",
+     "en": "NT$805.0 billion"
+    },
+    "year": "2025",
+    "publisher": {
+     "zh": "行政院",
+     "en": "Executive Yuan"
+    },
+    "definition": {
+     "zh": "2026 年 8 月生技產業策略諮議委員會議開幕致詞的數字；新聞稿未說明涵蓋範圍，與上一筆不同。",
+     "en": "Figure quoted at a strategy meeting in August 2026; the release does not define coverage and it differs from the row above."
+    },
+    "src": [
+     "x35"
+    ]
+   },
+   {
+    "id": "wp-pharma-2025",
+    "metric": "revenue",
+    "label": {
+     "zh": "製藥產業營業額",
+     "en": "Pharmaceutical industry revenue"
+    },
+    "value": {
+     "zh": "新臺幣 1,223 億元",
+     "en": "NT$122.3 billion"
+    },
+    "year": "2025",
+    "publisher": {
+     "zh": "經濟部《2026 生技產業白皮書》（公會轉引）",
+     "en": "MOEA 2026 biotech white paper (via industry association)"
+    },
+    "definition": {
+     "zh": "白皮書六大領域中的製藥產業。",
+     "en": "The pharmaceutical segment among the white paper’s six areas."
+    },
+    "src": [
+     "x36"
+    ]
+   },
+   {
+    "id": "wp-device-2025",
+    "metric": "revenue",
+    "label": {
+     "zh": "醫療器材產業營業額",
+     "en": "Medical device industry revenue"
+    },
+    "value": {
+     "zh": "新臺幣 1,568 億元",
+     "en": "NT$156.8 billion"
+    },
+    "year": "2025",
+    "publisher": {
+     "zh": "經濟部《2026 生技產業白皮書》（公會轉引）",
+     "en": "MOEA 2026 biotech white paper (via industry association)"
+    },
+    "definition": {
+     "zh": "白皮書的醫療器材產業別統計，不等於海關進出口的醫材範圍。",
+     "en": "The white paper’s device industry category, which differs from customs trade coverage."
+    },
+    "src": [
+     "x36"
+    ]
+   },
+   {
+    "id": "ey-regen-2025",
+    "metric": "revenue",
+    "label": {
+     "zh": "再生醫療產業營業額",
+     "en": "Regenerative medicine revenue"
+    },
+    "value": {
+     "zh": "新臺幣 77 億元",
+     "en": "NT$7.7 billion"
+    },
+    "year": "2025",
+    "publisher": {
+     "zh": "行政院",
+     "en": "Executive Yuan"
+    },
+    "definition": {
+     "zh": "2024 年起自應用生技中獨立統計；較 2024 年成長 16.67%。",
+     "en": "Counted separately from applied biotech since 2024; up 16.67% on 2024."
+    },
+    "src": [
+     "x34"
+    ]
+   },
+   {
+    "id": "moea-chem-2022",
+    "metric": "revenue",
+    "label": {
+     "zh": "藥品及醫用化學製品業產值",
+     "en": "Output of pharmaceuticals and medicinal chemicals"
+    },
+    "value": {
+     "zh": "新臺幣 1,173 億元",
+     "en": "NT$117.3 billion"
+    },
+    "year": "2022",
+    "publisher": {
+     "zh": "經濟部統計處",
+     "en": "MOEA Department of Statistics"
+    },
+    "definition": {
+     "zh": "製造業的行業別產值：原料藥、西藥、醫用生物製品、中藥與醫用化學製品（含血糖檢測試劑等）；不含服務業。",
+     "en": "Manufacturing output for APIs, Western and Chinese medicines, biologics and medicinal chemicals; medicinal chemicals include glucose test reagents; excludes services."
+    },
+    "src": [
+     "x37"
+    ]
+   },
+   {
+    "id": "moea-export-2023",
+    "metric": "other",
+    "label": {
+     "zh": "藥品及醫用化學製品出口值",
+     "en": "Exports of pharmaceuticals and medicinal chemicals"
+    },
+    "value": {
+     "zh": "18 億美元",
+     "en": "US$1.8 billion"
+    },
+    "year": "2023",
+    "publisher": {
+     "zh": "經濟部統計處",
+     "en": "MOEA Department of Statistics"
+    },
+    "definition": {
+     "zh": "依海關出口金額整理；以美元計，是出口值而非產值。",
+     "en": "Compiled from customs export values in US dollars; exports, not output."
+    },
+    "src": [
+     "x37"
+    ]
+   },
+   {
+    "id": "wp-device-firms-2025",
+    "metric": "companies",
+    "label": {
+     "zh": "醫療器材廠商家數",
+     "en": "Number of medical device firms"
+    },
+    "value": {
+     "zh": "1,256 家",
+     "en": "1,256 firms"
+    },
+    "year": "2025",
+    "publisher": {
+     "zh": "經濟部《2026 生技產業白皮書》（公會轉引）",
+     "en": "MOEA 2026 biotech white paper (via industry association)"
+    },
+    "definition": {
+     "zh": "醫療器材產業經營概況表的廠商家數，含未上市櫃公司。",
+     "en": "Firm count in the device industry table, including unlisted companies."
+    },
+    "src": [
+     "x36"
+    ]
+   },
+   {
+    "id": "ndc-listed-2025",
+    "metric": "companies",
+    "label": {
+     "zh": "上市櫃生技公司家數",
+     "en": "Listed biotech companies (TWSE and TPEx)"
+    },
+    "value": {
+     "zh": "155 家",
+     "en": "155 companies"
+    },
+    "year": "2025",
+    "publisher": {
+     "zh": "國家發展委員會（經濟日報報導）",
+     "en": "National Development Council (reported by Economic Daily News)"
+    },
+    "definition": {
+     "zh": "只計上市與上櫃的生技公司，範圍遠小於全部廠商。",
+     "en": "Only TWSE- and TPEx-listed biotech firms, far narrower than all firms."
+    },
+    "src": [
+     "x38"
+    ]
+   }
+  ]
+ },
+ "sources": {
+  "x1": {
+   "title": "Step 1: Discovery and Development (content current as of 2018-01-04)",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/patients/drug-development-process/step-1-discovery-and-development",
+   "checked": "2026-12-27"
+  },
+  "x2": {
+   "title": "Step 2: Preclinical Research (content current as of 2018-01-04)",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/patients/drug-development-process/step-2-preclinical-research",
+   "checked": "2026-12-27"
+  },
+  "x3": {
+   "title": "Step 3: Clinical Research (content current as of 2018-01-04)",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research",
+   "checked": "2026-12-27"
+  },
+  "x4": {
+   "title": "Step 4: FDA Drug Review (content current as of 2018-01-04)",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/patients/drug-development-process/step-4-fda-drug-review",
+   "checked": "2026-12-27"
+  },
+  "x5": {
+   "title": "PDUFA Reauthorization Performance Goals and Procedures, Fiscal Years 2023 through 2027",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/media/151712/download",
+   "checked": "2026-12-27"
+  },
+  "x6": {
+   "title": "The Pharmaceutical Industry in Figures: Key Data 2026",
+   "publisher": "EFPIA",
+   "url": "https://www.efpia.eu/media/owqczcqz/the-pharmaceutical-industry-in-figures-2026.pdf",
+   "checked": "2026-12-27"
+  },
+  "x7": {
+   "title": "Clinical Development Success Rates and Contributing Factors 2011–2020 (February 2021)",
+   "publisher": "BIO, Informa Pharma Intelligence, QLS Advisors",
+   "url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf",
+   "checked": "2026-12-27"
+  },
+  "x8": {
+   "title": "Wong, Siah, Lo. Estimation of clinical trial success rates and related parameters. Biostatistics 20(2):273–286 (corrected tables)",
+   "publisher": "Biostatistics (Oxford University Press), via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6409418/",
+   "checked": "2026-12-27"
+  },
+  "x9": {
+   "title": "Corrigendum: Estimation of clinical trial success rates and related parameters",
+   "publisher": "Biostatistics (Oxford University Press), via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6409416/",
+   "checked": "2026-12-27"
+  },
+  "x10": {
+   "title": "Hay et al. Clinical development success rates for investigational drugs. Nat Biotechnol 32(1):40–51",
+   "publisher": "PubMed (U.S. National Library of Medicine)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24406927/",
+   "checked": "2026-12-27"
+  },
+  "x11": {
+   "title": "醫療法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021",
+   "checked": "2026-12-27"
+  },
+  "x12": {
+   "title": "藥事法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030001",
+   "checked": "2026-12-27"
+  },
+  "x13": {
+   "title": "藥品優良臨床試驗作業準則",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030056",
+   "checked": "2026-12-27"
+  },
+  "x14": {
+   "title": "藥品查驗登記審查準則",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030057",
+   "checked": "2026-12-27"
+  },
+  "x15": {
+   "title": "藥品安全監視管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030050",
+   "checked": "2026-12-27"
+  },
+  "x16": {
+   "title": "藥品安全監視管理辦法 沿革",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0030050",
+   "checked": "2026-12-27"
+  },
+  "x17": {
+   "title": "醫療器材管理法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+   "checked": "2026-12-27"
+  },
+  "x18": {
+   "title": "醫療器材管理法 沿革",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0030106",
+   "checked": "2026-12-27"
+  },
+  "x19": {
+   "title": "醫療器材分類分級管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030120",
+   "checked": "2026-12-27"
+  },
+  "x20": {
+   "title": "醫療器材許可證核發與登錄及年度申報準則",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030128",
+   "checked": "2026-12-27"
+  },
+  "x21": {
+   "title": "醫療器材優良臨床試驗管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030114",
+   "checked": "2026-12-27"
+  },
+  "x22": {
+   "title": "醫療器材安全監視管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030125",
+   "checked": "2026-12-27"
+  },
+  "x23": {
+   "title": "再生醫療法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020238",
+   "checked": "2026-12-27"
+  },
+  "x24": {
+   "title": "再生醫療法 沿革",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020238",
+   "checked": "2026-12-27"
+  },
+  "x25": {
+   "title": "再生醫療製劑條例",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030142",
+   "checked": "2026-12-27"
+  },
+  "x26": {
+   "title": "再生醫療製劑條例 沿革",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0030142",
+   "checked": "2026-12-27"
+  },
+  "x27": {
+   "title": "再生醫療技術及指定製劑管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020250",
+   "checked": "2026-12-27"
+  },
+  "x28": {
+   "title": "再生醫療細胞操作管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020254",
+   "checked": "2026-12-27"
+  },
+  "x29": {
+   "title": "再生醫療細胞保存庫設置許可管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020255",
+   "checked": "2026-12-27"
+  },
+  "x30": {
+   "title": "再生醫療技術組織細胞提供者合適性判定辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020256",
+   "checked": "2026-12-27"
+  },
+  "x31": {
+   "title": "再生醫療製劑查驗登記及許可審查準則",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030147",
+   "checked": "2026-12-27"
+  },
+  "x32": {
+   "title": "再生醫療製劑安全監視管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030143",
+   "checked": "2026-12-27"
+  },
+  "x33": {
+   "title": "特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075",
+   "checked": "2026-12-27"
+  },
+  "x34": {
+   "title": "行政院重要施政成果：生醫產業（資料截至 2026 年 8 月底）",
+   "publisher": "行政院",
+   "url": "https://www.ey.gov.tw/achievement/3906C00A86AC287C",
+   "checked": "2026-12-27"
+  },
+  "x35": {
+   "title": "2026行政院生技產業策略諮議委員會議開幕新聞（2026-08-24）",
+   "publisher": "行政院",
+   "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/1a9eb86f-0208-461d-9be9-128d79c1467e",
+   "checked": "2026-12-27"
+  },
+  "x36": {
+   "title": "醫療器材產業跨年度綜合分析報告_2023-2026（1／5）（2026-11-11；引用 2026 生技產業白皮書表 2-21）",
+   "publisher": "臺灣生技醫療器材工業同業公會",
+   "url": "https://www.tmti.org/news_detail.php?id=11500152&tbl=org&page=3",
+   "checked": "2026-12-27"
+  },
+  "x37": {
+   "title": "西藥外銷助攻，112 年藥品及醫用化學製品業產值再創佳績（2024-02-05）",
+   "publisher": "經濟部統計處",
+   "url": "https://www.moea.gov.tw/Mns/dos/bulletin/Bulletin.aspx?kind=9&html=1&menu_id=18808&bull_id=16006",
+   "checked": "2026-12-27"
+  },
+  "x38": {
+   "title": "國發會：生醫納戰略產業規劃 2030年營業額拚兆元（2026-11-24）",
+   "publisher": "經濟日報",
+   "url": "https://money.udn.com/money/story/5612/9899568",
+   "checked": "2026-12-27"
+  },
+  "x40": {
+   "title": "衛福部9月正式開放細胞治療 嘉惠病人推動醫療生技發展",
+   "publisher": "衛生福利部",
+   "url": "https://www.mohw.gov.tw/cp-16-43698-1.html",
+   "checked": "2026-12-27"
+  },
+  "x39": {
+   "title": "再生醫療法施行後的申請平台說明",
+   "publisher": "衛生福利部 再生醫療技術資訊專區",
+   "url": "https://celltherapy.mohw.gov.tw/cellregistry.htm",
+   "checked": "2026-12-27"
+  },
+  "x41": {
+   "title": "再生醫療法 授權子法",
+   "publisher": "全國法規資料庫（法務部）",
+   "url": "https://law.moj.gov.tw/LawClass/LawSlaveAll.aspx?pcode=L0020238",
+   "checked": "2026-12-27"
+  }
+ }
+}

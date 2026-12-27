@@ -1,0 +1,1452 @@
+{
+ "layers": [
+  {
+   "id": "device",
+   "name": {
+    "zh": "醫療器材與影像",
+    "en": "Medical devices and imaging"
+   },
+   "summary": {
+    "zh": "從大型影像設備、植入物、手術器械，到隱形眼鏡與家用量測儀器，都屬於醫療器材。各類產品依風險高低接受不同程度的法規管理。",
+    "en": "Medical devices range from large imaging systems, implants and surgical tools to contact lenses and home meters. Each product is regulated according to its level of risk."
+   },
+   "segments": [
+    {
+     "id": "imaging",
+     "name": {
+      "zh": "影像診斷設備",
+      "en": "Diagnostic imaging"
+     },
+     "note": {
+      "zh": "取得人體內部或眼、耳、皮膚等部位影像的儀器。",
+      "en": "Instruments that capture images inside the body or of the eyes, ears and skin."
+     },
+     "companies": [
+      {
+       "id": "GEHC",
+       "role": {
+        "zh": "生產磁振造影、電腦斷層與超音波等影像設備",
+        "en": "Makes MRI, CT, ultrasound and other imaging systems"
+       },
+       "src": [
+        "b1"
+       ]
+      },
+      {
+       "id": "SHL.DE",
+       "role": {
+        "zh": "提供磁振造影、電腦斷層等醫學影像設備",
+        "en": "Supplies MRI, CT and other medical imaging systems"
+       },
+       "src": [
+        "b2"
+       ]
+      },
+      {
+       "id": "6796",
+       "role": {
+        "zh": "設計製造手持式數位檢查鏡，用於眼耳鼻與皮膚",
+        "en": "Makes handheld digital scopes for eye, ear, nose and skin imaging"
+       },
+       "src": [
+        "b3"
+       ]
+      },
+      {
+       "id": "6527",
+       "role": {
+        "zh": "製造眼底相機、眼壓計與眼科光學掃描儀",
+        "en": "Makes fundus cameras, tonometers and ophthalmic OCT scanners"
+       },
+       "src": [
+        "b4",
+        "b44"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "implant",
+     "name": {
+      "zh": "植入物",
+      "en": "Implants"
+     },
+     "note": {
+      "zh": "放入體內取代或固定骨骼、關節與牙齒的器材。",
+      "en": "Devices placed in the body to replace or fix bones, joints and teeth."
+     },
+     "companies": [
+      {
+       "id": "4129",
+       "role": {
+        "zh": "製造人工關節、骨板與骨釘等骨科植入物",
+        "en": "Makes artificial joints, bone plates, screws and other orthopedic implants"
+       },
+       "src": [
+        "b5"
+       ]
+      },
+      {
+       "id": "6767",
+       "role": {
+        "zh": "研發製造脊椎融合、椎體骨折治療器材與骨水泥",
+        "en": "Develops and makes spinal fusion and vertebral fracture devices and bone cement"
+       },
+       "src": [
+        "b6"
+       ]
+      },
+      {
+       "id": "4163",
+       "role": {
+        "zh": "製造骨科與牙科植入物，並代工手術器械零組件",
+        "en": "Makes orthopedic and dental implants and contract-manufactures surgical device parts"
+       },
+       "src": [
+        "b7",
+        "b8"
+       ]
+      },
+      {
+       "id": "SYK",
+       "role": {
+        "zh": "提供關節置換等骨科產品與手術、神經科技器材",
+        "en": "Supplies joint replacement and other orthopedic, surgical and neurotechnology products"
+       },
+       "src": [
+        "b9"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "consumable-device",
+     "name": {
+      "zh": "醫療耗材",
+      "en": "Disposable devices"
+     },
+     "note": {
+      "zh": "導管、管路與引流器具等用過即丟的器材。",
+      "en": "Single-use items such as catheters, tubing and drainage sets."
+     },
+     "companies": [
+      {
+       "id": "4126",
+       "role": {
+        "zh": "製造拋棄式醫療耗材，並承作醫療氣體配管工程",
+        "en": "Makes disposable medical devices and installs medical gas piping"
+       },
+       "src": [
+        "b10",
+        "b46"
+       ]
+      },
+      {
+       "id": "4107",
+       "role": {
+        "zh": "製造血液透析迴路管、藥用軟袋與體內導管",
+        "en": "Makes hemodialysis bloodlines, IV bags and indwelling catheters"
+       },
+       "src": [
+        "b11"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "surgical",
+     "name": {
+      "zh": "手術與內視鏡設備",
+      "en": "Surgical and endoscopic equipment"
+     },
+     "note": {
+      "zh": "手術室內使用的設備，以及讓傷口較小的手術器械。",
+      "en": "Operating-room equipment and tools for surgery through small incisions."
+     },
+     "companies": [
+      {
+       "id": "ISRG",
+       "role": {
+        "zh": "開發製造機器手臂輔助手術系統與專用器械",
+        "en": "Develops and makes robotic-assisted surgical systems and instruments"
+       },
+       "src": [
+        "b12"
+       ]
+      },
+      {
+       "id": "4116",
+       "role": {
+        "zh": "製造手術台、手術燈與醫用吊塔等手術室設備",
+        "en": "Makes operating tables, surgical lamps, ceiling pendants and other operating-room equipment"
+       },
+       "src": [
+        "b13"
+       ]
+      },
+      {
+       "id": "6499",
+       "role": {
+        "zh": "研發製造以微創手術為主軸的醫療器材",
+        "en": "Develops and makes devices centred on minimally invasive surgery"
+       },
+       "src": [
+        "b14",
+        "b45"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eye-care",
+     "name": {
+      "zh": "隱形眼鏡",
+      "en": "Contact lenses"
+     },
+     "note": {
+      "zh": "戴在角膜表面的鏡片，在臺灣列為醫療器材管理。",
+      "en": "Lenses worn on the eye, regulated as medical devices in Taiwan."
+     },
+     "companies": [
+      {
+       "id": "1565",
+       "role": {
+        "zh": "設計製造軟式與硬式隱形眼鏡及相關用品",
+        "en": "Designs and makes soft and rigid contact lenses and accessories"
+       },
+       "src": [
+        "b15"
+       ]
+      },
+      {
+       "id": "6491",
+       "role": {
+        "zh": "以自動化產線製造隱形眼鏡",
+        "en": "Makes contact lenses on automated production lines"
+       },
+       "src": [
+        "b16",
+        "b48"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "home-monitoring",
+     "name": {
+      "zh": "居家監測",
+      "en": "Home monitoring"
+     },
+     "note": {
+      "zh": "在家自行量測血糖、血壓與體溫的儀器。",
+      "en": "Devices for checking blood glucose, blood pressure and temperature at home."
+     },
+     "companies": [
+      {
+       "id": "4736",
+       "role": {
+        "zh": "製造血糖機與試紙、血壓計及耳溫槍",
+        "en": "Makes glucose meters and strips, blood pressure monitors and ear thermometers"
+       },
+       "src": [
+        "b17"
+       ]
+      },
+      {
+       "id": "4737",
+       "role": {
+        "zh": "研發製造血糖檢測儀與血糖檢測試片",
+        "en": "Develops and makes blood glucose meters and test strips"
+       },
+       "src": [
+        "b18",
+        "b49"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diagnostics-digital",
+   "name": {
+    "zh": "檢測與智慧醫療",
+    "en": "Diagnostics and digital health"
+   },
+   "summary": {
+    "zh": "檢測是分析血液、組織等檢體提供判斷依據；智慧醫療則用資訊系統與演算法管理、判讀醫療資料。兩者都牽涉個人健康資料的保護。",
+    "en": "Diagnostics analyse samples such as blood and tissue to inform decisions. Digital health uses information systems and algorithms to manage and read medical data. Both involve protecting personal health information."
+   },
+   "segments": [
+    {
+     "id": "ivd",
+     "name": {
+      "zh": "體外診斷",
+      "en": "In vitro diagnostics"
+     },
+     "note": {
+      "zh": "在體外分析檢體的試劑與儀器。",
+      "en": "Reagents and instruments that analyse samples outside the body."
+     },
+     "companies": [
+      {
+       "id": "ROG.SW",
+       "role": {
+        "zh": "開發製造體外診斷試劑、分析儀器與數位方案",
+        "en": "Develops and makes in vitro tests, analysers and digital solutions"
+       },
+       "src": [
+        "b20"
+       ]
+      },
+      {
+       "id": "4171",
+       "role": {
+        "zh": "開發製造核酸檢測儀器與試劑，應用含水產、農業與寵物",
+        "en": "Makes nucleic acid test devices and reagents used in aquaculture, farming, pets and more"
+       },
+       "src": [
+        "b21"
+       ]
+      },
+      {
+       "id": "4117",
+       "role": {
+        "zh": "設計製造診斷用試劑套組與輔助器材",
+        "en": "Designs and makes diagnostic kits and related instruments"
+       },
+       "src": [
+        "b22"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "genomics",
+     "name": {
+      "zh": "基因定序與檢測",
+      "en": "Sequencing and genetic testing"
+     },
+     "note": {
+      "zh": "讀取 DNA 序列或特定基因變異的技術與服務。",
+      "en": "Technologies and services that read DNA sequences or specific variants."
+     },
+     "companies": [
+      {
+       "id": "ILMN",
+       "role": {
+        "zh": "開發 DNA 定序儀與晶片式基因分析技術",
+        "en": "Develops DNA sequencing and array-based technologies"
+       },
+       "src": [
+        "b23"
+       ]
+      },
+      {
+       "id": "4160",
+       "role": {
+        "zh": "提供基因檢測、分子診斷與生物資訊服務",
+        "en": "Provides genetic testing, molecular diagnostics and bioinformatics services"
+       },
+       "src": [
+        "b24"
+       ]
+      },
+      {
+       "id": "6879",
+       "role": {
+        "zh": "提供基因檢測服務，並研發細胞相關產品",
+        "en": "Provides genetic testing services and develops cell products"
+       },
+       "src": [
+        "b25"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "digital-health",
+     "name": {
+      "zh": "醫療資訊與 AI 判讀",
+      "en": "Health IT and AI reading"
+     },
+     "note": {
+      "zh": "管理醫療影像與病歷的系統，以及輔助判讀的軟體。",
+      "en": "Systems that manage images and records, and software that assists interpretation."
+     },
+     "companies": [
+      {
+       "id": "8409",
+       "role": {
+        "zh": "開發醫療影像儲傳系統與放射科資訊系統",
+        "en": "Develops picture archiving and radiology information systems"
+       },
+       "src": [
+        "b26"
+       ]
+      },
+      {
+       "id": "6841",
+       "role": {
+        "zh": "開發醫療人工智慧軟體與雲端生醫平台",
+        "en": "Develops medical AI software and cloud biomedical platforms"
+       },
+       "src": [
+        "b27"
+       ]
+      },
+      {
+       "id": "6857",
+       "role": {
+        "zh": "開發人工智慧輔助醫療判讀等智慧醫療方案",
+        "en": "Develops AI-assisted diagnostics and other smart healthcare solutions"
+       },
+       "src": [
+        "b28",
+        "b47"
+       ]
+      },
+      {
+       "id": "7803",
+       "role": {
+        "zh": "提供數位病理平台與人工智慧輔助診斷系統",
+        "en": "Provides a digital pathology platform and AI-aided diagnostic systems"
+       },
+       "src": [
+        "b29"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "mri-room",
+   "view": "campus",
+   "name": {
+    "zh": "磁振造影室",
+    "en": "MRI suite"
+   },
+   "what": {
+    "zh": "安裝磁振造影儀的掃描室。儀器以強大磁鐵讓體內水分子的質子排列一致，再用射頻脈衝擾動，接收質子回復時放出的訊號，由電腦組成影像。",
+    "en": "The room that houses an MRI scanner. A powerful magnet aligns protons in the body, radiofrequency pulses disturb them, and a computer builds images from the signals released as they realign."
+   },
+   "why": {
+    "zh": "磁振造影能清楚呈現腦、脊髓、肌肉與韌帶等軟組織，而且不使用游離輻射。強磁場會吸引鐵製物品，因此掃描室必須管制進入的人員與器材。",
+    "en": "MRI shows soft tissues such as brain, spinal cord, muscles and ligaments clearly, without ionizing radiation. The strong field pulls on iron objects, so access to the room is controlled."
+   },
+   "layer": "device",
+   "segments": [
+    "imaging"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "游離輻射",
+      "en": "Ionizing radiation"
+     },
+     "value": {
+      "zh": "不使用，靠強磁場與射頻",
+      "en": "None; uses magnets and radio waves"
+     },
+     "src": [
+      "b30",
+      "b31"
+     ]
+    },
+    {
+     "label": {
+      "zh": "磁力有多強",
+      "en": "Magnet strength"
+     },
+     "value": {
+      "zh": "足以把輪椅拋過整個房間",
+      "en": "Can fling a wheelchair across a room"
+     },
+     "src": [
+      "b30"
+     ]
+    },
+    {
+     "label": {
+      "zh": "歐美首部臨床用 7T 磁振造影",
+      "en": "First 7T MRI cleared for clinical use (EU, US)"
+     },
+     "value": {
+      "zh": "西門子 Magnetom Terra，2017 年",
+      "en": "Siemens Magnetom Terra, 2017"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "implant-machining",
+   "view": "campus",
+   "name": {
+    "zh": "植入物加工",
+    "en": "Implant machining"
+   },
+   "what": {
+    "zh": "把鈦合金等材料做成人工關節、骨釘與脊椎固定器的工場。常見作業包括切削、研磨、表面處理、清潔、檢驗與包裝，部分產品採用積層製造。",
+    "en": "A workshop that turns titanium alloys and other materials into joints, screws and spinal hardware through machining, polishing, surface treatment, cleaning, inspection and packaging, sometimes with 3D printing."
+   },
+   "why": {
+    "zh": "植入物要長時間留在體內，材料成分、尺寸精度與表面狀態都必須符合規格並可追溯，因此製造與上市受到品質管理系統及法規審查的約束。",
+    "en": "Implants stay in the body for a long time, so material, dimensions and surface must meet specifications and be traceable. Quality systems and regulatory review govern how they are made and sold."
+   },
+   "layer": "device",
+   "segments": [
+    "implant"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "脊椎固定器材料一例",
+      "en": "Spinal hardware material (example)"
+     },
+     "value": {
+      "zh": "Ti-6Al-4V ELI 鈦合金",
+      "en": "Ti-6Al-4V ELI titanium alloy"
+     },
+     "src": [
+      "b32"
+     ]
+    },
+    {
+     "label": {
+      "zh": "人工膝關節構造",
+      "en": "Knee replacement parts"
+     },
+     "value": {
+      "zh": "金屬元件加醫療級塑膠墊片",
+      "en": "Metal components plus a plastic spacer"
+     },
+     "src": [
+      "b33"
+     ]
+    },
+    {
+     "label": {
+      "zh": "積層製造應用",
+      "en": "3D printing use"
+     },
+     "value": {
+      "zh": "骨科與顱骨植入物",
+      "en": "Orthopedic and cranial implants"
+     },
+     "src": [
+      "b34"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "or-room",
+   "view": "campus",
+   "name": {
+    "zh": "手術室",
+    "en": "Operating room"
+   },
+   "what": {
+    "zh": "進行手術的高潔淨房間，配有手術台、手術燈、麻醉與監視設備，部分另裝設機器手臂輔助系統。重複使用的器械要先清洗、滅菌才能上台。",
+    "en": "A clean room for surgery with a table, lights, anaesthesia and monitoring equipment, and sometimes a robotic-assisted system. Reusable instruments are cleaned and sterilised before use."
+   },
+   "why": {
+    "zh": "手術時組織直接暴露，空氣中的微粒與器械上的微生物都可能造成感染，所以換氣量、氣流方向與滅菌流程都有明確的指引可以依循。",
+    "en": "Tissue is exposed during surgery, and airborne particles or microbes on instruments can cause infection. Guidelines therefore cover air changes, airflow direction and sterilisation."
+   },
+   "layer": "device",
+   "segments": [
+    "surgical",
+    "consumable-device"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "每小時換氣（美國指引）",
+      "en": "Air changes per hour (US guide)"
+     },
+     "value": {
+      "zh": "至少 15 次，含外氣 3 次",
+      "en": "At least 15, including 3 of outdoor air"
+     },
+     "src": [
+      "b35"
+     ]
+    },
+    {
+     "label": {
+      "zh": "氣壓（美國指引）",
+      "en": "Room pressure (US guide)"
+     },
+     "value": {
+      "zh": "正壓，壓差至少 2.5 帕",
+      "en": "Positive, at least 2.5 Pa"
+     },
+     "src": [
+      "b35"
+     ]
+    },
+    {
+     "label": {
+      "zh": "預真空蒸氣滅菌（包裝器械）",
+      "en": "Prevacuum steam (wrapped items)"
+     },
+     "value": {
+      "zh": "132°C，至少 4 分鐘",
+      "en": "132 °C for at least 4 minutes"
+     },
+     "src": [
+      "b36"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data-center",
+   "view": "campus",
+   "name": {
+    "zh": "醫療資訊中心",
+    "en": "Health data center"
+   },
+   "what": {
+    "zh": "保存與交換病歷、檢驗報告和醫療影像的機房與系統。影像以 DICOM 標準格式儲存傳輸，院際資料交換則有以 FHIR 為基礎的臺灣指引。",
+    "en": "The servers and systems that store and exchange records, lab reports and images. Images move in the DICOM standard, and Taiwan has a FHIR-based guide for exchanging data between institutions."
+   },
+   "why": {
+    "zh": "病歷是高度敏感的個人資料，系統必須控管存取權限、做好備援與傳輸加密。採用共通標準，不同廠牌設備與院所才能讀懂彼此的資料。",
+    "en": "Medical records are highly sensitive, so systems need access control, backup and encrypted transfer. Shared standards let equipment from different makers and different hospitals understand each other."
+   },
+   "layer": "diagnostics-digital",
+   "segments": [
+    "digital-health"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "醫療影像標準",
+      "en": "Medical imaging standard"
+     },
+     "value": {
+      "zh": "DICOM，即 ISO 12052",
+      "en": "DICOM, also ISO 12052"
+     },
+     "src": [
+      "b37"
+     ]
+    },
+    {
+     "label": {
+      "zh": "臺灣資料交換指引",
+      "en": "Taiwan exchange guide"
+     },
+     "value": {
+      "zh": "TW Core IG，採 FHIR R4",
+      "en": "TW Core IG, based on FHIR R4"
+     },
+     "src": [
+      "b38"
+     ]
+    },
+    {
+     "label": {
+      "zh": "電子病歷雲端儲存地",
+      "en": "Cloud storage of records"
+     },
+     "value": {
+      "zh": "原則上須設在我國境內",
+      "en": "In Taiwan, unless specially approved"
+     },
+     "src": [
+      "b39"
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "磁振造影主要靠什麼產生影像？",
+    "en": "What does MRI mainly rely on to make images?"
+   },
+   "options": [
+    {
+     "zh": "X 光穿透組織後的強度差異",
+     "en": "Differences in X-ray absorption"
+    },
+    {
+     "zh": "強磁場與射頻下的質子訊號",
+     "en": "Proton signals in a magnetic field"
+    },
+    {
+     "zh": "放射性藥物在體內放出的射線",
+     "en": "Rays from a radioactive tracer"
+    },
+    {
+     "zh": "高頻聲波在組織介面的回音",
+     "en": "Echoes of high-frequency sound"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "磁鐵讓質子排列一致，射頻脈衝擾動後，儀器接收質子回復時放出的訊號來成像。",
+    "en": "The magnet aligns protons; after a radiofrequency pulse, the scanner reads the signals released as they realign."
+   }
+  },
+  {
+   "q": {
+    "zh": "臺灣的醫療器材依什麼分成三個等級？",
+    "en": "What determines the three classes of medical devices in Taiwan?"
+   },
+   "options": [
+    {
+     "zh": "器材的售價高低",
+     "en": "The price of the device"
+    },
+    {
+     "zh": "製造廠的規模",
+     "en": "The size of the maker"
+    },
+    {
+     "zh": "使用它的科別",
+     "en": "The clinic that uses it"
+    },
+    {
+     "zh": "器材的風險程度",
+     "en": "The level of risk"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "分類分級管理辦法依風險分級：第一等級低風險、第二等級中風險、第三等級高風險。",
+    "en": "The classification rules rank by risk: class 1 low, class 2 medium and class 3 high."
+   }
+  },
+  {
+   "q": {
+    "zh": "DICOM 標準主要用來處理哪一類資料？",
+    "en": "What kind of data is the DICOM standard mainly for?"
+   },
+   "options": [
+    {
+     "zh": "醫療影像與相關資訊",
+     "en": "Medical images and related data"
+    },
+    {
+     "zh": "藥品批號與庫存紀錄",
+     "en": "Drug lot and stock records"
+    },
+    {
+     "zh": "健保費用的申報帳務",
+     "en": "Insurance billing claims"
+    },
+    {
+     "zh": "院內人員的排班資料",
+     "en": "Hospital staff rosters"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "DICOM 是醫療影像及相關資訊的國際標準，讓不同廠牌的影像設備與系統能交換資料。",
+    "en": "DICOM is the international standard for medical images, letting equipment and systems from different makers exchange them."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "磁振造影",
+    "en": "MRI"
+   },
+   "def": {
+    "zh": "用強磁場與射頻脈衝取得體內影像的檢查技術，不使用游離輻射。",
+    "en": "Imaging that uses a strong magnetic field and radiofrequency pulses, without ionizing radiation."
+   }
+  },
+  {
+   "term": {
+    "zh": "植入物",
+    "en": "Implant"
+   },
+   "def": {
+    "zh": "放入人體並停留一段時間或長期的器材，例如人工關節與骨釘。",
+    "en": "A device placed in the body for a period or permanently, such as an artificial joint or bone screw."
+   }
+  },
+  {
+   "term": {
+    "zh": "體外診斷",
+    "en": "In vitro diagnostics (IVD)"
+   },
+   "def": {
+    "zh": "取出血液、尿液或組織等檢體，在體外進行分析的檢驗。",
+    "en": "Tests performed on samples such as blood, urine or tissue outside the body."
+   }
+  },
+  {
+   "term": {
+    "zh": "次世代定序",
+    "en": "Next-generation sequencing (NGS)"
+   },
+   "def": {
+    "zh": "同時平行讀取大量 DNA 片段序列的技術。",
+    "en": "Technology that reads huge numbers of DNA fragments in parallel."
+   }
+  },
+  {
+   "term": {
+    "zh": "影像儲傳系統",
+    "en": "PACS"
+   },
+   "def": {
+    "zh": "集中儲存、調閱與傳送醫療影像的資訊系統。",
+    "en": "A system for storing, retrieving and sending medical images."
+   }
+  },
+  {
+   "term": {
+    "zh": "DICOM",
+    "en": "DICOM"
+   },
+   "def": {
+    "zh": "醫療影像與相關資訊的國際格式與傳輸標準。",
+    "en": "The international standard for the format and exchange of medical images and related information."
+   }
+  },
+  {
+   "term": {
+    "zh": "FHIR",
+    "en": "FHIR"
+   },
+   "def": {
+    "zh": "HL7 制定的醫療資料交換標準，以一個個「資源」描述病人、檢驗等資料。",
+    "en": "An HL7 standard for exchanging health data, structured as resources such as patients and observations."
+   }
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "醫療器材的風險分級",
+    "en": "Risk classes of medical devices"
+   },
+   "text": {
+    "zh": "臺灣依風險把醫療器材分為三級：第一等級低風險、第二等級中風險、第三等級高風險，品項列在分類分級管理辦法附表。該辦法最近一次修正日期為 2023 年 8 月 22 日（2026 年 12 月 27 日查閱）。",
+    "en": "Taiwan sorts medical devices into three risk classes: 1 low, 2 medium and 3 high, with items listed in an appendix to the classification rules. The rules were last amended on 22 August 2023 (checked 27 December 2026)."
+   },
+   "src": [
+    "b40"
+   ]
+  },
+  {
+   "title": {
+    "zh": "AI 醫療器材軟體怎麼審查",
+    "en": "How AI medical software is reviewed"
+   },
+   "text": {
+    "zh": "食藥署於 2020 年 9 月公告 AI／機器學習醫療器材軟體的查驗登記技術指引，2025 年 8 月又公告修正電腦輔助偵測與診斷類指引。相關法規與公告可在智慧醫療器材資訊暨媒合平台查閱。",
+    "en": "Taiwan FDA issued registration guidance for AI and machine learning device software in September 2020 and revised the guidance for computer-aided detection and diagnosis in August 2025. Rules and notices are collected on its AI medical device platform."
+   },
+   "src": [
+    "b41",
+    "b42",
+    "b43"
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "id": "GEHC",
+   "name": {
+    "zh": "奇異醫療",
+    "en": "GE HealthCare"
+   },
+   "market": "US",
+   "ticker": "GEHC",
+   "country": "US",
+   "url": "https://www.gehealthcare.com"
+  },
+  {
+   "id": "SHL.DE",
+   "name": {
+    "zh": "西門子醫療",
+    "en": "Siemens Healthineers"
+   },
+   "market": "EU",
+   "ticker": "SHL.DE",
+   "country": "DE",
+   "url": "https://www.siemens-healthineers.com"
+  },
+  {
+   "id": "6796",
+   "name": {
+    "zh": "晉弘",
+    "en": "Medimaging Integrated Solution"
+   },
+   "market": "TWSE",
+   "ticker": "6796",
+   "country": "TW",
+   "url": "https://www.miis.com.tw"
+  },
+  {
+   "id": "6527",
+   "name": {
+    "zh": "明達醫",
+    "en": "Crystalvue Medical"
+   },
+   "market": "TPEX",
+   "ticker": "6527",
+   "country": "TW",
+   "url": "http://www.crystalvue.com.tw"
+  },
+  {
+   "id": "4129",
+   "name": {
+    "zh": "聯合",
+    "en": "United Orthopedic"
+   },
+   "market": "TPEX",
+   "ticker": "4129",
+   "country": "TW",
+   "url": "https://tw.unitedorthopedic.com"
+  },
+  {
+   "id": "6767",
+   "name": {
+    "zh": "台微醫",
+    "en": "Wiltrom"
+   },
+   "market": "TPEX",
+   "ticker": "6767",
+   "country": "TW",
+   "url": "https://www.wiltrom.com.tw"
+  },
+  {
+   "id": "4163",
+   "name": {
+    "zh": "鐿鈦",
+    "en": "Intai Technology"
+   },
+   "market": "TPEX",
+   "ticker": "4163",
+   "country": "TW",
+   "url": "https://www.intai.com.tw"
+  },
+  {
+   "id": "SYK",
+   "name": {
+    "zh": "史賽克",
+    "en": "Stryker"
+   },
+   "market": "US",
+   "ticker": "SYK",
+   "country": "US",
+   "url": "https://www.stryker.com"
+  },
+  {
+   "id": "4126",
+   "name": {
+    "zh": "太醫",
+    "en": "Pacific Hospital Supply"
+   },
+   "market": "TPEX",
+   "ticker": "4126",
+   "country": "TW",
+   "url": "https://www.pahsco.com.tw"
+  },
+  {
+   "id": "4107",
+   "name": {
+    "zh": "邦特",
+    "en": "Bioteque"
+   },
+   "market": "TPEX",
+   "ticker": "4107",
+   "country": "TW",
+   "url": "https://www.bioteq.com.tw"
+  },
+  {
+   "id": "ISRG",
+   "name": {
+    "zh": "直覺手術",
+    "en": "Intuitive Surgical"
+   },
+   "market": "US",
+   "ticker": "ISRG",
+   "country": "US",
+   "url": "https://www.intuitive.com"
+  },
+  {
+   "id": "4116",
+   "name": {
+    "zh": "明基醫",
+    "en": "BenQ Medical Technology"
+   },
+   "market": "TPEX",
+   "ticker": "4116",
+   "country": "TW",
+   "url": "https://www.benqmedicaltech.com"
+  },
+  {
+   "id": "6499",
+   "name": {
+    "zh": "益安",
+    "en": "Medeon Biodesign"
+   },
+   "market": "TPEX",
+   "ticker": "6499",
+   "country": "TW",
+   "url": "https://www.medeonbiodesign.com"
+  },
+  {
+   "id": "1565",
+   "name": {
+    "zh": "精華",
+    "en": "St. Shine Optical"
+   },
+   "market": "TPEX",
+   "ticker": "1565",
+   "country": "TW",
+   "url": "http://www.stshine.com.tw"
+  },
+  {
+   "id": "6491",
+   "name": {
+    "zh": "晶碩",
+    "en": "Pegavision"
+   },
+   "market": "TWSE",
+   "ticker": "6491",
+   "country": "TW",
+   "url": "https://www.pegavision.com"
+  },
+  {
+   "id": "4736",
+   "name": {
+    "zh": "泰博",
+    "en": "TaiDoc Technology"
+   },
+   "market": "TWSE",
+   "ticker": "4736",
+   "country": "TW",
+   "url": "https://www.taidoc.com/tw/"
+  },
+  {
+   "id": "4737",
+   "name": {
+    "zh": "華廣",
+    "en": "Bionime"
+   },
+   "market": "TWSE",
+   "ticker": "4737",
+   "country": "TW",
+   "url": "https://www.bionime.com"
+  },
+  {
+   "id": "ROG.SW",
+   "name": {
+    "zh": "羅氏",
+    "en": "Roche"
+   },
+   "market": "EU",
+   "ticker": "ROG.SW",
+   "country": "CH",
+   "url": "https://www.roche.com"
+  },
+  {
+   "id": "4171",
+   "name": {
+    "zh": "瑞基",
+    "en": "GeneReach Biotechnology"
+   },
+   "market": "TPEX",
+   "ticker": "4171",
+   "country": "TW",
+   "url": "https://www.genereach.com"
+  },
+  {
+   "id": "4117",
+   "name": {
+    "zh": "普生",
+    "en": "General Biologicals"
+   },
+   "market": "ESB",
+   "ticker": "4117",
+   "country": "TW",
+   "url": "https://www.gbc.com.tw"
+  },
+  {
+   "id": "ILMN",
+   "name": {
+    "zh": "因美納",
+    "en": "Illumina"
+   },
+   "market": "US",
+   "ticker": "ILMN",
+   "country": "US",
+   "url": "https://www.illumina.com"
+  },
+  {
+   "id": "4160",
+   "name": {
+    "zh": "訊聯基因",
+    "en": "GGA Corp."
+   },
+   "market": "TPEX",
+   "ticker": "4160",
+   "country": "TW",
+   "url": "https://www.gga.asia"
+  },
+  {
+   "id": "6879",
+   "name": {
+    "zh": "大江基因",
+    "en": "TCI Gene"
+   },
+   "market": "ESB",
+   "ticker": "6879",
+   "country": "TW",
+   "url": "https://www.tci-gene.com"
+  },
+  {
+   "id": "8409",
+   "name": {
+    "zh": "商之器",
+    "en": "EBM Technologies"
+   },
+   "market": "TPEX",
+   "ticker": "8409",
+   "country": "TW",
+   "url": "https://www.ebmtech.com"
+  },
+  {
+   "id": "6841",
+   "name": {
+    "zh": "長佳智能",
+    "en": "Ever Fortune.AI"
+   },
+   "market": "TPEX",
+   "ticker": "6841",
+   "country": "TW",
+   "url": "https://www.everfortuneai.com.tw"
+  },
+  {
+   "id": "6857",
+   "name": {
+    "zh": "宏碁智醫",
+    "en": "Acer Medical"
+   },
+   "market": "ESB",
+   "ticker": "6857",
+   "country": "TW",
+   "url": "https://www.acer-medical.com"
+  },
+  {
+   "id": "7803",
+   "name": {
+    "zh": "雲象科技-創",
+    "en": "aetherAI"
+   },
+   "market": "TWSE",
+   "ticker": "7803",
+   "country": "TW",
+   "url": "https://www.aetherai.com"
+  }
+ ],
+ "sources": {
+  "b1": {
+   "title": "About GE HealthCare",
+   "publisher": "GE HealthCare",
+   "url": "https://www.gehealthcare.com/en-us/about",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "Our company",
+   "publisher": "Siemens Healthineers",
+   "url": "https://www.siemens-healthineers.com/company",
+   "checked": "2026-12-27"
+  },
+  "b3": {
+   "title": "Company Profile: 6796 MiiS",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/6796_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "公司基本資料：6527 明達醫（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=6527",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "公司基本資料：4129 聯合（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=4129",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "公司基本資料：6767 台微醫（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=6767",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "Medical: Market and Products",
+   "publisher": "INTAI Technology",
+   "url": "https://www.intai.com.tw/en/market-and-products/medical",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "Implant: Market and Products",
+   "publisher": "INTAI Technology",
+   "url": "https://www.intai.com.tw/en/market-and-products/implant",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "About Stryker",
+   "publisher": "Stryker",
+   "url": "https://www.stryker.com/us/en/about.html",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "公司基本資料：4126 太醫（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=4126",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "公司基本資料：4107 邦特（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=4107",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "Form 10-K for fiscal year 2025: Intuitive Surgical",
+   "publisher": "U.S. Securities and Exchange Commission",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "checked": "2026-12-27"
+  },
+  "b13": {
+   "title": "明基三豐醫療器材：產品介紹",
+   "publisher": "明基三豐醫療器材",
+   "url": "https://www.benqmedicaltech.com/product.html",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "公司基本資料：6499 益安（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=6499",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "公司基本資料：1565 精華（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=1565",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "個股基本資料：6491 晶碩",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/ch/6491_ch.pdf",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "Company Profile: 4736 泰博",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/4736_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "b18": {
+   "title": "個股基本資料：4737 華廣",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/ch/4737_ch.pdf",
+   "checked": "2026-12-27"
+  },
+  "b20": {
+   "title": "Diagnostic solutions",
+   "publisher": "Roche",
+   "url": "https://www.roche.com/solutions/diagnostics",
+   "checked": "2026-12-27"
+  },
+  "b21": {
+   "title": "About GeneReach Biotechnology Corporation",
+   "publisher": "GeneReach Biotechnology（瑞基）",
+   "url": "https://www.genereach.com/index.php?func=about&about_no=1",
+   "checked": "2026-12-27"
+  },
+  "b22": {
+   "title": "公司基本資料：4117 普生（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=4117",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "About Us",
+   "publisher": "Illumina",
+   "url": "https://www.illumina.com/company/about-us.html",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "公司基本資料：4160 訊聯基因（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=4160",
+   "checked": "2026-12-27"
+  },
+  "b25": {
+   "title": "公司基本資料：6879 大江基因（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=6879",
+   "checked": "2026-12-27"
+  },
+  "b26": {
+   "title": "EBM 商之器科技官方網站：醫療影像系統 PACS、RIS",
+   "publisher": "商之器科技 EBM Technologies",
+   "url": "https://www.ebmtech.com/tw",
+   "checked": "2026-12-27"
+  },
+  "b27": {
+   "title": "公司基本資料：6841 長佳智能（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=6841",
+   "checked": "2026-12-27"
+  },
+  "b28": {
+   "title": "公司基本資料：6857 宏碁智醫（主要經營業務）",
+   "publisher": "臺灣證券交易所、櫃買中心 產業價值鏈資訊平台",
+   "url": "https://ic.tpex.org.tw/company_basic.php?stk_code=6857",
+   "checked": "2026-12-27"
+  },
+  "b29": {
+   "title": "Company Profile: 7803 雲象科技-創",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/7803_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "b30": {
+   "title": "Magnetic Resonance Imaging (MRI)",
+   "publisher": "National Institute of Biomedical Imaging and Bioengineering (NIH)",
+   "url": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri",
+   "checked": "2026-12-27"
+  },
+  "b31": {
+   "title": "MRI: Benefits and Risks",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+   "checked": "2026-12-27"
+  },
+  "b32": {
+   "title": "Wiltrom Spinal Fixation System (device record)",
+   "publisher": "AccessGUDID, U.S. National Library of Medicine",
+   "url": "https://accessgudid.nlm.nih.gov/devices/04719873026630",
+   "checked": "2026-12-27"
+  },
+  "b33": {
+   "title": "Total Knee Replacement",
+   "publisher": "American Academy of Orthopaedic Surgeons (OrthoInfo)",
+   "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/total-knee-replacement/",
+   "checked": "2026-12-27"
+  },
+  "b34": {
+   "title": "3D Printing of Medical Devices",
+   "publisher": "U.S. Food and Drug Administration",
+   "url": "https://www.fda.gov/medical-devices/products-and-medical-procedures/3d-printing-medical-devices",
+   "checked": "2026-12-27"
+  },
+  "b35": {
+   "title": "Environmental Infection Control Guidelines: Appendix B. Air",
+   "publisher": "U.S. Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-b-air.html",
+   "checked": "2026-12-27"
+  },
+  "b36": {
+   "title": "Steam Sterilization: Disinfection and Sterilization Guideline",
+   "publisher": "U.S. Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html",
+   "checked": "2026-12-27"
+  },
+  "b37": {
+   "title": "About DICOM",
+   "publisher": "DICOM Standards Committee",
+   "url": "https://www.dicomstandard.org/about",
+   "checked": "2026-12-27"
+  },
+  "b38": {
+   "title": "臺灣核心實作指引（TW Core IG）",
+   "publisher": "衛生福利部資訊處",
+   "url": "https://twcore.mohw.gov.tw/ig/twcore/",
+   "checked": "2026-12-27"
+  },
+  "b39": {
+   "title": "醫療機構電子病歷製作及管理辦法",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020121",
+   "checked": "2026-12-27"
+  },
+  "b40": {
+   "title": "醫療器材分類分級管理辦法",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030120",
+   "checked": "2026-12-27"
+  },
+  "b41": {
+   "title": "公告「人工智慧/機器學習技術之醫療器材軟體查驗登記技術指引」",
+   "publisher": "衛生福利部食品藥物管理署",
+   "url": "https://www.fda.gov.tw/tc/siteListContent.aspx?sid=3787&id=34961",
+   "checked": "2026-12-27"
+  },
+  "b42": {
+   "title": "公告修正「人工智慧/機器學習技術之電腦輔助偵測(CADe)及電腦輔助診斷(CADx)醫療器材查驗登記技術指引」",
+   "publisher": "衛生福利部食品藥物管理署",
+   "url": "https://www.fda.gov.tw/tc/siteListContent.aspx?sid=310&id=49448",
+   "checked": "2026-12-27"
+  },
+  "b43": {
+   "title": "智慧醫療器材資訊暨媒合平台",
+   "publisher": "衛生福利部食品藥物管理署",
+   "url": "https://aimd.fda.gov.tw/",
+   "checked": "2026-12-27"
+  },
+  "b44": {
+   "title": "明達醫學官方網站：公司簡介與產品",
+   "publisher": "明達醫學 Crystalvue",
+   "url": "https://www.crystalvue.com.tw/zh-tw",
+   "checked": "2026-12-27"
+  },
+  "b45": {
+   "title": "益安生醫官方網站",
+   "publisher": "益安生醫 Medeon Biodesign",
+   "url": "https://www.medeonbiodesign.com/",
+   "checked": "2026-12-27"
+  },
+  "b46": {
+   "title": "Pahsco Hospital Supply: Medical Supply Company",
+   "publisher": "Pacific Hospital Supply（太平洋醫材）",
+   "url": "https://www.pahsco.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "b47": {
+   "title": "Acer Medical（宏碁智醫）官方網站",
+   "publisher": "Acer Medical",
+   "url": "https://www.acer-medical.com/",
+   "checked": "2026-12-27"
+  },
+  "b48": {
+   "title": "晶碩技術：產品與服務",
+   "publisher": "晶碩光學 Pegavision",
+   "url": "https://www.pegavision.com/tw/oem_page01.php",
+   "checked": "2026-12-27"
+  },
+  "b49": {
+   "title": "Bionime: About Bionime",
+   "publisher": "Bionime（華廣）",
+   "url": "https://www.bionime.com/",
+   "checked": "2026-12-27"
+  }
+ }
+}
