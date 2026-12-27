@@ -1,7 +1,7 @@
 {
  "slug": "humanoid-robot",
  "title": {
-  "zh": "人形機器人",
+  "zh": "人形機器人館",
   "en": "Humanoid Robots"
  },
  "tagline": {
@@ -371,8 +371,8 @@
       {
        "id": "1536",
        "role": {
-        "zh": "開發人形用行星減速機，並規劃擴產（法說）",
-        "en": "Develops planetary reducers for humanoids and plans more capacity"
+        "zh": "開發人形用行星減速機；研調指出規劃在台灣與美國建立生產據點（DIGITIMES，2026 年 12 月）",
+        "en": "Develops planetary reducers for humanoids; DIGITIMES reports plans for production sites in Taiwan and the US (December 2026)"
        },
        "src": [
         "a25",
@@ -393,7 +393,7 @@
        "id": "4571",
        "role": {
         "zh": "官網列諧波減速機，並布局人形關節（媒體）",
-        "en": "Lists strain wave reducers and targets humanoid joints, per media"
+        "en": "Lists strain wave reducers and targets humanoid joints, according to media reports"
        },
        "src": [
         "a28",
@@ -504,7 +504,7 @@
        "id": "8374",
        "role": {
         "zh": "自主研發機器人關節模組，鎖定機械手臂等（媒體）",
-        "en": "Developed a joint module aimed at robot arms and automation, per media"
+        "en": "Developed a joint module aimed at robot arms and automation, according to media reports"
        },
        "src": [
         "a37"
@@ -719,7 +719,7 @@
        "id": "3023",
        "role": {
         "zh": "供應機器人線束，人形客戶小量至中量出貨（媒體）",
-        "en": "Supplies robot cables, shipping low-to-mid volumes to humanoid clients, per media"
+        "en": "Supplies robot cables, shipping low-to-mid volumes to humanoid clients, according to media reports"
        },
        "src": [
         "a47"
@@ -794,11 +794,12 @@
       {
        "id": "agility-robotics",
        "role": {
-        "zh": "開發 Digit 人形機器人，用於物流與製造",
-        "en": "Develops the Digit humanoid for logistics and manufacturing"
+        "zh": "開發 Digit 人形機器人，用於物流與製造（2026 年 11 月起在 Nasdaq 上市）",
+        "en": "Develops the Digit humanoid for logistics and manufacturing (listed on Nasdaq since November 2026)"
        },
        "src": [
-        "a52"
+        "a52",
+        "b23"
        ]
       },
       {
@@ -886,7 +887,7 @@
        "id": "3708",
        "role": {
         "zh": "子公司推出台智寶人形機器人，曾舞台展演（媒體）",
-        "en": "A unit launched the TaiiBot humanoid, shown in a stage performance, per media"
+        "en": "A unit launched the TaiiBot humanoid, shown in a stage performance, according to media reports"
        },
        "src": [
         "a62"
@@ -1019,7 +1020,7 @@
        "id": "4526",
        "role": {
         "zh": "布局人形諧波減速機用車削中心機（法說報導）",
-        "en": "Targets turning centres for humanoid strain wave reducers, per media"
+        "en": "Targets turning centers for humanoid strain wave reducers, according to media reports"
        },
        "src": [
         "a69"
@@ -1029,7 +1030,7 @@
        "id": "6609",
        "role": {
         "zh": "與 Nidec 集團合作開發人形加工設備（法說報導）",
-        "en": "Co-develops humanoid machining equipment with Nidec group, per media"
+        "en": "Co-develops humanoid machining equipment with Nidec group, according to media reports"
        },
        "src": [
         "a70"
@@ -1170,8 +1171,8 @@
       {
        "id": "GXO",
        "role": {
-        "zh": "倉儲場域使用 Digit，公告 2027 年擴至兩處",
-        "en": "Uses Digit in warehousing and announced two more sites for 2027"
+        "zh": "倉儲場域使用 Digit，公告 2027 年初起再增加兩處美國設施",
+        "en": "Uses Digit in warehousing and announced two more US sites from early 2027"
        },
        "src": [
         "a52"
@@ -1214,7 +1215,7 @@
        "id": "6215",
        "role": {
         "zh": "建置 250 坪機器人數據採集中心",
-        "en": "Built a robot data collection centre of about 826 m²"
+        "en": "Built a robot data collection center of about 826 m²"
        },
        "src": [
         "a73"
@@ -1370,7 +1371,7 @@
     "en": "A chain of rotary joint modules that lets the arm swing, lift sideways and twist. Each module packs a motor, reducer, encoders and bearings into one compact housing."
    },
    "why": {
-    "zh": "手臂伸得越遠，同樣的重物對肩膀的扭力越大，所以肩部要在扭力、重量與外形之間取捨。模組化也讓組裝與維修更容易。",
+    "zh": "手臂伸得越遠，同樣的重物對肩膀的扭力越大，所以肩部要在扭力、重量與外形之間取捨。編碼器回報實際角度，控制器才知道有沒有到位。模組化也讓組裝與維修更容易。",
     "en": "The farther the arm reaches, the more torque the same load puts on the shoulder, so the design balances torque, weight and size. Modules also make assembly and repair easier."
    },
    "layer": "actuation",
@@ -1418,7 +1419,11 @@
      },
      "src": [
       "b6"
-     ]
+     ],
+     "like": {
+      "zh": "扭力像 1 公尺扳手末端掛約 14 公斤；最高轉速約每秒 2 圈",
+      "en": "torque like 14 kg on a 1 m wrench; top speed about 2 turns a second"
+     }
     }
    ]
   },
@@ -1430,8 +1435,8 @@
     "en": "Strain wave reducer"
    },
    "what": {
-    "zh": "由橢圓形的波產生器、薄壁帶外齒的柔輪與帶內齒的剛輪三件組成。波產生器轉動時讓柔輪變形，兩端的齒輪流嚙合而大幅減速。",
-    "en": "Three parts: an elliptical wave generator, a thin flexspline with outer teeth and a rigid circular spline with inner teeth. The turning ellipse flexes the flexspline so two tooth zones travel round, giving a large reduction."
+    "zh": "由橢圓形的波產生器、薄壁帶外齒的柔輪與帶內齒的剛輪三件組成。波產生器轉動時讓柔輪變形，兩端的齒輪流嚙合而大幅減速。本模型固定柔輪、由剛輪輸出，輸出和輸入同方向；為了看清齒形只畫 30 與 32 齒，減速比 16:1。實際產品齒數多得多；若改成固定剛輪、由柔輪輸出，轉向會相反。",
+    "en": "Three parts: an elliptical wave generator, a thin flexspline with outer teeth and a rigid circular spline with inner teeth. The turning ellipse flexes the flexspline so two tooth zones travel round, giving a large reduction. This model holds the flexspline and takes output from the circular spline, so output turns the same way as input. It has only 30 and 32 teeth so they are visible, giving 16:1. Real units have many more teeth, and if the circular spline is fixed and the flexspline drives the output, the direction reverses."
    },
    "why": {
     "zh": "馬達轉得快但扭力小，關節要的是慢而有力。這種減速機一級就有很大的減速比，又薄又同軸，常見於手臂等講究精度與體積的關節。",
@@ -1591,7 +1596,11 @@
      },
      "src": [
       "b11"
-     ]
+     ],
+     "like": {
+      "zh": "比一張 A4 影印紙（約 5 公克）還輕的力",
+      "en": "a force lighter than one sheet of A4 paper (about 5 g)"
+     }
     }
    ]
   },
@@ -1626,7 +1635,11 @@
      },
      "src": [
       "b12"
-     ]
+     ],
+     "like": {
+      "zh": "電量約等於 150 支手機電池",
+      "en": "about the energy of 150 phone batteries"
+     }
     },
     {
      "label": {
@@ -1690,7 +1703,11 @@
      },
      "src": [
       "b13"
-     ]
+     ],
+     "like": {
+      "zh": "360 Nm 像在 1 公尺長的扳手末端掛約 37 公斤",
+      "en": "360 Nm is like hanging about 37 kg on a 1 m wrench"
+     }
     },
     {
      "label": {
@@ -1703,7 +1720,11 @@
      },
      "src": [
       "b3"
-     ]
+     ],
+     "like": {
+      "zh": "像在 1 公尺長的扳手末端掛約 9 到 12 公斤",
+      "en": "like hanging about 9–12 kg on a 1 m wrench"
+     }
     }
    ]
   },
@@ -1716,11 +1737,11 @@
    },
    "what": {
     "zh": "裝在腳踝或腳底的六軸力感測器或壓力感測器，量出地面反力的大小、方向與力矩，推算受力中心落在腳掌的哪個位置。",
-    "en": "Six-axis force or pressure sensors in the ankle or sole that measure the size, direction and moment of the ground reaction, and locate where the force is centred under the foot."
+    "en": "Six-axis force or pressure sensors in the ankle or sole that measure the size, direction and moment of the ground reaction, and locate where the force is centered under the foot."
    },
    "why": {
     "zh": "走路時要不斷比較受力中心與預定位置，偏差太大就會傾倒。控制器靠這個回饋調整腳掌角度、上身動作與下一步落點。",
-    "en": "Walking means constantly comparing the centre of force with the intended point; too large a gap causes tipping. This feedback adjusts foot angle, upper body motion and the next step."
+    "en": "Walking means constantly comparing the center of force with the intended point; too large a gap causes tipping. This feedback adjusts foot angle, upper body motion and the next step."
    },
    "layer": "sensing",
    "segments": [
@@ -1734,7 +1755,7 @@
      },
      "value": {
       "zh": "每側腳踝一個六軸力感測器，偵測實際反力中心",
-      "en": "A six-axis force sensor in each ankle detects the centre of the actual reaction force"
+      "en": "A six-axis force sensor in each ankle detects the center of the actual reaction force"
      },
      "src": [
       "b14"
@@ -1747,7 +1768,7 @@
      },
      "value": {
       "zh": "地面反力中心無法超出腳掌接觸範圍",
-      "en": "The centre of ground reaction force cannot leave the area where the soles touch"
+      "en": "The center of ground reaction force cannot leave the area where the soles touch"
      },
      "src": [
       "b14"
@@ -1814,8 +1835,8 @@
     "en": "Motor winding area"
    },
    "what": {
-    "zh": "把漆包銅線繞上定子鐵芯，接線、灌封固化後檢測電阻與絕緣，再與貼好磁鐵的轉子配對，做成關節用的無框力矩馬達。",
-    "en": "Enamelled copper wire is wound onto stator cores, connected, potted and cured, tested for resistance and insulation, then paired with magnet rotors to make frameless torque motors for joints."
+    "zh": "把漆包銅線繞上定子鐵心，接線、灌封固化後檢測電阻與絕緣，再與貼好磁鐵的轉子配對，做成關節用的無框力矩馬達。",
+    "en": "Enameled copper wire is wound onto stator cores, connected, potted and cured, tested for resistance and insulation, then paired with magnet rotors to make frameless torque motors for joints."
    },
    "why": {
     "zh": "銅線填得越滿、散熱越好，同樣體積能持續輸出的扭力越高。無框設計沒有自己的外殼與軸，直接嵌進關節可省空間與重量。",
@@ -1949,7 +1970,11 @@
      },
      "src": [
       "b15"
-     ]
+     ],
+     "like": {
+      "zh": "滿載時平均每天約 33 台",
+      "en": "about 33 a day on average at full capacity"
+     }
     },
     {
      "label": {
@@ -1974,8 +1999,8 @@
     "en": "Calibration area"
    },
    "what": {
-    "zh": "校正關節零點、相機與身體的相對位置、力感測器偏移與 IMU 姿態，並用外部量測儀器比對實際位置與模型計算值。",
-    "en": "Joint zeros, camera-to-body geometry, force sensor offsets and IMU attitude are calibrated, and external instruments compare real positions with what the model computes."
+    "zh": "校正關節零點、相機與身體的相對位置、力感測器偏移與慣性量測單元（IMU）量到的姿態，並用外部量測儀器比對實際位置與模型計算值。",
+    "en": "Joint zeros, camera-to-body geometry, force sensor offsets and inertial measurement unit (IMU) attitude are calibrated, and external instruments compare real positions with what the model computes."
    },
    "why": {
     "zh": "控制模型假設每段長度與角度都正確，小誤差會沿著多個關節累積到指尖和腳底。沒校好，抓取會偏、走路也容易失衡。",
@@ -2024,7 +2049,11 @@
      },
      "src": [
       "b19"
-     ]
+     ],
+     "like": {
+      "zh": "15 微米約是頭髮直徑的五分之一",
+      "en": "15 µm is about a fifth of the width of a hair"
+     }
     }
    ]
   },
@@ -2052,11 +2081,11 @@
     {
      "label": {
       "zh": "Honda P2／P3 到 ASIMO 的穩定控制三要素",
-      "en": "Three stabilising controls from Honda P2/P3 to ASIMO"
+      "en": "Three stabilizing controls from Honda P2/P3 to ASIMO"
      },
      "value": {
-      "zh": "地面反力控制、目標 ZMP 控制、落腳位置控制",
-      "en": "Ground reaction force, desired ZMP and foot landing position control"
+      "zh": "地面反力控制、目標零力矩點（ZMP）控制、落腳位置控制",
+      "en": "Ground reaction force, desired zero moment point (ZMP) and foot landing position control"
      },
      "src": [
       "b14"
@@ -2073,7 +2102,11 @@
      },
      "src": [
       "b13"
-     ]
+     ],
+     "like": {
+      "zh": "約每小時 12 公里，像慢跑偏快",
+      "en": "about 12 km/h, a brisk jog"
+     }
     }
    ]
   },
@@ -2149,7 +2182,7 @@
    },
    "what": {
     "zh": "操作者用穿戴裝置、手把或攝影機讓機器人跟著自己做動作，同時錄下影像、關節角度與力量，整理成訓練資料。",
-    "en": "An operator drives the robot with wearables, controllers or a camera while images, joint angles and forces are recorded and organised into training data."
+    "en": "An operator drives the robot with wearables, controllers or a camera while images, joint angles and forces are recorded and organized into training data."
    },
    "why": {
     "zh": "機器人學抓取、摺衣這類技能，需要在自己身體上的示範資料。示範的品質與場景多樣性，影響模型換到新環境時能否照樣完成。",
@@ -2196,64 +2229,71 @@
   {
    "part": "head-sensors",
    "text": {
-    "zh": "先從眼睛開始。深度相機和光達量出距離與地形，機器人才知道腳要踩哪裡、手要伸多遠。",
-    "en": "Start with the eyes. Depth cameras and LiDAR measure distance and terrain, so the robot knows where to step and how far to reach."
+    "zh": "這是照人的身形做的機器人，希望能走人走的路、用人用的工具。要做事得先看見：頭上和胸前的相機與雷射測距器，量出東西多遠、地面多高。",
+    "en": "This robot is shaped like a person so it can walk where we walk and use our tools. First it has to see: cameras and laser rangefinders on its head and chest measure distances and ground height."
    }
   },
   {
    "part": "compute-core",
    "text": {
-    "zh": "資料送進軀幹裡的電腦。較慢的模型理解場景與指令，較快的部分持續輸出關節動作。",
-    "en": "The data goes to the computer in the torso. Slower models read the scene and instructions while faster parts keep producing joint actions."
+    "zh": "量到的資料送進身體裡的電腦。它一邊看懂場景和你交代的事，一邊用很快的速度指揮全身關節，好維持平衡。",
+    "en": "The data goes to a computer inside the body. It works out the scene and your instructions while rapidly commanding every joint to keep its balance."
    }
   },
   {
    "part": "strain-wave",
    "text": {
-    "zh": "指令到了關節。剖開減速機可以看到橢圓波產生器推著柔輪變形，一圈只讓輸出前進兩齒左右。",
-    "en": "Commands reach the joints. In the cutaway, the elliptical wave generator flexes the flexspline, and one turn moves the output by only about two teeth."
+    "zh": "小馬達轉得快但沒力，要靠減速機換成慢而有力，像腳踏車換低速檔。常見的一種裡面，橢圓輪擠壓一圈軟齒輪，馬達轉一圈，輸出只走約兩齒。",
+    "en": "A small motor is fast but weak. The reducer trades speed for strength, like a bicycle’s low gear: in one common type, an oval cam squeezes a flexible gear, and one motor turn moves the output only about two teeth."
    }
   },
   {
    "part": "linear-actuator",
    "text": {
-    "zh": "有些關節不直接旋轉，而是用滾柱螺桿推拉連桿，像肌肉一樣在細長空間裡出力。",
-    "en": "Some joints do not spin directly. A roller screw pushes and pulls a linkage, giving force in a slim space much like a muscle."
+    "zh": "有些關節不直接旋轉，而是靠螺桿伸縮去推拉連桿，像肌肉拉著骨頭。螺桿周圍排一圈小滾柱分擔重量，細長空間也能出大力。",
+    "en": "Some joints do not spin directly. A screw extends and retracts to push and pull a linkage, like muscle on bone. A ring of small rollers shares the load, giving big force in a slim space."
    }
   },
   {
    "part": "dexterous-hand",
    "text": {
-    "zh": "力量最後到指尖。手要抓得穩又不能捏壞東西，靠的是多個小馬達加上力量與觸覺回饋。",
-    "en": "Force ends at the fingertips. Holding firmly without crushing relies on many small motors plus force and touch feedback."
+    "zh": "很多工具是照人手做的，所以機器人也需要手指。多個小馬達拉動指節，指尖再感覺用了多大力，才能抓穩又不捏壞東西。",
+    "en": "Many tools are made for human hands, so the robot needs fingers. Small motors pull the joints while the fingertips feel the force, so it can grip firmly without crushing."
    }
   },
   {
    "part": "foot-sensor",
    "text": {
-    "zh": "回到腳下。腳踝的力感測器回報受力中心，控制器隨時修正姿勢，讓這台高重心機器不摔倒。",
-    "en": "Back to the feet. Ankle force sensors report the centre of force, and the controller keeps correcting posture so this tall machine stays up."
+    "zh": "腳踝裡的感測器，量出身體重量壓在腳掌的哪一點。快壓到邊緣時，電腦就趕快調整腳和上半身，或跨出一步，免得跌倒。",
+    "en": "Sensors in the ankle find where on the sole the body’s weight is pressing. Near the edge, the computer quickly adjusts feet and torso, or takes a step, to avoid falling."
    }
   },
   {
    "part": "joint-line",
    "text": {
-    "zh": "走進園區。馬達、減速機、軸承和編碼器在這裡裝成關節模組，一台機器人就要用上幾十顆。",
-    "en": "Into the campus. Motors, reducers, bearings and encoders become joint modules here, and each robot needs dozens of them."
+    "zh": "來到工廠區。馬達、減速機和量角度的零件，在這裡裝成一顆顆「關節模組」。一台機器人要用上幾十顆，每顆都要檢查。",
+    "en": "Now the factory side. Motors, reducers and angle sensors are built into joint modules here. Each robot needs dozens of them, and every one is checked."
    }
   },
   {
    "part": "final-assembly",
    "text": {
-    "zh": "模組、骨架、線束和電池在總裝線合體，每顆零件留下序號，方便日後追查問題。",
-    "en": "Modules, frame, harness and battery come together on the final line, each part logged by serial number for later tracing."
+    "zh": "關節、骨架、電線、電池和電腦在這裡合體。每一站記下零件編號和鎖緊的力道，日後出問題才查得出是哪一顆。",
+    "en": "Joints, frame, wires, battery and computer come together here. Each station records part numbers and tightening force, so later faults can be traced."
+   }
+  },
+  {
+   "part": "walk-test",
+   "text": {
+    "zh": "組好後到測試場走斜坡、爬樓梯，還會被人推一推。身上繫著防跌繩，快倒時能拉住，工程師再從紀錄找出哪裡不穩。",
+    "en": "The finished robot walks slopes and stairs and even gets pushed. A safety tether catches it if it tips, and engineers study the logs to find weak spots."
    }
   },
   {
    "part": "teleop-room",
    "text": {
-    "zh": "硬體完成後還要學做事。操作者示範動作，錄下的影像與關節資料用來訓練模型。",
-    "en": "Finished hardware still has to learn. Operators demonstrate tasks, and the recorded images and joint data train the models."
+    "zh": "最後是學做事。人戴著裝置帶它做一遍，畫面和關節動作全部錄下來，再拿去訓練模型，讓它以後能自己做。",
+    "en": "Finally it learns the work. A person guides it with wearable devices while video and joint motion are recorded, then used to train a model to do the task itself."
    }
   }
  ],
@@ -2266,112 +2306,112 @@
    "options": [
     {
      "zh": "太陽輪、行星輪、環齒輪",
-     "en": "Sun, planet and ring gears"
+     "en": "Sun, planet and outer ring gears"
     },
     {
      "zh": "波產生器、柔輪、剛輪",
-     "en": "Wave generator, flexspline, circular spline"
+     "en": "Wave generator and two splines"
     },
     {
      "zh": "螺桿、滾柱、螺帽組件",
-     "en": "Screw, rollers and nut assembly"
+     "en": "Screw, rollers and a nut set"
     },
     {
      "zh": "定子、轉子、位置編碼器",
-     "en": "Stator, rotor and position encoder"
+     "en": "Stator, rotor and an encoder"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "波產生器撐著柔輪變形，柔輪的外齒和剛輪的內齒嚙合，兩者齒數差造成減速。",
-    "en": "The wave generator flexes the flexspline, whose outer teeth mesh with the circular spline; the tooth difference gives the reduction."
+    "zh": "橢圓的波產生器撐著柔輪變形，柔輪外齒和剛輪內齒嚙合而減速。最容易誤選太陽輪那組：那是行星齒輪減速機的零件。",
+    "en": "An oval wave generator flexes a toothed cup inside a rigid ring. Sun and planet gears belong to a planetary reducer, a different design."
    }
   },
   {
    "q": {
-    "zh": "剛輪固定，柔輪 160 齒、剛輪 162 齒，由波產生器輸入、柔輪輸出，減速比是多少？",
-    "en": "With the circular spline fixed, a 160-tooth flexspline and 162-tooth circular spline, wave generator in and flexspline out: what is the ratio?"
+    "zh": "型錄常見接法是剛輪固定、波產生器輸入、柔輪輸出。輸出會怎麼轉？",
+    "en": "In the usual catalog setup the circular spline is fixed, the wave generator drives and the flexspline is output. How does the output turn?"
    },
    "options": [
     {
-     "zh": "2:1，等於兩輪齒數差",
-     "en": "2:1, equal to the tooth difference"
+     "zh": "和輸入同向、轉得更慢",
+     "en": "Same direction, slower"
     },
     {
-     "zh": "81:1，剛輪齒數除以二",
-     "en": "81:1, circular spline teeth over two"
+     "zh": "和輸入同向、轉得更快",
+     "en": "Same direction, faster"
     },
     {
-     "zh": "160:1，等於柔輪齒數",
-     "en": "160:1, equal to flexspline teeth"
+     "zh": "和輸入反向、轉得更快",
+     "en": "Opposite direction, faster"
     },
     {
-     "zh": "80:1，柔輪齒數除以齒差",
-     "en": "80:1, flexspline teeth over the difference"
+     "zh": "和輸入反向、轉得更慢",
+     "en": "Opposite direction, slower"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "減速比＝柔輪齒數÷（剛輪齒數－柔輪齒數）＝160÷2＝80，且輸出轉向與輸入相反。",
-    "en": "Ratio = flexspline teeth ÷ (circular − flexspline) = 160 ÷ 2 = 80, with output turning opposite to input."
+    "zh": "輸入每轉一圈，柔輪只倒退兩齒左右，所以慢很多、方向相反。常誤選同向：3D 模型固定的是柔輪，固定零件不同，轉向也不同。",
+    "en": "Each input turn moves the flexspline back about two teeth: slow and reversed. The 3D model turns the same way because it fixes a different part."
    }
   },
   {
    "q": {
-    "zh": "馬達扭力 2 Nm、減速比 100、傳動效率 70%，關節輸出扭力約為多少？",
-    "en": "Motor torque 2 Nm, ratio 100, efficiency 70%: what is the joint output torque?"
+    "zh": "手臂提著同一個重物，哪種情況下肩膀需要出的扭力最大？",
+    "en": "An arm holds the same weight. In which case must the shoulder supply the most torque?"
    },
    "options": [
     {
-     "zh": "約 140 Nm",
-     "en": "About 140 Nm"
+     "zh": "重物貼著身體抱著時",
+     "en": "Weight held against body"
     },
     {
-     "zh": "約 200 Nm",
-     "en": "About 200 Nm"
+     "zh": "手臂伸得越遠的時候",
+     "en": "Arm stretched far from body"
     },
     {
-     "zh": "約 286 Nm",
-     "en": "About 286 Nm"
+     "zh": "減速機倍數調小的時候",
+     "en": "Gear ratio turned down a lot"
     },
     {
-     "zh": "約 1.4 Nm",
-     "en": "About 1.4 Nm"
+     "zh": "馬達轉速調快的時候",
+     "en": "Motor speed turned way up"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "why": {
-    "zh": "輸出扭力＝馬達扭力×減速比×效率＝2×100×0.7＝140 Nm。",
-    "en": "Output torque = motor torque × ratio × efficiency = 2 × 100 × 0.7 = 140 Nm."
+    "zh": "扭力是力乘上力臂，重物離肩膀越遠，扭力越大。常誤選調小減速比：它改變關節出得了多少力，不會改變重物需要多少。",
+    "en": "Torque is force times distance, so a farther weight needs more. The gear ratio changes what the joint can give, not what the weight demands."
    }
   },
   {
    "q": {
     "zh": "馬達轉速不變，把減速比加大，關節會怎麼變化？",
-    "en": "With motor speed unchanged, what happens at the joint if the ratio is raised?"
+    "en": "With motor speed unchanged, what happens at the joint if the gear ratio is raised?"
    },
    "options": [
     {
      "zh": "轉得更快，理想扭力更大",
-     "en": "Faster, with more ideal torque"
+     "en": "Faster, with more torque"
     },
     {
      "zh": "轉得更快，理想扭力更小",
-     "en": "Faster, with less ideal torque"
+     "en": "Faster, with less torque"
     },
     {
      "zh": "轉得更慢，理想扭力更大",
-     "en": "Slower, with more ideal torque"
+     "en": "Slower, with more torque"
     },
     {
      "zh": "轉得更慢，理想扭力更小",
-     "en": "Slower, with less ideal torque"
+     "en": "Slower, with less torque"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "輸出轉速等於馬達轉速除以減速比，扭力則乘上減速比與效率，所以是以速度換力量。",
-    "en": "Output speed is motor speed divided by the ratio, while torque is multiplied by ratio and efficiency: speed is traded for force."
+    "zh": "輸出轉速是馬達轉速除以減速比，扭力則乘上減速比和效率，等於用速度換力量。又快又更有力代表功率變多，齒輪做不到。",
+    "en": "Speed is divided by the ratio while torque is multiplied: speed traded for strength. Faster and stronger would create power, which gears cannot."
    }
   },
   {
@@ -2381,171 +2421,171 @@
    },
    "options": [
     {
-     "zh": "螺桿完全靠磁力懸浮傳動",
-     "en": "The screw is driven by magnetic levitation"
+     "zh": "滾柱讓摩擦力變成零",
+     "en": "Rollers remove all friction"
     },
     {
-     "zh": "滾柱內部裝有獨立的小馬達",
-     "en": "Each roller holds its own small motor"
+     "zh": "每根滾柱裡有小馬達",
+     "en": "Each roller has its own motor"
     },
     {
-     "zh": "螺帽用柔性橡膠吸收全部力量",
-     "en": "A rubber nut absorbs all the force"
+     "zh": "橡膠螺帽把負載吸收掉",
+     "en": "A rubber nut soaks up the load"
     },
     {
-     "zh": "多根螺紋滾柱提供許多接觸點",
-     "en": "Threaded rollers give many contact points"
+     "zh": "很多接觸點分擔負載",
+     "en": "Many contact points share load"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "負載分散到多根滾柱的大量螺紋接觸點，比同尺寸滾珠螺桿可承受更大的力。",
-    "en": "The load is spread over many thread contacts on several rollers, allowing more force than a similar ball screw."
+    "zh": "一圈帶螺紋的滾柱把負載分到很多接觸點，每一點受力較小。常誤選摩擦變零：滾動能減少摩擦，但不會消失，仍要潤滑。",
+    "en": "A ring of threaded rollers spreads the load over many points. Rolling lowers friction but does not remove it, so lubrication is still needed."
    }
   },
   {
    "q": {
-    "zh": "關節裡的編碼器主要在量什麼？",
-    "en": "What does an encoder in a joint mainly measure?"
+    "zh": "要手肘轉到 90 度，拿著重物時實際只到 80 度。靠什麼最先發現落差？",
+    "en": "The elbow is told to reach 90°, but with a heavy load it stops at 80°. What detects the gap first?"
    },
    "options": [
     {
-     "zh": "電池剩下多少電量",
-     "en": "How much charge the battery holds"
+     "zh": "關節編碼器量到的角度",
+     "en": "The joint encoder reading"
     },
     {
-     "zh": "軸的角度位置與變化",
-     "en": "The shaft angle and how it changes"
+     "zh": "減速機型錄上的減速比",
+     "en": "The catalog gear ratio"
     },
     {
-     "zh": "周圍物體的距離遠近",
-     "en": "The distance to nearby objects"
+     "zh": "電池管理系統回報電量",
+     "en": "The battery charge report"
     },
     {
-     "zh": "地面反力的大小方向",
-     "en": "The size and direction of ground force"
-    }
-   ],
-   "answer": 1,
-   "why": {
-    "zh": "編碼器回報軸轉到哪個角度，控制器由角度變化推得轉速，才能做閉迴路控制。",
-    "en": "The encoder reports shaft angle; the controller derives speed from its changes to close the control loop."
-   }
-  },
-  {
-   "q": {
-    "zh": "關於零力矩點（ZMP）與平衡，下列哪一項正確？",
-    "en": "Which statement about the zero moment point (ZMP) and balance is correct?"
-   },
-   "options": [
-    {
-     "zh": "受力中心可任意移到腳掌以外",
-     "en": "The centre of force can move anywhere off the foot"
-    },
-    {
-     "zh": "只要重心夠高就一定不會跌倒",
-     "en": "A high enough centre of mass prevents any fall"
-    },
-    {
-     "zh": "地面反力中心受限於腳掌接觸範圍",
-     "en": "Ground force centre is bounded by the foot contact area"
-    },
-    {
-     "zh": "平衡只看馬達轉速，與地面無關",
-     "en": "Balance depends on motor speed, not the ground"
-    }
-   ],
-   "answer": 2,
-   "why": {
-    "zh": "地面只能在腳掌接觸範圍內施力，需要的修正超出這個範圍時，就得改變上身動作或跨步。",
-    "en": "The ground can only push within the contact area; beyond that, the robot must move its upper body or take a step."
-   }
-  },
-  {
-   "q": {
-    "zh": "六軸力感測器量的是哪些量？",
-    "en": "What does a six-axis force sensor measure?"
-   },
-   "options": [
-    {
-     "zh": "三個方向的力與三個軸的力矩",
-     "en": "Forces in three directions and moments about three axes"
-    },
-    {
-     "zh": "六根手指各自的彎曲角度",
-     "en": "The bend angles of six separate fingers"
-    },
-    {
-     "zh": "六顆馬達各自的繞組溫度",
-     "en": "The winding temperatures of six motors"
-    },
-    {
-     "zh": "六個相機方向的影像亮度",
-     "en": "Image brightness in six camera directions"
+     "zh": "頭部麥克風收到的聲音",
+     "en": "Sound from the head mics"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "六軸指 Fx、Fy、Fz 三個力，加上繞三軸的力矩 Mx、My、Mz。",
-    "en": "The six axes are forces Fx, Fy, Fz and moments Mx, My, Mz."
+    "zh": "編碼器回報實際角度，控制器和目標一比就知道差 10 度，再加大出力。常誤選減速比：它是固定規格，不會告訴你現在位置。",
+    "en": "The encoder reports the real angle, so the controller sees a 10° gap and pushes harder. The gear ratio is a fixed spec that says nothing about position."
    }
   },
   {
    "q": {
-    "zh": "遙操作示範在人形機器人開發中最主要的用途是什麼？",
-    "en": "What is the main use of teleoperated demonstrations in humanoid development?"
+    "zh": "關於走路時的平衡，下列哪一項正確？",
+    "en": "Which statement about balance while walking is correct?"
    },
    "options": [
     {
-     "zh": "替電池在工作中快速充電",
-     "en": "To fast-charge the battery during work"
+     "zh": "受力中心可移到腳掌以外",
+     "en": "The force center can leave the foot"
     },
     {
-     "zh": "收集訓練模型用的動作資料",
-     "en": "To collect action data for training models"
+     "zh": "重心越高，站著就越穩固",
+     "en": "Standing taller makes it steadier"
     },
     {
-     "zh": "提高齒輪研磨的尺寸精度",
-     "en": "To improve gear grinding accuracy"
+     "zh": "受力中心超不出腳掌範圍",
+     "en": "The force center stays on the sole"
     },
     {
-     "zh": "取代出廠前的感測器校正",
-     "en": "To replace sensor calibration before shipping"
+     "zh": "平衡主要看馬達轉得多快",
+     "en": "Faster motors alone keep balance"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "地面只能從腳掌接觸的地方推回來，要修正的量超出範圍，就得擺動上身或跨一步。沒碰到地面的位置，地面無法出力。",
+    "en": "The ground can push back only where the foot touches. If more correction is needed, the robot must swing its torso or take a step."
+   }
+  },
+  {
+   "q": {
+    "zh": "機器人站著時被人從背後輕推。腳踝的六軸力感測器能直接提供什麼？",
+    "en": "Someone nudges a standing robot from behind. What does the six-axis ankle sensor directly provide?"
+   },
+   "options": [
+    {
+     "zh": "推它的那個人距離多遠",
+     "en": "How far away the person is"
+    },
+    {
+     "zh": "地面推回來的力和力矩",
+     "en": "Ground forces and moments"
+    },
+    {
+     "zh": "膝蓋減速機還能用多久",
+     "en": "Remaining knee reducer life"
+    },
+    {
+     "zh": "腳下的地板是什麼顏色",
+     "en": "The color of the floor below"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "人操控機器人完成任務時，影像與關節資料同步記錄，可用來做模仿學習。",
-    "en": "While a person drives the robot through a task, images and joint data are recorded for imitation learning."
+    "zh": "六軸是三個方向的力加三個力矩，可推算受力中心是否快到腳掌邊緣。常誤選距離：量遠近要靠相機或光達，力感測器只量接觸。",
+    "en": "Three forces and three moments show whether the load center nears the edge of the foot. Distance needs cameras or LiDAR, not a force sensor."
    }
   },
   {
    "q": {
-    "zh": "軸承型錄的 L10 壽命代表什麼意思？",
-    "en": "What does L10 life in a bearing catalog mean?"
+    "zh": "遙操作示範在人形機器人開發中，最主要的用途是什麼？",
+    "en": "What is the main use of teleoperated demonstrations in humanoid development?"
    },
    "options": [
     {
-     "zh": "每顆軸承保證可用十年整",
-     "en": "Every bearing is guaranteed for ten years"
+     "zh": "收集訓練模型用的動作資料",
+     "en": "Collecting data to train models"
     },
     {
-     "zh": "軸承在十倍負載下的時數",
-     "en": "Hours the bearing runs at ten times load"
+     "zh": "替電池在工作中快速地充電",
+     "en": "Fast-charging the battery at work"
     },
     {
-     "zh": "潤滑脂每十小時要更換一次",
-     "en": "Grease must be replaced every ten hours"
+     "zh": "提高齒輪研磨後的尺寸精度",
+     "en": "Making gear grinding more precise"
     },
     {
-     "zh": "約九成同型軸承可達的壽命",
-     "en": "Life that about 90% of like bearings reach"
+     "zh": "取代出廠前要做的感測校正",
+     "en": "Replacing sensor calibration work"
     }
    ],
-   "answer": 3,
+   "answer": 0,
    "why": {
-    "zh": "L10 是統計上約 10% 失效、90% 仍可用時的壽命，並以特定負載與轉速為條件，不是單顆保證值。",
-    "en": "L10 is the statistical life by which about 10% have failed, under stated load and speed; it is not a guarantee for one unit."
+    "zh": "人帶機器人做一次，影像、角度和力量同步記下來，用來訓練模型。常誤選取代校正：示範教的是做事，零點和尺寸仍要另外校。",
+    "en": "The robot’s images, angles and forces are logged while a person guides it. Demonstrations teach tasks; zero points still need separate calibration."
+   }
+  },
+  {
+   "q": {
+    "zh": "機器人展示時動得很順，為什麼還要做耐久測試？",
+    "en": "A robot moves smoothly in a demo. Why still run endurance tests?"
+   },
+   "options": [
+    {
+     "zh": "讓機器人第一次學會走路",
+     "en": "To teach it how to walk at all"
+    },
+    {
+     "zh": "讓零件磨得越久越耐用",
+     "en": "To make worn parts get tougher"
+    },
+    {
+     "zh": "讓磨耗和故障提早現形",
+     "en": "To expose wear and faults early"
+    },
+    {
+     "zh": "讓感測器以後不用再校正",
+     "en": "To end all sensor calibration work"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "反覆上萬次的動作能提早暴露軸承磨耗、線材折損和潤滑失效，好回頭改設計。常誤選越磨越耐用：磨耗只會累積，不會加分。",
+    "en": "Thousands of cycles reveal bearing wear, broken wires and failing grease early, so designs can change. Wear only adds up; it does not toughen parts."
    }
   }
  ],
@@ -2553,12 +2593,17 @@
   {
    "term": {
     "zh": "自由度",
-    "en": "Degree of freedom"
+    "en": "DoF (degree of freedom)"
    },
    "def": {
     "zh": "機構能獨立運動的方向數；一個旋轉關節通常算一個自由度。",
     "en": "An independent way a mechanism can move; a single rotary joint usually counts as one."
-   }
+   },
+   "alias": [
+    "degree of freedom",
+    "degrees of freedom",
+    "DoF"
+   ]
   },
   {
    "term": {
@@ -2567,8 +2612,13 @@
    },
    "def": {
     "zh": "讓物體繞軸轉動的作用，等於力乘上力臂，單位是牛頓米。",
-    "en": "The turning effect about an axis, force times lever arm, measured in newton metres."
-   }
+    "en": "The turning effect about an axis, force times lever arm, measured in newton meters."
+   },
+   "alias": [
+    "力矩",
+    "torque",
+    "moments"
+   ]
   },
   {
    "term": {
@@ -2578,7 +2628,12 @@
    "def": {
     "zh": "輸入轉速除以輸出轉速；比值越大，輸出越慢，理想扭力越大。",
     "en": "Input speed divided by output speed; a larger ratio means slower output and more ideal torque."
-   }
+   },
+   "alias": [
+    "reduction ratio",
+    "gear ratio",
+    "ratio"
+   ]
   },
   {
    "term": {
@@ -2588,7 +2643,14 @@
    "def": {
     "zh": "利用薄壁齒輪彈性變形來傳動的減速機，體積小、單級減速比大。",
     "en": "A reducer that works by elastically flexing a thin gear, compact with a high single-stage ratio."
-   }
+   },
+   "alias": [
+    "strain wave reducer",
+    "strain wave gear",
+    "strain wave gears",
+    "應變波減速機",
+    "諧波"
+   ]
   },
   {
    "term": {
@@ -2597,7 +2659,7 @@
    },
    "def": {
     "zh": "橢圓形凸輪加薄型軸承，裝在輸入軸上，使柔輪產生移動的變形。",
-    "en": "An elliptical cam with a thin bearing on the input shaft that sends a travelling deformation through the flexspline."
+    "en": "An elliptical cam with a thin bearing on the input shaft that sends a traveling deformation through the flexspline."
    }
   },
   {
@@ -2638,7 +2700,12 @@
    "def": {
     "zh": "用一圈螺紋滾柱傳力的螺桿機構，把旋轉轉成直線運動。",
     "en": "A screw mechanism with a ring of threaded rollers that turns rotation into linear motion."
-   }
+   },
+   "alias": [
+    "planetary roller screw",
+    "roller screw",
+    "滾柱螺桿"
+   ]
   },
   {
    "term": {
@@ -2658,7 +2725,12 @@
    "def": {
     "zh": "只提供定子與轉子、沒有外殼和軸承的馬達，直接嵌入機構。",
     "en": "A motor supplied as stator and rotor only, without housing or bearings, built into the mechanism."
-   }
+   },
+   "alias": [
+    "frameless torque motor",
+    "frameless motor",
+    "無框馬達"
+   ]
   },
   {
    "term": {
@@ -2668,7 +2740,10 @@
    "def": {
     "zh": "把軸的角度位置轉成電子訊號的感測器。",
     "en": "A sensor that turns shaft angle into electronic signals."
-   }
+   },
+   "alias": [
+    "encoders"
+   ]
   },
   {
    "term": {
@@ -2688,7 +2763,11 @@
    "def": {
     "zh": "同時量三個方向的力與三個軸力矩的感測器，常裝在腳踝或手腕。",
     "en": "Measures three forces and three moments at once, often mounted at ankles or wrists."
-   }
+   },
+   "alias": [
+    "six-axis force sensor",
+    "六軸力／力矩感測器"
+   ]
   },
   {
    "term": {
@@ -2698,17 +2777,26 @@
    "def": {
     "zh": "由陀螺儀與加速度計組成，用來估計身體的傾斜與轉動。",
     "en": "Gyroscopes and accelerometers used to estimate body tilt and rotation."
-   }
+   },
+   "alias": [
+    "IMU",
+    "慣性量測單元",
+    "inertial measurement unit"
+   ]
   },
   {
    "term": {
     "zh": "零力矩點",
-    "en": "Zero moment point"
+    "en": "ZMP (zero moment point)"
    },
    "def": {
     "zh": "地面上一個點，重力與慣性力的合力在該處沒有使身體翻倒的水平力矩。",
     "en": "The ground point where gravity plus inertial forces produce no horizontal tipping moment."
-   }
+   },
+   "alias": [
+    "ZMP",
+    "zero moment point"
+   ]
   },
   {
    "term": {
@@ -2738,7 +2826,11 @@
    "def": {
     "zh": "由人在一旁或遠端即時控制機器人動作。",
     "en": "A person controlling a robot’s movements in real time, nearby or remotely."
-   }
+   },
+   "alias": [
+    "teleoperated",
+    "teleoperation"
+   ]
   },
   {
    "term": {
@@ -2753,12 +2845,16 @@
   {
    "term": {
     "zh": "視覺語言動作模型",
-    "en": "Vision-language-action model"
+    "en": "VLA (vision-language-action model)"
    },
    "def": {
     "zh": "輸入影像與文字指令、輸出機器人動作的模型。",
     "en": "A model that takes images and text instructions and outputs robot actions."
-   }
+   },
+   "alias": [
+    "VLA",
+    "vision-language-action model"
+   ]
   },
   {
    "term": {
@@ -2773,12 +2869,17 @@
   {
    "term": {
     "zh": "光達",
-    "en": "LiDAR"
+    "en": "LiDAR (light detection and ranging)"
    },
    "def": {
     "zh": "發射雷射並量測反射時間或相位，得到周圍三維點雲。",
     "en": "Emits laser light and times or phases the return to build a 3D point cloud."
-   }
+   },
+   "alias": [
+    "LiDAR",
+    "雷射測距器",
+    "laser rangefinders"
+   ]
   },
   {
    "term": {
@@ -2788,7 +2889,284 @@
    "def": {
     "zh": "同一批軸承約 90% 能達到的壽命，是型錄常用的額定指標。",
     "en": "The life about 90% of a bearing population reaches; a common catalog rating."
+   },
+   "alias": [
+    "L10",
+    "L10 life"
+   ]
+  },
+  {
+   "term": {
+    "zh": "致動器",
+    "en": "Actuator"
+   },
+   "def": {
+    "zh": "把電能變成動作的裝置，相當於機器人的肌肉。",
+    "en": "A device that turns electricity into motion, like a robot’s muscle."
+   },
+   "alias": [
+    "actuators",
+    "actuation"
+   ]
+  },
+  {
+   "term": {
+    "zh": "關節模組",
+    "en": "Joint module"
+   },
+   "def": {
+    "zh": "把馬達、減速機、編碼器與軸承裝成一體的關節單元。",
+    "en": "A joint unit combining motor, reducer, encoder and bearings."
+   },
+   "alias": [
+    "joint modules"
+   ]
+  },
+  {
+   "term": {
+    "zh": "減速機",
+    "en": "Reducer"
+   },
+   "def": {
+    "zh": "用齒輪把馬達的高轉速換成較慢、力氣較大的輸出。",
+    "en": "Gears that turn a motor’s high speed into slower, stronger output."
+   },
+   "alias": [
+    "reducers",
+    "gearbox"
+   ]
+  },
+  {
+   "term": {
+    "zh": "行星齒輪減速機",
+    "en": "Planetary gear reducer"
+   },
+   "def": {
+    "zh": "用中央太陽輪和周圍行星輪分擔負載的減速機。",
+    "en": "A reducer in which planet gears around a central sun gear share the load."
+   },
+   "alias": [
+    "行星減速機",
+    "planetary reducer",
+    "planetary gear"
+   ]
+  },
+  {
+   "term": {
+    "zh": "閉迴路控制",
+    "en": "Closed-loop control"
+   },
+   "def": {
+    "zh": "不斷量測實際結果、和目標比較後修正指令的控制方式。",
+    "en": "Control that keeps measuring the result and corrects commands against the target."
+   },
+   "alias": [
+    "closed loop"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱擴散",
+    "en": "Thermal runaway propagation"
+   },
+   "def": {
+    "zh": "一顆電芯失控發熱後，熱蔓延到鄰近電芯的現象。",
+    "en": "Heat from one failing cell spreading to neighboring cells."
+   },
+   "alias": [
+    "heat spread"
+   ]
+  },
+  {
+   "term": {
+    "zh": "功率半導體",
+    "en": "Power semiconductor"
+   },
+   "def": {
+    "zh": "負責開關與轉換電力的晶片元件；除了矽，也用碳化矽（SiC）與氮化鎵（GaN），它們在高電壓或快速開關時較省電。",
+    "en": "Chips that switch and convert electric power. Besides silicon they use silicon carbide (SiC) and gallium nitride (GaN), which waste less energy at high voltage or fast switching."
+   },
+   "alias": [
+    "功率元件",
+    "功率電晶體",
+    "power devices",
+    "GaN",
+    "氮化鎵",
+    "碳化矽",
+    "SiC"
+   ]
+  },
+  {
+   "term": {
+    "zh": "馬達驅動器",
+    "en": "Motor driver"
+   },
+   "def": {
+    "zh": "依指令控制流進馬達的電流，決定轉速和力道。",
+    "en": "Electronics that control motor current to set speed and force."
+   },
+   "alias": [
+    "驅動器",
+    "驅動板",
+    "motor drivers",
+    "driver board"
+   ]
+  },
+  {
+   "term": {
+    "zh": "定子與轉子",
+    "en": "Stator and rotor"
+   },
+   "def": {
+    "zh": "馬達裡固定不動的部分叫定子，跟著旋轉的部分叫轉子。",
+    "en": "The stationary part of a motor is the stator; the spinning part is the rotor."
+   },
+   "alias": [
+    "定子",
+    "轉子",
+    "stator",
+    "rotor"
+   ]
+  },
+  {
+   "term": {
+    "zh": "鐵心",
+    "en": "Core (motor iron core)"
+   },
+   "def": {
+    "zh": "馬達裡讓銅線纏繞、引導磁力的鐵製骨架。",
+    "en": "The iron frame in a motor that holds the copper wire and guides magnetism."
+   },
+   "alias": [
+    "定子鐵心",
+    "stator core"
+   ]
+  },
+  {
+   "term": {
+    "zh": "漆包線",
+    "en": "Enameled wire"
+   },
+   "def": {
+    "zh": "表面塗了絕緣薄膜的銅線，用來繞線圈。",
+    "en": "Copper wire coated in thin insulation, used to wind coils."
    }
+  },
+  {
+   "term": {
+    "zh": "灌封",
+    "en": "Potting"
+   },
+   "def": {
+    "zh": "把膠料灌滿線圈周圍再固化，用來固定、絕緣和導熱。",
+    "en": "Filling around a coil with resin that cures to hold, insulate and carry heat."
+   },
+   "alias": [
+    "potted"
+   ]
+  },
+  {
+   "term": {
+    "zh": "腱繩",
+    "en": "Tendon"
+   },
+   "def": {
+    "zh": "像人的肌腱一樣，用細繩把馬達的拉力傳到指節。",
+    "en": "Thin cords that carry motor pull to finger joints, like human tendons."
+   },
+   "alias": [
+    "tendons"
+   ]
+  },
+  {
+   "term": {
+    "zh": "電池管理系統",
+    "en": "BMS (battery management system)"
+   },
+   "def": {
+    "zh": "監看電池電壓、電流與溫度，並在異常時保護電池。",
+    "en": "Monitors battery voltage, current and temperature and protects the pack."
+   },
+   "alias": [
+    "BMS",
+    "battery management system"
+   ]
+  },
+  {
+   "term": {
+    "zh": "地面反力",
+    "en": "Ground reaction force"
+   },
+   "def": {
+    "zh": "腳踩地面時，地面推回來的力。",
+    "en": "The force the ground pushes back with when a foot presses on it."
+   },
+   "alias": [
+    "ground reaction"
+   ]
+  },
+  {
+   "term": {
+    "zh": "點雲",
+    "en": "Point cloud"
+   },
+   "def": {
+    "zh": "用很多帶有位置的點，描出周圍物體的立體形狀。",
+    "en": "Many located points that together outline the 3D shape of surroundings."
+   }
+  },
+  {
+   "term": {
+    "zh": "TFLOPS",
+    "en": "TFLOPS (trillion floating-point operations per second)"
+   },
+   "def": {
+    "zh": "運算速度單位，表示每秒可做幾兆次浮點運算。",
+    "en": "A measure of computing speed: trillions of floating-point operations per second."
+   }
+  },
+  {
+   "term": {
+    "zh": "校正",
+    "en": "Calibration"
+   },
+   "def": {
+    "zh": "拿可靠的基準比對，把感測器或機構的偏差修正回來。",
+    "en": "Comparing with a trusted reference to correct errors in sensors or mechanisms."
+   },
+   "alias": [
+    "零點",
+    "zero position"
+   ]
+  },
+  {
+   "term": {
+    "zh": "交叉滾子軸承",
+    "en": "Cross-roller bearing"
+   },
+   "def": {
+    "zh": "滾柱交錯排列的軸承，能同時承受多方向的力，常用在關節。",
+    "en": "A bearing with rollers set crosswise that takes loads from several directions, common in joints."
+   },
+   "alias": [
+    "cross-roller bearings"
+   ]
+  },
+  {
+   "term": {
+    "zh": "受力中心",
+    "en": "Center of pressure"
+   },
+   "def": {
+    "zh": "把地面推回來的力看成集中在一點，這個點就是受力中心。",
+    "en": "The single point on the sole where the ground’s push can be treated as acting."
+   },
+   "alias": [
+    "反力中心",
+    "center of force",
+    "force center",
+    "load center"
+   ]
   }
  ],
  "observe": [
@@ -3519,6 +3897,12 @@
    "title": "Tesla Q3 2026 Update (Form 8-K, Exhibit 99.1)",
    "publisher": "Tesla（SEC 公開申報）",
    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "Agility Robotics and Churchill Capital Corp XI Complete Business Combination (press release, 2026-11-04)",
+   "publisher": "U.S. SEC（Exhibit 99.2）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002074973/000121390026116898/ea031120401ex99-2.htm",
    "checked": "2026-12-27"
   }
  }

@@ -1,0 +1,346 @@
+[
+ {
+  "id": "ai-chip-journey",
+  "title": {
+   "zh": "一顆 AI 晶片的旅程",
+   "en": "The journey of an AI chip"
+  },
+  "question": {
+   "zh": "一張電路圖，怎麼變成資料中心裡一起運算的晶片？",
+   "en": "How does a circuit drawing become chips computing together in a data center?"
+  },
+  "minutes": 8,
+  "stops": [
+   {
+    "slug": "semiconductor",
+    "view": "machine",
+    "part": "projection",
+    "text": {
+     "zh": "旅程從畫線開始。最先進的 EUV 曝光機用一連串反射鏡，把光罩上的電路圖案縮小，成像到塗了光阻的晶圓上。能印多細，主要看光的波長和數值孔徑。",
+     "en": "The journey starts by drawing lines. A series of precision mirrors in an EUV lithography machine shrinks the circuit pattern carried on the mask and images it onto a resist-coated wafer. How fine those lines can be depends mainly on the light's wavelength and the numerical aperture."
+    }
+   },
+   {
+    "slug": "semiconductor",
+    "view": "campus",
+    "part": "bay-etch",
+    "text": {
+     "zh": "曝光只是把圖樣畫在光阻上。蝕刻把沒被蓋住的材料移掉，圖案才真正刻進晶圓。沉積、微影、蝕刻等步驟重複數百次，晶片一層層長出來。",
+     "en": "Exposure only draws the pattern in the resist. Etching then removes the material left uncovered, so the pattern is truly carved into the wafer. Deposition, lithography, etching and other steps repeat hundreds of times, and the chip is built up layer by layer."
+    }
+   },
+   {
+    "slug": "semiconductor",
+    "view": "campus",
+    "part": "final-test",
+    "text": {
+     "zh": "做完不代表能用。測試機送入電訊號，逐顆檢查功能與性能。先挑掉壞的裸晶，才不會把它和好晶片封在一起，白白浪費整組。",
+     "en": "A finished wafer does not mean every chip works. Testers send electrical signals into each one to check its function and performance. Removing the bad dies first avoids packaging them together with good ones and wasting the whole assembly along with them."
+    }
+   },
+   {
+    "slug": "semiconductor",
+    "view": "campus",
+    "part": "packaging-line",
+    "text": {
+     "zh": "單一晶片面積有限，資料搬遠了又耗電。先進封裝把運算晶片和高頻寬記憶體緊靠著接在一起，裝成一個大封裝，送往 AI 伺服器。",
+     "en": "A single chip can only be so large, and moving data between chips costs energy. Advanced packaging places compute dies and high-bandwidth memory very close together in one package. This larger package is what heads off to work inside an AI server."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "machine",
+    "part": "accelerator",
+    "text": {
+     "zh": "在伺服器裡又見到它：運算晶片旁緊貼著多疊記憶體。訓練模型要不停搬資料，距離近、介面寬，運算單元才不必空等。",
+     "en": "Inside the server we meet that package again, with stacks of memory sitting right beside the compute chip. Training a model means moving huge amounts of data without pause, so a short, very wide connection keeps the compute units from sitting idle waiting."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "machine",
+    "part": "compute-tray",
+    "text": {
+     "zh": "加速器和處理器、網路卡、儲存裝置一起裝進扁平的運算托盤。以 DGX GB200 為例，一盤有 2 顆 CPU、4 顆 GPU，故障時可整層抽出維修。",
+     "en": "Accelerators are fitted into a flat compute tray along with processors, network cards and storage. In the DGX GB200 example, each tray holds two Grace CPUs and four Blackwell GPUs, and a faulty tray can be slid out whole for repair."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "machine",
+    "part": "cable-spine",
+    "text": {
+     "zh": "一顆不夠，就讓很多顆合作。機櫃背後的銅纜匣把運算托盤和交換托盤接起來；距離短，用銅纜不必做光電轉換，較省電。",
+     "en": "One accelerator is not enough, so many have to work together. Copper cable cartridges at the back of the rack join the compute trays to the switch trays. The distances are short, so copper avoids converting signals into light and saves power."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "campus",
+    "part": "data-hall",
+    "text": {
+     "zh": "最後，一櫃櫃排進機房，配上供電、冷卻水管和網路。即使採用液冷，仍有部分零件靠風散熱，所以冷熱空氣要分道走。",
+     "en": "Finally, rack after rack lines up in the data hall, supplied with power, cooling water pipes and network cabling. Even when liquid cooling is used, some parts inside still rely on fans, so cold intake air and hot exhaust are usually kept apart."
+    }
+   }
+  ]
+ },
+ {
+  "id": "power-to-ai",
+  "title": {
+   "zh": "一度電餵飽 AI，最後變成熱",
+   "en": "From the grid to AI, and out as heat"
+  },
+  "question": {
+   "zh": "電從高壓線到晶片，經過哪些關卡？用掉的電又去了哪裡？",
+   "en": "What does electricity pass through from power lines to chips, and where does it end up?"
+  },
+  "minutes": 8,
+  "stops": [
+   {
+    "slug": "grid-power",
+    "view": "campus",
+    "part": "transmission-line",
+    "text": {
+     "zh": "電力離開電廠先升壓，再沿鐵塔上的導線遠行。傳同樣的功率，電壓越高、電流越小，半路在導線上變成熱的損耗就越少。",
+     "en": "Electricity leaving a power plant is first stepped up to a higher voltage, then carried far away on wires held by steel towers. For the same power, higher voltage means lower current, so less of it is lost as heat in the wires."
+    }
+   },
+   {
+    "slug": "grid-power",
+    "view": "campus",
+    "part": "main-transformer",
+    "text": {
+     "zh": "到了變電所，主變壓器把電壓降到下一層級。它是不同電壓之間的橋梁，容量決定下游分得到多少電，而且大型機組製造期很長。",
+     "en": "At a substation, the main transformer brings the voltage down to the next level. It is the bridge between voltage levels, and its capacity limits how much power reaches users downstream. Large units are often custom built and take a long time to make."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "campus",
+    "part": "switchyard",
+    "text": {
+     "zh": "大型 AI 資料中心用電常達數十到數百 MW，一般配電線路供不起，往往要有專用變電站。電在園區門口再逐級降壓，併網時程影響何時啟用。",
+     "en": "A large AI data center can draw tens to hundreds of megawatts, more than ordinary distribution lines can supply, so it often needs its own substation. The voltage is stepped down again at the site, and grid connection timing affects when it can open."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "campus",
+    "part": "ups-room",
+    "text": {
+     "zh": "市電偶爾會中斷。電池立即頂上，撐到發電機啟動。要不要讓全部設備都接不斷電系統是取捨，有些 AI 訓練機房改靠定期存檔點復原。",
+     "en": "Grid power can fail or dip. Batteries in an uninterruptible power supply take over at once and hold on until the generators start. Protecting every load this way is a trade-off, and some AI training sites instead recover work from regular saved checkpoints."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "machine",
+    "part": "power-shelf",
+    "text": {
+     "zh": "進了機櫃，電源櫃層把交流電轉成直流電。集中轉換，托盤裡就不必各放一個交流電源；模組有備援，壞一個仍能繼續供電。",
+     "en": "Inside the rack, power shelves turn the alternating current from the building into direct current. Because this conversion happens in one place, the trays need no AC supply of their own, and backup modules keep the rack running if one of them fails."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "machine",
+    "part": "busbar",
+    "text": {
+     "zh": "直流電沿著背後的粗金屬匯流排送到每個托盤。電壓只有約 50 伏特，電流很大，和高壓線正好相反，所以導體要又粗又短。",
+     "en": "The direct current travels along a thick metal busbar at the back of the rack to every tray. The voltage is only about 50 volts, so the current is very large, unlike a high-voltage line. The conductor therefore has to be thick and short."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "machine",
+    "part": "cold-plate",
+    "text": {
+     "zh": "晶片用掉的電幾乎都變成熱。冷板蓋在晶片上，冷卻液流過內部細流道把熱帶走，液體同樣體積能帶走的熱遠多於空氣。",
+     "en": "Almost all the electricity a chip uses ends up as heat. A cold plate sits on the chip, and coolant flowing through its fine channels carries that heat away. For the same volume, a liquid can remove far more heat than air can."
+    }
+   },
+   {
+    "slug": "ai-server",
+    "view": "campus",
+    "part": "cooling-plant",
+    "text": {
+     "zh": "旅程的終點是天空。熱經廠房水路送到室外，由冷卻塔排到大氣，需要更低水溫時再開冰水主機。容許水溫越高，越能省下壓縮機的電。",
+     "en": "The journey ends outdoors. Building water carries the heat out to cooling towers, which release it into the air, and chillers are added when colder water is required. The warmer the water is allowed to be, the less the compressors have to run."
+    }
+   }
+  ]
+ },
+ {
+  "id": "message-to-island",
+  "title": {
+   "zh": "一則訊息：穿過光纖，飛上太空",
+   "en": "A message through fiber and into space"
+  },
+  "question": {
+   "zh": "偏遠地方沒有網路線，資料怎麼在地面與太空之間傳到那裡？",
+   "en": "Where no cable reaches, how does data get there through ground and space?"
+  },
+  "minutes": 8,
+  "stops": [
+   {
+    "slug": "optical",
+    "view": "machine",
+    "part": "gold-finger",
+    "text": {
+     "zh": "假設訊息在機房的交換器裡。它先是高速電訊號，經過模組尾端一排金色接點，進入光收發模組，準備改用光來跑。",
+     "en": "Picture a message passing through a switch in a server room. At this point it is still a fast electrical signal. It crosses a row of gold-plated contacts at the end of a plug-in module and enters an optical transceiver, about to become light."
+    }
+   },
+   {
+    "slug": "optical",
+    "view": "machine",
+    "part": "modulator",
+    "text": {
+     "zh": "雷射提供穩定的光，調變器再把電訊號寫到光上。矽光做法把波導和調變器做在矽晶片上，速率越高，這一步越關鍵。",
+     "en": "A laser provides a steady beam, and the modulator writes the electrical signal onto it, turning data into changes in light. Silicon photonics builds these waveguides and modulators on a silicon chip. As data rates rise, this step becomes more and more critical."
+    }
+   },
+   {
+    "slug": "optical",
+    "view": "machine",
+    "part": "photodetector",
+    "text": {
+     "zh": "光走到光纖另一端，要變回電。光二極體把微弱的光轉成電流，再放大成電壓。路上接頭越多、距離越長，剩下的光越弱。",
+     "en": "At the far end of the fiber, the light has to become electricity again. A photodiode turns the faint light into a tiny current, which is then amplified into a voltage. Every connector and every extra kilometer leaves less light for it to read."
+    }
+   },
+   {
+    "slug": "leo-satellite",
+    "view": "campus",
+    "part": "gateway-station",
+    "text": {
+     "zh": "要上太空，訊息先經光纖到地面閘道站。站裡多座天線追著通過上空的衛星，它是地面網路和衛星網路的接口。",
+     "en": "To head into space, the message travels by fiber to a ground gateway station. Several antennas there follow the satellites passing overhead and exchange data with them at high capacity. This is the doorway between the ground network and the satellite network."
+    }
+   },
+   {
+    "slug": "leo-satellite",
+    "view": "machine",
+    "part": "gateway-antenna",
+    "text": {
+     "zh": "衛星這端，由可轉向的饋線天線接收閘道傳來的大量資料。這條路要夠寬，否則使用者端的波束再多也會塞住，所以常用較高頻段，代價是更怕下雨。",
+     "en": "On the satellite side, a steerable feeder antenna handles the heavy traffic exchanged with the gateway. This link must have plenty of capacity, or the many beams serving users will clog. That is why it often uses higher frequency bands, despite rain losses."
+    }
+   },
+   {
+    "slug": "leo-satellite",
+    "view": "machine",
+    "part": "laser-terminal",
+    "text": {
+     "zh": "目的地上空的衛星，可能看不到任何閘道站。資料便由衛星用雷射傳給鄰近衛星，一顆接一顆送過海洋。這又是光通訊，只是不需要光纖。",
+     "en": "There may be no gateway station within view of the satellite above the destination. Satellites then pass the data to their neighbors by laser, hop after hop, even across oceans. It is optical communication once again, this time without any fiber at all."
+    }
+   },
+   {
+    "slug": "leo-satellite",
+    "view": "machine",
+    "part": "phased-array",
+    "text": {
+     "zh": "到了目的地上空，平板天線調整各單元訊號的相位，把波束指向地面服務區。天線不用轉動，就能很快換方向。",
+     "en": "Above the destination, a flat phased-array antenna shifts the timing of its many small elements to point a beam at the area being served. Nothing has to physically turn, so the beam can jump quickly while the satellite races across the sky."
+    }
+   },
+   {
+    "slug": "leo-satellite",
+    "view": "campus",
+    "part": "user-site",
+    "text": {
+     "zh": "終於到家。屋頂的平板終端追蹤衛星，再用路由器分享網路。衛星很快飛走，終端要一顆接一顆換手，安裝處需要開闊天空。",
+     "en": "The message finally arrives. A flat terminal on a roof tracks the satellites overhead and a router shares the connection. Each satellite soon drops out of view, so the terminal keeps handing over to the next one and needs a clear view of the sky."
+    }
+   }
+  ]
+ },
+ {
+  "id": "make-it-move",
+  "title": {
+   "zh": "從一顆馬達，到會飛、會走的機器",
+   "en": "From one motor to machines that fly and walk"
+  },
+  "question": {
+   "zh": "無人機和人形機器人都靠電動馬達，為什麼一個直接驅動、一個要減速？",
+   "en": "Drones and humanoids both use electric motors, so why is one direct and the other geared?"
+  },
+  "minutes": 8,
+  "stops": [
+   {
+    "slug": "drone",
+    "view": "machine",
+    "part": "motor",
+    "text": {
+     "zh": "先看最直接的用法。無人機馬達的外殼帶著磁鐵，繞著中央的線圈旋轉，直接帶動螺旋槳，不經齒輪。轉速說變就變，飛行姿態就靠它。",
+     "en": "Start with the most direct use of a motor. In a drone motor, a shell lined with magnets spins around fixed windings and drives the propeller with no gears in between. Its speed can change very quickly, and that is how the drone tilts and steers."
+    }
+   },
+   {
+    "slug": "drone",
+    "view": "machine",
+    "part": "esc",
+    "text": {
+     "zh": "馬達沒有電刷，得靠電子變速器幫忙。它把電池的直流電快速切換，依序餵給三相繞組，飛控一下指令，轉速立刻跟著改變。",
+     "en": "A brushless motor cannot switch its own windings, so it needs an electronic speed controller. The controller rapidly switches the battery's direct current into three-phase drive for the motor, so that the speed changes almost as soon as the flight controller asks."
+    }
+   },
+   {
+    "slug": "drone",
+    "view": "machine",
+    "part": "battery",
+    "text": {
+     "zh": "能動多久看電池。電池變大能存更多能量，自己也更重，撐住它又要耗電。走路的機器人也面對同一道取捨。",
+     "en": "How long the machine can move depends on the battery. A bigger one stores more energy but is also heavier, and carrying that extra weight costs power. A walking humanoid robot faces exactly the same trade-off between running time and weight."
+    }
+   },
+   {
+    "slug": "humanoid-robot",
+    "view": "campus",
+    "part": "motor-winding",
+    "text": {
+     "zh": "換到機器人。關節裡的無框馬達沒有自己的外殼和軸，直接嵌進關節省空間。銅線繞得越滿、散熱越好，能持續輸出的力就越大。",
+     "en": "Now turn to the robot. Its joints use frameless motors, which have no housing or shaft of their own and are built directly into the joint. The more tightly copper fills the windings and the better the cooling, the more torque it can sustain."
+    }
+   },
+   {
+    "slug": "humanoid-robot",
+    "view": "machine",
+    "part": "strain-wave",
+    "text": {
+     "zh": "螺旋槳要快，關節要慢而有力。諧波減速機讓柔軟的薄壁齒輪變形咬合，一級就大幅減速，把快速小力換成慢速大力。",
+     "en": "A propeller wants speed, but a robot joint wants slow, strong movement. A strain wave reducer flexes a thin toothed cup so that it meshes with a rigid ring, reducing speed greatly in a single stage and trading that speed for torque."
+    }
+   },
+   {
+    "slug": "humanoid-robot",
+    "view": "campus",
+    "part": "joint-line",
+    "text": {
+     "zh": "馬達、減速機、軸承、量角度的編碼器和驅動板，裝成一顆關節模組。一台機器人有數十個關節，每顆的鬆緊和歸零位置都要一致，量產才穩定。",
+     "en": "Motor, reducer, bearings, encoder and driver board are assembled into one joint module. A humanoid has dozens of joints, and any difference in play, friction or zero position affects how it moves, so consistent modules are the foundation of mass production."
+    }
+   },
+   {
+    "slug": "drone",
+    "view": "machine",
+    "part": "flight-controller",
+    "text": {
+     "zh": "有了力氣還要有平衡。飛控讀取陀螺儀等感測器，每秒多次比較目標與實際，再分配四顆馬達出力。不持續修正，無人機就會翻覆。",
+     "en": "Strength is useless without balance. The drone's flight controller reads gyroscopes, accelerometers and other sensors, keeps comparing the target with what is really happening, and shares out effort among the motors. Without constant correction, a multirotor would simply flip over."
+    }
+   },
+   {
+    "slug": "humanoid-robot",
+    "view": "machine",
+    "part": "foot-sensor",
+    "text": {
+     "zh": "走路也靠同樣的回頭修正。腳底感測器量出地面頂回來的力，控制器看受力中心有沒有跑偏，再調整腳掌、上身和下一步，才不會跌倒。",
+     "en": "Walking relies on the same kind of feedback. Sensors in the ankles or soles measure the forces from the ground. The controller compares the pressure point with where it should be, then adjusts the foot, the upper body and the next step to stay upright."
+    }
+   }
+  ]
+ }
+]

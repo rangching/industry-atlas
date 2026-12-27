@@ -13,7 +13,7 @@
     },
     "purpose": {
      "zh": "了解疾病機制、找出可作用的目標，並從大量分子或生物製劑中篩出值得繼續研究的候選者，初步了解它在體內如何吸收與代謝。",
-     "en": "Understand the disease, pick a target, and screen many molecules or biologics for candidates worth further study, including early work on how they are absorbed and metabolised."
+     "en": "Understand the disease, pick a target, and screen many molecules or biologics for candidates worth further study, including early work on how they are absorbed and metabolized."
     },
     "facts": [
      {
@@ -47,7 +47,7 @@
       },
       "note": {
        "zh": "歐洲製藥工業協會聯合會（EFPIA）說法；分母是實驗室合成的物質，與臨床試驗成功率的分母不同。",
-       "en": "EFPIA statement; the denominator is substances synthesised in laboratories, unlike clinical success rates."
+       "en": "EFPIA statement; the denominator is substances synthesized in laboratories, unlike clinical success rates."
       },
       "year": "2026",
       "src": [
@@ -238,7 +238,7 @@
       },
       "note": {
        "zh": "2011–2020 年 6,151 次成功轉換的資料；只計順利進入下一步者在第一期所花時間。",
-       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase I by programs that advanced."
+       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase 1 by programs that advanced."
       },
       "year": "2021",
       "src": [
@@ -327,7 +327,7 @@
       },
       "note": {
        "zh": "2011–2020 年 6,151 次成功轉換的資料；只計順利進入下一步者在第二期所花時間。",
-       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase II by programs that advanced."
+       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase 2 by programs that advanced."
       },
       "year": "2021",
       "src": [
@@ -416,7 +416,7 @@
       },
       "note": {
        "zh": "2011–2020 年 6,151 次成功轉換的資料；只計順利進入下一步者在第三期所花時間。",
-       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase III by programs that advanced."
+       "en": "Based on 6,151 successful phase transitions, 2011–2020; time spent in Phase 3 by programs that advanced."
       },
       "year": "2021",
       "src": [
@@ -434,8 +434,8 @@
        "en": "About 25–30%"
       },
       "note": {
-       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）；網頁未說明資料期間與算法，和下方研究報告的口徑不同。",
-       "en": "US FDA public web page (content dated 2018); no data period or method is given; not comparable with the studies below."
+       "zh": "美國 FDA 民眾說明網頁（內容標示 2018 年）沒有說明資料期間與算法，數字明顯低於下方三份研究的約 58–60%，僅供對照，不建議當作第三期通過率引用。",
+       "en": "This US FDA public web page (content dated 2018) gives no period or method, and its figure is well below the roughly 58–60% in the three studies below. Treat it as a comparison only, not as the Phase 3 success rate."
       },
       "year": "2018",
       "src": [
@@ -452,7 +452,7 @@
     },
     "purpose": {
      "zh": "廠商彙整臨床前到第三期的資料與仿單草案送審，主管機關判斷效益是否大於風險、製造品質是否可靠，再決定是否發給藥品許可證。",
-     "en": "The developer submits all data and draft labelling. The regulator weighs benefit against risk and checks manufacturing quality before deciding whether to grant a licence."
+     "en": "The developer submits all data and draft labeling. The regulator weighs benefit against risk and checks manufacturing quality before deciding whether to grant a license."
     },
     "facts": [
      {
@@ -520,7 +520,7 @@
       },
       "value": {
        "zh": "取得許可證才能製造輸入",
-       "en": "Licence required first"
+       "en": "License required first"
       },
       "note": {
        "zh": "《藥事法》第 39 條：製造、輸入藥品須申請查驗登記，經核准發給藥品許可證後始得為之。",
@@ -642,19 +642,20 @@
     "year": "2014",
     "period": "2003–2011",
     "scope": {
-     "zh": "所有適應症、逐階段算法；835 家公司、4,451 個藥物的 7,372 條研發路徑、5,820 次階段轉換。數字取自 Wong 等人論文的表 1 與內文；第三期的數字直接算到核准，沒有單獨的送審成功率。",
-     "en": "All indications, phase-by-phase method: 835 companies, 7,372 development paths of 4,451 drugs and 5,820 phase transitions. Figures taken from Table 1 and the text of Wong et al.; the Phase 3 figure runs to approval, so there is no separate filing rate."
+     "zh": "所有適應症、逐階段算法；835 家公司、4,451 個藥物的 7,372 條研發路徑、5,820 次階段轉換。第三期是到送審（60.1%），送審到核准另計（83.2%）；有些論文把兩者相乘，寫成第三期到核准 50.0%。",
+     "en": "All indications, phase-by-phase method: 835 companies, 7,372 development paths of 4,451 drugs and 5,820 phase transitions. Phase 3 runs to filing (60.1%) and filing to approval is counted separately (83.2%); some papers multiply the two into a Phase 3 to approval figure of 50.0%."
     },
     "rates": {
      "phase1": 64.5,
      "phase2": 32.4,
-     "phase3": 50.0,
-     "nda": null,
+     "phase3": 60.1,
+     "nda": 83.2,
      "overall": 10.4
     },
     "src": [
-     "x8",
-     "x10"
+     "x10",
+     "x42",
+     "x8"
     ]
    }
   ]
@@ -674,7 +675,7 @@
     },
     "summary": {
      "zh": "新藥先經倫理審查與衛生福利部核准才能做人體試驗，試驗須遵守優良臨床試驗作業準則；完成後申請查驗登記取得藥品許可證，製造廠須符合藥物優良製造準則，上市後持續監視安全。",
-     "en": "A new drug needs ethics review and ministry approval before human trials, run under good clinical practice. A licence follows registration review, manufacturers must meet GMP, and safety is monitored after launch."
+     "en": "A new drug needs ethics review and ministry approval before human trials, run under good clinical practice. A license follows registration review, manufacturers must meet GMP, and safety is monitored after launch."
     },
     "steps": [
      {
@@ -718,7 +719,7 @@
       },
       "text": {
        "zh": "檢附成分、製法、檢驗規格、標籤仿單與相關資料送審，核准並取得許可證後才能製造或輸入。",
-       "en": "Composition, manufacturing, test specifications, labelling and data are reviewed; a licence is needed before making or importing."
+       "en": "Composition, manufacturing, test specifications, labeling and data are reviewed; a license is needed before making or importing."
       },
       "law": {
        "zh": "《藥事法》第 39 條；《藥品查驗登記審查準則》第 39 條",
@@ -732,7 +733,7 @@
      {
       "name": {
        "zh": "製造許可",
-       "en": "Manufacturing licence"
+       "en": "Manufacturing license"
       },
       "text": {
        "zh": "製造廠的設施、人員、生產與品質管制須符合藥物優良製造準則，經檢查合格取得許可。",
@@ -872,7 +873,7 @@
     },
     "summary": {
      "zh": "醫療器材依風險分為三個等級。查驗登記或登錄之外，製造業者要建立品質管理系統並取得製造許可（公告免取得者除外）；有顯著風險的臨床試驗須經核准，上市後仍有監視與通報義務。",
-     "en": "Devices fall into three risk classes. Besides registration or listing, makers need a quality management system and manufacturing licence unless exempted; significant-risk trials need approval, and surveillance continues after launch."
+     "en": "Devices fall into three risk classes. Besides registration or listing, makers need a quality management system and manufacturing license unless exempted; significant-risk trials need approval, and surveillance continues after launch."
     },
     "steps": [
      {
@@ -918,7 +919,7 @@
       },
       "text": {
        "zh": "取得許可證後才能製造、輸入；公告品項改以登錄方式辦理。第二、三等級所需資料較第一等級多。",
-       "en": "Licences come before making or importing; listed items use listing instead. Classes 2 and 3 need more evidence than Class 1."
+       "en": "Licenses come before making or importing; listed items use listing instead. Classes 2 and 3 need more evidence than Class 1."
       },
       "law": {
        "zh": "《醫療器材管理法》第 25 條；《許可證核發與登錄及年度申報準則》第 5、6 條",
@@ -932,11 +933,11 @@
      {
       "name": {
        "zh": "品質管理系統與製造許可",
-       "en": "Quality system and licence"
+       "en": "Quality system and license"
       },
       "text": {
        "zh": "製造業者建立品質管理系統，經檢查合格取得製造許可；公告品項可免取得。",
-       "en": "Makers set up a quality management system and pass inspection for a manufacturing licence, except exempted items."
+       "en": "Makers set up a quality management system and pass inspection for a manufacturing license, except exempted items."
       },
       "law": {
        "zh": "《醫療器材管理法》第 22 條",
@@ -1096,11 +1097,11 @@
      {
       "name": {
        "zh": "細胞操作許可",
-       "en": "Cell processing licence"
+       "en": "Cell processing license"
       },
       "text": {
        "zh": "執行細胞培養、處理與保存的機構須通過查核取得許可，效期三年，可申請展延。",
-       "en": "Facilities that culture, process and store cells must pass inspection; the licence lasts three years and is renewable."
+       "en": "Facilities that culture, process and store cells must pass inspection; the license lasts three years and is renewable."
       },
       "law": {
        "zh": "《再生醫療法》第 14 條；《細胞操作管理辦法》第 9 條",
@@ -1153,7 +1154,7 @@
       },
       "text": {
        "zh": "藥商申請藥品許可證；危及生命或嚴重失能疾病者，完成二期試驗並經審查可獲不超過五年的有附款許可。",
-       "en": "Firms apply for a licence; for life-threatening or disabling disease, conditional approval of up to five years is possible after Phase 2 and review."
+       "en": "Firms apply for a license; for life-threatening or disabling disease, conditional approval of up to five years is possible after Phase 2 and review."
       },
       "law": {
        "zh": "《再生醫療製劑條例》第 6、9、10 條",
@@ -1171,7 +1172,7 @@
       },
       "text": {
        "zh": "醫療機構建立長期追蹤機制並通報嚴重不良反應；指定的製劑由許可持有者執行安全監視。",
-       "en": "Institutions keep long-term follow-up and report serious reactions; licence holders run surveillance for designated products."
+       "en": "Institutions keep long-term follow-up and report serious reactions; license holders run surveillance for designated products."
       },
       "law": {
        "zh": "《再生醫療法》第 25 條；《再生醫療製劑條例》第 17 條",
@@ -1374,7 +1375,7 @@
       "date": null,
       "effective": {
        "zh": "未查證：母法第 34 條授權訂定；查證日全國法規資料庫的授權子法清單未列施行細則，也未找到官方發布公告。",
-       "en": "Unverified: authorised by Art. 34 of the Act; on the check date the national law database listed no enforcement rules among subsidiary rules, and no official promulgation notice was found."
+       "en": "Unverified: authorized by Art. 34 of the Act; on the check date the national law database listed no enforcement rules among subsidiary rules, and no official promulgation notice was found."
       },
       "note": {
        "zh": "母法的補充規定。",
@@ -1858,6 +1859,12 @@
    "title": "再生醫療法 授權子法",
    "publisher": "全國法規資料庫（法務部）",
    "url": "https://law.moj.gov.tw/LawClass/LawSlaveAll.aspx?pcode=L0020238",
+   "checked": "2026-12-27"
+  },
+  "x42": {
+   "title": "Schuhmacher et al. Benchmarking R&D success rates of leading pharmaceutical companies (Drug Discovery Today, 2025; quotes Hay et al.'s phase rates)",
+   "publisher": "Elsevier",
+   "url": "https://doi.org/10.1016/j.drudis.2025.104291",
    "checked": "2026-12-27"
   }
  }

@@ -1,0 +1,345 @@
+{
+ "slug": "quantum",
+ "goals": [
+  {
+   "zh": "說得出量子位元和一般位元哪裡不同",
+   "en": "Say how a qubit differs from an ordinary bit"
+  },
+  {
+   "zh": "解釋超導量子晶片為什麼要放在極低溫",
+   "en": "Explain why superconducting chips must be extremely cold"
+  },
+  {
+   "zh": "用實驗說明步驟越多為什麼越容易出錯",
+   "en": "Use the experiment to show why more steps mean more errors"
+  }
+ ],
+ "life": {
+  "zh": "量子電腦是研究中的新型電腦，將來網路資料的加密安全也和它有關。眼前這座大機器，大部分是把晶片冰到極冷的冰箱。",
+  "en": "Quantum computers are a new kind still in research, and they matter for the future security of internet data. Most of this big machine is a fridge for a chip."
+ },
+ "plain": {
+  "vacuum-can": {
+   "zh": "最外層的大罐子把裡面抽成真空，再套幾層金屬罩擋住熱，像一個超高級的保溫瓶，讓外面的熱很難跑進來。",
+   "en": "The outer can is pumped to a vacuum, and nested metal covers block heat, like a very fancy thermos that keeps outside heat from getting in."
+  },
+  "pulse-tube": {
+   "zh": "第一段降溫的「冷頭」。靠氦氣一壓一放把熱搬走，像冰箱那樣，先把溫度降到約零下 269 度。",
+   "en": "The cold head does the first round of cooling. It moves heat by squeezing and releasing helium, like a fridge, down to about −269 °C."
+  },
+  "stage-50k-4k": {
+   "zh": "兩層很冷的金屬圓盤，像進門前的兩道踏墊，大部分的熱在這裡先攔下來，別讓它一路跑到最底下。",
+   "en": "Two very cold metal plates, like two doormats, catch most of the heat here so it does not travel all the way to the bottom."
+  },
+  "still-plate": {
+   "zh": "把稀有的氦三抽出來的小腔室。它像循環水泵的入口，讓氦能一直繞圈，持續帶走熱。",
+   "en": "A small chamber where rare helium-3 is pumped out. Like the intake of a circulating pump, it keeps the loop going and the cooling on."
+  },
+  "heat-exchanger": {
+   "zh": "讓往下流的氦和往上回的冷液擦身而過交換熱，先把要下去的氦變冷，像用冷氣廢風先降溫新空氣。",
+   "en": "Helium going down passes the cold flow coming up and hands it heat, so it arrives pre-chilled, like a heat-recovery ventilator."
+  },
+  "mixing-chamber": {
+   "zh": "整台機器最冷的地方。兩種氦分成上下兩層，氦三往下層移動時會吸熱，像汗蒸發時帶走熱。",
+   "en": "The coldest spot. Two kinds of helium form layers, and helium-3 soaks up heat as it moves into the lower one, like sweat evaporating."
+  },
+  "wiring": {
+   "zh": "把控制訊號送到晶片的細電纜。沿途故意削弱訊號，把室溫帶來的雜訊一起壓小，像一道道隔音門。",
+   "en": "Thin cables carry control signals to the chip. They weaken the signal on purpose, shrinking room noise too, like a row of soundproof doors."
+  },
+  "amplifier": {
+   "zh": "讀出的訊號很微弱，要放大才讀得到，像助聽器。單向元件像單向閥，不讓雜訊倒灌回晶片。",
+   "en": "The readout signal is faint and needs boosting, like a hearing aid. One-way parts act like valves so noise cannot flow back."
+  },
+  "qpu": {
+   "zh": "真正做計算的小晶片，上面有量子位元。金屬盒和磁屏蔽像隔音室，擋掉外界干擾，讓資料撐久一點。",
+   "en": "The small chip that computes, holding the qubits. Its metal box and magnetic shield act like a soundproof room so data lasts longer."
+  },
+  "fridge-hall": {
+   "zh": "放冷凍機的房間。換一次晶片要先回溫、換好再降溫，像把大冷凍庫關掉重開，常要花好幾天。",
+   "en": "The room for the refrigerators. Changing a chip means warming up, swapping and cooling again, like restarting a huge freezer, often days."
+  },
+  "control-racks": {
+   "zh": "室溫端的一櫃櫃儀器。它們把程式變成微波脈衝送下去，再讀回答案，像指揮和錄音師。",
+   "en": "Cabinets of instruments at room temperature. They turn programs into microwave pulses and record the replies, like a conductor and sound engineer."
+  },
+  "gas-handling": {
+   "zh": "抽送、過濾、收存氦氣的泵浦櫃，像魚缸的循環過濾器。氦三很稀少，要密閉管好，不能漏掉。",
+   "en": "A cabinet of pumps that moves, filters and stores the helium, like an aquarium filter. Helium-3 is scarce, so it stays sealed in."
+  },
+  "chip-lab": {
+   "zh": "在很乾淨的房間裡一層層做出超導電路晶片。表面的髒汙會讓量子位元更快忘掉資料，所以要很乾淨。",
+   "en": "Superconducting chips are built layer by layer in a very clean room. Dirt on surfaces makes qubits forget faster."
+  },
+  "ion-lab": {
+   "zh": "另一種做法：用電場讓帶電原子浮在真空中，再用雷射操控，像用光當筷子撥動懸空的小珠子。",
+   "en": "Another approach: electric fields float charged atoms in vacuum and lasers steer them, like nudging hovering beads with chopsticks of light."
+  },
+  "hpc-room": {
+   "zh": "一般的超級電腦。它幫忙準備問題、整理量子處理器的結果，兩邊像搭檔，一來一回合作解題。",
+   "en": "An ordinary supercomputer. It prepares the problem and sorts the quantum results; the two trade turns like teammates."
+  },
+  "software-lab": {
+   "zh": "研究人員在這裡寫量子程式，再改寫成某台機器做得到的步驟，像把食譜改成自家廚房能做的版本。",
+   "en": "Researchers write quantum programs here, then rewrite them for a given machine, like adapting a recipe to your own kitchen."
+  },
+  "qkd-link": {
+   "zh": "用很弱的光讓兩端分到同一把密碼鑰匙，有人偷看會留下痕跡，像拆過的封條。這裡也研究新的數學密碼。",
+   "en": "Very faint light gives both ends the same secret key, and snooping leaves traces, like a broken seal. New math-based codes are tested too."
+  }
+ },
+ "basic": [
+  0,
+  4,
+  5
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "要做的步數從 30 步加倍到 60 步，全部做對的機會會怎麼變？",
+    "en": "Double the steps from 30 to 60. What happens to the chance that everything is right?"
+   },
+   "options": [
+    {
+     "zh": "幾乎不變，因為每步錯很少",
+     "en": "Barely changes; errors are tiny"
+    },
+    {
+     "zh": "掉到原本的一半左右",
+     "en": "Falls to about half"
+    },
+    {
+     "zh": "直接掉到接近零",
+     "en": "Drops to nearly zero"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "a": 2,
+    "b": 1.9,
+    "g": 1.7,
+    "c": -3,
+    "n": 20,
+    "d": 30
+   },
+   "to": {
+    "a": 2,
+    "b": 1.9,
+    "g": 1.7,
+    "c": -3,
+    "n": 20,
+    "d": 60
+   },
+   "change": {
+    "zh": "要做幾步（d） 30 → 60",
+    "en": "Steps (depth d) 30 → 60"
+   },
+   "watch": 2,
+   "expect": [
+    0.42,
+    0.5
+   ],
+   "why": {
+    "zh": "每一步都有一點機會出錯，要全部沒錯就得一直乘下去。30 步剩約 46%，再做 30 步等於再乘一次 46%，剩約 21%。",
+    "en": "Each step has a small chance of error, and they multiply. About 46% survives 30 steps; 30 more multiply by 46% again, leaving about 21%."
+   }
+  },
+  {
+   "q": {
+    "zh": "步數不變，一起算的量子位元從 20 個加到 100 個，會怎麼樣？",
+    "en": "Keep the steps, but go from 20 qubits to 100. What happens?"
+   },
+   "options": [
+    {
+     "zh": "更容易全對，因為算力變大",
+     "en": "More success, thanks to more power"
+    },
+    {
+     "zh": "差不多，各位元各算各的",
+     "en": "About the same; each works alone"
+    },
+    {
+     "zh": "掉到原本的十分之一以下",
+     "en": "Falls below one tenth"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "a": 2,
+    "b": 1.9,
+    "g": 1.7,
+    "c": -3,
+    "n": 20,
+    "d": 30
+   },
+   "to": {
+    "a": 2,
+    "b": 1.9,
+    "g": 1.7,
+    "c": -3,
+    "n": 100,
+    "d": 30
+   },
+   "change": {
+    "zh": "幾個位元一起算（n） 20 → 100",
+    "en": "Qubits working together (n) 20 → 100"
+   },
+   "watch": 2,
+   "expect": [
+    0.035,
+    0.055
+   ],
+   "why": {
+    "zh": "每一層每個位元都做一步，位元多 5 倍，總步數也多 5 倍，要全部沒錯就難得多。位元多不夠，還要夠準或靠量子糾錯。",
+    "en": "Every qubit takes a step in every layer, so 5 times the qubits means 5 times the steps. More qubits are not enough without accuracy or error correction."
+   }
+  },
+  {
+   "q": {
+    "zh": "讓位元的能量留久 10 倍（T₁ 100 → 1000 µs），全部做對的機會會怎麼變？",
+    "en": "Make energy last 10 times longer (T₁ 100 → 1000 µs). How does success change?"
+   },
+   "options": [
+    {
+     "zh": "跟著提高好幾倍",
+     "en": "It rises several times"
+    },
+    {
+     "zh": "只多一點點，不到一成",
+     "en": "Only a little, under a tenth"
+    },
+    {
+     "zh": "剛好變成兩倍",
+     "en": "It exactly doubles"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "a": 2,
+    "b": 1.9,
+    "g": 1.7,
+    "c": -3,
+    "n": 20,
+    "d": 30
+   },
+   "to": {
+    "a": 3,
+    "b": 1.9,
+    "g": 1.7,
+    "c": -3,
+    "n": 20,
+    "d": 30
+   },
+   "change": {
+    "zh": "能量能留多久（T₁） 100 → 1000 µs",
+    "en": "How long energy lasts (T₁) 100 → 1000 µs"
+   },
+   "watch": 2,
+   "expect": [
+    1.02,
+    1.09
+   ],
+   "why": {
+    "zh": "這組設定裡，每一步的錯大約八成來自操作本身的控制誤差，能量流失只占一小部分。只改善一項，其他錯誤照樣在。看圖下方的長條就知道。",
+    "en": "Here about 80% of each step’s error is control error, and energy loss is only a small slice. Fixing one source leaves the rest. Check the bar under the chart."
+   }
+  }
+ ],
+ "review": [
+  "mixing-chamber",
+  "mixing-chamber",
+  "pulse-tube",
+  "wiring",
+  "amplifier",
+  "qpu",
+  "software-lab",
+  "gas-handling",
+  "qkd-link",
+  "qpu"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "量子電腦什麼都比一般電腦快，很快會取代手機和筆電。",
+    "en": "Quantum computers are faster at everything and will soon replace laptops."
+   },
+   "fact": {
+    "zh": "它只在某些特定問題上可能有優勢，不會取代一般電腦，兩者可以分工合作。",
+    "en": "They may help with certain problems only. They will not replace ordinary computers; the two can work together."
+   },
+   "src": [
+    "s75"
+   ]
+  },
+  {
+   "say": {
+    "zh": "量子位元同時是 0 和 1，所以一次就能讀出所有答案。",
+    "en": "A qubit is 0 and 1 at once, so one run reads out every answer."
+   },
+   "fact": {
+    "zh": "一量測，疊加就塌成一個結果，只能拿到少量資訊，演算法得巧妙設計量法。",
+    "en": "Measuring collapses a superposition to one result and yields little information, so algorithms must choose what to measure cleverly."
+   },
+   "src": [
+    "s75"
+   ]
+  },
+  {
+   "say": {
+    "zh": "後量子密碼要有量子電腦才能使用。",
+    "en": "Post-quantum cryptography needs a quantum computer to use."
+   },
+   "fact": {
+    "zh": "它是在一般電腦上執行的新演算法，NIST 在 2024 年 8 月發布首批三項標準。",
+    "en": "It is a set of new algorithms for ordinary computers. NIST released the first three standards in August 2024."
+   },
+   "src": [
+    "s69"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "銀行若要在 2035 年前換掉可能被破解的密碼，現在就該開始嗎？",
+    "en": "If a bank should replace breakable codes by 2035, should it start now?"
+   },
+   "hint": {
+    "zh": "用通訊實驗室的說明、觀察段的金管會指引和產業鏈的遷移服務當證據；想想哪些資料要保密很多年。",
+    "en": "Use the communication lab, the FSC guidance in the watch list and the migration services in the company map. Which data must stay secret for years?"
+   },
+   "src": [
+    "s74",
+    "s73"
+   ]
+  },
+  {
+   "q": {
+    "zh": "量子電腦還解不了多數日常問題，現在花大錢研究它值得嗎？",
+    "en": "Quantum computers cannot solve most everyday problems yet. Is the big research spending worth it?"
+   },
+   "hint": {
+    "zh": "看實驗裡錯誤累積得多快、冷凍機房降溫要多久，再看台灣量子平台的進度。",
+    "en": "Look at how fast errors pile up in the experiment, how long cooldown takes, and how Taiwan’s platforms are progressing."
+   },
+   "src": [
+    "s49",
+    "s50"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "量子位元可以是 0 和 1 的組合，量的時候只得到一個結果。",
+   "en": "A qubit can blend 0 and 1, yet measuring gives one result."
+  },
+  {
+   "zh": "超導量子位元怕熱，冷凍機由上往下一層層降溫。",
+   "en": "Superconducting qubits hate heat, so the fridge cools stage by stage."
+  },
+  {
+   "zh": "現在的量子位元會出錯，步驟越多越難全部做對。",
+   "en": "Today’s qubits make errors, so more steps make success harder."
+  }
+ ]
+}

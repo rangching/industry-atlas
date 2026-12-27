@@ -1,0 +1,331 @@
+{
+ "slug": "drone",
+ "life": {
+  "zh": "噴農藥、查橋梁、空拍用的無人機，其實是會飛的機器人。眼前這架拆開來，就是馬達、電池、相機和一台保持平衡的小電腦。",
+  "en": "Drones that spray crops, check bridges or film from above are flying robots. This one comes down to motors, a battery, a camera and a balancing computer."
+ },
+ "goals": [
+  {
+   "zh": "用馬達和螺旋槳解釋無人機怎麼升空、轉向",
+   "en": "Use motors and propellers to explain lift and turning"
+  },
+  {
+   "zh": "用重量說明加大電池為什麼不一定飛更久",
+   "en": "Use weight to explain why a bigger battery may not help"
+  },
+  {
+   "zh": "判斷一個飛行計畫是否符合高度、時段與目視規定",
+   "en": "Judge a flight plan against height, time and sight rules"
+  }
+ ],
+ "recap": [
+  {
+   "zh": "飛控不停調整四顆馬達，無人機才能保持平衡。",
+   "en": "The flight controller keeps adjusting the motors to stay level."
+  },
+  {
+   "zh": "電池越重越耗電，加大容量有極限。",
+   "en": "Heavier batteries use more power, so bigger has limits."
+  },
+  {
+   "zh": "飛行前要確認失聯動作和法規限制。",
+   "en": "Check lost-link actions and legal limits before flying."
+  }
+ ],
+ "plain": {
+  "airframe": {
+   "zh": "無人機的骨架。四根手臂撐住馬達，中間放電池和電路，要又輕又硬，像腳踏車車架。",
+   "en": "The skeleton of the drone. Four arms hold the motors and the middle carries battery and electronics; light yet stiff, like a bicycle frame."
+  },
+  "motor": {
+   "zh": "讓螺旋槳轉起來的地方。外殼帶著磁鐵直接旋轉，沒有齒輪，像用手直接轉陀螺，反應很快。",
+   "en": "What turns the propeller. The magnet-lined shell spins directly with no gears, so it reacts fast, like spinning a top by hand."
+  },
+  "propeller": {
+   "zh": "把空氣往下推、讓飛機升起的葉片。像電風扇朝地面吹，只是吹得夠強，自己就浮起來。",
+   "en": "Blades that push air down so the drone rises, like a fan blowing at the floor hard enough to lift itself."
+  },
+  "esc": {
+   "zh": "馬達的油門開關。飛控說要快一點或慢一點，它立刻調整送給馬達的電，像水龍頭控制水量。",
+   "en": "The motor’s throttle. When the flight controller asks for more or less speed, it adjusts the power at once, like a tap controlling water."
+  },
+  "battery": {
+   "zh": "整架飛機的油箱，只是裝的是電。裝得多能存更多電，但也更重，像背太多水反而走不快。",
+   "en": "The drone’s fuel tank, holding electricity. A bigger one stores more but weighs more, like carrying too much water on a hike."
+  },
+  "flight-controller": {
+   "zh": "負責保持平衡的小電腦。像騎腳踏車時身體不停微調，它每秒修正很多次，才不會翻覆。",
+   "en": "The small balancing computer. Like your body making tiny corrections on a bicycle, it adjusts many times a second."
+  },
+  "gimbal": {
+   "zh": "讓相機不晃的支架。機身歪向一邊，它就往反方向轉回來，像走路時端著一杯水保持水平。",
+   "en": "A mount that keeps the camera still. When the body tilts, it turns back the other way, like carrying a full cup level."
+  },
+  "datalink": {
+   "zh": "飛機和遙控器之間的無線電話。畫面和狀態傳下來，指令傳上去，像邊開視訊邊下指示。",
+   "en": "The radio line between drone and controller. Video and status come down and commands go up, like a video call."
+  },
+  "gnss": {
+   "zh": "飛機的認路器。它聽衛星的訊號算出自己在哪裡，像手機導航，有地面基站幫忙時更準。",
+   "en": "The drone’s navigator. It works out its position from satellite signals, like phone maps, and is sharper with a ground base’s help."
+  },
+  "composite-shop": {
+   "zh": "做輕巧外殼的工場。把含樹脂的碳纖維布鋪進模具再加熱，變硬定型，像用烤箱烤出形狀。",
+   "en": "Where light shells are made. Resin-soaked carbon cloth is laid in a mold and heated until it sets, like baking a shape."
+  },
+  "smt-line": {
+   "zh": "做電路板的產線。先塗上錫膏，機器把零件排好，再送進爐子加熱焊牢，像在餅乾上擺配料再烘烤。",
+   "en": "The circuit board line. Solder paste is printed, machines place parts and an oven fixes them, like topping cookies before baking."
+  },
+  "motor-shop": {
+   "zh": "手工和機器一起做馬達的地方。把銅線繞上鐵心、貼上磁鐵，像理化課做電磁鐵，再檢查轉起來會不會晃。",
+   "en": "Where motors are built: copper wire is wound on a core, much like a classroom electromagnet, magnets are glued in and each motor is checked for wobble."
+  },
+  "drone-assembly": {
+   "zh": "把零件裝成一架飛機的工作站。每一步照順序做、留下紀錄，像組家具照說明書，一顆螺絲都要對。",
+   "en": "Stations that turn parts into a drone. Each step follows an order and is recorded, like building furniture from a manual."
+  },
+  "emc-chamber": {
+   "zh": "不讓電波反射的房間。檢查飛機發出的電波會不會干擾別人、被干擾時會不會出錯，像在安靜的房間裡聽雜音。",
+   "en": "A room that stops radio reflections. It checks whether the drone’s radio noise disturbs others, like listening in a quiet room, and whether interference upsets the drone."
+  },
+  "wind-tunnel": {
+   "zh": "人造風的測試場。用風扇吹飛機，看它穩不穩、多耗多少電，像新雨傘先拿去吹大風。",
+   "en": "A place with man-made wind. Fans test whether the drone stays steady and how much more power it uses, like trying a new umbrella in a gale."
+  },
+  "flight-range": {
+   "zh": "圍起來的試飛空地。在安全範圍內練任務、試斷訊反應，像新手先在駕訓班練習再上路。",
+   "en": "A fenced practice field for rehearsing missions and lost-link reactions safely, like a driving school before the road."
+  },
+  "ground-control": {
+   "zh": "操作者的儀表板。在地圖上畫航線、看電量和畫面，出狀況時下令返航，像塔台看著飛機。",
+   "en": "The operator’s dashboard: draw routes, watch battery and video, and order it home if needed, like a control tower."
+  }
+ },
+ "basic": [
+  0,
+  1,
+  3
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "其他不變，把槳徑從 0.5 公尺換成 0.7 公尺，懸停要用的功率會怎麼變？",
+    "en": "Change only the propeller diameter from 0.5 m to 0.7 m. What happens to hover power?"
+   },
+   "options": [
+    {
+     "zh": "變少，大約剩七成",
+     "en": "Less, about 70%"
+    },
+    {
+     "zh": "變多，因為大槳較費力",
+     "en": "More; big blades work harder"
+    },
+    {
+     "zh": "一樣，因為總重量沒變",
+     "en": "Same; the weight is unchanged"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "base": 6,
+    "d": 0.5,
+    "n": 4,
+    "wh": 500
+   },
+   "to": {
+    "base": 6,
+    "d": 0.7,
+    "n": 4,
+    "wh": 500
+   },
+   "change": {
+    "zh": "槳徑 0.50 → 0.70 公尺",
+    "en": "Diameter 0.50 → 0.70 m"
+   },
+   "watch": 1,
+   "expect": [
+    0.65,
+    0.8
+   ],
+   "why": {
+    "zh": "大槳掃過的面積多，空氣不用推那麼快就有同樣升力，所以省電。這個模型沒有算大槳自己增加的重量。",
+    "en": "A larger rotor moves more air more gently for the same lift, so it needs less power. This model ignores the extra weight of bigger propellers."
+   }
+  },
+  {
+   "q": {
+    "zh": "電池容量從 500 加倍到 1,000 瓦時，停在空中的時間會怎麼變？",
+    "en": "Double the battery from 500 to 1,000 Wh. What happens to hover time?"
+   },
+   "options": [
+    {
+     "zh": "大約變成兩倍",
+     "en": "It about doubles"
+    },
+    {
+     "zh": "只多大約四成",
+     "en": "It rises only about 40%"
+    },
+    {
+     "zh": "反而變短一些",
+     "en": "It gets a bit shorter"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "base": 6,
+    "d": 0.7,
+    "n": 4,
+    "wh": 500
+   },
+   "to": {
+    "base": 6,
+    "d": 0.7,
+    "n": 4,
+    "wh": 1000
+   },
+   "change": {
+    "zh": "電池 500 → 1,000 瓦時",
+    "en": "Battery 500 → 1,000 Wh"
+   },
+   "watch": 0,
+   "expect": [
+    1.25,
+    1.5
+   ],
+   "why": {
+    "zh": "電量加倍，但電池也多了 2.5 公斤，停在空中更耗電，一部分新增的電被用來扛電池。",
+    "en": "Energy doubles, but the pack also gains 2.5 kg, so hovering draws more power and part of the new energy just lifts the battery."
+   }
+  },
+  {
+   "q": {
+    "zh": "電池已經很大了，再從 2,500 加到 3,000 瓦時，還能多飛多久？",
+    "en": "The battery is already large. Go from 2,500 to 3,000 Wh. How much longer can it fly?"
+   },
+   "options": [
+    {
+     "zh": "再多飛大約兩成",
+     "en": "About 20% longer"
+    },
+    {
+     "zh": "再多飛大約一成",
+     "en": "About 10% longer"
+    },
+    {
+     "zh": "幾乎沒增加，還略短",
+     "en": "No gain; slightly shorter"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "base": 6,
+    "d": 0.7,
+    "n": 4,
+    "wh": 2500
+   },
+   "to": {
+    "base": 6,
+    "d": 0.7,
+    "n": 4,
+    "wh": 3000
+   },
+   "change": {
+    "zh": "電池 2,500 → 3,000 瓦時",
+    "en": "Battery 2,500 → 3,000 Wh"
+   },
+   "watch": 0,
+   "expect": [
+    0.93,
+    1.04
+   ],
+   "why": {
+    "zh": "多帶的電全被多出的重量吃掉了。真實的飛機這麼重，還得先確認馬達和螺旋槳推不推得動。",
+    "en": "The extra weight eats all the extra energy. A real aircraft this heavy would also need its motors and propellers checked for enough thrust."
+   }
+  }
+ ],
+ "review": [
+  "propeller",
+  "propeller",
+  "motor",
+  "battery",
+  "gimbal",
+  "gnss",
+  "flight-controller",
+  "emc-chamber",
+  "flight-range",
+  "ground-control"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "有衛星定位，無人機就能準到幾公分。",
+    "en": "Satellite positioning alone makes a drone accurate to centimeters."
+   },
+   "fact": {
+    "zh": "要準到公分級，通常靠 RTK：接收器要拿到地面基站（或網路虛擬基站）的修正資料。只靠衛星訊號，誤差大得多。",
+    "en": "Centimeter accuracy usually relies on RTK: the receiver must get corrections from a ground base or a network virtual base. Satellite signals alone are far less precise."
+   },
+   "src": [
+    "b12"
+   ]
+  },
+  {
+   "say": {
+    "zh": "無人機一斷訊，就一定會自己飛回來。",
+    "en": "If any link drops, a drone is sure to fly home by itself."
+   },
+   "fact": {
+    "zh": "要看飛控怎麼設定，而且不同鏈路分開設。以 PX4 飛控軟體為例，遙控訊號失聯預設返航，但地面站資料鏈失聯的動作預設是停用，起飛前都要確認。",
+    "en": "It depends on settings, and each link is set separately. In PX4 flight software, losing the remote control signal triggers return by default, but the action for a lost ground station link is disabled. Check both."
+   },
+   "src": [
+    "b10"
+   ]
+  },
+  {
+   "say": {
+    "zh": "只要遙控器上看得到畫面，飛多遠都可以。",
+    "en": "As long as the screen shows video, you may fly as far as you like."
+   },
+   "fact": {
+    "zh": "臺灣規定要在目視範圍內操作，不能用鏡片矯正以外的工具延伸距離；政府機關、學校或法人經核准可例外。",
+    "en": "Taiwan requires flight within visual line of sight, with no aids beyond corrective lenses; agencies, schools and companies may apply for exemptions."
+   },
+   "src": [
+    "b16"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "農田噴藥用無人機能省人力，應該開放到什麼程度？",
+    "en": "Drones can save labor in crop spraying. How far should this be allowed?"
+   },
+   "hint": {
+    "zh": "先看試飛場零件列的禁止事項和例外，再想想誰要負責、附近的人和作物會受什麼影響。",
+    "en": "Start with the bans and exemptions listed under the flight range, then ask who is responsible and who nearby could be affected."
+   },
+   "src": [
+    "b16"
+   ]
+  },
+  {
+   "q": {
+    "zh": "橋梁檢查交給無人機後，哪些工作仍然需要人？",
+    "en": "If drones inspect bridges, which jobs still need people?"
+   },
+   "hint": {
+    "zh": "想想雲台相機看得到什麼、看不到什麼，以及抗風測試和失聯設定由誰判斷。",
+    "en": "Think about what a gimbal camera can and cannot see, and who decides on wind limits and lost-link settings."
+   },
+   "src": [
+    "a66"
+   ]
+  }
+ ]
+}

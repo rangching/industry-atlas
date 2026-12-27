@@ -1,0 +1,338 @@
+{
+ "slug": "grid-power",
+ "goals": [
+  {
+   "zh": "說得出電從電廠到插座，為什麼要先升壓再降壓",
+   "en": "Explain why power is stepped up and then down on its way to your socket"
+  },
+  {
+   "zh": "指出變壓器的鐵心、繞組和冷卻各在做什麼",
+   "en": "Point out what the core, windings and cooling of a transformer each do"
+  },
+  {
+   "zh": "分辨斷路器、隔離開關和儲能在電網裡的工作",
+   "en": "Tell apart the jobs of breakers, disconnectors and batteries on the grid"
+  }
+ ],
+ "life": {
+  "zh": "家裡插座的電，是從遠方電廠一路升壓、降壓送來的。眼前這台變壓器，負責在路途中改變電壓高低。",
+  "en": "The power in your socket travels from distant plants, stepped up and then down. The transformer in front of you changes the voltage along the way."
+ },
+ "plain": {
+  "core": {
+   "zh": "它替磁力鋪一條好走的路，讓一邊線圈的能量傳到另一邊。像水溝引水，讓磁力集中往要去的地方走。",
+   "en": "It gives magnetism an easy path so energy reaches the other coil. Like a gutter guiding water, it keeps the field going where it should."
+  },
+  "windings": {
+   "zh": "兩組銅線圈套在鐵心上，一組收電、一組送電。像腳踏車變速：一邊電壓變高，能給的電流就變小。",
+   "en": "Two copper coils sit on the core, one taking power in and one sending it out. Like bicycle gears, raising voltage means less current."
+  },
+  "insulation": {
+   "zh": "把高電壓隔開，免得電亂竄。紙板像一道道隔牆，絕緣油填滿縫隙，還順便把熱帶走。",
+   "en": "It keeps high voltage from leaping where it should not. Pressboard acts like walls, and oil fills the gaps and carries heat off."
+  },
+  "tank": {
+   "zh": "裝住鐵心、線圈和油的大鋼箱。像密封的大鍋子，把濕氣和灰塵擋在外面，也撐住裡面很重的零件。",
+   "en": "A big steel box holding the core, coils and oil. Like a sealed pot, it keeps out damp and dust and supports the heavy insides."
+  },
+  "bushings": {
+   "zh": "讓電線穿進鋼箱，又不讓電跑到箱體上的套管。像穿牆電線外的絕緣管，只是電壓高得多。",
+   "en": "Bushings take the wires into the steel box without letting power reach it, like sleeves where a cable passes through a wall, at far higher voltage."
+  },
+  "radiators": {
+   "zh": "幫熱油降溫的一排排扁片，像汽車的水箱。油流過時把熱交給空氣，用電多時再開風扇吹。",
+   "en": "Rows of flat panels that cool the hot oil, like a car radiator. The oil hands heat to the air, and fans help when demand is high."
+  },
+  "conservator": {
+   "zh": "油熱了會變多、冷了會變少，上面這個小桶負責收放。空氣進出時要經過一罐乾燥劑，像食品包裡的乾燥包。",
+   "en": "Oil swells when warm and shrinks when cool, and this small tank takes up the change. Air passes through a drying agent, like the sachet in a snack bag."
+  },
+  "tap-changer": {
+   "zh": "電壓偏高或偏低時，它增減幾圈線圈把電壓調回來，而且不用停電。像音響旋鈕，一格一格微調。",
+   "en": "When voltage runs high or low, it adds or removes a few turns to correct it without an outage, like clicking a volume knob step by step."
+  },
+  "protection": {
+   "zh": "一群盯著變壓器的哨兵，發現氣體、油流或溫度不對就發警報或斷電。像家裡的煙霧偵測器，越早發現越好。",
+   "en": "Sentries watching the transformer: odd gas, oil flow or heat makes them warn or cut power. Like a smoke detector, the earlier the better."
+  },
+  "transmission-line": {
+   "zh": "把電線高高架起，送到很遠的地方。電壓拉高，電流就能變小，像水管裡水流小一點，摩擦耗掉的就少。",
+   "en": "Wires strung high carry power far. Raising the voltage allows less current, much as a gentler flow in a pipe loses less to friction."
+  },
+  "gis-hall": {
+   "zh": "把高壓開關全部收進充了絕緣氣體的金屬筒。像把一大片配電設備做成密封收納盒，占地小很多。",
+   "en": "High-voltage switches packed into metal tubes filled with insulating gas, like fitting a sprawling yard into sealed storage boxes."
+  },
+  "main-transformer": {
+   "zh": "變電所裡的大主角，把電壓升高或降低到下一段路需要的高低。像匝道，接起不同等級的道路。",
+   "en": "The star of the substation raises or lowers voltage for the next stretch, like an interchange linking roads of different classes."
+  },
+  "breaker-yard": {
+   "zh": "戶外一排排大開關。有的像家裡的無熔絲開關，出事時立刻斷電；有的在維修時拉開，讓人親眼看到已經分開。",
+   "en": "Rows of big outdoor switches. Some act like your home breaker and cut power in trouble; others open during repairs so workers can see the gap."
+  },
+  "control-room": {
+   "zh": "整座變電所的中控台。螢幕上看得到哪個開關開著、電壓電流多少，有異常就亮警示，像大樓的監控室。",
+   "en": "The substation’s command desk. Screens show which switches are open and the voltages and currents, and flag trouble, like a building’s security room."
+  },
+  "battery-storage": {
+   "zh": "一櫃櫃大電池，電多時充、缺時放，像超大行動電源。MW 是一次能出多少力，MWh 是總共存多少電。",
+   "en": "Cabinets of big batteries charge when power is plentiful and discharge when short, like a giant power bank. MW is push; MWh is how much is stored."
+  },
+  "distribution": {
+   "zh": "電網最末端、離你最近的一段。電沿著電線桿或地下電纜到街區，再降成家裡能用的電壓，像從大馬路轉進巷弄。",
+   "en": "The last stretch, closest to you. Power runs along poles or buried cables to your block and is lowered for home use, like turning from a main road into lanes."
+  },
+  "data-center": {
+   "zh": "裝滿電腦的大房子，整天都在用電和散熱。像不打烊的大工廠，接上電網前要先確認線路吃得下。",
+   "en": "A large building full of computers, drawing power and shedding heat all day. Like a factory that never closes, the grid must be checked before it connects."
+  }
+ },
+ "basic": [
+  0,
+  1,
+  3
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "送 10 MW 的電走 5 公里，把電壓從 11.4 kV 提高到 22.8 kV，線路損耗會剩多少？",
+    "en": "You send 10 MW over 5 km. Raise the voltage from 11.4 kV to 22.8 kV. How much line loss remains?"
+   },
+   "options": [
+    {
+     "zh": "大約一半",
+     "en": "About half"
+    },
+    {
+     "zh": "大約四分之一",
+     "en": "About a quarter"
+    },
+    {
+     "zh": "幾乎一樣多",
+     "en": "About the same"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "kv": 11.4,
+    "mw": 10,
+    "km": 5,
+    "mm2": 400,
+    "metal": "al"
+   },
+   "to": {
+    "kv": 22.8,
+    "mw": 10,
+    "km": 5,
+    "mm2": 400,
+    "metal": "al"
+   },
+   "change": {
+    "zh": "11.4 kV → 22.8 kV",
+    "en": "11.4 kV → 22.8 kV"
+   },
+   "watch": 2,
+   "expect": [
+    0.22,
+    0.28
+   ],
+   "why": {
+    "zh": "送電量相同，電壓加倍，電流就減半。發熱損耗跟電流的平方有關，所以只剩約四分之一。",
+    "en": "For the same power, doubling the voltage halves the current. Heating loss depends on current squared, so only about a quarter remains."
+   }
+  },
+  {
+   "q": {
+    "zh": "電壓不變，送電量從 50 MW 加倍到 100 MW，線路損耗會變成幾倍？",
+    "en": "At the same voltage, the power sent doubles from 50 MW to 100 MW. How many times larger is the line loss?"
+   },
+   "options": [
+    {
+     "zh": "大約 2 倍",
+     "en": "About 2 times"
+    },
+    {
+     "zh": "大約 4 倍",
+     "en": "About 4 times"
+    },
+    {
+     "zh": "大致不變",
+     "en": "No real change"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "kv": 161,
+    "mw": 50,
+    "km": 50,
+    "mm2": 400,
+    "metal": "al"
+   },
+   "to": {
+    "kv": 161,
+    "mw": 100,
+    "km": 50,
+    "mm2": 400,
+    "metal": "al"
+   },
+   "change": {
+    "zh": "送電量 50 MW → 100 MW",
+    "en": "Power 50 MW → 100 MW"
+   },
+   "watch": 2,
+   "expect": [
+    3.6,
+    4.4
+   ],
+   "why": {
+    "zh": "送電量加倍，電流也加倍；損耗跟電流的平方走，所以變成約 4 倍。用電尖峰時線路特別吃力，原因就在這裡。",
+    "en": "Double the power means double the current, and loss follows current squared: about four times. That is why lines strain at peak demand."
+   }
+  },
+  {
+   "q": {
+    "zh": "不提高電壓，改把導線截面積加大一倍（400 → 800 mm²），線路損耗會剩多少？",
+    "en": "Keep the voltage but double the wire cross-section (400 to 800 mm²). How much line loss remains?"
+   },
+   "options": [
+    {
+     "zh": "大約四分之一",
+     "en": "About a quarter"
+    },
+    {
+     "zh": "大約一半",
+     "en": "About half"
+    },
+    {
+     "zh": "幾乎一樣多",
+     "en": "About the same"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "kv": 161,
+    "mw": 100,
+    "km": 50,
+    "mm2": 400,
+    "metal": "al"
+   },
+   "to": {
+    "kv": 161,
+    "mw": 100,
+    "km": 50,
+    "mm2": 800,
+    "metal": "al"
+   },
+   "change": {
+    "zh": "導線 400 → 800 mm²",
+    "en": "Wire 400 → 800 mm²"
+   },
+   "watch": 2,
+   "expect": [
+    0.45,
+    0.55
+   ],
+   "why": {
+    "zh": "導線加粗一倍，電阻減半，但電流沒變，所以損耗只減半。電壓加倍能減到四分之一，效果更大；兩種做法都要花錢，得一起評估。",
+    "en": "Doubling the cross-section halves resistance, but current is unchanged, so loss only halves. Doubling voltage does better; both cost money and are weighed together."
+   }
+  }
+ ],
+ "review": [
+  "core",
+  "windings",
+  "transmission-line",
+  "insulation",
+  "radiators",
+  "tap-changer",
+  "conservator",
+  "breaker-yard",
+  "gis-hall",
+  "battery-storage"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "電壓越高越「猛」，送電時浪費的電也越多。",
+    "en": "Higher voltage is “fiercer”, so more power is wasted on the way."
+   },
+   "fact": {
+    "zh": "送一樣多的電，電壓越高、電流越小，電線發熱的損失反而越少，所以長途輸電用高電壓。",
+    "en": "For the same power, higher voltage means less current and less heating in the wires. That is why long lines use high voltage."
+   },
+   "src": [
+    "b16"
+   ]
+  },
+  {
+   "say": {
+    "zh": "只要線路很短，用低電壓送再大的電量也沒問題。",
+    "en": "If the line is short, low voltage can carry any amount of power."
+   },
+   "fact": {
+    "zh": "導線能承受的電流有上限，電流太大會過熱、下垂，即使線很短也一樣。",
+    "en": "A conductor has a current limit. Too much current overheats and sags it, however short the line."
+   },
+   "src": [
+    "b27"
+   ]
+  },
+  {
+   "say": {
+    "zh": "儲能電池會發電，裝得多就多出電來。",
+    "en": "Grid batteries generate power, so adding them adds electricity."
+   },
+   "fact": {
+    "zh": "儲能只是把別處發的電先存起來，充放之間還會損失一些，充進去的電比放出來的多。",
+    "en": "Storage only holds power made elsewhere, and some is lost along the way: it takes in more than it gives back."
+   },
+   "src": [
+    "b24"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "資料中心用電越來越多，擴建電網的錢該由誰出？",
+    "en": "As data centers use more power, who should pay to expand the grid?"
+   },
+   "hint": {
+    "zh": "看「資料中心用戶端」的用電數字和推估，再想變壓器、線路要多久才蓋得好，誰受益、誰分攤。",
+    "en": "Use the usage figures and projections on the data center part. Then think how long transformers and lines take to build, who benefits and who shares the cost."
+   },
+   "src": [
+    "b26"
+   ]
+  },
+  {
+   "q": {
+    "zh": "氣體絕緣開關省空間，但常用很強的溫室氣體。你會怎麼選？",
+    "en": "Gas-insulated switchgear saves space but often uses a potent greenhouse gas. How would you choose?"
+   },
+   "hint": {
+    "zh": "比較「氣體絕緣開關」的占地好處與 SF6 的暖化倍數，再想不用 SF6 的機型和既有設備汰換的成本。",
+    "en": "Weigh the space saved against the warming figure for SF6 on the switchgear part, then consider SF6-free models and the cost of replacing old gear."
+   },
+   "src": [
+    "b20",
+    "a27"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "送一樣多的電，電壓越高、電流越小，路上損失就越少。",
+   "en": "For the same power, higher voltage means less current and less loss."
+  },
+  {
+   "zh": "變壓器靠鐵心傳磁力，兩邊圈數比決定電壓高低。",
+   "en": "A transformer passes magnetism through its core; the turns ratio sets the voltage."
+  },
+  {
+   "zh": "電網還要靠開關、保護、電纜和監控，缺一段就送不好電。",
+   "en": "The grid also needs switches, protection, cables and monitoring to deliver power."
+  }
+ ]
+}

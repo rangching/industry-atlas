@@ -2,7 +2,7 @@
  "slug": "semiconductor",
  "title": {
   "zh": "半導體館",
-  "en": "Semiconductor Pavilion"
+  "en": "Semiconductors"
  },
  "tagline": {
   "zh": "一顆晶片，從設計圖走到你手上的裝置",
@@ -10,7 +10,7 @@
  },
  "intro": {
   "zh": "半導體產業分工很細：有人畫電路、有人造機台、有人供材料，晶圓廠把圖案一層層做到矽晶圓上，封測廠再切割、封裝與檢驗。臺灣在晶圓代工與封測環節聚集大量公司，也與歐美日韓的設備、材料、軟體供應商緊密相連。本館依生產順序分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
-  "en": "Chipmaking is finely divided: some draw circuits, some build tools, some supply materials; fabs pattern silicon layer by layer, and packaging and test firms cut, assemble and check the result. Taiwan hosts many foundry, packaging and test companies, closely tied to equipment, materials and software suppliers in the US, Europe, Japan and Korea. This pavilion walks through seven layers in production order. It is educational and not investment advice."
+  "en": "Chipmaking is highly specialized: some companies design circuits, some build machines and some supply materials. Fabs pattern silicon layer by layer, and packaging and test firms cut, assemble and check the chips. Taiwan hosts many foundry, packaging and test companies, closely tied to equipment, materials and software suppliers in the US, Europe, Japan and Korea. This pavilion walks through seven layers in production order. It is educational and not investment advice."
  },
  "layers": [
   {
@@ -183,7 +183,7 @@
    },
    "summary": {
     "zh": "晶圓廠裡的每一道步驟都靠專用機台：畫線路、長薄膜、挖溝槽、磨平、清洗、量測。廠房的無塵室、管路與搬運系統也屬於這一層。",
-    "en": "Every fab step runs on specialised tools: patterning, film growth, etching, polishing, cleaning and measurement. Cleanrooms, piping and material handling belong here too."
+    "en": "Every fab step runs on specialized tools: patterning, film growth, etching, polishing, cleaning and measurement. Cleanrooms, piping and material handling belong here too."
    },
    "segments": [
     {
@@ -900,7 +900,7 @@
    },
    "summary": {
     "zh": "晶圓切成晶粒後要接線、保護、散熱並逐一驗證。AI 晶片把多顆晶粒封在一起，讓這一層的技術分量提高。",
-    "en": "Dies are connected, protected, cooled and verified after the wafer stage. AI chips combine several dies in one package, adding to the technical weight of this layer."
+    "en": "Dies are connected, protected, cooled and verified after the wafer stage. AI chips combine several dies in one package, which makes this layer more technically demanding."
    },
    "segments": [
     {
@@ -1209,8 +1209,8 @@
     "en": "Drive laser"
    },
    "what": {
-    "zh": "為 EUV 光源提供能量的高功率二氧化碳雷射系統，把原本很弱的雷射脈衝逐級放大，再送進光源腔打向錫滴。",
-    "en": "A high-power CO2 laser system that powers the EUV source. It amplifies a weak pulse stage by stage and sends it into the source vessel to hit flying tin droplets."
+    "zh": "為 EUV（極紫外光）微影機（曝光機）的光源提供能量的高功率二氧化碳雷射系統，把原本很弱的雷射脈衝逐級放大，再送進光源腔打向錫滴。",
+    "en": "A high-power carbon dioxide (CO2) laser system that powers the light source of the EUV scanner, the lithography machine that prints circuit patterns onto wafers. It amplifies a weak pulse stage by stage and sends it into the source vessel to hit flying tin droplets."
    },
    "why": {
     "zh": "量產用的 EUV 光來自電漿，雷射就是把錫加熱成電漿的能量來源。雷射的功率與脈衝穩定度，直接影響可用的曝光光量與產能。",
@@ -1259,7 +1259,11 @@
      "src": [
       "b10",
       "b1"
-     ]
+     ],
+     "like": {
+      "zh": "0.1 秒就打中 5,000 顆",
+      "en": "5,000 hits in a tenth of a second"
+     }
     }
    ]
   },
@@ -1272,10 +1276,10 @@
    },
    "what": {
     "zh": "產生器把熔融的錫噴成微小液滴。第一道雷射脈衝先把液滴壓扁，第二道較強的脈衝把它汽化成電漿，電漿放出 EUV 光。",
-    "en": "A generator fires tiny droplets of molten tin. A first laser pulse flattens each one, and a stronger second pulse vaporises it into a plasma that emits EUV light."
+    "en": "A generator fires tiny droplets of molten tin. A first laser pulse flattens each one, and a stronger second pulse vaporizes it into a plasma that emits EUV light."
    },
    "why": {
-    "zh": "波長 13.5 奈米的光無法用一般燈泡或準分子雷射取得，量產曝光機改用雷射打錫滴產生電漿，曝光用的光全都從這裡來。",
+    "zh": "波長 13.5 奈米的光無法用一般燈泡或舊型曝光機的雷射取得，量產曝光機改用雷射打錫滴產生電漿，曝光用的光全都從這裡來。",
     "en": "Light at 13.5 nm cannot be obtained from ordinary lamps or excimer lasers. Production scanners instead fire a laser at tin droplets; the resulting plasma supplies all the exposure light."
    },
    "layer": "equipment",
@@ -1294,7 +1298,11 @@
      },
      "src": [
       "b1"
-     ]
+     ],
+     "like": {
+      "zh": "直徑約頭髮的三分之一，時速約 250 公里",
+      "en": "about a third as wide as a hair, at about 250 km/h"
+     }
     },
     {
      "label": {
@@ -1307,7 +1315,11 @@
      },
      "src": [
       "b11"
-     ]
+     ],
+     "like": {
+      "zh": "約太陽表面溫度的 40 倍",
+      "en": "about 40 times the temperature of the Sun's surface"
+     }
     },
     {
      "label": {
@@ -1321,7 +1333,11 @@
      "src": [
       "b1",
       "b11"
-     ]
+     ],
+     "like": {
+      "zh": "一根頭髮的寬度排得下 5,000 多個波長",
+      "en": "over 5,000 wavelengths fit across one hair"
+     }
     }
    ]
   },
@@ -1338,7 +1354,7 @@
    },
    "why": {
     "zh": "它是離電漿最近的光學元件，只要沾上幾奈米的污染就可能失效。要靠氫氣阻隔與調整光源條件來保護，壽命會影響機台可用時間。",
-    "en": "It is the optic closest to the plasma, and a few nanometres of contamination can ruin it. Hydrogen gas and tuned source conditions protect it, and its lifetime affects uptime."
+    "en": "It is the optic closest to the plasma, and a few nanometers of contamination can ruin it. Hydrogen gas and tuned source conditions protect it, and its lifetime affects uptime."
    },
    "layer": "equipment",
    "segments": [
@@ -1365,7 +1381,7 @@
      },
      "value": {
       "zh": "僅幾奈米的污染就可能毀掉鏡面",
-      "en": "Just a few nanometres of contamination can ruin it"
+      "en": "Just a few nanometers of contamination can ruin it"
      },
      "src": [
       "b9"
@@ -1446,8 +1462,8 @@
     "en": "The platform that holds the reticle and scans it at high speed. An EUV reticle is a multilayer reflector, not a transparent plate, and moves in step with the wafer."
    },
    "why": {
-    "zh": "光罩是晶片圖案的母版。載台只要和晶圓載台稍有不同步，圖案就會模糊或錯位，所以要在高加速度下維持奈米級同步。",
-    "en": "The reticle is the master copy of the chip pattern. Any mismatch with the wafer stage blurs or shifts it, so both must stay synchronised to the nanometre while accelerating hard."
+    "zh": "光罩是晶片圖案的母版。載台只要和晶圓載台稍有不同步，圖案就會模糊或錯位，所以要在高加速度下維持奈米級同步。新型 0.55 NA 機型在一個方向把圖案縮得更多（8 倍），同一張光罩一次只能印出原本一半的範圍，晶圓要曝兩倍次數，載台得跑得更快。",
+    "en": "The reticle is the master copy of the chip pattern. Any mismatch with the wafer stage blurs or shifts it, so both must stay synchronized to the nanometer while accelerating hard. The newer 0.55 NA tools shrink the pattern more in one direction (8x), so each shot covers only half the usual area. A wafer then needs twice as many shots, and the stages must move faster."
    },
    "layer": "equipment",
    "segments": [
@@ -1483,6 +1499,19 @@
     },
     {
      "label": {
+      "zh": "0.55 NA 每次曝光範圍",
+      "en": "Exposure field, 0.55 NA"
+     },
+     "value": {
+      "zh": "是 0.33 NA 機型的一半，一片晶圓的曝光次數約加倍",
+      "en": "Half that of 0.33 NA, so each wafer needs twice as many exposures"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
       "zh": "0.55 NA 光罩載台加速度",
       "en": "Reticle stage acceleration, 0.55 NA"
      },
@@ -1508,8 +1537,8 @@
     "en": "A train of ultra-precise mirrors that takes the pattern reflected off the reticle, shrinks it, and images it onto the resist-coated wafer."
    },
    "why": {
-    "zh": "能印出多細的線，主要由波長與數值孔徑決定。把 NA 從 0.33 提高到 0.55，需要更大、更重的鏡組，解析度也隨之提升。",
-    "en": "The finest printable line depends mainly on wavelength and numerical aperture. Raising NA from 0.33 to 0.55 needs larger, heavier optics and gives finer resolution."
+    "zh": "多數材料會吸收 EUV 光，所以整套用反射鏡而不用透鏡。能印出多細的線，主要由波長與數值孔徑（NA，鏡組收光的開口大小）決定。把 NA 從 0.33 提高到 0.55，需要更大、更重的鏡組，解析度也隨之提升。",
+    "en": "Most materials absorb EUV light, so the whole train uses mirrors, not lenses. The finest printable line depends mainly on wavelength and numerical aperture (NA, how wide an opening the optics gather light through). Raising NA from 0.33 to 0.55 needs larger, heavier optics and gives finer resolution."
    },
    "layer": "equipment",
    "segments": [
@@ -1585,11 +1614,15 @@
      },
      "value": {
       "zh": "定位到四分之一奈米，每秒檢查調整 20,000 次",
-      "en": "Positions to a quarter nanometre, checking and adjusting 20,000 times a second"
+      "en": "Positions to a quarter nanometer, checking and adjusting 20,000 times a second"
      },
      "src": [
       "b2"
-     ]
+     ],
+     "like": {
+      "zh": "約一個矽原子的寬度",
+      "en": "about the width of one silicon atom"
+     }
     },
     {
      "label": {
@@ -1615,7 +1648,11 @@
      },
      "src": [
       "b3"
-     ]
+     ],
+     "like": {
+      "zh": "平均約 16 秒完成一片",
+      "en": "one wafer about every 16 seconds"
+     }
     }
    ]
   },
@@ -1631,8 +1668,8 @@
     "en": "A large vacuum chamber around the whole light path, plus stiff structures that carry the mirrors and reference points, keeping source, optics and wafer in a controlled space."
    },
    "why": {
-    "zh": "EUV 光會被空氣和幾乎所有材料吸收，不抽真空就傳不到晶圓。支撐結構夠穩，鏡片與晶圓的相對位置才不會因振動跑掉。",
-    "en": "EUV light is absorbed by air and nearly all materials, so without vacuum it never reaches the wafer. Stable structures keep vibration from shifting mirrors against the wafer."
+    "zh": "EUV 光會被空氣和幾乎所有材料吸收，不抽掉空氣就傳不到晶圓；腔內只留很低壓的氫氣來保護鏡面。支撐結構夠穩，鏡片與晶圓的相對位置才不會因振動跑掉。",
+    "en": "EUV light is absorbed by air and nearly all materials, so without pumping out the air it never reaches the wafer. Only very low-pressure hydrogen is left inside to protect the mirrors. Stable structures keep vibration from shifting mirrors against the wafer."
    },
    "layer": "equipment",
    "segments": [
@@ -1646,12 +1683,17 @@
       "en": "Vacuum coverage"
      },
      "value": {
-      "zh": "從光源到晶圓的整條光路都在高真空中",
-      "en": "The whole light path, from source to wafer, is in high vacuum"
+      "zh": "從光源到晶圓的整條光路都抽掉空氣，只留約 5 帕的氫氣保護鏡面",
+      "en": "Air is pumped out of the whole path from source to wafer, leaving only about 5 Pa of hydrogen to protect the mirrors"
      },
      "src": [
-      "b2"
-     ]
+      "b2",
+      "b27"
+     ],
+     "like": {
+      "zh": "約是平常氣壓的兩萬分之一",
+      "en": "about 1/20,000 of normal air pressure"
+     }
     },
     {
      "label": {
@@ -1677,7 +1719,11 @@
      },
      "src": [
       "b13"
-     ]
+     ],
+     "like": {
+      "zh": "約 130 輛 1.5 公噸的小客車",
+      "en": "about 130 cars of 1.5 t each"
+     }
     }
    ]
   },
@@ -1754,7 +1800,7 @@
     "en": "The area with scanners and resist coating and developing tools. Wafers are coated, exposed and developed here to transfer the circuit pattern onto them."
    },
    "why": {
-    "zh": "每一層電路都要先在這裡定義圖形，後面的蝕刻與沉積才有依據。最細的層用 EUV，其餘多數層仍由 DUV 完成。",
+    "zh": "每一層電路都要先在這裡定義圖形，後面的蝕刻與沉積才有依據。最細的層用 EUV，其餘多數層仍由 DUV（深紫外光）機台完成。",
     "en": "Every layer is first defined here, which guides the later etching and deposition. The most intricate layers use EUV, while most others are still printed with DUV."
    },
    "layer": "equipment",
@@ -1817,7 +1863,7 @@
     "en": "Plasma gases or liquid chemicals remove material not protected by resist, so the developed pattern is actually carved into the film or silicon."
    },
    "why": {
-    "zh": "曝光只是畫出圖樣，蝕刻才把它變成立體結構。3D NAND 這類堆疊很高的元件，要挖出又深又直的孔，難度特別高。",
+    "zh": "曝光只是畫出圖樣，蝕刻才把它變成立體結構。3D NAND（立體堆疊的快閃記憶體）這類堆疊很高的元件，要挖出又深又直的孔，難度特別高。",
     "en": "Exposure only draws the pattern; etching turns it into a 3D structure. Tall stacked devices such as 3D NAND need very deep, straight holes, which is especially hard."
    },
    "layer": "equipment",
@@ -1874,12 +1920,12 @@
     "en": "Deposition bay"
    },
    "what": {
-    "zh": "在晶圓表面長出或鍍上導電、絕緣、半導體薄膜，常見做法有化學氣相沉積、物理氣相沉積與原子層沉積。",
-    "en": "Conducting, insulating or semiconducting films are formed on the wafer, commonly by chemical vapour, physical vapour or atomic layer deposition."
+    "zh": "在晶圓表面長出或鍍上導電、絕緣、半導體薄膜，常見做法有化學氣相沉積、物理氣相沉積與原子層沉積。原子層沉積每一輪長滿一層就停，重複幾輪就決定厚度。",
+    "en": "Conducting, insulating or semiconducting films are formed on the wafer, commonly by chemical vapor, physical vapor or atomic layer deposition. Each atomic layer deposition cycle stops once one layer is full, so the number of cycles sets the thickness."
    },
    "why": {
-    "zh": "電晶體與金屬導線都是一層層薄膜堆出來的。結構越立體、越細小，越需要厚度精準、能均勻包覆側壁的鍍膜方法。",
-    "en": "Transistors and metal wiring are built up film by film. The smaller and more 3D the structure, the more it needs films of exact thickness that coat sidewalls evenly."
+    "zh": "電晶體與金屬導線都是一層層薄膜堆出來的。結構越立體、越細小，越需要厚度精準、能均勻包覆側壁的鍍膜方法。另一道關鍵步驟是離子佈植：把少量雜質原子加速打進矽裡，改變指定區域的導電特性，電晶體就靠它形成（園區模型沒有單獨畫出這一區）。",
+    "en": "Transistors and metal wiring are built up film by film. The smaller and more 3D the structure, the more it needs films of exact thickness that coat sidewalls evenly. Another key step is doping by ion implantation: small numbers of other atoms are shot into chosen areas of the silicon to change how they conduct, which is what forms transistors. The campus model does not show this area separately."
    },
    "layer": "equipment",
    "segments": [
@@ -1924,6 +1970,19 @@
      "src": [
       "b14"
      ]
+    },
+    {
+     "label": {
+      "zh": "摻雜方式（離子佈植）",
+      "en": "How doping is done (ion implantation)"
+     },
+     "value": {
+      "zh": "雜質離子經電場加速打進晶圓，之後加熱修復晶格、讓雜質發揮作用",
+      "en": "Charged dopant atoms are accelerated into the wafer; heating then repairs the crystal and activates them"
+     },
+     "src": [
+      "b28"
+     ]
     }
    ]
   },
@@ -1936,11 +1995,11 @@
    },
    "what": {
     "zh": "化學機械研磨用研磨墊和研磨液把表面磨平；清洗機則用化學液、純水與刷子，去除顆粒與殘留物。",
-    "en": "Chemical mechanical planarisation flattens the surface with a pad and slurry; cleaners remove particles and residues with chemicals, pure water and brushes."
+    "en": "Chemical mechanical planarization flattens the surface with a pad and slurry; cleaners remove particles and residues with chemicals, pure water and brushes."
    },
    "why": {
     "zh": "表面不平，下一層曝光就無法清楚對焦；一顆微粒也可能讓電路短路或斷線。所以磨平與清洗會在各層之間一再出現。",
-    "en": "An uneven surface keeps the next exposure from focusing, and one particle can short or break a circuit. So planarising and cleaning recur between layers."
+    "en": "An uneven surface keeps the next exposure from focusing, and one particle can short or break a circuit. So planarizing and cleaning recur between layers."
    },
    "layer": "equipment",
    "segments": [
@@ -2057,7 +2116,7 @@
     "en": "Overhead transport (AMHS)"
    },
    "what": {
-    "zh": "沿天花板軌道行走的無人天車，吊運裝晶圓的密閉晶圓盒（FOUP），依派工系統指示送到各台機器。",
+    "zh": "沿天花板軌道行走的無人天車，吊運裝晶圓的密閉晶圓傳送盒（FOUP），依派工系統指示送到各台機器。",
     "en": "Driverless vehicles on ceiling tracks carry sealed wafer pods (FOUPs) to each tool, following instructions from the dispatching system."
    },
    "why": {
@@ -2211,8 +2270,8 @@
       "en": "CoWoS status (announced 2026)"
      },
      "value": {
-      "zh": "已量產 5.5 倍光罩尺寸",
-      "en": "Producing the 5.5-reticle size"
+      "zh": "已量產 5.5 倍光罩尺寸的封裝（一次曝光最大面積的 5.5 倍）",
+      "en": "Producing packages 5.5 times the reticle size (the largest area a scanner prints in one shot)"
      },
      "src": [
       "b24"
@@ -2300,95 +2359,95 @@
   {
    "part": "drive-laser",
    "text": {
-    "zh": "旅程從能量開始。這套雷射把微弱的脈衝放大一萬倍以上，準備瞄準每秒飛過的五萬顆錫滴。",
-    "en": "The journey starts with energy. This laser amplifies a faint pulse more than ten thousand times, ready to strike 50,000 tin droplets a second."
+    "zh": "手機裡的晶片，是用光把電路一層層「印」上去的，這台機器專印最細的線。第一步是造光：強力雷射先就位，準備打一顆顆小錫滴。",
+    "en": "The chips in your phone are printed with light, layer by layer, and this machine prints the finest lines. Step one is making that light: a powerful laser gets ready to hit tiny drops of tin."
    }
   },
   {
    "part": "tin-source",
    "text": {
-    "zh": "每顆錫滴要挨兩下：先被壓扁，再被打成約攝氏二十二萬度的電漿，放出 13.5 奈米的 EUV 光。",
-    "en": "Each droplet is hit twice: flattened first, then turned into a plasma of about 220,000 °C that gives off 13.5 nm EUV light."
+    "zh": "錫滴每秒飛過約五萬顆，每顆挨兩下雷射：先打扁，再打成超高溫的發光氣體，放出眼睛看不見的極紫外光。",
+    "en": "About 50,000 tin droplets fly past each second. Each is hit twice: flattened first, then turned into a super-hot glowing gas that gives off light our eyes cannot see."
    }
   },
   {
    "part": "collector",
    "text": {
-    "zh": "電漿的光往四面八方散開，集光鏡把它收回並聚焦。它離錫滴很近，乾淨與否關係到機台能運轉多久。",
-    "en": "The plasma shines in all directions, and the collector gathers and focuses it. Sitting close to the tin, its cleanliness decides how long the tool can run."
+    "zh": "這種光像燈泡一樣往四面八方散開，這面大鏡子把它收回來，集中送往同一個方向。鏡面要很乾淨，機器才能一直運轉。",
+    "en": "The light spreads in every direction, like light from a bulb. This large mirror gathers it and sends it one way. The mirror must stay very clean for the machine to keep running."
    }
   },
   {
    "part": "reticle-stage",
    "text": {
-    "zh": "光整理均勻後照到光罩。EUV 光罩像一面帶圖案的鏡子，一邊掃描、一邊把電路圖反射出去。",
-    "en": "Evened out, the light reaches the reticle. An EUV reticle works like a patterned mirror, reflecting the circuit while it scans."
+    "zh": "整理均勻的光照到光罩上。光罩就是電路的底片，不過它像一面有圖案的鏡子，一邊移動，一邊把電路圖反射出去。",
+    "en": "The evened-out light reaches the reticle, the master stencil of the circuit. It works like a patterned mirror, reflecting the design while it moves."
    }
   },
   {
    "part": "projection",
    "text": {
-    "zh": "接著由一連串反射鏡把圖案縮小。0.33 NA 機型解析度 13 奈米，0.55 NA 機型提高到 8 奈米。",
-    "en": "A series of mirrors then shrinks the pattern. The 0.33 NA systems resolve 13 nm; the 0.55 NA systems reach 8 nm."
+    "zh": "接著一串鏡子把圖案縮小。鏡子收光的開口越大（叫數值孔徑），線就印得越細：一般機型可印 13 奈米，大開口的新型可印 8 奈米。",
+    "en": "Mirrors then shrink the pattern. A wider opening for light, called numerical aperture, prints finer lines: 13 nm on standard tools and 8 nm on the new wide-opening ones."
    }
   },
   {
    "part": "wafer-stage",
    "text": {
-    "zh": "最後落在晶圓上。一個載台曝光時，另一個同時量測下一片，讓高精度與高產能可以兼顧。",
-    "en": "Finally it lands on the wafer. While one stage exposes, the other measures the next wafer, combining precision with output."
+    "zh": "縮小的圖案落在晶圓上，也就是做晶片的圓形矽片。放晶圓的平台有兩個：一個照光時，另一個先量好下一片，不必空等。",
+    "en": "The shrunken pattern lands on the wafer, a round slice of silicon. There are two wafer tables: while one is exposed, the other measures the next wafer, so there is no idle wait."
    }
   },
   {
    "part": "amhs",
    "text": {
-    "zh": "走出曝光機看整座廠。天車把晶圓盒沿著天花板軌道送往下一台機器，晶圓在各區之間一再往返。",
-    "en": "Step out into the fab. Overhead vehicles carry wafer pods along ceiling tracks to the next tool, and wafers circle between bays again and again."
+    "zh": "走出這台機器看整座工廠。天花板上的無人小車，把裝晶圓的密閉盒子送到下一站；同一片晶圓要在各區之間來回很多次。",
+    "en": "Step out into the factory. Driverless carts on ceiling tracks take sealed boxes of wafers to the next stop, and each wafer goes round the areas many times."
    }
   },
   {
    "part": "bay-etch",
    "text": {
-    "zh": "曝光畫好的圖案要靠蝕刻刻進材料。沉積、微影、蝕刻這些步驟重複數百次，晶片才一層層長出來。",
-    "en": "Etching carves the exposed pattern into the material. Deposition, lithography and etch repeat hundreds of times to build the chip layer by layer."
+    "zh": "剛剛只是把圖案印在表面，蝕刻才真的刻下去。之後還要鋪薄膜、打入雜質改變導電性，這些步驟重複幾百次，晶片才完成。",
+    "en": "Printing only marks the surface; etching actually carves it. Films are added and other atoms shot in to change conduction. These steps repeat hundreds of times to finish a chip."
    }
   },
   {
    "part": "packaging-line",
    "text": {
-    "zh": "晶圓完成後切成裸晶。先進封裝把運算晶片與記憶體緊密接在一起，成為伺服器裡看到的那顆大晶片。",
-    "en": "Finished wafers are diced. Advanced packaging joins compute dies and memory tightly into the large chip you find in a server."
+    "zh": "晶圓做好後切成一顆顆晶片。運算晶片和記憶體可以緊緊裝在一起，資料往返更快，AI 伺服器裡的大晶片就是這樣做的。",
+    "en": "Finished wafers are cut into chips. Compute chips and memory can be packed tightly together so data moves faster. That is how the large chips in AI servers are made."
    }
   }
  ],
  "quiz": [
   {
    "q": {
-    "zh": "EUV 曝光機的整條光路為什麼要在真空中？",
-    "en": "Why must the whole EUV light path be in vacuum?"
+    "zh": "如果曝光機的光路裡漏進空氣，晶圓收到的 EUV 光會大減。主要原因是什麼？",
+    "en": "If air leaks into the light path, far less EUV light reaches the wafer. What is the main reason?"
    },
    "options": [
     {
-     "zh": "降低機台運轉時的噪音",
-     "en": "To reduce the noise of the machine"
+     "zh": "空氣讓錫滴飛得變慢了",
+     "en": "Air slows the tin droplets"
     },
     {
-     "zh": "空氣會吸收 EUV 光",
-     "en": "Air absorbs EUV light"
+     "zh": "空氣沿路把光吸收掉了",
+     "en": "Air soaks up the light"
     },
     {
-     "zh": "讓晶圓載台可以浮起來",
-     "en": "So the wafer stage can levitate"
+     "zh": "空氣把光變成了可見光",
+     "en": "Air makes the light visible"
     },
     {
-     "zh": "讓雷射脈衝跑得更快",
-     "en": "So laser pulses travel faster"
+     "zh": "水氣讓光阻提早曝了光",
+     "en": "Moisture exposes the resist"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "EUV 光幾乎會被所有材料吸收，連空氣也是，因此從光源到晶圓都要抽成高真空。",
-    "en": "EUV is absorbed by almost everything, air included, so the path from source to wafer is kept in high vacuum."
+    "zh": "EUV 光幾乎會被所有物質吸收，空氣也是，所以光路要抽掉空氣，只留很低壓的氫氣保護鏡面。錫滴變慢解釋不了已經發出的光為何半路消失。",
+    "en": "Almost everything absorbs EUV light, air included, so the air is pumped out and only very low-pressure hydrogen stays. Slower droplets would not explain light vanishing along the way."
    }
   },
   {
@@ -2398,26 +2457,26 @@
    },
    "options": [
     {
-     "zh": "把晶圓表面加熱到定溫",
-     "en": "Heats the wafer surface to a set point"
+     "zh": "把錫滴直接汽化成電漿",
+     "en": "Turns the drop into plasma"
     },
     {
-     "zh": "清除集光鏡上的錫污染",
+     "zh": "清掉集光鏡上的錫污染",
      "en": "Cleans tin off the collector"
     },
     {
-     "zh": "量測光罩目前的位置",
-     "en": "Measures where the reticle is"
+     "zh": "把晶圓表面先加熱到定溫",
+     "en": "Warms the wafer to a set point"
     },
     {
-     "zh": "把錫滴壓扁成鬆餅狀",
-     "en": "Flattens the tin droplet like a pancake"
+     "zh": "先把錫滴壓成扁扁的形狀",
+     "en": "Flattens the tin droplet first"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "先用低強度脈衝把錫滴壓扁，再用較強的主脈衝把它汽化成放出 EUV 光的電漿。",
-    "en": "A low-intensity pulse flattens the droplet, then a stronger main pulse vaporises it into a plasma that emits EUV."
+    "zh": "第一道較弱的脈衝先把錫滴壓扁，讓第二道較強的脈衝更好打中，再汽化成發出 EUV 光的電漿。直接變電漿是第二道做的事。",
+    "en": "A weaker first pulse flattens the droplet so the stronger second one can turn it into glowing plasma. Making the plasma is the job of the second pulse, not the first."
    }
   },
   {
@@ -2427,90 +2486,90 @@
    },
    "options": [
     {
-     "zh": "透鏡材料會把 EUV 光吸收掉",
-     "en": "Lens materials would absorb the EUV light"
+     "zh": "透鏡材料會把這種光吸掉",
+     "en": "Lenses would absorb the light"
     },
     {
-     "zh": "反射鏡的價格比透鏡便宜",
-     "en": "Mirrors cost less than lenses"
+     "zh": "反射鏡比透鏡便宜得多",
+     "en": "Mirrors cost far less to make"
     },
     {
-     "zh": "透鏡無法放進大型機台",
-     "en": "Lenses do not fit in large machines"
+     "zh": "透鏡做不出這麼大的尺寸",
+     "en": "Lenses cannot be made so big"
     },
     {
-     "zh": "反射鏡完全不需要對準",
-     "en": "Mirrors never need alignment"
+     "zh": "反射鏡不太需要對準位置",
+     "en": "Mirrors need little alignment"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "多數材料都吸收 EUV 光，所以改用鉬與矽交疊的多層膜反射鏡來導引光線。",
-    "en": "Most materials absorb EUV, so multilayer Mo/Si mirrors guide the light instead."
+    "zh": "多數材料會吸收 EUV 光，光穿不過透鏡，所以改用鉬和矽交疊的多層反射鏡。反射鏡並沒有比較便宜，表面精度要求反而極高。",
+    "en": "Most materials absorb EUV light, so it cannot pass through a lens; layered mirrors guide it instead. The mirrors are not the cheap option: their surfaces must be extremely precise."
    }
   },
   {
    "q": {
-    "zh": "0.55 NA 的 EUV 機型相較 0.33 NA 機型，主要改變是什麼？",
-    "en": "What mainly changes from 0.33 NA to 0.55 NA EUV?"
+    "zh": "0.55 NA 的 EUV 機型和 0.33 NA 機型相比，主要差在哪裡？",
+    "en": "What is the main difference between 0.55 NA and 0.33 NA EUV tools?"
    },
    "options": [
     {
-     "zh": "改用波長更長的光源",
-     "en": "It switches to a longer wavelength"
+     "zh": "換成波長更短的光源",
+     "en": "It uses a shorter wavelength"
     },
     {
-     "zh": "改用直徑更大的晶圓",
-     "en": "It moves to larger wafers"
+     "zh": "換成直徑更大的晶圓",
+     "en": "It takes much larger wafers"
     },
     {
-     "zh": "解析度提高、線條更細",
-     "en": "It resolves finer features"
+     "zh": "收光開口變大、線更細",
+     "en": "A wider opening, finer lines"
     },
     {
-     "zh": "不必再於真空中曝光",
-     "en": "It no longer needs vacuum"
+     "zh": "不再需要在真空中曝光",
+     "en": "It no longer needs a vacuum"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "兩者都用 13.5 奈米的光；數值孔徑提高後，解析度由 13 奈米細到 8 奈米。",
-    "en": "Both use 13.5 nm light; the higher aperture improves resolution from 13 nm to 8 nm."
+    "zh": "兩種機型用的都是 13.5 奈米的光，不是換光源。差別是鏡組收光的開口（數值孔徑）從 0.33 放大到 0.55，解析度由 13 奈米細到 8 奈米。",
+    "en": "Both use the same 13.5 nm light, so the source is not the change. The optics gather light through a wider opening, and resolution improves from 13 nm to 8 nm."
    }
   },
   {
    "q": {
-    "zh": "0.55 NA 機型為什麼需要更快的光罩與晶圓載台？",
-    "en": "Why do 0.55 NA systems need faster reticle and wafer stages?"
+    "zh": "0.55 NA 機型每次曝光的範圍只有舊機型的一半。要讓每小時處理的晶圓不減少，最需要什麼改變？",
+    "en": "A 0.55 NA tool exposes half the area per shot. To keep wafers per hour, what must change most?"
    },
    "options": [
     {
-     "zh": "因為光源波長變得更短",
-     "en": "Because the wavelength got shorter"
+     "zh": "改用波長更長的光源",
+     "en": "Use light of longer wavelength"
     },
     {
-     "zh": "因為光阻必須加熱更久",
-     "en": "Because resist must bake longer"
+     "zh": "讓兩種載台移動得更快",
+     "en": "Move both stages much faster"
     },
     {
-     "zh": "因為晶圓盒改裝得更多片",
-     "en": "Because pods hold more wafers"
+     "zh": "把晶圓尺寸改得更小些",
+     "en": "Switch to smaller wafers"
     },
     {
-     "zh": "因為每次曝光範圍只有一半",
-     "en": "Because each exposure field is half as large"
+     "zh": "省略曝光前的位置量測",
+     "en": "Skip the position measurement"
     }
    ],
-   "answer": 3,
+   "answer": 1,
    "why": {
-    "zh": "變形光學使曝光範圍減半，一片晶圓要曝兩倍次數，載台要更快才能維持產能。",
-    "en": "Anamorphic optics halve the field, so a wafer needs twice the exposures; faster stages protect output."
+    "zh": "範圍減半，同一片晶圓要曝光的次數約加倍，光罩和晶圓載台都得跑得更快。省略量測會讓上下層對不準，換小晶圓則每片產出更少。",
+    "en": "Half the area means about twice the shots per wafer, so both stages must move faster. Skipping measurement would misalign layers, and smaller wafers yield fewer chips each."
    }
   },
   {
    "q": {
-    "zh": "雙晶圓載台（TWINSCAN）的主要用意是什麼？",
-    "en": "What is the main point of the dual wafer stage (TWINSCAN)?"
+    "zh": "雙晶圓載台的主要用意是什麼？",
+    "en": "What is the main point of having two wafer stages?"
    },
    "options": [
     {
@@ -2518,109 +2577,109 @@
      "en": "Expose two wafers at once"
     },
     {
-     "zh": "一片曝光時先量測下一片",
-     "en": "Measure the next wafer while one is exposed"
+     "zh": "一片曝光時先量下一片",
+     "en": "Measure one as one is exposed"
     },
     {
-     "zh": "讓一個載台當備品使用",
-     "en": "Keep one stage as a spare"
+     "zh": "讓其中一個載台當備用品",
+     "en": "Keep one stage as a spare part"
     },
     {
-     "zh": "分別處理晶圓的正反面",
-     "en": "Process the front and back separately"
+     "zh": "分別處理晶圓正反面",
+     "en": "Handle front and back sides"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "量測和曝光同時進行，換片時直接交換，減少機器空等。",
-    "en": "Measuring runs in parallel with exposure, then the stages swap, cutting idle time."
+    "zh": "量測和曝光同時進行，換片時兩個載台直接交換，少了空等的時間。一次仍然只有一片在曝光，不是兩片一起曝。",
+    "en": "Measuring runs alongside exposure, and the stages then swap, which cuts waiting. Only one wafer is exposed at a time, so it is not two exposures at once."
    }
   },
   {
    "q": {
     "zh": "原子層沉積（ALD）是怎麼控制薄膜厚度的？",
-    "en": "How does atomic layer deposition control film thickness?"
+    "en": "How does atomic layer deposition (ALD) control film thickness?"
    },
    "options": [
     {
-     "zh": "調整研磨墊往下壓的力道",
-     "en": "By changing polishing pad pressure"
+     "zh": "拉長反應氣體通入時間",
+     "en": "By letting gas flow longer"
     },
     {
-     "zh": "改變曝光時使用的光量",
+     "zh": "沉積太厚後再磨到剛好",
+     "en": "By growing extra, then polishing"
+    },
+    {
+     "zh": "調整曝光時打下的光量",
      "en": "By changing the exposure dose"
     },
     {
-     "zh": "控制反應循環重複的次數",
-     "en": "By the number of reaction cycles"
-    },
-    {
-     "zh": "改變晶圓盒停放的時間",
-     "en": "By how long the pod is stored"
+     "zh": "控制反應循環重複幾次",
+     "en": "By the number of cycles run"
     }
    ],
-   "answer": 2,
+   "answer": 3,
    "why": {
-    "zh": "ALD 每個循環形成受自我限制的一層，重複幾次就決定厚度。",
-    "en": "Each self-limiting ALD cycle adds one layer, so the cycle count sets the thickness."
+    "zh": "原子層沉積每一輪只長一層，長滿就停，所以重複幾輪就決定多厚。單靠拉長通氣時間，那一層不會一直變厚。",
+    "en": "Each cycle grows one layer and then stops by itself, so the cycle count sets the thickness. Simply flowing gas for longer does not keep thickening that layer."
    }
   },
   {
    "q": {
     "zh": "化學機械研磨（CMP）主要解決什麼問題？",
-    "en": "What problem does chemical mechanical planarisation mainly solve?"
+    "en": "What problem does chemical mechanical planarization (CMP) mainly solve?"
    },
    "options": [
     {
      "zh": "把晶圓表面磨平以利下一層",
-     "en": "Flattens the surface for the next layer"
+     "en": "Flattens it for the next layer"
     },
     {
      "zh": "把電路圖案曝光到光阻上",
-     "en": "Exposes the circuit onto resist"
+     "en": "Exposes patterns onto resist"
     },
     {
-     "zh": "把雜質離子打進矽晶格裡",
-     "en": "Implants dopant ions into silicon"
+     "zh": "把雜質離子打進矽晶格裡面",
+     "en": "Implants dopants into silicon"
     },
     {
      "zh": "把晶圓切割成一顆顆裸晶",
-     "en": "Cuts the wafer into dies"
+     "en": "Cuts the wafer into single dies"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "CMP 用研磨墊與研磨液移除多餘材料，做出平坦表面。",
-    "en": "CMP uses a pad and slurry to remove excess material and leave a smooth surface."
+    "zh": "一層層疊上去表面會高低不平，下一次曝光難以對焦，所以要用研磨墊和研磨液磨平。打入雜質離子是離子佈植，用來改變導電性。",
+    "en": "Stacked layers leave bumps that upset focus, so a pad and slurry polish the wafer flat. Shooting in dopants is ion implantation, which changes how silicon conducts."
    }
   },
   {
    "q": {
-    "zh": "晶圓廠的天車主要搬運什麼？",
-    "en": "What do the overhead vehicles in a fab mainly carry?"
+    "zh": "晶圓廠用天花板上的天車搬晶圓盒，而不是由作業員推車。最合理的理由是什麼？",
+    "en": "Why do fabs move wafer pods with overhead vehicles instead of carts pushed by people?"
    },
    "options": [
     {
-     "zh": "封裝完成、準備出貨的晶片",
-     "en": "Packaged chips ready to ship"
+     "zh": "往返次數多，少帶灰塵又省地",
+     "en": "Less dust and floor space used"
     },
     {
-     "zh": "裝著晶圓的密閉晶圓盒",
-     "en": "Sealed pods holding wafers"
+     "zh": "天車能在搬運途中順便蝕刻",
+     "en": "Vehicles etch wafers en route"
     },
     {
-     "zh": "更換用的大型反射鏡組",
-     "en": "Replacement mirror assemblies"
+     "zh": "晶圓要靠天花板的燈持續照光",
+     "en": "Wafers need light from above"
     },
     {
-     "zh": "廠務層排出的廢氣鋼瓶",
-     "en": "Exhaust gas cylinders"
+     "zh": "一盒晶圓重到沒有人搬得動",
+     "en": "A pod is far too heavy to lift"
     }
    ],
-   "answer": 1,
+   "answer": 0,
    "why": {
-    "zh": "天車吊運 FOUP，把晶圓在機台與儲位之間移動。",
-    "en": "The hoists carry FOUPs, moving wafers between tools and storage."
+    "zh": "晶圓要在機台間往返很多次，自動搬運較少帶入灰塵，也不占走道。天車只負責搬運，蝕刻是在機台裡做的；重量並不是主要理由。",
+    "en": "Wafers travel between tools many times, and automation brings less dust and frees floor space. Vehicles only carry pods; etching happens inside tools, and weight is not the reason."
    }
   },
   {
@@ -2630,26 +2689,26 @@
    },
    "options": [
     {
-     "zh": "在晶圓上畫出最細的線路",
-     "en": "Draws the finest lines on a wafer"
+     "zh": "在晶圓上印出更細的線路",
+     "en": "Prints finer lines on a wafer"
+    },
+    {
+     "zh": "替單顆晶片套上保護外殼",
+     "en": "Puts one chip in a sturdy case"
     },
     {
      "zh": "把矽砂提煉成高純度晶棒",
-     "en": "Refines sand into silicon ingots"
+     "en": "Grows silicon ingots from pure sand"
     },
     {
-     "zh": "回收無塵室使用過的純水",
-     "en": "Recycles cleanroom water"
-    },
-    {
-     "zh": "把多顆裸晶緊密整合在一起",
-     "en": "Integrates several dies closely together"
+     "zh": "把多顆裸晶靠近接在一起",
+     "en": "Joins several dies side by side"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "CoWoS 屬於先進封裝，把運算晶粒與 HBM 等整合在同一封裝中。",
-    "en": "CoWoS is advanced packaging that brings compute dies and HBM into one package."
+    "zh": "CoWoS 把運算晶片和高頻寬記憶體緊密排在同一個封裝裡，縮短資料往返距離。它不只是套上保護外殼，重點在晶片之間的連接。",
+    "en": "CoWoS places compute dies and fast memory close together in one package, shortening the data path. It is more than a protective case: the point is linking the chips."
    }
   }
  ],
@@ -2677,32 +2736,43 @@
   {
    "term": {
     "zh": "極紫外光",
-    "en": "EUV"
+    "en": "EUV (extreme ultraviolet light)"
    },
    "def": {
     "zh": "波長 13.5 奈米的光，用來印最先進晶片中最精細的層。",
     "en": "Light of 13.5 nm wavelength, used for the most intricate layers of leading chips."
-   }
+   },
+   "alias": [
+    "extreme ultraviolet",
+    "EUV 光"
+   ]
   },
   {
    "term": {
     "zh": "深紫外光",
-    "en": "DUV"
+    "en": "DUV (deep ultraviolet light)"
    },
    "def": {
     "zh": "波長比 EUV 長的紫外光，例如 248 或 193 奈米；用它曝光的 DUV 微影仍負責多數層。",
     "en": "Ultraviolet light of longer wavelength than EUV, such as 248 or 193 nm; DUV lithography still prints most layers."
-   }
+   },
+   "alias": [
+    "deep ultraviolet"
+   ]
   },
   {
    "term": {
     "zh": "數值孔徑",
-    "en": "Numerical aperture (NA)"
+    "en": "NA (numerical aperture)"
    },
    "def": {
-    "zh": "光學系統收集與聚焦光線能力的指標，越大通常能印得越細。",
-    "en": "A measure of how much light optics can gather and focus; higher usually means finer printing."
-   }
+    "zh": "鏡頭或鏡組收光開口大小的指標；數字越大，通常能印出越細的線。",
+    "en": "A measure of how wide an opening the optics gather light through; a higher value usually prints finer lines."
+   },
+   "alias": [
+    "numerical aperture",
+    "NA"
+   ]
   },
   {
    "term": {
@@ -2717,12 +2787,16 @@
   {
    "term": {
     "zh": "光罩",
-    "en": "Reticle / photomask"
+    "en": "Reticle (photomask)"
    },
    "def": {
-    "zh": "帶有電路圖案的母版；EUV 光罩以反射方式運作。",
+    "zh": "電路圖案的母版，像底片；EUV 光罩用反射的方式運作。",
     "en": "The master plate carrying the circuit pattern; EUV reticles work by reflection."
-   }
+   },
+   "alias": [
+    "photomask",
+    "reticle"
+   ]
   },
   {
    "term": {
@@ -2741,7 +2815,7 @@
    },
    "def": {
     "zh": "氣體或物質被高能量游離後的狀態，可放光也可用於蝕刻。",
-    "en": "Matter ionised by high energy; it can emit light or be used to etch."
+    "en": "Matter ionized by high energy; it can emit light or be used to etch."
    }
   },
   {
@@ -2777,12 +2851,15 @@
   {
    "term": {
     "zh": "原子層沉積",
-    "en": "ALD"
+    "en": "ALD (atomic layer deposition)"
    },
    "def": {
-    "zh": "以交替通入反應物的方式，一層原子、一層原子長出薄膜。",
-    "en": "Growing a film one atomic layer at a time by alternating reactant pulses."
-   }
+    "zh": "輪流通入不同的反應氣體，一次只長一層原子，長滿就停。",
+    "en": "Growing a film one atomic layer at a time by alternating gas pulses; each step stops once the layer is full."
+   },
+   "alias": [
+    "atomic layer deposition"
+   ]
   },
   {
    "term": {
@@ -2797,12 +2874,15 @@
   {
    "term": {
     "zh": "化學機械研磨",
-    "en": "CMP"
+    "en": "CMP (chemical mechanical planarization)"
    },
    "def": {
     "zh": "同時用化學作用與機械研磨把晶圓表面磨平。",
     "en": "Flattening the wafer with combined chemical action and mechanical polishing."
-   }
+   },
+   "alias": [
+    "chemical mechanical planarization"
+   ]
   },
   {
    "term": {
@@ -2817,22 +2897,31 @@
   {
    "term": {
     "zh": "晶圓傳送盒",
-    "en": "FOUP"
+    "en": "FOUP (front-opening unified pod)"
    },
    "def": {
     "zh": "300 mm 晶圓使用的前開式密閉盒，保護晶圓並讓機台自動取放。",
     "en": "A sealed front-opening pod for 300 mm wafers that protects them and allows automatic loading."
-   }
+   },
+   "alias": [
+    "晶圓盒",
+    "wafer pod",
+    "front-opening unified pod"
+   ]
   },
   {
    "term": {
     "zh": "自動化物料搬運系統",
-    "en": "AMHS"
+    "en": "AMHS (automated material handling system)"
    },
    "def": {
     "zh": "晶圓廠內自動運送與暫存晶圓盒的系統，包含天車。",
     "en": "The automated system, including overhead hoists, that moves and stores pods in a fab."
-   }
+   },
+   "alias": [
+    "天車",
+    "automated material handling system"
+   ]
   },
   {
    "term": {
@@ -2846,23 +2935,31 @@
   },
   {
    "term": {
-    "zh": "裸晶",
-    "en": "Die"
+    "zh": "裸晶（也稱晶粒）",
+    "en": "Die (bare die)"
    },
    "def": {
     "zh": "從晶圓切下、尚未封裝的單顆晶片。",
-    "en": "A single chip cut from a wafer before packaging."
-   }
+    "en": "A single chip cut from the wafer, not yet packaged."
+   },
+   "alias": [
+    "裸晶",
+    "晶粒",
+    "dies"
+   ]
   },
   {
    "term": {
     "zh": "高頻寬記憶體",
-    "en": "HBM"
+    "en": "HBM (high-bandwidth memory)"
    },
    "def": {
     "zh": "把多顆 DRAM 堆疊起來、資料傳輸寬度很大的記憶體。",
     "en": "Memory made of stacked DRAM dies with a very wide data path."
-   }
+   },
+   "alias": [
+    "high-bandwidth memory"
+   ]
   },
   {
    "term": {
@@ -2873,6 +2970,397 @@
     "zh": "放在裸晶與基板之間、提供高密度連線的元件。",
     "en": "A layer between dies and substrate that provides dense wiring."
    }
+  },
+  {
+   "term": {
+    "zh": "曝光機（微影機）",
+    "en": "Scanner (lithography machine)"
+   },
+   "def": {
+    "zh": "用光把光罩上的電路圖案印到晶圓上的機器，不是掃描文件用的掃描器。",
+    "en": "The machine that prints the reticle pattern onto wafers with light; it is not a document scanner."
+   },
+   "alias": [
+    "曝光機",
+    "微影機",
+    "scanner",
+    "lithography machine"
+   ]
+  },
+  {
+   "term": {
+    "zh": "光罩尺寸",
+    "en": "Reticle size"
+   },
+   "def": {
+    "zh": "曝光機一次曝光最多能印出的面積，也是單顆晶片大小的上限。",
+    "en": "The largest area a scanner can print in one shot, which also limits how big one die can be."
+   },
+   "alias": [
+    "reticle size"
+   ]
+  },
+  {
+   "term": {
+    "zh": "先進封裝（CoWoS）",
+    "en": "Advanced packaging (CoWoS)"
+   },
+   "def": {
+    "zh": "把多顆裸晶靠得很近地接成一個封裝的技術；CoWoS 是台積電的一種做法。",
+    "en": "Techniques that join several dies closely in one package; CoWoS is one TSMC version."
+   },
+   "alias": [
+    "先進封裝",
+    "CoWoS",
+    "advanced packaging"
+   ]
+  },
+  {
+   "term": {
+    "zh": "晶圓代工",
+    "en": "Foundry"
+   },
+   "def": {
+    "zh": "依照客戶設計替人製造晶片的服務或公司。",
+    "en": "A service or company that manufactures chips to customers’ designs."
+   },
+   "alias": [
+    "代工",
+    "foundry"
+   ]
+  },
+  {
+   "term": {
+    "zh": "化學氣相沉積",
+    "en": "CVD (chemical vapor deposition)"
+   },
+   "def": {
+    "zh": "讓氣體在晶圓表面反應或分解，長出固態薄膜。",
+    "en": "Growing a solid film as gases react or break down on the wafer surface."
+   },
+   "alias": [
+    "CVD",
+    "chemical vapor deposition"
+   ]
+  },
+  {
+   "term": {
+    "zh": "物理氣相沉積",
+    "en": "PVD (physical vapor deposition)"
+   },
+   "def": {
+    "zh": "在真空中把靶材原子打出或蒸發，讓它落在晶圓上成膜。",
+    "en": "Forming a film by knocking or evaporating atoms off a source in vacuum so they settle on the wafer."
+   },
+   "alias": [
+    "PVD",
+    "physical vapor deposition",
+    "physical vapor"
+   ]
+  },
+  {
+   "term": {
+    "zh": "離子佈植",
+    "en": "Ion implantation"
+   },
+   "def": {
+    "zh": "最常用的摻雜方法：把雜質原子帶電後加速打進矽裡，改變指定區域的導電特性，之後要加熱修復晶格，並讓雜質發揮作用。",
+    "en": "The most widely used doping method: charged dopant atoms are shot into silicon to change how chosen regions conduct, then heating repairs the crystal and activates them."
+   },
+   "alias": [
+    "摻雜",
+    "離子植入",
+    "doping"
+   ]
+  },
+  {
+   "term": {
+    "zh": "曝光劑量",
+    "en": "Exposure dose"
+   },
+   "def": {
+    "zh": "每單位面積晶圓接收的光能量，單位常用 mJ/cm²。",
+    "en": "The light energy received per unit area of wafer, usually in mJ/cm²."
+   },
+   "alias": [
+    "劑量",
+    "dose"
+   ]
+  },
+  {
+   "term": {
+    "zh": "浸潤式微影",
+    "en": "Immersion lithography"
+   },
+   "def": {
+    "zh": "在鏡頭與晶圓間加一層水，讓 DUV 曝光能印出更細的線。",
+    "en": "DUV exposure with water between lens and wafer so that finer lines can be printed."
+   },
+   "alias": [
+    "浸潤式",
+    "ArF immersion",
+    "immersion"
+   ]
+  },
+  {
+   "term": {
+    "zh": "氟化氬雷射",
+    "en": "ArF (argon fluoride) laser"
+   },
+   "def": {
+    "zh": "DUV 曝光機常用的光源，波長 193 奈米。",
+    "en": "A common light source in DUV scanners, with a wavelength of 193 nm."
+   },
+   "alias": [
+    "ArF"
+   ]
+  },
+  {
+   "term": {
+    "zh": "半週距",
+    "en": "Half pitch"
+   },
+   "def": {
+    "zh": "密集線條中「一條線加一個間隔」寬度的一半，常用來表示能印多細。",
+    "en": "Half the width of one line plus one space in a dense pattern; a common way to say how fine the printing is."
+   },
+   "alias": [
+    "half pitch",
+    "half-pitch"
+   ]
+  },
+  {
+   "term": {
+    "zh": "製程係數 k₁",
+    "en": "Process factor k₁"
+   },
+   "def": {
+    "zh": "線寬乘上數值孔徑再除以波長；數字越小越難印，單次曝光的底線是 0.25。",
+    "en": "Line width times NA divided by wavelength; lower is harder, and 0.25 is the floor for one exposure."
+   },
+   "alias": [
+    "k₁",
+    "k1",
+    "難度係數",
+    "difficulty factor"
+   ]
+  },
+  {
+   "term": {
+    "zh": "成像對比",
+    "en": "Image contrast"
+   },
+   "def": {
+    "zh": "晶圓上亮處和暗處分得多清楚，越高線條越分明。",
+    "en": "How clearly bright and dark areas are separated on the wafer; higher gives crisper lines."
+   },
+   "alias": [
+    "對比",
+    "contrast"
+   ]
+  },
+  {
+   "term": {
+    "zh": "景深",
+    "en": "Depth of focus"
+   },
+   "def": {
+    "zh": "對焦可以容許的高低誤差；超出這個範圍，圖案就會模糊。",
+    "en": "How much height error the focus can tolerate before the pattern blurs."
+   },
+   "alias": [
+    "depth of focus"
+   ]
+  },
+  {
+   "term": {
+    "zh": "離軸照明",
+    "en": "Off-axis illumination"
+   },
+   "def": {
+    "zh": "讓光從斜的角度照到光罩，幫助分辨很密的線條。",
+    "en": "Lighting the reticle at an angle to help resolve dense lines."
+   }
+  },
+  {
+   "term": {
+    "zh": "光學鄰近修正",
+    "en": "OPC (optical proximity correction)"
+   },
+   "def": {
+    "zh": "事先修改光罩上的圖形，抵消印出來時的變形。",
+    "en": "Altering shapes on the reticle in advance to cancel the distortion that printing causes."
+   },
+   "alias": [
+    "optical proximity correction",
+    "OPC"
+   ]
+  },
+  {
+   "term": {
+    "zh": "多重曝光",
+    "en": "Multiple patterning"
+   },
+   "def": {
+    "zh": "把一層圖案拆成好幾次製作，印出單次曝光做不到的細線。",
+    "en": "Making one layer in several passes to get lines finer than a single exposure can."
+   },
+   "alias": [
+    "multiple patterning"
+   ]
+  },
+  {
+   "term": {
+    "zh": "立體堆疊快閃記憶體",
+    "en": "3D NAND"
+   },
+   "def": {
+    "zh": "把記憶單元一層層往上疊的快閃記憶體，斷電後資料仍保存。",
+    "en": "Flash memory with cells stacked in many layers; it keeps data without power."
+   }
+  },
+  {
+   "term": {
+    "zh": "矽智財",
+    "en": "IP (semiconductor intellectual property)"
+   },
+   "def": {
+    "zh": "可以授權重複使用的現成電路設計模組。",
+    "en": "Ready-made circuit design blocks that can be licensed and reused."
+   },
+   "alias": [
+    "IP",
+    "circuit blocks"
+   ]
+  },
+  {
+   "term": {
+    "zh": "電子設計自動化",
+    "en": "EDA (electronic design automation)"
+   },
+   "def": {
+    "zh": "工程師用來設計與驗證晶片電路的軟體工具。",
+    "en": "Software that engineers use to design and verify chip circuits."
+   },
+   "alias": [
+    "EDA"
+   ]
+  },
+  {
+   "term": {
+    "zh": "功率半導體",
+    "en": "Power semiconductor"
+   },
+   "def": {
+    "zh": "負責開關與轉換電力的晶片元件；除了矽，也用碳化矽（SiC）與氮化鎵（GaN），它們在高電壓或快速開關時較省電。",
+    "en": "Chips that switch and convert electric power. Besides silicon they use silicon carbide (SiC) and gallium nitride (GaN), which waste less energy at high voltage or fast switching."
+   },
+   "alias": [
+    "功率元件",
+    "SiC",
+    "GaN",
+    "碳化矽",
+    "氮化鎵",
+    "power semiconductors"
+   ]
+  },
+  {
+   "term": {
+    "zh": "無塵室",
+    "en": "Cleanroom"
+   },
+   "def": {
+    "zh": "空氣經過嚴格過濾、灰塵極少的廠房。",
+    "en": "A room with tightly filtered air and very little dust."
+   },
+   "alias": [
+    "cleanroom"
+   ]
+  },
+  {
+   "term": {
+    "zh": "顯影",
+    "en": "Development"
+   },
+   "def": {
+    "zh": "用藥液洗掉部分光阻，讓曝光過的圖案現形。",
+    "en": "Washing away part of the resist with a liquid so the exposed pattern appears."
+   },
+   "alias": [
+    "developing",
+    "developed"
+   ]
+  },
+  {
+   "term": {
+    "zh": "雷射脈衝",
+    "en": "Laser pulse"
+   },
+   "def": {
+    "zh": "一下一下、時間極短的雷射光。",
+    "en": "A very short burst of laser light."
+   },
+   "alias": [
+    "脈衝",
+    "pulse",
+    "pulses"
+   ]
+  },
+  {
+   "term": {
+    "zh": "電子束",
+    "en": "Electron beam (e-beam)"
+   },
+   "def": {
+    "zh": "聚成細束的電子，可用來看清比可見光能分辨更小的結構。",
+    "en": "A focused stream of electrons that can reveal structures too small for visible light."
+   },
+   "alias": [
+    "electron-beam",
+    "e-beam",
+    "electron beam"
+   ]
+  },
+  {
+   "term": {
+    "zh": "基板",
+    "en": "Substrate"
+   },
+   "def": {
+    "zh": "承載晶片、把訊號與電力接到電路板的底板。",
+    "en": "The base that carries a chip and connects its signals and power to the circuit board."
+   },
+   "alias": [
+    "載板",
+    "substrates"
+   ]
+  },
+  {
+   "term": {
+    "zh": "尾氣處理",
+    "en": "Gas abatement"
+   },
+   "def": {
+    "zh": "把製程排出的有害氣體處理到可以安全排放。",
+    "en": "Treating harmful process gases so they can be released safely."
+   },
+   "alias": [
+    "abatement",
+    "廢氣處理"
+   ]
+  },
+  {
+   "term": {
+    "zh": "探針卡",
+    "en": "Probe card"
+   },
+   "def": {
+    "zh": "布滿細針的治具，讓測試機接觸晶圓上的每顆晶片。",
+    "en": "A fixture full of fine needles that lets the tester contact the dies on a wafer."
+   },
+   "alias": [
+    "probe card"
+   ]
   }
  ],
  "observe": [
@@ -2948,7 +3436,7 @@
    },
    "text": {
     "zh": "美國商務部產業安全局的規則會改變設備與晶片可出貨的對象。2026 年 1 月調整部分先進運算晶片對中國與澳門的許可審查政策，11 月另就遠端存取發布暫行最終規定。",
-    "en": "US Commerce Department rules affect where tools and chips may ship. In January 2026 the licence review policy for certain advanced computing chips to China and Macau changed; in November an interim final rule addressed remote access."
+    "en": "US Commerce Department rules affect where tools and chips may ship. In January 2026 the license review policy for certain advanced computing chips to China and Macau changed; in November an interim final rule addressed remote access."
    },
    "src": [
     "a77",
@@ -3573,6 +4061,18 @@
    "title": "V93000 SoC Test Systems",
    "publisher": "Advantest",
    "url": "https://www.advantest.com/en/products/semiconductor-test-system/soc/v93000/",
+   "checked": "2026-12-27"
+  },
+  "b27": {
+   "title": "EUV-induced Hydrogen Plasma: Pulsed Mode Operation and Confinement in Scanner (van de Kerkhof et al.)",
+   "publisher": "ASML / arXiv",
+   "url": "https://arxiv.org/abs/2105.10029",
+   "checked": "2026-12-27"
+  },
+  "b28": {
+   "title": "1.1.3 Ion Implantation (M. Radi, Simulation of Semiconductor Processes, PhD dissertation)",
+   "publisher": "TU Wien, Institute for Microelectronics",
+   "url": "https://www.iue.tuwien.ac.at/phd/radi/node10.html",
    "checked": "2026-12-27"
   }
  }

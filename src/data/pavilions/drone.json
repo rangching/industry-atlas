@@ -1,7 +1,7 @@
 {
  "slug": "drone",
  "title": {
-  "zh": "無人機",
+  "zh": "無人機館",
   "en": "Drones"
  },
  "tagline": {
@@ -10,14 +10,14 @@
  },
  "intro": {
   "zh": "無人機是由飛控、動力、感測、通訊與機體組成的飛行機器人，常見民用任務包括農噴、設施巡檢、測繪、配送與救災支援。本館沿著晶片到應用服務七層看產業分工，列出的台灣上市櫃與興櫃公司以官方公開資料、公司公開發表內容或媒體轉述的公司說法為依據，列名不代表營收比重，也不構成任何投資建議。",
-  "en": "A drone is a flying robot built from flight control, propulsion, sensing, communication and an airframe, used for spraying, inspection, mapping, delivery and disaster support. This hall walks through seven layers from chips to services. Entries rest on official disclosures, company statements or media reports of them. Listing a company says nothing about revenue share and is not investment advice."
+  "en": "A drone is a flying robot built from flight control, propulsion, sensing, communication and an airframe, used for spraying, inspection, mapping, delivery and disaster support. This pavilion walks through seven layers from chips to services. Company entries are based on official filings, company announcements, or media reports of what companies have said. Listing a company says nothing about revenue share and is not investment advice."
  },
  "layers": [
   {
    "id": "chip-control",
    "name": {
     "zh": "晶片與飛控",
-    "en": "Chips & Flight Control"
+    "en": "Chips and flight control"
    },
    "summary": {
     "zh": "飛控負責穩定姿態與執行航線，運算晶片則處理影像辨識、避障與任務資料。",
@@ -39,7 +39,7 @@
        "id": "auterion",
        "role": {
         "zh": "提供整合飛控與任務電腦的模組與開源飛行平台",
-        "en": "Autopilot and mission-computer module on an open-source flight stack."
+        "en": "Makes autopilot and mission-computer modules on an open-source flight stack."
        },
        "src": [
         "a1"
@@ -49,7 +49,7 @@
        "id": "cubepilot",
        "role": {
         "zh": "設計模組化的無人機自動駕駛儀飛控硬體",
-        "en": "Modular autopilot-on-module flight controller hardware."
+        "en": "Designs modular autopilot-on-module flight controller hardware."
        },
        "src": [
         "a2",
@@ -60,7 +60,7 @@
        "id": "STM",
        "role": {
         "zh": "供應飛控板與電調使用的微控制器與感測元件",
-        "en": "Microcontrollers and sensors for flight controllers and speed controllers."
+        "en": "Supplies microcontrollers and sensors for flight controllers and speed controllers."
        },
        "src": [
         "a4"
@@ -70,7 +70,7 @@
        "id": "3227",
        "role": {
         "zh": "供應光流感測晶片，可用於小型無人機定位",
-        "en": "Optical-flow sensor usable for position holding on small drones."
+        "en": "Supplies an optical-flow sensor that can help small drones hold position."
        },
        "src": [
         "a5"
@@ -86,14 +86,14 @@
      },
      "note": {
       "zh": "機上運算讓影像在空中就能分析，減少回傳資料量與反應時間。",
-      "en": "On-board computing analyses imagery in flight, cutting data sent back and response time."
+      "en": "On-board computing analyzes imagery in flight, cutting data sent back and response time."
      },
      "companies": [
       {
        "id": "2454",
        "role": {
         "zh": "提供巡檢與測繪無人機使用的邊緣 AI 運算平台",
-        "en": "Edge AI platforms for inspection and mapping drones."
+        "en": "Offers edge AI platforms for inspection and mapping drones."
        },
        "src": [
         "a6"
@@ -103,7 +103,7 @@
        "id": "QCOM",
        "role": {
         "zh": "推出結合 AI 運算與 5G 連線的無人機參考平台",
-        "en": "Drone reference platform combining AI compute and 5G."
+        "en": "Offers a drone reference platform that combines AI computing and 5G."
        },
        "src": [
         "a7"
@@ -113,7 +113,7 @@
        "id": "NVDA",
        "role": {
         "zh": "邊緣運算模組用於配送無人機的機上 AI",
-        "en": "Edge compute modules used for on-board AI in delivery drones."
+        "en": "Supplies edge compute modules used for on-board AI in delivery drones."
        },
        "src": [
         "a8"
@@ -123,7 +123,7 @@
        "id": "2395",
        "role": {
         "zh": "推出無人機用的 AI 任務運算伴飛電腦",
-        "en": "AI companion computer for drone missions."
+        "en": "Offers an AI companion computer for drone missions."
        },
        "src": [
         "a9"
@@ -133,7 +133,7 @@
        "id": "4938",
        "role": {
         "zh": "展出採聯發科平台的無人機邊緣運算電腦",
-        "en": "Showed a MediaTek-based drone companion computer."
+        "en": "Has shown a MediaTek-based drone companion computer."
        },
        "src": [
         "a10"
@@ -143,7 +143,7 @@
        "id": "2458",
        "role": {
         "zh": "供應無人機用 AI 影像辨識模組，已與整機廠合作出貨",
-        "en": "AI vision modules for drones, shipped with airframe makers."
+        "en": "Ships AI vision modules for drones together with airframe makers."
        },
        "src": [
         "a11"
@@ -157,7 +157,7 @@
    "id": "sensor-payload",
    "name": {
     "zh": "感測與酬載",
-    "en": "Sensors & Payloads"
+    "en": "Sensors and payloads"
    },
    "summary": {
     "zh": "相機、雲台、熱像與光達是無人機完成任務時實際蒐集資料的部分。",
@@ -168,7 +168,7 @@
      "id": "camera-gimbal",
      "name": {
       "zh": "相機與雲台",
-      "en": "Cameras & gimbals"
+      "en": "Cameras and gimbals"
      },
      "note": {
       "zh": "雲台抵消機身晃動與傾斜，讓相機畫面穩定、指向正確。",
@@ -179,7 +179,7 @@
        "id": "gremsy",
        "role": {
         "zh": "專做無人機穩定雲台與多感測器酬載",
-        "en": "Stabilised gimbals and multi-sensor drone payloads."
+        "en": "Makes stabilized gimbals and multi-sensor drone payloads."
        },
        "src": [
         "a13"
@@ -189,7 +189,7 @@
        "id": "3059",
        "role": {
         "zh": "提供無人機用立體視覺、測距與熱像影像方案",
-        "en": "Stereo vision, ToF and thermal imaging solutions for drones."
+        "en": "Offers stereo vision, depth-sensing and thermal imaging solutions for drones."
        },
        "src": [
         "a14"
@@ -199,7 +199,7 @@
        "id": "7402",
        "role": {
         "zh": "開發無人機用三光相機與穩定雲台",
-        "en": "Three-sensor drone cameras with stabilised gimbals."
+        "en": "Develops three-sensor drone cameras with stabilized gimbals."
        },
        "src": [
         "a16"
@@ -209,7 +209,7 @@
        "id": "3718",
        "role": {
         "zh": "子公司代工設計與製造無人機雲台相機",
-        "en": "Subsidiary designs and builds drone gimbal cameras as an ODM."
+        "en": "A subsidiary designs and builds drone gimbal cameras as a contract designer-manufacturer (ODM)."
        },
        "src": [
         "a17",
@@ -222,7 +222,7 @@
      "id": "thermal-lidar",
      "name": {
       "zh": "熱像與光達",
-      "en": "Thermal & lidar"
+      "en": "Thermal and lidar"
      },
      "note": {
       "zh": "熱像儀看溫度差異，光達量距離並建立立體點雲，常用於巡檢與測繪。",
@@ -233,7 +233,7 @@
        "id": "TDY",
        "role": {
         "zh": "旗下 FLIR 供應可整合於無人機的熱像模組",
-        "en": "FLIR thermal camera modules for integration into drones."
+        "en": "Supplies FLIR thermal camera modules for integration into drones."
        },
        "src": [
         "a19"
@@ -243,7 +243,7 @@
        "id": "OUST",
        "role": {
         "zh": "供應可用於無人機巡檢的數位光達感測器",
-        "en": "Digital lidar sensors usable for drone-based inspection."
+        "en": "Supplies digital lidar sensors usable for drone inspection."
        },
        "src": [
         "a20"
@@ -253,7 +253,7 @@
        "id": "riegl",
        "role": {
         "zh": "生產無人機載雷射掃描儀，用於測繪",
-        "en": "UAV-borne laser scanners for surveying."
+        "en": "Makes drone-borne laser scanners for surveying."
        },
        "src": [
         "a21"
@@ -263,7 +263,7 @@
        "id": "4938",
        "role": {
         "zh": "開發半固態光達，可部署於無人機等載具",
-        "en": "Develops semi-solid-state lidar deployable on drones and robots."
+        "en": "Develops semi-solid-state lidar for drones and robots."
        },
        "src": [
         "a22"
@@ -288,7 +288,7 @@
      "id": "motor-esc",
      "name": {
       "zh": "馬達與電調",
-      "en": "Motors & ESCs"
+      "en": "Motors and ESCs"
      },
      "note": {
       "zh": "電子調速器依飛控指令控制每顆無刷馬達的轉速。",
@@ -299,7 +299,7 @@
        "id": "t-motor",
        "role": {
         "zh": "供應多旋翼與垂直起降機的馬達與電調",
-        "en": "Motors and speed controllers for multirotor and VTOL aircraft."
+        "en": "Supplies motors and speed controllers for multirotor and vertical takeoff aircraft."
        },
        "src": [
         "a23"
@@ -309,7 +309,7 @@
        "id": "maxon",
        "role": {
         "zh": "提供無人機用無刷馬達、電調與螺旋槳",
-        "en": "Brushless motors, speed controllers and propellers for drones."
+        "en": "Supplies brushless motors, speed controllers and propellers for drones."
        },
        "src": [
         "a24"
@@ -319,7 +319,7 @@
        "id": "IFX.DE",
        "role": {
         "zh": "供應無人機馬達驅動所需的功率與控制晶片",
-        "en": "Power and control chips for drone motor drives."
+        "en": "Supplies power and control chips for drone motor drives."
        },
        "src": [
         "a25"
@@ -329,7 +329,7 @@
        "id": "1504",
        "role": {
         "zh": "推出無人機馬達與電子調速器動力系統",
-        "en": "Drone motor and speed-controller powertrain products."
+        "en": "Offers drone motor and speed-controller powertrain products."
        },
        "src": [
         "a26",
@@ -340,7 +340,7 @@
        "id": "7642",
        "role": {
         "zh": "開發由馬達與電調組成的無人機動力模組",
-        "en": "Drone power modules built from its motors and speed controllers."
+        "en": "Develops drone power modules built from its motors and speed controllers."
        },
        "src": [
         "a27"
@@ -374,7 +374,7 @@
        "id": "1101",
        "role": {
         "zh": "旗下能元供應無人機用高功率鋰電池芯",
-        "en": "Group company Molicel supplies high-power lithium cells for drones."
+        "en": "Its group company Molicel supplies high-power lithium cells for drones."
        },
        "src": [
         "a30",
@@ -385,7 +385,7 @@
        "id": "6121",
        "role": {
         "zh": "生產鋰電池模組，產品應用包含無人機",
-        "en": "Lithium battery modules with drones among listed applications."
+        "en": "Makes lithium battery modules, with drones among the listed uses."
        },
        "src": [
         "a32"
@@ -395,7 +395,7 @@
        "id": "3323",
        "role": {
         "zh": "開發並出貨無人機電池組，商用與農用列為新品",
-        "en": "Ships drone battery packs; farm and commercial packs in development."
+        "en": "Ships drone battery packs and lists commercial and farm packs as new products."
        },
        "src": [
         "a33"
@@ -405,7 +405,7 @@
        "id": "AMPX",
        "role": {
         "zh": "供應無人機使用的高能量密度矽負極電芯",
-        "en": "High-energy silicon-anode cells used in drones."
+        "en": "Supplies high-energy silicon-anode cells used in drones."
        },
        "src": [
         "a34"
@@ -428,7 +428,7 @@
        "id": "apc-propellers",
        "role": {
         "zh": "製造多旋翼與模型飛行用螺旋槳",
-        "en": "Propellers for multirotor drones and model aircraft."
+        "en": "Makes propellers for multirotor drones and model aircraft."
        },
        "src": [
         "a35"
@@ -438,7 +438,7 @@
        "id": "t-motor",
        "role": {
         "zh": "供應可搭配自家馬達的無人機槳葉",
-        "en": "Drone propellers matched to its own motors."
+        "en": "Supplies drone propellers matched to its own motors."
        },
        "src": [
         "a23"
@@ -448,7 +448,7 @@
        "id": "7642",
        "role": {
         "zh": "據媒體報導展出自研槳葉，碳纖槳列研發規劃",
-        "en": "Reported to have shown own propellers; carbon blades are planned."
+        "en": "Has shown its own propellers, according to media reports; carbon blades are planned."
        },
        "src": [
         "a28",
@@ -459,7 +459,7 @@
        "id": "maxon",
        "role": {
         "zh": "提供搭配自家推進系統的無人機螺旋槳",
-        "en": "Drone propellers sold with its propulsion systems."
+        "en": "Sells drone propellers with its propulsion systems."
        },
        "src": [
         "a24"
@@ -473,7 +473,7 @@
    "id": "airframe",
    "name": {
     "zh": "機體與材料",
-    "en": "Airframe & Materials"
+    "en": "Airframe and materials"
    },
    "summary": {
     "zh": "機臂與機身要輕、剛性高且耐振動，常用碳纖維複合材料與精密加工件。",
@@ -488,7 +488,7 @@
      },
      "note": {
       "zh": "以碳纖維等複合材料成型機身與機翼，在強度與重量間取得平衡。",
-      "en": "Carbon-fibre and other composites form fuselages and wings with high strength per weight."
+      "en": "Carbon-fiber and other composites form fuselages and wings with high strength per weight."
      },
      "companies": [
       {
@@ -505,7 +505,7 @@
        "id": "7719",
        "role": {
         "zh": "以航太複合材料設計與製造無人載具機體",
-        "en": "Designs and builds uncrewed-vehicle airframes in aerospace composites."
+        "en": "Designs and builds uncrewed-vehicle airframes from aerospace composites."
        },
        "src": [
         "a37",
@@ -516,7 +516,7 @@
        "id": "2634",
        "role": {
         "zh": "具複合材料製造能力與工廠，可用於無人機機體",
-        "en": "Composite manufacturing capability applicable to drone airframes."
+        "en": "Has composite manufacturing capability that can be applied to drone airframes."
        },
        "src": [
         "a38"
@@ -549,7 +549,7 @@
        "id": "3023",
        "role": {
         "zh": "開發運輸無人機使用的連接器與線束組件",
-        "en": "Connector and cable assemblies for transport drones."
+        "en": "Develops connector and cable assemblies for transport drones."
        },
        "src": [
         "a40"
@@ -563,7 +563,7 @@
    "id": "communication",
    "name": {
     "zh": "通訊與導航",
-    "en": "Links & Navigation"
+    "en": "Links and navigation"
    },
    "summary": {
     "zh": "資料鏈傳送操控指令與影像，衛星定位與地面站讓飛行可追蹤、可管理。",
@@ -574,7 +574,7 @@
      "id": "datalink",
      "name": {
       "zh": "資料鏈與圖傳",
-      "en": "Data & video links"
+      "en": "Data and video links"
      },
      "note": {
       "zh": "無線鏈路回傳畫面與飛行狀態，需考慮距離、延遲與遮蔽。",
@@ -585,7 +585,7 @@
        "id": "5471",
        "role": {
         "zh": "提供可用於無人機的低延遲無線圖傳晶片方案",
-        "en": "Low-latency wireless video-link chips usable on drones."
+        "en": "Offers low-latency wireless video-link chips usable on drones."
        },
        "src": [
         "a41"
@@ -595,7 +595,7 @@
        "id": "doodle-labs",
        "role": {
         "zh": "提供無人機與機器人用網狀網路無線電",
-        "en": "Mesh radios for drones and ground robots."
+        "en": "Supplies mesh radios for drones and ground robots."
        },
        "src": [
         "a42"
@@ -605,7 +605,7 @@
        "id": "3138",
        "role": {
         "zh": "研發無人載具衛星通訊整合，代理無人機天線測試設備",
-        "en": "Satellite-link integration for uncrewed craft; drone antenna test gear."
+        "en": "Develops satellite links for uncrewed craft and distributes drone antenna test gear."
        },
        "src": [
         "a43"
@@ -628,7 +628,7 @@
        "id": "3005",
        "role": {
         "zh": "以強固型裝置組成地面控制站，方案仍在開發",
-        "en": "Rugged-device ground control station solution, still in development."
+        "en": "Offers a rugged-device ground control station solution that is still in development."
        },
        "src": [
         "a44"
@@ -638,7 +638,7 @@
        "id": "3718",
        "role": {
         "zh": "子公司提供無人機地面控制系統設計製造",
-        "en": "Subsidiary designs and builds drone ground control systems."
+        "en": "A subsidiary designs and builds drone ground control systems."
        },
        "src": [
         "a45",
@@ -649,7 +649,7 @@
        "id": "5309",
        "role": {
         "zh": "開發無人機地面控制站，首案瞄準警用與公共安全",
-        "en": "Developing drone ground control stations, first for public safety."
+        "en": "Is developing drone ground control stations, first for public safety."
        },
        "src": [
         "a86"
@@ -661,18 +661,18 @@
      "id": "gnss-antenna",
      "name": {
       "zh": "衛星定位與天線",
-      "en": "GNSS & antennas"
+      "en": "GNSS and antennas"
      },
      "note": {
       "zh": "衛星定位配合即時動態校正（RTK），可把位置誤差縮小到公分等級。",
-      "en": "GNSS with real-time kinematic (RTK) correction can narrow position error to centimetres."
+      "en": "GNSS with real-time kinematic (RTK) correction can narrow position error to centimeters."
      },
      "companies": [
       {
        "id": "3499",
        "role": {
         "zh": "提供可接飛控的無人機用 RTK 衛星定位模組",
-        "en": "RTK GNSS module that connects to drone flight controllers."
+        "en": "Supplies an RTK satellite positioning module that connects to drone flight controllers."
        },
        "src": [
         "a83",
@@ -683,7 +683,7 @@
        "id": "u-blox",
        "role": {
         "zh": "供應無人機高精度衛星定位模組與校正服務",
-        "en": "High-precision GNSS modules and correction services for drones."
+        "en": "Supplies high-precision satellite positioning modules and correction services for drones."
        },
        "src": [
         "a48"
@@ -693,7 +693,7 @@
        "id": "TRMB",
        "role": {
         "zh": "以 Applanix 提供無人機測繪定位定向方案",
-        "en": "Applanix positioning and orientation solutions for UAV mapping."
+        "en": "Offers drone mapping positioning and orientation solutions through Applanix."
        },
        "src": [
         "a49"
@@ -707,7 +707,7 @@
    "id": "system",
    "name": {
     "zh": "整機與系統整合",
-    "en": "Aircraft & Integration"
+    "en": "Aircraft and integration"
    },
    "summary": {
     "zh": "整機廠把飛控、動力、感測與通訊組成可出貨的機型，整合商再配合任務調整。",
@@ -740,7 +740,7 @@
        "id": "3718",
        "role": {
         "zh": "子公司設計製造巡檢與救災用無人機",
-        "en": "Subsidiary designs and builds drones for inspection and rescue."
+        "en": "A subsidiary designs and builds drones for inspection and rescue."
        },
        "src": [
         "a17",
@@ -761,7 +761,7 @@
        "id": "5309",
        "role": {
         "zh": "在台建置無人機產線，與國外業者合作組裝生產",
-        "en": "Setting up drone production in Taiwan with overseas partners."
+        "en": "Is setting up drone production in Taiwan with overseas partners."
        },
        "src": [
         "a86"
@@ -771,7 +771,7 @@
        "id": "6243",
        "role": {
         "zh": "推出自有品牌無人機整機與地面控制站方案",
-        "en": "Own-brand drone and ground-station solutions."
+        "en": "Offers own-brand drones and ground station solutions."
        },
        "src": [
         "a54",
@@ -782,7 +782,7 @@
        "id": "dji",
        "role": {
         "zh": "生產巡檢、測繪與應急救援用工業無人機",
-        "en": "Industrial drones for inspection, mapping and emergency response."
+        "en": "Makes industrial drones for inspection, mapping and emergency response."
        },
        "src": [
         "a55"
@@ -792,7 +792,7 @@
        "id": "skydio",
        "role": {
         "zh": "製造具自主飛行功能的巡檢與公安無人機",
-        "en": "Autonomous drones for inspection and public safety."
+        "en": "Makes autonomous drones for inspection and public safety."
        },
        "src": [
         "a56"
@@ -802,7 +802,7 @@
        "id": "autel-robotics",
        "role": {
         "zh": "生產多旋翼與垂直起降的行業無人機",
-        "en": "Enterprise multirotor and VTOL drones."
+        "en": "Makes multirotor and vertical takeoff drones for industry."
        },
        "src": [
         "a57"
@@ -812,7 +812,7 @@
        "id": "6232.T",
        "role": {
         "zh": "開發物流、基礎設施巡檢與防災無人機",
-        "en": "Drones for logistics, infrastructure inspection and disaster response."
+        "en": "Develops drones for logistics, infrastructure inspection and disaster response."
        },
        "src": [
         "a58"
@@ -822,7 +822,7 @@
        "id": "parrot",
        "role": {
         "zh": "生產供第一線應變與企業使用的專業無人機",
-        "en": "Professional drones for first responders and enterprises."
+        "en": "Makes professional drones for first responders and enterprises."
        },
        "src": [
         "a89"
@@ -834,7 +834,7 @@
      "id": "uav-integration",
      "name": {
       "zh": "系統整合與維修",
-      "en": "Integration & support"
+      "en": "Integration and support"
      },
      "note": {
       "zh": "依使用需求整合酬載與飛控，並負責組裝、測試與維修。",
@@ -845,7 +845,7 @@
        "id": "2634",
        "role": {
         "zh": "具飛控與航電整合能量，爭取成為無人機量產基地",
-        "en": "Flight-control and avionics integrator aiming to mass-produce drones."
+        "en": "Integrates flight control and avionics and aims to mass-produce drones."
        },
        "src": [
         "a38"
@@ -865,7 +865,7 @@
        "id": "6243",
        "role": {
         "zh": "公司表示已承接日本超輕量巡檢無人機設計案",
-        "en": "Says it won a Japanese design contract for an ultralight inspection drone."
+        "en": "Says it won a design contract in Japan for an ultralight inspection drone."
        },
        "src": [
         "a59"
@@ -879,7 +879,7 @@
    "id": "application",
    "name": {
     "zh": "應用與服務",
-    "en": "Applications & Services"
+    "en": "Applications and services"
    },
    "summary": {
     "zh": "無人機的價值在任務成果：巡檢影像、測繪圖資、農事作業、配送與救災支援。",
@@ -890,7 +890,7 @@
      "id": "agri-inspection",
      "name": {
       "zh": "農業、巡檢與測繪",
-      "en": "Farming, inspection & mapping"
+      "en": "Farming, inspection and mapping"
      },
      "note": {
       "zh": "以空中視角取代部分高空、狹小空間或大面積的人工作業。",
@@ -901,7 +901,7 @@
        "id": "xag",
        "role": {
         "zh": "提供農業噴灑與播撒用無人機系統",
-        "en": "Drone systems for crop spraying and spreading."
+        "en": "Makes drone systems for crop spraying and spreading."
        },
        "src": [
         "a60"
@@ -911,7 +911,7 @@
        "id": "7272.T",
        "role": {
         "zh": "供應農業用無人直升機與多旋翼機",
-        "en": "Unmanned helicopters and multirotors for farming."
+        "en": "Supplies unmanned helicopters and multirotors for farming."
        },
        "src": [
         "a61"
@@ -920,18 +920,19 @@
       {
        "id": "geosat",
        "role": {
-        "zh": "以無人機空拍與影像分析提供農業服務",
-        "en": "Farm services using drone imagery and analysis."
+        "zh": "以無人機空拍與影像分析提供農業服務；依緯創公告，預定 2026-12-31 併入其子公司翔譽科技",
+        "en": "Offers farm services using drone imagery and analysis; according to a Wistron filing, it is due to merge into a Wistron subsidiary on December 31, 2026."
        },
        "src": [
-        "a62"
+        "a62",
+        "a90"
        ]
       },
       {
        "id": "flyability",
        "role": {
         "zh": "提供受限空間與室內檢查用無人機",
-        "en": "Drones for confined-space and indoor inspection."
+        "en": "Supplies drones for confined-space and indoor inspection."
        },
        "src": [
         "a63"
@@ -941,7 +942,7 @@
        "id": "278A.T",
        "role": {
         "zh": "提供無人機測量、點檢與農業相關服務",
-        "en": "Drone surveying, inspection and agriculture services."
+        "en": "Offers drone surveying, inspection and agriculture services."
        },
        "src": [
         "a64"
@@ -951,7 +952,7 @@
        "id": "wingtra",
        "role": {
         "zh": "提供測繪用垂直起降固定翼無人機",
-        "en": "Fixed-wing VTOL drones for survey mapping."
+        "en": "Makes fixed-wing vertical takeoff drones for survey mapping."
        },
        "src": [
         "a65"
@@ -961,7 +962,7 @@
        "id": "2412",
        "role": {
         "zh": "提供港區、建物與基礎設施無人機巡檢服務",
-        "en": "Drone inspection services for ports, buildings and infrastructure."
+        "en": "Offers drone inspection services for ports, buildings and infrastructure."
        },
        "src": [
         "a66"
@@ -971,7 +972,7 @@
        "id": "4904",
        "role": {
         "zh": "企業解決方案包含無人機巡檢與搬運應用",
-        "en": "Enterprise solutions include drone inspection and carrying."
+        "en": "Includes drone inspection and carrying in its enterprise solutions."
        },
        "src": [
         "a67"
@@ -983,7 +984,7 @@
      "id": "public-service",
      "name": {
       "zh": "配送、公共安全與空域管理",
-      "en": "Delivery, public safety & airspace"
+      "en": "Delivery, public safety and airspace"
      },
      "note": {
       "zh": "涵蓋物資配送、救災支援，以及讓飛行可識別、可管理的系統。",
@@ -994,7 +995,7 @@
        "id": "2412",
        "role": {
         "zh": "推出無人機遠端識別與飛航管理系統",
-        "en": "Remote ID and drone traffic management system."
+        "en": "Offers a remote ID and drone traffic management system."
        },
        "src": [
         "a68",
@@ -1025,7 +1026,7 @@
        "id": "skydio",
        "role": {
         "zh": "提供公安第一線應變用的無人機方案",
-        "en": "Drone-as-first-responder solutions for public safety."
+        "en": "Offers drone solutions for public safety first responders."
        },
        "src": [
         "a56"
@@ -1035,7 +1036,7 @@
        "id": "6232.T",
        "role": {
         "zh": "無人機應用於郵務物流（含實證）與防災用途",
-        "en": "Drones for postal logistics, including trials, and disaster response."
+        "en": "Uses drones for postal logistics, including trials, and disaster response."
        },
        "src": [
         "a58"
@@ -1084,7 +1085,7 @@
     {
      "label": {
       "zh": "最大起飛重量（同型號）",
-      "en": "Maximum take-off weight (same model)"
+      "en": "Maximum takeoff weight (same model)"
      },
      "value": {
       "zh": "9.2 公斤",
@@ -1092,16 +1093,20 @@
      },
      "src": [
       "b1"
-     ]
+     ],
+     "like": {
+      "zh": "約等於 15 瓶 600 毫升的水",
+      "en": "about 15 bottles of water (600 ml each)"
+     }
     },
     {
      "label": {
-      "zh": "懸停時機體阻擋下洗氣流（NASA 2016 年實測五款舊機型）",
-      "en": "Hover download on the airframe (NASA 2016 test of five older multicopters)"
+      "zh": "懸停時機體擋住下洗氣流、損失的升力（NASA 2016 年實測五款舊機型）",
+      "en": "Lift lost because the frame blocks the rotor downwash in hover (NASA 2016 tests of five older multicopters)"
      },
      "value": {
       "zh": "約 5%（細機臂機型）到 15%（粗機臂機型）",
-      "en": "About 5% (thin-armed craft) to 15% (thick-armed craft)"
+      "en": "About 5% (thin arms) to 15% (thick arms)"
      },
      "src": [
       "b3"
@@ -1122,7 +1127,7 @@
    },
    "why": {
     "zh": "沒有電刷，改由電子電路依轉子位置輪流對三相繞組通電，磨耗少、反應快。飛控靠快速改變各馬達轉速，來控制飛行姿態。",
-    "en": "With no brushes, electronics energise three phase windings in turn according to rotor position, so wear is low and response fast. The craft steers by quickly changing each motor's speed."
+    "en": "With no brushes, electronics energize three phase windings in turn according to rotor position, so wear is low and response fast. The craft steers by quickly changing each motor's speed."
    },
    "layer": "propulsion",
    "segments": [
@@ -1136,7 +1141,7 @@
      },
      "value": {
       "zh": "每轉過 60 度電角度切換一次通電組合",
-      "en": "The energised pair changes every 60 electrical degrees"
+      "en": "The energized pair changes every 60 electrical degrees"
      },
      "src": [
       "b5"
@@ -1166,7 +1171,11 @@
      },
      "src": [
       "b6"
-     ]
+     ],
+     "like": {
+      "zh": "一顆馬達約拉得動 12 瓶 600 毫升的水",
+      "en": "one motor could lift about 12 bottles of water (600 ml each)"
+     }
     }
    ]
   },
@@ -1182,8 +1191,8 @@
     "en": "Two or more blades act as rotating wings, pushing air down to create lift. A quadcopter uses clockwise and counter-clockwise propellers in pairs so their torques cancel."
    },
    "why": {
-    "zh": "同樣的升力，槳盤愈大，需要往下推的氣流速度愈慢，理想功率也愈低。但大槳較重、轉速變化較慢，也會讓整架機體變大。",
-    "en": "For the same lift, a larger disc pushes air down more slowly and needs less ideal power. Yet big propellers are heavier, change speed more slowly and make the whole aircraft larger."
+    "zh": "同樣的升力，槳盤愈大，需要往下推的氣流速度愈慢，理想功率也愈低。但大槳較重、轉速變化較慢，也會讓整架機體變大。想原地轉向時，讓同一轉向的一組加速、另一組減速，扭矩不再抵消，機身就轉。",
+    "en": "For the same lift, a larger disk pushes air down more slowly and needs less ideal power. Yet big propellers are heavier, change speed more slowly and make the whole aircraft larger. To turn on the spot, one same-direction pair speeds up and the other slows, so torques stop canceling and the body turns."
    },
    "layer": "propulsion",
    "segments": [
@@ -1209,7 +1218,7 @@
       "en": "Figure of merit as defined in a NASA multicopter test"
      },
      "value": {
-      "zh": "理想誘導功率除以轉子實際消耗的機械功率",
+      "zh": "理想誘導功率除以旋翼實際消耗的機械功率",
       "en": "Ideal induced power divided by the rotor's total mechanical power"
      },
      "src": [
@@ -1266,7 +1275,7 @@
     },
     {
      "label": {
-      "zh": "馬達加電調合計效率（NASA 2016 年舊機型懸停測試：Phantom 轉子配 Iris+ 馬達與電調）",
+      "zh": "馬達加電調合計效率（NASA 2016 年舊機型懸停測試：Phantom 旋翼配 Iris+ 馬達與電調）",
       "en": "Motor plus ESC efficiency (NASA 2016 hover test of older hardware: Phantom rotor, Iris+ motor and ESC)"
      },
      "value": {
@@ -1310,7 +1319,11 @@
      },
      "src": [
       "b1"
-     ]
+     ],
+     "like": {
+      "zh": "約等於 18 支手機電池的電量（每支以 15 瓦時計）",
+      "en": "about 18 phone batteries (at 15 Wh each)"
+     }
     },
     {
      "label": {
@@ -1352,8 +1365,8 @@
     "en": "The on-board control computer. It reads gyroscopes, accelerometers, barometers and satellite positioning, estimates attitude and position, then works out how hard each motor should push."
    },
    "why": {
-    "zh": "多旋翼本身並不穩定，不持續修正就會翻覆。飛控用層層相扣的回授迴路不斷比較目標與實際值，每秒調整許多次。",
-    "en": "A multicopter is not stable by itself and would tumble without constant correction. Nested feedback loops keep comparing targets with measurements and adjust many times each second."
+    "zh": "多旋翼本身並不穩定，不持續修正就會翻覆。飛控用層層相扣的回授迴路不斷比較目標與實際值，每秒調整許多次。最內層、最快的迴路盯著機身轉得多快（角速度），外層才管姿態、速度與位置。",
+    "en": "A multicopter is not stable by itself and would tumble without constant correction. Nested feedback loops keep comparing targets with measurements and adjust many times each second. The fastest inner loop watches how quickly the body rotates (angular rate); outer loops handle attitude, speed and position."
    },
    "layer": "chip-control",
    "segments": [
@@ -1372,7 +1385,11 @@
      },
      "src": [
       "b10"
-     ]
+     ],
+     "like": {
+      "zh": "約是手機螢幕每秒更新 60 次的 7 倍",
+      "en": "about seven times as often as a 60 Hz phone screen refreshes"
+     }
     },
     {
      "label": {
@@ -1411,7 +1428,7 @@
    },
    "what": {
     "zh": "雲台用三軸馬達抵消機身的俯仰、橫滾與轉向，讓相機保持穩定。酬載可包含可見光變焦、廣角、熱像儀與雷射測距。",
-    "en": "A three-axis motorised gimbal counters pitch, roll and yaw so the camera stays steady. The payload may combine zoom and wide visible cameras, a thermal imager and a laser rangefinder."
+    "en": "A three-axis motorized gimbal counters pitch, roll and yaw so the camera stays steady. The payload may combine zoom and wide visible cameras, a thermal imager and a laser rangefinder."
    },
    "why": {
     "zh": "長焦拍攝時，一點晃動就會讓畫面糊掉。穩定的熱影像可用於找出太陽能板熱點、檢查電力設備，或在搜救時尋找人體熱源。",
@@ -1513,7 +1530,7 @@
     {
      "label": {
       "zh": "都市中心強干擾時（同型號）",
-      "en": "Strong interference in a city centre (same model)"
+      "en": "Strong interference in a city center (same model)"
      },
      "value": {
       "zh": "約 1.5 到 3 公里",
@@ -1534,11 +1551,11 @@
    },
    "what": {
     "zh": "接收多個衛星導航系統的天線與接收器，常架高遠離電子雜訊。搭配地面基站的即時動態定位（RTK），可把定位誤差縮到公分級。",
-    "en": "An antenna and receiver for several satellite navigation systems, often raised away from electronic noise. With real-time kinematic (RTK) corrections from a base station, error shrinks to centimetres."
+    "en": "An antenna and receiver for several satellite navigation systems, often raised away from electronic noise. With real-time kinematic (RTK) corrections from a base station, error shrinks to centimeters."
    },
    "why": {
-    "zh": "自動航線、定點懸停與返航都靠它。衛星訊號到達地面時非常微弱，容易被機上電路的雜訊蓋過，安裝位置和屏蔽都很重要。",
-    "en": "Automated routes, position hold and return-to-home rely on it. Satellite signals are very weak on arrival and easily drowned by on-board electronics, so placement and shielding matter."
+    "zh": "自動航線、定點懸停與返航都靠它。衛星訊號到達地面時非常微弱，容易被機上電路的雜訊蓋過，安裝位置和屏蔽都很重要。基站的位置已知，能量出衛星訊號的誤差並傳給飛機扣掉。",
+    "en": "Automated routes, position hold and return-to-home rely on it. Satellite signals are very weak on arrival and easily drowned by on-board electronics, so placement and shielding matter. A base station knows its own position, so it can measure satellite signal errors and send corrections to the aircraft."
    },
    "layer": "communication",
    "segments": [
@@ -1556,7 +1573,11 @@
      },
      "src": [
       "b12"
-     ]
+     ],
+     "like": {
+      "zh": "離基站很近時誤差約 1 公分，差不多指甲的寬度",
+      "en": "close to the base, about 1 cm, roughly the width of a fingernail"
+     }
     },
     {
      "label": {
@@ -1591,15 +1612,15 @@
    "view": "campus",
    "name": {
     "zh": "複材成型區",
-    "en": "Composite moulding shop"
+    "en": "Composite molding shop"
    },
    "what": {
     "zh": "把浸好樹脂的碳纖維布（預浸料）依設計方向鋪進模具，抽真空後加熱加壓固化，做出機身殼件與機臂等輕而剛的零件。",
-    "en": "Resin-impregnated carbon fabric (prepreg) is laid into moulds in planned directions, vacuum bagged, then cured with heat and pressure into light, stiff body shells and arms."
+    "en": "Resin-impregnated carbon fabric (prepreg) is laid into molds in planned directions, vacuum bagged, then cured with heat and pressure into light, stiff body shells and arms."
    },
    "why": {
     "zh": "纖維方向決定零件哪個方向最硬；固化時的溫度和壓力若沒控制好，內部會留下氣孔或樹脂固化不足，強度因此下降。",
-    "en": "Fibre direction sets where a part is stiffest. If temperature and pressure are poorly controlled during cure, voids or under-cured resin remain and strength drops."
+    "en": "Fiber direction sets where a part is stiffest. If temperature and pressure are poorly controlled during cure, voids or under-cured resin remain and strength drops."
    },
    "layer": "airframe",
    "segments": [
@@ -1612,12 +1633,16 @@
       "en": "Example cure: temperature and time (Hexcel 8552 aerospace prepreg data sheet)"
      },
      "value": {
-      "zh": "攝氏約 177 度（350°F），持溫 120±10 分鐘",
+      "zh": "約 177 °C（350 °F），持溫 120±10 分鐘",
       "en": "About 177 °C (350 °F), held 120 ± 10 minutes"
      },
      "src": [
       "b14"
-     ]
+     ],
+     "like": {
+      "zh": "和家用烤箱烤蛋糕的溫度差不多",
+      "en": "about the heat of an oven baking a cake"
+     }
     },
     {
      "label": {
@@ -1661,7 +1686,7 @@
       "en": "Peak reflow temperature (u-blox ZED-F9P module)"
      },
      "value": {
-      "zh": "攝氏 245 度",
+      "zh": "245 °C",
       "en": "245 °C"
      },
      "src": [
@@ -1670,7 +1695,7 @@
     },
     {
      "label": {
-      "zh": "高於熔點 217 度的時間（同模組建議）",
+      "zh": "高於熔點 217 °C 的時間（同模組建議）",
       "en": "Time above the 217 °C liquidus (same module)"
      },
      "value": {
@@ -1691,7 +1716,7 @@
     "en": "Motor shop"
    },
    "what": {
-    "zh": "疊好矽鋼片做成定子鐵芯，把銅線繞進槽中，外轉子內圈黏上磁鐵，再裝入軸承與轉軸，最後做轉子平衡與通電測試。",
+    "zh": "疊好矽鋼片做成定子鐵心，把銅線繞進槽中，外轉子內圈黏上磁鐵，再裝入軸承與轉軸，最後做轉子平衡與通電測試。",
     "en": "Steel laminations are stacked into a stator core, copper wire is wound into the slots, magnets are bonded inside the rotor shell, bearings and shaft are fitted, then the rotor is balanced and powered up for testing."
    },
    "why": {
@@ -1772,7 +1797,7 @@
      },
      "value": {
       "zh": "最大起飛重量 25 公斤以上",
-      "en": "Maximum take-off weight of 25 kg or more"
+      "en": "Maximum takeoff weight of 25 kg or more"
      },
      "src": [
       "b15"
@@ -1788,8 +1813,8 @@
     "en": "EMC test chamber"
    },
    "what": {
-    "zh": "牆面貼滿吸波材料的屏蔽室，隔絕外界電波。整機通電放在轉台上，用量測天線記錄它向外發射的電磁能量，也施加干擾看會不會出錯。",
-    "en": "A shielded room lined with absorbers blocks outside radio waves. The powered aircraft sits on a turntable while antennas record what it emits, and interference is applied to see whether it misbehaves."
+    "zh": "牆面貼滿吸波材料的電波暗室（無回波室），隔絕外界電波。整機通電放在轉台上，用量測天線記錄它向外發射的電磁能量，也施加干擾看會不會出錯。",
+    "en": "An anechoic chamber, a shielded room lined with absorbers, blocks outside radio waves. The powered aircraft sits on a turntable while antennas record what it emits, and interference is applied to see whether it misbehaves."
    },
    "why": {
     "zh": "馬達、電調與高速電路都是雜訊源。雜訊會降低衛星定位與圖傳品質，超過法規限值的產品也不能上市。",
@@ -1872,7 +1897,11 @@
      },
      "src": [
       "b1"
-     ]
+     ],
+     "like": {
+      "zh": "約時速 43 公里，像騎機車時迎面吹來的風",
+      "en": "about 43 km/h, like the wind you feel on a scooter"
+     }
     }
    ]
   },
@@ -1908,7 +1937,11 @@
      },
      "src": [
       "b16"
-     ]
+     ],
+     "like": {
+      "zh": "大約 40 層樓高",
+      "en": "about as tall as a 40-story building"
+     }
     },
     {
      "label": {
@@ -1951,7 +1984,7 @@
    },
    "why": {
     "zh": "操作者看不到機上狀況，全靠回傳資料判斷。鏈路中斷時機體要能自行執行預設動作，因此起飛前必須確認失效保護設定。",
-    "en": "The operator relies on data sent back to judge what the aircraft is doing. If the link drops it must act on its own, so failsafe settings have to be checked before take-off."
+    "en": "The operator relies on data sent back to judge what the aircraft is doing. If the link drops it must act on its own, so failsafe settings have to be checked before takeoff."
    },
    "layer": "communication",
    "segments": [
@@ -2005,182 +2038,182 @@
   {
    "part": "motor",
    "text": {
-    "zh": "從動力開始。外殼帶著磁鐵旋轉，中央的繞組輪流通電；沒有電刷，也不經齒輪，轉速說變就變。",
-    "en": "Start with power. The magnet-lined shell spins while the central windings are energised in turn. No brushes and no gears, so speed can change at once."
+    "zh": "噴農藥、查橋梁、空拍的無人機，拆開就是馬達、電池、鏡頭和保持平衡的小電腦。先看動力：馬達外殼直接帶著螺旋槳轉，快慢說變就變。",
+    "en": "Drones that spray crops, check bridges or film from above come down to motors, a battery, a camera and a small balancing computer. First, power: the motor shell spins the propeller directly and can change speed at once."
    }
   },
   {
    "part": "propeller",
    "text": {
-    "zh": "螺旋槳把空氣往下推換取升力。槳盤愈大，懸停理論上愈省力，但整架機體也跟著變大變重。",
-    "en": "The propeller pushes air down to make lift. A larger disc hovers with less ideal power, but the whole aircraft grows bigger and heavier."
+    "zh": "螺旋槳把空氣往下推，機身就往上升。轉起來掃過的圓面越大，停在空中越省電，但整架也得跟著變大、變重。",
+    "en": "The propeller pushes air down and the drone goes up. The bigger the circle the propellers sweep, the less power hovering takes, but the whole drone grows."
    }
   },
   {
    "part": "battery",
    "text": {
-    "zh": "電池決定能飛多久。以這裡引用的工業機型為例，裝上電池、未掛酬載時，兩顆電池約占整機四成重。",
-    "en": "The battery sets how long it can fly. In the industrial model cited here, two packs are about four tenths of the weight with no payload."
+    "zh": "電池決定能飛多久。以這裡引用的工業機型來說，不掛酬載時，兩顆電池就占整機約四成重；多帶電池，也得多費力抬它。",
+    "en": "The battery sets how long it can fly. In the industrial model cited here, two packs are about four tenths of the weight with no payload, and carrying more takes more effort."
    }
   },
   {
    "part": "flight-controller",
    "text": {
-    "zh": "飛控是維持平衡的大腦。它每秒數百次比較目標與實際角速度，再分配四具馬達的出力。",
-    "en": "The flight controller keeps balance. Hundreds of times a second it compares target and actual rotation rates and shares out power to four motors."
+    "zh": "飛控是負責平衡的小電腦。它每秒幾百次檢查機身歪了沒、歪得多快，立刻調整四顆馬達，人根本來不及這麼快。",
+    "en": "The flight controller is the balancing computer. Hundreds of times a second it checks how fast the drone is tipping and adjusts the four motors, far faster than a person could."
    }
   },
   {
    "part": "gimbal",
    "text": {
-    "zh": "雲台抵消機身晃動，讓可見光與熱像鏡頭看得穩。這是巡檢與搜救任務取得資料的眼睛。",
-    "en": "The gimbal cancels body motion so visible and thermal cameras see steadily. These are the eyes of inspection and search missions."
+    "zh": "雲台像一隻很穩的手，抵消機身晃動，讓鏡頭看得清楚。查屋頂太陽能板或搜救找人，靠的就是它拍回來的畫面。",
+    "en": "The gimbal works like a very steady hand, canceling shake so the camera sees clearly. Checking rooftop solar panels or searching for people relies on its pictures."
    }
   },
   {
    "part": "gnss",
    "text": {
-    "zh": "衛星定位讓無人機知道自己在哪裡。加上地面基站修正，誤差可從公尺級縮到公分級。",
-    "en": "Satellite positioning tells the drone where it is. Corrections from a ground base cut the error from metres to centimetres."
+    "zh": "無人機靠衛星定位知道自己在哪裡，才能照航線飛、自動返航。再讓地面基站幫忙修正，誤差能從幾公尺縮到幾公分。",
+    "en": "Satellite positioning tells the drone where it is, so it can follow routes and fly home. With help from a ground base, errors shrink from meters to centimeters."
    }
   },
   {
    "part": "emc-chamber",
    "text": {
-    "zh": "走進園區，先把整機關進屏蔽室，量它發出多少電磁雜訊，也確認受干擾時不會出錯。",
-    "en": "On campus, the whole aircraft goes into a shielded room to measure its radio noise and confirm that interference does not upset it."
+    "zh": "到了工廠這邊，整架通電關進貼滿吸波材料的房間，檢查它發出的電波雜訊會不會干擾別人，自己被干擾時會不會出錯。",
+    "en": "At the factory, the powered drone goes into a room lined to absorb radio waves. Engineers check that its noise will not disturb others and that interference will not upset it."
    }
   },
   {
    "part": "wind-tunnel",
    "text": {
-    "zh": "接著吹風。側風下要看馬達是否還有餘力修正姿態，以及耗電增加多少。",
-    "en": "Next comes wind. In crosswind, engineers check whether the motors keep spare power to correct attitude and how much consumption rises."
+    "zh": "接著吹風。用風扇牆製造側風和陣風，看馬達還有沒有多餘力氣把機身拉正，同時記錄耗電增加多少。",
+    "en": "Next comes wind. A wall of fans makes crosswinds and gusts. Do the motors still have spare strength to level the drone, and how much more power does it use?"
    }
   },
   {
    "part": "flight-range",
    "text": {
-    "zh": "最後到戶外實飛，驗證航線與失效保護。離開場地前，別忘了高度、時段與目視範圍的規定。",
-    "en": "Finally, fly outdoors to verify routes and failsafes, keeping in mind the rules on height, time of day and line of sight."
+    "zh": "最後到戶外試飛，檢查航線和斷訊時的自動反應。真正出勤還要守規定：高度和時段有限制，人要看得到飛機。",
+    "en": "Finally, outdoor flights check routes and what happens if the link drops. Real jobs must follow the rules: limits on height and time of day, with the drone in sight."
    }
   }
  ],
  "quiz": [
   {
    "q": {
-    "zh": "四旋翼為什麼要讓兩具馬達正轉、兩具反轉？",
-    "en": "Why do two quadcopter motors spin clockwise and two counter-clockwise?"
+    "zh": "四旋翼懸停時想原地轉向、高度不變，飛控最可能怎麼做？",
+    "en": "A hovering quadcopter wants to turn without changing height. What happens?"
    },
    "options": [
     {
-     "zh": "讓電池左右兩側平均放電",
-     "en": "To drain both sides of the battery evenly"
+     "zh": "四顆馬達一起同時加快轉速",
+     "en": "All four motors speed up together"
     },
     {
-     "zh": "讓衛星天線收訊比較清楚",
-     "en": "To give the satellite antenna clearer reception"
+     "zh": "同向兩顆加速，另兩顆減速",
+     "en": "Same-spin pair up, other pair down"
     },
     {
-     "zh": "讓旋轉產生的扭矩互相抵消",
-     "en": "So that the reaction torques cancel out"
+     "zh": "讓其中一顆馬達暫時停轉",
+     "en": "One of the motors stops briefly"
     },
     {
-     "zh": "讓螺旋槳轉動時完全沒聲音",
-     "en": "To make the propellers completely silent"
-    }
-   ],
-   "answer": 2,
-   "why": {
-    "zh": "每具馬達轉動時都會給機身反方向的扭矩。兩兩反向可抵消；想轉向時再刻意讓兩組轉速不同。",
-    "en": "Each motor twists the body the opposite way. Opposed pairs cancel this, and the craft yaws by deliberately unbalancing the two pairs."
-   }
-  },
-  {
-   "q": {
-    "zh": "總重不變時，把螺旋槳槳盤加大，理想懸停功率會如何？",
-    "en": "At the same weight, what happens to ideal hover power with a larger rotor disc?"
-   },
-   "options": [
-    {
-     "zh": "下降，因為往下推氣流的速度較慢",
-     "en": "It falls, as air is pushed down more slowly"
-    },
-    {
-     "zh": "上升，因為槳葉掃過的範圍較大",
-     "en": "It rises, as the blades sweep a larger area"
-    },
-    {
-     "zh": "不變，因為升力仍然等於總重量",
-     "en": "Unchanged, as lift still equals the weight"
-    },
-    {
-     "zh": "歸零，因為大槳不需要馬達出力",
-     "en": "Drops to zero, as big rotors need no motor"
-    }
-   ],
-   "answer": 0,
-   "why": {
-    "zh": "理想誘導功率與槳盤面積的平方根成反比。面積愈大，同樣升力所需的下洗速度和功率愈低。",
-    "en": "Ideal induced power varies inversely with the square root of disc area, so a larger disc needs less downwash speed and power."
-   }
-  },
-  {
-   "q": {
-    "zh": "無刷馬達沒有電刷，靠什麼切換通電的繞組？",
-    "en": "With no brushes, what switches the current between windings in a brushless motor?"
-   },
-   "options": [
-    {
-     "zh": "軸上的機械式接點隨轉動切換",
-     "en": "Mechanical contacts on the rotating shaft"
-    },
-    {
-     "zh": "螺旋槳受風後自行帶動切換",
-     "en": "The propeller switching them as wind hits it"
-    },
-    {
-     "zh": "電池電壓下降時依序自動切換",
-     "en": "Automatic switching as battery voltage falls"
-    },
-    {
-     "zh": "電子電路依轉子位置依序切換",
-     "en": "Electronic circuits keyed to rotor position"
-    }
-   ],
-   "answer": 3,
-   "why": {
-    "zh": "電調取得或推估轉子位置後，用功率電晶體依序對三相繞組通電，稱為電子換相。",
-    "en": "The ESC senses or estimates rotor position and energises the three phases in sequence with power transistors: electronic commutation."
-   }
-  },
-  {
-   "q": {
-    "zh": "電池容量加倍，滯空時間為什麼通常達不到加倍？",
-    "en": "Why does doubling battery capacity usually not double flight time?"
-   },
-   "options": [
-    {
-     "zh": "電量表在大容量時會顯示錯誤",
-     "en": "The gauge misreads at large capacities"
-    },
-    {
-     "zh": "多出的重量讓懸停功率也增加",
-     "en": "The extra weight raises hover power too"
-    },
-    {
-     "zh": "飛控會自動限制只能使用一半",
-     "en": "The controller limits use to one half"
-    },
-    {
-     "zh": "大電池的電壓一定會降到一半",
-     "en": "A big pack always runs at half voltage"
+     "zh": "只轉動雲台讓鏡頭換方向",
+     "en": "Only the gimbal turns the camera"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "懸停功率隨重量的 1.5 次方增加。電池變重後耗電更快，部分新增能量就用來扛自己。",
-    "en": "Hover power grows with weight to the power 1.5, so part of the added energy goes into carrying the extra battery."
+    "zh": "兩組馬達轉向相反，扭矩平常互相抵消；一組加速、一組減速，機身就轉向，總升力大致不變。四顆一起加速只會往上升，不會原地轉。",
+    "en": "Opposite pairs normally cancel each other’s torque. Speeding one pair and slowing the other turns the body with about the same lift. Speeding all four only makes it climb."
+   }
+  },
+  {
+   "q": {
+    "zh": "總重不變時，把螺旋槳掃過的圓面加大，理想懸停功率會如何？",
+    "en": "At the same weight, what happens to ideal hover power if the rotors sweep a larger circle?"
+   },
+   "options": [
+    {
+     "zh": "上升，因為槳葉掃過的範圍更大",
+     "en": "It rises: the blades sweep more area"
+    },
+    {
+     "zh": "不變，因為升力仍然等於總重量",
+     "en": "It stays: lift still equals weight"
+    },
+    {
+     "zh": "下降，因為空氣不必推得那麼快",
+     "en": "It falls: air is pushed more slowly"
+    },
+    {
+     "zh": "上升，因為大槳推的空氣比較多",
+     "en": "It rises: big rotors move more air"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "圓面越大，只要把較多的空氣慢慢往下推，就能得到同樣升力，所以較省功率。升力雖然仍等於重量，但產生它花的功率可以不同。",
+    "en": "A larger disk gets the same lift by pushing more air more gently, which costs less power. Lift still equals weight, but the power needed to make it can differ."
+   }
+  },
+  {
+   "q": {
+    "zh": "無刷馬達沒有電刷，靠什麼切換通電的線圈？",
+    "en": "With no brushes, what switches power between a brushless motor’s coils?"
+   },
+   "options": [
+    {
+     "zh": "轉軸上的接點隨轉動自動切換",
+     "en": "Contacts on the spinning shaft"
+    },
+    {
+     "zh": "螺旋槳被風吹動時順便切換",
+     "en": "The propeller, as wind turns it"
+    },
+    {
+     "zh": "電池電壓一下降就自動切換",
+     "en": "The battery, as its voltage drops"
+    },
+    {
+     "zh": "電子電路依轉子位置輪流切換",
+     "en": "Electronics tracking rotor angle"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "電調掌握轉子轉到哪裡，用功率電晶體輪流讓三組線圈通電。靠轉軸接點切換是有刷馬達的做法，無刷馬達沒有這種會磨耗的零件。",
+    "en": "The speed controller tracks the rotor and uses power transistors to energize three coil groups in turn. Contacts on the shaft belong to brushed motors, which wear out."
+   }
+  },
+  {
+   "q": {
+    "zh": "電池容量加倍，飛行時間為什麼通常不會跟著加倍？",
+    "en": "Why does doubling battery capacity usually not double flight time?"
+   },
+   "options": [
+    {
+     "zh": "電量表遇到大電池會顯示不準",
+     "en": "The gauge misreads big batteries"
+    },
+    {
+     "zh": "多出的重量讓懸停更耗電",
+     "en": "Extra weight raises hover power"
+    },
+    {
+     "zh": "飛控規定大電池只能用一半",
+     "en": "The controller allows only half"
+    },
+    {
+     "zh": "大電池放電時電壓會掉一半",
+     "en": "Big packs sag to half voltage"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "電池變重後，馬達要更用力才能停在空中，懸停功率約隨總重的 1.5 次方增加，部分新電量只是用來扛自己。電量表準不準不會改變實際耗能。",
+    "en": "A heavier pack makes the motors work harder; hover power grows roughly with weight to the 1.5 power, so some new energy just lifts the pack. A gauge does not change real use."
    }
   },
   {
@@ -2190,171 +2223,171 @@
    },
    "options": [
     {
-     "zh": "抵消機身晃動，讓畫面保持穩定",
-     "en": "Cancel body motion to keep the view steady"
+     "zh": "替相機降溫，讓熱像更準確",
+     "en": "Cool the camera for exact readings"
     },
     {
-     "zh": "替相機降溫，讓熱像更為準確",
-     "en": "Cool the camera so readings are exact"
+     "zh": "增加像素數量，讓解析度變高",
+     "en": "Add pixels to raise the resolution"
     },
     {
-     "zh": "放大影像像素，提高原始解析度",
-     "en": "Multiply pixels to raise native resolution"
+     "zh": "抵消機身晃動，讓畫面穩定",
+     "en": "Cancel body motion to steady the view"
     },
     {
-     "zh": "增加升力，讓滯空時間變得更長",
-     "en": "Add lift so that flight time is longer"
-    }
-   ],
-   "answer": 0,
-   "why": {
-    "zh": "雲台以馬達反向補償俯仰、橫滾與轉向。它只能穩定鏡頭，無法提高感測器本身的解析度。",
-    "en": "Its motors counter pitch, roll and yaw. It steadies the view but cannot raise the sensor's own resolution."
-   }
-  },
-  {
-   "q": {
-    "zh": "RTK 定位為什麼能達到公分級精度？",
-    "en": "Why can RTK positioning reach centimetre-level accuracy?"
-   },
-   "options": [
-    {
-     "zh": "機上相機逐一比對地面的紋理",
-     "en": "The camera matches ground texture alone"
-    },
-    {
-     "zh": "氣壓計每秒讀取次數大幅增加",
-     "en": "The barometer samples far more often"
-    },
-    {
-     "zh": "利用基站修正資料消除共同誤差",
-     "en": "Base station data removes shared errors"
-    },
-    {
-     "zh": "衛星改用更大功率只對它發射",
-     "en": "Satellites beam extra power just to it"
+     "zh": "提供額外升力，讓機身飛更久",
+     "en": "Give extra lift for longer flights"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "位置已知的基站量出衛星訊號誤差並傳給機上接收器，雙方共有的誤差大多可以扣掉。",
-    "en": "A base at a known position measures signal errors and sends them to the rover, which cancels most of the errors they share."
+    "zh": "雲台用馬達往反方向補償俯仰、橫滾和轉向，鏡頭就不跟著晃。畫面穩了看起來較清楚，但感測器的像素數並沒有增加，兩者常被混淆。",
+    "en": "Its motors push back against pitch, roll and yaw so the camera stays still. A steady picture looks clearer, but the sensor gains no pixels, a common mix-up."
    }
   },
   {
    "q": {
-    "zh": "飛控的內層迴路主要在控制什麼？",
-    "en": "What does the flight controller's innermost loop mainly control?"
+    "zh": "RTK 定位為什麼能把誤差縮到公分級？",
+    "en": "Why can RTK positioning shrink errors to centimeters?"
    },
    "options": [
     {
-     "zh": "整條巡檢航線的起點與終點",
-     "en": "Start and end of the inspection route"
+     "zh": "機上相機逐格比對地面的花紋",
+     "en": "The camera matches ground texture"
     },
     {
-     "zh": "機身目前轉動的角速度大小",
-     "en": "The body's current rate of rotation"
+     "zh": "基站提供修正，扣掉共同誤差",
+     "en": "A base station cancels shared errors"
     },
     {
-     "zh": "電池組下一次充電的時間點",
-     "en": "The time of the next battery charge"
+     "zh": "氣壓計每秒讀取的次數變很多",
+     "en": "The barometer samples far more often"
     },
     {
-     "zh": "遙控器螢幕畫面的顯示亮度",
-     "en": "The brightness of the controller screen"
+     "zh": "衛星專門對它用更大功率發射",
+     "en": "Satellites beam extra power to it"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "串級控制中，最內層比較目標與實測角速度，反應最快；外層再依序處理姿態、速度和位置。",
-    "en": "In cascaded control the innermost loop tracks rotation rate and is fastest; outer loops handle attitude, velocity and position."
+    "zh": "位置已知的地面基站量出衛星訊號的誤差，傳給機上接收器扣掉。加大訊號功率無法消除大氣造成的誤差，衛星也不會只替某架無人機加強發射。",
+    "en": "A base at a known spot measures signal errors and sends them to the drone to subtract. Stronger signals would not remove errors from the atmosphere."
    }
   },
   {
    "q": {
-    "zh": "電磁相容測試要確認的是哪兩件事？",
-    "en": "Which two things does EMC testing check?"
+    "zh": "飛控最內層、反應最快的控制迴路主要盯著什麼？",
+    "en": "What does the flight controller’s fastest, innermost loop watch?"
    },
    "options": [
     {
-     "zh": "機身的防水等級與落摔時的強度",
-     "en": "Water protection level and drop strength"
+     "zh": "衛星定位回報的目前位置",
+     "en": "The position reported by satellites"
     },
     {
-     "zh": "螺旋槳的拉力大小與轉動的噪音",
-     "en": "Propeller thrust and its spinning noise"
+     "zh": "整條航線的下一個目標點",
+     "en": "The next waypoint on the route"
     },
     {
-     "zh": "電池的容量高低與充電所需時間",
-     "en": "Battery capacity and time needed to charge"
+     "zh": "電池電量還剩下多少時間",
+     "en": "How much battery time remains"
     },
     {
-     "zh": "發射的雜訊不超標且耐得住干擾",
-     "en": "Emissions stay legal and immunity holds"
+     "zh": "機身現在轉動得有多快",
+     "en": "How fast the body is rotating"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "一方面避免裝置干擾別人，另一方面確認受到外來電磁干擾時仍能正常運作。",
-    "en": "The device must not disturb others, and must keep working when outside interference reaches it."
+    "zh": "飛控分層工作，最內層用陀螺儀盯著角速度，也就是轉得多快，修正最頻繁。常有人以為先看衛星定位，但定位更新較慢，屬於外層。",
+    "en": "Control is layered: the inner loop uses gyroscopes to watch rotation rate and corrects most often. Satellite position seems basic, but it updates slowly and sits in an outer loop."
    }
   },
   {
    "q": {
-    "zh": "依臺灣現行法規，遙控無人機的一般飛行高度上限是多少？",
-    "en": "Under Taiwan's rules, what is the general height ceiling for drones?"
+    "zh": "電磁相容測試要確認哪兩件事？",
+    "en": "Which two things does EMC testing check?"
    },
    "options": [
     {
-     "zh": "距地面或水面一百呎",
-     "en": "100 ft above ground or water"
+     "zh": "雜訊不超標，受干擾不出錯",
+     "en": "Emits within limits, resists upsets"
     },
     {
-     "zh": "距地面或水面兩百呎",
-     "en": "200 ft above ground or water"
+     "zh": "機身防水等級和落摔強度",
+     "en": "Water resistance and drop strength"
     },
     {
-     "zh": "距地面或水面四百呎",
-     "en": "400 ft above ground or water"
+     "zh": "螺旋槳拉力大小和噪音大小",
+     "en": "Propeller thrust and its sound level"
     },
     {
-     "zh": "距地面或水面一千呎",
-     "en": "1,000 ft above ground or water"
+     "zh": "電池容量多寡和充電時間",
+     "en": "Battery size and charging time"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "why": {
-    "zh": "民用航空法第 99-14 條規定實際高度不得逾 400 呎，約 122 公尺；政府機關、學校或法人經核准可例外。",
-    "en": "Article 99-14 of the Civil Aviation Act caps height at 400 ft, about 122 m. Agencies, schools and companies may be granted exemptions."
+    "zh": "一方面量整機發出的電波雜訊有沒有超過限值，另一方面施加干擾看會不會出錯。這裡的雜訊指電波，不是螺旋槳的聲音，這點最容易混淆。",
+    "en": "It measures whether radio emissions stay within limits and applies interference to see if anything fails. The noise here is radio noise, not the sound of the propellers."
    }
   },
   {
    "q": {
-    "zh": "橋梁巡檢飛到一半時鏈路中斷，機體應靠什麼應對？",
-    "en": "If the link drops midway through a bridge inspection, what does the aircraft rely on?"
+    "zh": "一般人（未另外申請）要拍一座橋，只看高度、時段、目視，哪個計畫合規定？",
+    "en": "A private pilot with no special approval wants to film a bridge. Judging only height, time and sight, which plan is allowed?"
    },
    "options": [
     {
-     "zh": "螺旋槳停轉後讓機體自然滑翔",
-     "en": "Stopping the rotors so the craft can glide"
+     "zh": "晚上 8 點、離地 50 公尺、全程看得到",
+     "en": "8 p.m., 50 m up, always in sight"
     },
     {
-     "zh": "起飛前設定好的失效保護動作",
-     "en": "The failsafe action set before take-off"
+     "zh": "白天、離地 100 公尺、全程看得到",
+     "en": "Daytime, 100 m up, always in sight"
     },
     {
-     "zh": "雲台相機自行判斷並接手操控",
-     "en": "The gimbal camera deciding and flying"
+     "zh": "白天、離地 150 公尺、全程看得到",
+     "en": "Daytime, 150 m up, always in sight"
     },
     {
-     "zh": "電調依馬達溫度決定飛行方向",
-     "en": "The ESC choosing a route by temperature"
+     "zh": "白天、離地 80 公尺、飛到大樓後方",
+     "en": "Daytime, 80 m up, behind a building"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "飛控可依預設值執行懸停、返航或降落。多旋翼停轉無法滑翔，出勤前要確認返航高度高於障礙物。",
-    "en": "The controller can hold, return or land as preset. A multicopter cannot glide, and the return height must clear obstacles."
+    "zh": "高度上限 400 呎約 122 公尺，150 公尺超高；日落後不得飛；飛到大樓後只看螢幕就不在目視範圍。實際出勤還要查禁限航區、人群與註冊規定。",
+    "en": "The 400 ft limit is about 122 m, so 150 m is too high; night flight is banned; behind a building it is out of sight. No-fly zones, crowds and registration still apply."
+   }
+  },
+  {
+   "q": {
+    "zh": "橋梁巡檢飛到一半鏈路中斷，機體要靠什麼應對？",
+    "en": "If the link drops mid-inspection, what does the aircraft rely on?"
+   },
+   "options": [
+    {
+     "zh": "螺旋槳停轉，讓機體滑翔降落",
+     "en": "Stopping rotors and gliding down"
+    },
+    {
+     "zh": "改由導航衛星轉送遙控指令",
+     "en": "GNSS satellites relaying commands"
+    },
+    {
+     "zh": "起飛前就設定好的失聯動作",
+     "en": "Failsafe actions set before takeoff"
+    },
+    {
+     "zh": "雲台相機自行判斷並接手駕駛",
+     "en": "The gimbal camera taking over flying"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "飛控依事先設定的動作懸停、返航或降落。導航衛星只提供定位，不會轉送指令；多旋翼停轉也無法滑翔。有些失聯動作出廠時未啟用，起飛前要親自確認，返航高度要高過障礙物。",
+    "en": "The controller hovers, returns or lands as set in advance. Navigation satellites give position, not commands, and stopped rotors cannot glide. Some actions are off by default, so check them."
    }
   }
  ],
@@ -2377,7 +2410,10 @@
    "def": {
     "zh": "定子在內、帶磁鐵的外殼在外旋轉的馬達，適合直接驅動螺旋槳。",
     "en": "A motor whose magnet shell spins around an inner stator, suited to driving a propeller directly."
-   }
+   },
+   "alias": [
+    "外轉子"
+   ]
   },
   {
    "term": {
@@ -2386,8 +2422,12 @@
    },
    "def": {
     "zh": "依轉子位置改變通電繞組，讓磁場持續推著轉子前進。",
-    "en": "Changing which windings are energised as the rotor turns, so the field keeps pulling it round."
-   }
+    "en": "Changing which windings are energized as the rotor turns, so the field keeps pulling it round."
+   },
+   "alias": [
+    "電子換相",
+    "commutation"
+   ]
   },
   {
    "term": {
@@ -2397,17 +2437,24 @@
    "def": {
     "zh": "馬達在空載下每伏特大約對應的每分鐘轉數，數值低者通常搭配較大的槳。",
     "en": "Approximate no-load rpm per volt. Low-KV motors usually turn larger propellers."
-   }
+   },
+   "alias": [
+    "KV"
+   ]
   },
   {
    "term": {
     "zh": "電調",
-    "en": "ESC"
+    "en": "ESC (electronic speed controller)"
    },
    "def": {
     "zh": "電子變速器，依指令把電池直流電切換成三相電流驅動馬達。",
     "en": "Electronic speed controller, which switches battery DC into three-phase current as commanded."
-   }
+   },
+   "alias": [
+    "電子變速器",
+    "electronic speed controller"
+   ]
   },
   {
    "term": {
@@ -2427,17 +2474,34 @@
    "def": {
     "zh": "為了把空氣往下加速、產生升力而必須付出的功率。",
     "en": "The power spent accelerating air downward to create lift."
+   },
+   "alias": [
+    "理想誘導功率",
+    "induced power"
+   ]
+  },
+  {
+   "term": {
+    "zh": "槳盤",
+    "en": "Rotor disk"
+   },
+   "def": {
+    "zh": "螺旋槳旋轉時掃過的那一整個圓面。",
+    "en": "The whole circle swept by a spinning propeller."
    }
   },
   {
    "term": {
     "zh": "槳盤負載",
-    "en": "Disc loading"
+    "en": "Disk loading"
    },
    "def": {
     "zh": "總重量除以所有螺旋槳掃過的面積，數值愈低懸停愈省功率。",
     "en": "Weight divided by total swept rotor area. Lower values mean cheaper hovering."
-   }
+   },
+   "alias": [
+    "disk loading"
+   ]
   },
   {
    "term": {
@@ -2447,7 +2511,10 @@
    "def": {
     "zh": "理想誘導功率與轉子實際耗功的比值，用來衡量懸停效率。",
     "en": "Ratio of ideal induced power to actual rotor power, a measure of hover efficiency."
-   }
+   },
+   "alias": [
+    "FM"
+   ]
   },
   {
    "term": {
@@ -2457,27 +2524,40 @@
    "def": {
     "zh": "每公斤電池能儲存的能量，單位常用瓦時／公斤。",
     "en": "Energy stored per kilogram of battery, usually in Wh/kg."
-   }
+   },
+   "alias": [
+    "specific energy"
+   ]
   },
   {
    "term": {
     "zh": "慣性量測單元",
-    "en": "IMU"
+    "en": "IMU (inertial measurement unit)"
    },
    "def": {
     "zh": "內含陀螺儀與加速度計，量測角速度與加速度的感測模組。",
     "en": "A sensor module with gyroscopes and accelerometers measuring rotation and acceleration."
-   }
+   },
+   "alias": [
+    "inertial measurement unit"
+   ]
   },
   {
    "term": {
     "zh": "PID 控制",
-    "en": "PID control"
+    "en": "PID (proportional–integral–derivative) control"
    },
    "def": {
     "zh": "依目前誤差、累積誤差與變化率決定修正量的回授控制方法。",
     "en": "Feedback control that corrects using present error, accumulated error and rate of change."
-   }
+   },
+   "alias": [
+    "回授迴路",
+    "串級控制",
+    "feedback loop",
+    "PID",
+    "PID control"
+   ]
   },
   {
    "term": {
@@ -2486,8 +2566,11 @@
    },
    "def": {
     "zh": "以馬達主動抵消晃動、讓相機維持指向的支架。",
-    "en": "A motorised mount that counters motion so the camera keeps pointing steadily."
-   }
+    "en": "A motorized mount that counters motion so the camera keeps pointing steadily."
+   },
+   "alias": [
+    "gimbal"
+   ]
   },
   {
    "term": {
@@ -2497,27 +2580,38 @@
    "def": {
     "zh": "感測物體發出的長波紅外線，依溫差形成影像的相機。",
     "en": "A camera that images temperature differences from long-wave infrared emission."
-   }
+   },
+   "alias": [
+    "熱像",
+    "thermal camera"
+   ]
   },
   {
    "term": {
     "zh": "GNSS",
-    "en": "GNSS"
+    "en": "GNSS (global navigation satellite system)"
    },
    "def": {
     "zh": "全球導航衛星系統的總稱，包含 GPS、Galileo、GLONASS 與北斗等。",
     "en": "Umbrella term for satellite navigation systems such as GPS, Galileo, GLONASS and BeiDou."
-   }
+   },
+   "alias": [
+    "衛星定位",
+    "satellite positioning"
+   ]
   },
   {
    "term": {
     "zh": "RTK",
-    "en": "RTK"
+    "en": "RTK (real-time kinematic positioning)"
    },
    "def": {
     "zh": "即時動態定位，利用基站的載波相位修正把定位提升到公分級。",
-    "en": "Real-time kinematic positioning, using carrier-phase corrections from a base for centimetre accuracy."
-   }
+    "en": "Real-time kinematic positioning, using carrier-phase corrections from a base for centimeter accuracy."
+   },
+   "alias": [
+    "即時動態定位"
+   ]
   },
   {
    "term": {
@@ -2527,7 +2621,10 @@
    "def": {
     "zh": "把機上影像即時傳回遙控端的無線傳輸系統。",
     "en": "The radio system that sends live video from the aircraft to the controller."
-   }
+   },
+   "alias": [
+    "video link"
+   ]
   },
   {
    "term": {
@@ -2537,7 +2634,10 @@
    "def": {
     "zh": "規劃航線、監看飛行狀態並下達指令的地面端設備與軟體。",
     "en": "Ground equipment and software for planning routes, monitoring flight and sending commands."
-   }
+   },
+   "alias": [
+    "地面站"
+   ]
   },
   {
    "term": {
@@ -2547,17 +2647,24 @@
    "def": {
     "zh": "遇到失聯、低電量等異常時，自動執行返航、降落等預設動作。",
     "en": "Preset actions such as return or landing, triggered by link loss, low battery and similar faults."
-   }
+   },
+   "alias": [
+    "failsafe"
+   ]
   },
   {
    "term": {
     "zh": "電磁相容",
-    "en": "EMC"
+    "en": "EMC (electromagnetic compatibility)"
    },
    "def": {
     "zh": "設備不對他人造成過量干擾，且在干擾環境中仍能正常工作的能力。",
     "en": "A device's ability to avoid disturbing others and to keep working amid interference."
-   }
+   },
+   "alias": [
+    "電磁相容性",
+    "electromagnetic compatibility"
+   ]
   },
   {
    "term": {
@@ -2566,8 +2673,11 @@
    },
    "def": {
     "zh": "事先浸好定量樹脂、再以熱與壓力固化的纖維材料。",
-    "en": "Fibre pre-impregnated with a set amount of resin, later cured with heat and pressure."
-   }
+    "en": "Fiber pre-impregnated with a set amount of resin, later cured with heat and pressure."
+   },
+   "alias": [
+    "prepreg"
+   ]
   },
   {
    "term": {
@@ -2577,16 +2687,333 @@
    "def": {
     "zh": "讓印好的錫膏在爐中熔化再凝固，把元件固定到電路板。",
     "en": "Melting printed solder paste in an oven so components bond to the board."
-   }
+   },
+   "alias": [
+    "回焊爐",
+    "錫膏",
+    "reflow"
+   ]
   },
   {
    "term": {
     "zh": "IP 防護等級",
-    "en": "IP rating"
+    "en": "IP (ingress protection) rating"
    },
    "def": {
     "zh": "以兩位數字表示外殼防塵與防水能力的分級。",
     "en": "A two-digit grade for an enclosure's protection against dust and water."
+   },
+   "alias": [
+    "防護等級",
+    "IP rating"
+   ]
+  },
+  {
+   "term": {
+    "zh": "飛控",
+    "en": "Flight controller"
+   },
+   "def": {
+    "zh": "機上負責保持平衡、照航線飛行的控制電腦。",
+    "en": "The on-board computer that keeps the aircraft balanced and on route."
+   }
+  },
+  {
+   "term": {
+    "zh": "酬載",
+    "en": "Payload"
+   },
+   "def": {
+    "zh": "無人機為了執行任務而攜帶的相機、藥箱或貨物。",
+    "en": "The camera, spray tank or cargo a drone carries to do its job."
+   }
+  },
+  {
+   "term": {
+    "zh": "姿態（俯仰、橫滾、轉向）",
+    "en": "Attitude (pitch, roll, yaw)"
+   },
+   "def": {
+    "zh": "機身前後傾、左右傾和水平轉向的狀態。",
+    "en": "How the airframe tilts front to back and side to side, and which way it turns."
+   },
+   "alias": [
+    "姿態",
+    "俯仰",
+    "attitude",
+    "pitch, roll and yaw",
+    "pitch, roll, yaw"
+   ]
+  },
+  {
+   "term": {
+    "zh": "無刷馬達",
+    "en": "Brushless motor"
+   },
+   "def": {
+    "zh": "不用電刷、由電子電路切換通電的馬達。",
+    "en": "A motor with no brushes, switched electronically."
+   }
+  },
+  {
+   "term": {
+    "zh": "超視距飛行（BVLOS）",
+    "en": "BVLOS (beyond visual line of sight)"
+   },
+   "def": {
+    "zh": "操作者無法用眼睛直接看到無人機的飛行。",
+    "en": "Flight where the operator cannot see the drone directly."
+   },
+   "alias": [
+    "超視距",
+    "beyond visual line of sight",
+    "beyond-visual-line-of-sight"
+   ]
+  },
+  {
+   "term": {
+    "zh": "下洗氣流",
+    "en": "Downwash"
+   },
+   "def": {
+    "zh": "螺旋槳往下推出的氣流。",
+    "en": "The air pushed downward by the propellers."
+   }
+  },
+  {
+   "term": {
+    "zh": "功率半導體",
+    "en": "Power semiconductors"
+   },
+   "def": {
+    "zh": "負責開關與轉換電力的晶片元件；除了矽，也用碳化矽（SiC）與氮化鎵（GaN），在高電壓或快速開關時較省電。",
+    "en": "Chips that switch and convert electric power. Besides silicon they use silicon carbide (SiC) and gallium nitride (GaN), which waste less energy at high voltage or fast switching."
+   },
+   "alias": [
+    "功率電晶體",
+    "power transistors",
+    "power semiconductor"
+   ]
+  },
+  {
+   "term": {
+    "zh": "扭矩",
+    "en": "Torque"
+   },
+   "def": {
+    "zh": "讓物體轉動的力道；馬達轉一個方向，機身會受到反方向的扭矩。",
+    "en": "A turning force; a motor spinning one way twists the body the other way."
+   }
+  },
+  {
+   "term": {
+    "zh": "定子與轉子",
+    "en": "Stator and rotor"
+   },
+   "def": {
+    "zh": "馬達裡固定不動的部分叫定子，會轉的部分叫轉子。",
+    "en": "The fixed part of a motor is the stator; the spinning part is the rotor."
+   },
+   "alias": [
+    "定子",
+    "轉子",
+    "stator",
+    "rotor shell"
+   ]
+  },
+  {
+   "term": {
+    "zh": "繞組",
+    "en": "Windings"
+   },
+   "def": {
+    "zh": "繞在馬達鐵心上的銅線圈，通電後產生磁場。",
+    "en": "Copper coils on the motor core that make a magnetic field when powered."
+   },
+   "alias": [
+    "線圈",
+    "winding",
+    "coils"
+   ]
+  },
+  {
+   "term": {
+    "zh": "角速度",
+    "en": "Angular rate"
+   },
+   "def": {
+    "zh": "物體轉動的快慢。",
+    "en": "How fast something is rotating."
+   },
+   "alias": [
+    "angular rate"
+   ]
+  },
+  {
+   "term": {
+    "zh": "陀螺儀",
+    "en": "Gyroscope"
+   },
+   "def": {
+    "zh": "量測機身轉得多快的感測器。",
+    "en": "A sensor that measures how fast the body rotates."
+   }
+  },
+  {
+   "term": {
+    "zh": "電波暗室（無回波室）",
+    "en": "Anechoic chamber"
+   },
+   "def": {
+    "zh": "牆面貼滿吸波材料、不讓電波反射的測試房間。",
+    "en": "A test room lined with material that stops radio reflections."
+   },
+   "alias": [
+    "電波暗室",
+    "無回波室"
+   ]
+  },
+  {
+   "term": {
+    "zh": "光達",
+    "en": "Lidar"
+   },
+   "def": {
+    "zh": "用雷射量距離、建立立體地圖的感測器。",
+    "en": "A sensor that measures distance with lasers to build 3D maps."
+   }
+  },
+  {
+   "term": {
+    "zh": "韌體",
+    "en": "Firmware"
+   },
+   "def": {
+    "zh": "寫在晶片裡、讓硬體照指令運作的程式。",
+    "en": "Software stored in a chip that makes the hardware work."
+   }
+  },
+  {
+   "term": {
+    "zh": "風洞",
+    "en": "Wind tunnel"
+   },
+   "def": {
+    "zh": "能吹出穩定氣流、用來測試受風表現的設施。",
+    "en": "A facility that blows a controlled airflow to test how things handle wind."
+   }
+  },
+  {
+   "term": {
+    "zh": "電芯",
+    "en": "Cell"
+   },
+   "def": {
+    "zh": "組成電池組的一顆顆基本電池。",
+    "en": "The individual battery units that make up a pack."
+   },
+   "alias": [
+    "battery cells"
+   ]
+  },
+  {
+   "term": {
+    "zh": "複合材料",
+    "en": "Composite material"
+   },
+   "def": {
+    "zh": "把纖維和樹脂等不同材料結合，做出輕又硬的材料。",
+    "en": "Materials combining fibers and resin to be light yet stiff."
+   },
+   "alias": [
+    "碳纖維複材",
+    "複材",
+    "碳纖維",
+    "composite",
+    "carbon fiber"
+   ]
+  },
+  {
+   "term": {
+    "zh": "滯空時間",
+    "en": "Endurance"
+   },
+   "def": {
+    "zh": "無人機一次能停留在空中多久。",
+    "en": "How long a drone can stay in the air on one charge."
+   },
+   "alias": [
+    "flight time"
+   ]
+  },
+  {
+   "term": {
+    "zh": "航電",
+    "en": "Avionics"
+   },
+   "def": {
+    "zh": "機上的飛控、通訊、相機等電子設備。",
+    "en": "The electronics on board, such as flight control, radios and camera."
+   }
+  },
+  {
+   "term": {
+    "zh": "動量理論",
+    "en": "Momentum theory"
+   },
+   "def": {
+    "zh": "用「把空氣往下推」來估算懸停所需功率的方法。",
+    "en": "A way to estimate hover power from the air pushed downward."
+   }
+  },
+  {
+   "term": {
+    "zh": "CEP",
+    "en": "CEP (circular error probable)"
+   },
+   "def": {
+    "zh": "有一半的定位結果落在這個半徑以內。",
+    "en": "The radius that contains half of all position fixes."
+   }
+  },
+  {
+   "term": {
+    "zh": "MAVLink",
+    "en": "MAVLink"
+   },
+   "def": {
+    "zh": "無人機與地面站之間常用的通訊格式。",
+    "en": "A common message format between drones and ground stations."
+   }
+  },
+  {
+   "term": {
+    "zh": "PX4",
+    "en": "PX4"
+   },
+   "def": {
+    "zh": "一套公開原始碼的飛控軟體。",
+    "en": "An open-source flight control software."
+   }
+  },
+  {
+   "term": {
+    "zh": "DShot",
+    "en": "DShot"
+   },
+   "def": {
+    "zh": "飛控傳指令給電調的一種數位格式。",
+    "en": "A digital format for commands from flight controller to speed controller."
+   }
+  },
+  {
+   "term": {
+    "zh": "FCC",
+    "en": "FCC (Federal Communications Commission)"
+   },
+   "def": {
+    "zh": "美國管理無線電與通訊的主管機關。",
+    "en": "The US regulator for radio and communications."
    }
   }
  ],
@@ -2598,7 +3025,7 @@
    },
    "text": {
     "zh": "民航局統計月報顯示，2026 年 10 月遙控無人機註冊 42,582 架、操作證 39,216 張、具飛航活動申請資格的法人 943 家，當月審核通過活動 658 件。可按月比較變化。",
-    "en": "The CAA monthly report for October 2026 shows 42,582 registered drones, 39,216 operator certificates, 943 eligible organisations and 658 approved activities that month."
+    "en": "The CAA monthly report for October 2026 shows 42,582 registered drones, 39,216 operator certificates, 943 eligible organizations and 658 approved activities that month."
    },
    "src": [
     "a71",
@@ -3260,6 +3687,12 @@
    "title": "Heartbeat/Connection Protocol",
    "publisher": "MAVLink",
    "url": "https://mavlink.io/en/services/heartbeat.html",
+   "checked": "2026-12-27"
+  },
+  "a90": {
+   "title": "緯創代子公司翔譽科技及經緯航太公告合併基準日（2026-09-08 重大訊息）",
+   "publisher": "MoneyDJ 理財網",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6793e2e4-0c60-4407-9722-9fa7c82ec33c",
    "checked": "2026-12-27"
   }
  }

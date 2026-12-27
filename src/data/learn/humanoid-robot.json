@@ -1,0 +1,350 @@
+{
+ "slug": "humanoid-robot",
+ "goals": [
+  {
+   "zh": "說得出人形機器人怎麼看見、計算、出力和保持平衡",
+   "en": "Explain how a humanoid sees, computes, pushes and keeps its balance"
+  },
+  {
+   "zh": "用減速比解釋關節為什麼轉得慢卻很有力",
+   "en": "Use the gear ratio to explain why a joint is slow yet strong"
+  },
+  {
+   "zh": "分辨展示、試用和量產這三種進度有什麼不同",
+   "en": "Tell apart a demo, a pilot and volume production"
+  }
+ ],
+ "life": {
+  "zh": "有些工廠和倉庫已經在試用人形機器人搬東西。眼前這台示意機器人，讓你看看它靠什麼看、想、動和站穩。",
+  "en": "Some factories and warehouses are already trying humanoid robots for moving things. This model robot shows how one sees, thinks, moves and stays upright."
+ },
+ "plain": {
+  "head-sensors": {
+   "zh": "機器人的眼睛和耳朵，量出東西有多遠、地面高不高。像倒車雷達加上相機，讓它不會亂撞。",
+   "en": "The robot’s eyes and ears measure how far things are and how the ground rises, like parking sensors plus a camera, so it does not bump into things."
+  },
+  "compute-core": {
+   "zh": "藏在身體裡的電腦，看懂畫面、決定下一步，再叫每個關節照做。就像大腦指揮手腳。",
+   "en": "A computer hidden in the body reads the scene, decides what to do and tells each joint, much as your brain directs your limbs."
+  },
+  "shoulder-joint": {
+   "zh": "肩膀由幾個會轉的小單元接起來，每個裡面有馬達、減速機和量角度的零件。像積木一節節組成手臂。",
+   "en": "The shoulder is a chain of small turning units, each with a motor, reducer and angle sensor, built up into an arm like toy blocks."
+  },
+  "strain-wave": {
+   "zh": "把馬達的快轉換成慢而有力。像腳踏車的低速檔：腳踩很多圈，車輪走得少，卻爬得上陡坡。",
+   "en": "It turns fast motor spin into slow, strong motion, like low gear on a bike: many pedal turns, little wheel travel, but steep hills become possible."
+  },
+  "linear-actuator": {
+   "zh": "把馬達的轉動變成伸縮，推著骨架動。像旋瓶蓋時蓋子會往前走，只是螺紋細密、力氣大得多。",
+   "en": "It turns motor spin into pushing and pulling, like a bottle cap moving as you twist it, but with finer threads and far more force."
+  },
+  "dexterous-hand": {
+   "zh": "好幾根能各自彎曲的手指，靠小馬達拉動，有點像人用肌腱拉指頭。指尖還能感覺抓得多用力。",
+   "en": "Several fingers bend on their own, pulled by small motors rather like tendons move yours, and the tips sense how hard they grip."
+  },
+  "battery-pack": {
+   "zh": "整台機器的便當盒，很多顆鋰電池裝在一起。電量越多能做越久，但背著也越重。",
+   "en": "The robot’s lunch box: many lithium cells packed together. More charge means longer work, but also more weight to carry."
+  },
+  "hip-knee": {
+   "zh": "腿上最出力的兩處關節，蹲下、站起、爬樓梯都靠它們。像人的大腿肌肉，要扛起整個身體。",
+   "en": "The hardest-working leg joints for squatting, standing and climbing. Like your thigh muscles, they carry the whole body."
+  },
+  "foot-sensor": {
+   "zh": "藏在腳踝或腳底的磅秤，量出重量壓在哪裡、朝哪個方向。像你快站不穩時，感覺重心跑到腳尖。",
+   "en": "A scale hidden in the ankle or sole finds where and which way weight presses, like feeling yourself tip onto your toes."
+  },
+  "joint-line": {
+   "zh": "把馬達、減速機等小零件組成完整關節的生產線。像裝便當，每樣照順序放好，最後一盒盒檢查。",
+   "en": "A line that builds motors and reducers into whole joints, like packing lunch boxes: everything goes in order, then each is checked."
+  },
+  "motor-winding": {
+   "zh": "把銅線一圈圈繞進馬達的鐵心。像纏線軸，繞得越密實、散熱越好，馬達就能長時間出力。",
+   "en": "Copper wire is wound into the motor’s iron core, like filling a spool. Tighter winding and better cooling let the motor work longer."
+  },
+  "gear-machining": {
+   "zh": "切出減速機裡的精密齒輪。齒形差一點點，轉起來就會抖、會吵，像拉鍊有一齒歪掉就卡卡的。",
+   "en": "Precise gears for reducers are cut here. A slightly wrong tooth brings shake and noise, like one bent tooth snagging a zipper."
+  },
+  "final-assembly": {
+   "zh": "把關節、骨架、電線和電池組成整台機器人。像組大型模型，順序要對，每個零件還要記下編號。",
+   "en": "Joints, frame, wires and battery become a whole robot, like a big model kit: order matters, and every part’s number is logged."
+  },
+  "calibration": {
+   "zh": "讓機器人知道自己的手腳實際在哪裡。像體重計使用前要歸零，沒歸零，每次量都會偏。",
+   "en": "It teaches the robot where its limbs really are, like zeroing a scale: skip it and every reading is off."
+  },
+  "walk-test": {
+   "zh": "讓機器人走斜坡、爬階梯，還故意推它。像考駕照的場地考，要親自上路才知道行不行。",
+   "en": "The robot walks slopes and steps and gets pushed on purpose, like a driving test: only trying it for real shows if it can."
+  },
+  "endurance-rig": {
+   "zh": "讓同一個關節反覆動上萬次，找出哪裡先壞。像家具店讓抽屜一直開開關關的測試。",
+   "en": "One joint is moved thousands of times to find what breaks first, like a store machine opening a drawer again and again."
+  },
+  "teleop-room": {
+   "zh": "人帶著機器人做家事或搬東西，同時把過程錄下來當教材。像教練手把手教你揮拍。",
+   "en": "A person guides the robot through chores or carrying while it is recorded as lesson material, like a coach guiding your swing."
+  }
+ },
+ "basic": [
+  0,
+  2,
+  5
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "減速比從 50:1 調到 100:1（其他不變），關節輸出扭力會怎麼變？",
+    "en": "Raise the gear ratio from 50:1 to 100:1. What happens to the joint’s output torque?"
+   },
+   "options": [
+    {
+     "zh": "幾乎不變",
+     "en": "Almost no change"
+    },
+    {
+     "zh": "變成約 2 倍",
+     "en": "About doubles"
+    },
+    {
+     "zh": "變成約一半",
+     "en": "About halves"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "motor": 1.2,
+    "rpm": 3000,
+    "ratio": 50,
+    "eff": 75,
+    "len": 0.55,
+    "load": 5,
+    "arm": 2.5
+   },
+   "to": {
+    "motor": 1.2,
+    "rpm": 3000,
+    "ratio": 100,
+    "eff": 75,
+    "len": 0.55,
+    "load": 5,
+    "arm": 2.5
+   },
+   "change": {
+    "zh": "減速比 50 → 100",
+    "en": "Ratio 50 → 100"
+   },
+   "watch": 0,
+   "expect": [
+    1.8,
+    2.2
+   ],
+   "why": {
+    "zh": "輸出扭力＝馬達扭力×減速比×效率，減速比加倍，扭力就加倍。代價是關節轉速只剩一半。",
+    "en": "Output torque is motor torque × ratio × efficiency, so doubling the ratio doubles torque. The price is half the joint speed."
+   }
+  },
+  {
+   "q": {
+    "zh": "手上重物從 10 kg 減到 5 kg，撐住手臂需要的扭力會剩多少？",
+    "en": "Cut the weight in the hand from 10 kg to 5 kg. How much of the holding torque is still needed?"
+   },
+   "options": [
+    {
+     "zh": "剛好一半",
+     "en": "Exactly half"
+    },
+    {
+     "zh": "比一半多一些",
+     "en": "A bit over half"
+    },
+    {
+     "zh": "比一半少很多",
+     "en": "Far below half"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "motor": 1.2,
+    "rpm": 3000,
+    "ratio": 50,
+    "eff": 75,
+    "len": 0.55,
+    "load": 10,
+    "arm": 2.5
+   },
+   "to": {
+    "motor": 1.2,
+    "rpm": 3000,
+    "ratio": 50,
+    "eff": 75,
+    "len": 0.55,
+    "load": 5,
+    "arm": 2.5
+   },
+   "change": {
+    "zh": "手上重物 10 → 5 kg",
+    "en": "Weight 10 → 5 kg"
+   },
+   "watch": 2,
+   "expect": [
+    0.5,
+    0.61
+   ],
+   "why": {
+    "zh": "手臂自己也有重量（這裡是 2.5 kg），重物減半時，手臂重量沒有跟著減，所以需要的扭力只降到約 56%。",
+    "en": "The arm has its own weight (2.5 kg here), which does not halve with the load, so the torque needed only falls to about 56%."
+   }
+  },
+  {
+   "q": {
+    "zh": "只把馬達轉速從 3000 加倍到 6000 rpm，關節輸出扭力會怎樣？",
+    "en": "Double only the motor speed, from 3000 to 6000 rpm. What happens to output torque?"
+   },
+   "options": [
+    {
+     "zh": "變成約 2 倍",
+     "en": "About doubles"
+    },
+    {
+     "zh": "變成約一半",
+     "en": "About halves"
+    },
+    {
+     "zh": "維持不變",
+     "en": "Stays the same"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "motor": 1.2,
+    "rpm": 3000,
+    "ratio": 50,
+    "eff": 75,
+    "len": 0.55,
+    "load": 5,
+    "arm": 2.5
+   },
+   "to": {
+    "motor": 1.2,
+    "rpm": 6000,
+    "ratio": 50,
+    "eff": 75,
+    "len": 0.55,
+    "load": 5,
+    "arm": 2.5
+   },
+   "change": {
+    "zh": "馬達轉速 3000 → 6000 rpm",
+    "en": "Motor speed 3000 → 6000 rpm"
+   },
+   "watch": 0,
+   "expect": [
+    0.95,
+    1.05
+   ],
+   "why": {
+    "zh": "這個實驗裡，扭力只由馬達扭力、減速比和效率決定，轉速加倍只讓關節轉快一倍。真實馬達在高轉速時，扭力常會下降。",
+    "en": "Here torque depends only on motor torque, ratio and efficiency; more speed just turns the joint faster. Real motors often lose torque at high speed."
+   }
+  }
+ ],
+ "review": [
+  "strain-wave",
+  "strain-wave",
+  "shoulder-joint",
+  "strain-wave",
+  "linear-actuator",
+  "shoulder-joint",
+  "foot-sensor",
+  "foot-sensor",
+  "teleop-room",
+  "endurance-rig"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "人形機器人一定要用兩條腿走路。",
+    "en": "A humanoid robot must walk on two legs."
+   },
+   "fact": {
+    "zh": "有些人形機器人是輪子底盤加雙臂，較省電、也較不會摔倒；雙腿的好處是能走樓梯和不平的地面。",
+    "en": "Some humanoids pair a wheeled base with two arms, saving power and falling less. Legs help with stairs and rough ground."
+   },
+   "src": [
+    "a78"
+   ]
+  },
+  {
+   "say": {
+    "zh": "機器人只要站直就不會倒，不必一直修正。",
+    "en": "Once a robot stands straight it stays up, with no more corrections."
+   },
+   "fact": {
+    "zh": "它要不斷量腳下的受力並修正；受力中心超不出腳掌範圍，傾斜太多還是會跌倒。",
+    "en": "It must keep measuring and correcting the force under its feet. That force stays within the soles, so a big tilt still means a fall."
+   },
+   "src": [
+    "b14"
+   ]
+  },
+  {
+   "say": {
+    "zh": "能上工廠，就代表機器人什麼工作都會做。",
+    "en": "A robot on a factory line can do any job there."
+   },
+   "fact": {
+    "zh": "例如 Figure 02 在 BMW 廠約 11 個月，做的主要是把鈑金零件取放到焊接治具上這一項工作。",
+    "en": "For example, in about 11 months at a BMW plant, Figure 02 mainly did one job: loading sheet-metal parts onto a welding fixture."
+   },
+   "src": [
+    "b20"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "倉庫搬貨，你會選兩條腿的人形機器人，還是輪子底盤加雙臂的？",
+    "en": "For warehouse work, would you pick a two-legged humanoid or a wheeled base with two arms?"
+   },
+   "hint": {
+    "zh": "想想場地有沒有樓梯、跌倒的風險和耗電；再用實驗看手臂伸多遠、拿多重對扭力的影響。",
+    "en": "Think about stairs, the risk of falls and power use. Then use the experiment to see how reach and load change torque."
+   },
+   "src": [
+    "a78"
+   ]
+  },
+  {
+   "q": {
+    "zh": "機器人要在人旁邊工作，哪些事情沒做到你就不放心？",
+    "en": "If a robot works beside people, what would it need before you felt safe?"
+   },
+   "hint": {
+    "zh": "從跌倒、偵測到人時停下來、電池和故障幾方面想，看足底力感測、電池組與耐久測試台的說明。",
+    "en": "Consider falling, stopping when people are near, the battery and breakdowns. Read the foot sensor, battery pack and endurance rig parts."
+   },
+   "src": [
+    "a77",
+    "a78"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "關節靠小馬達加減速機，用轉速換力氣。",
+   "en": "Joints pair small motors with reducers, trading speed for strength."
+  },
+  {
+   "zh": "站穩要不斷量腳下受力並修正，能用的範圍只有腳掌大小。",
+   "en": "Staying up means constant correction, within an area no bigger than the feet."
+  },
+  {
+   "zh": "會展示不代表能量產，耐久和訓練資料都是關卡。",
+   "en": "A demo is not mass production; durability and training data remain hurdles."
+  }
+ ]
+}

@@ -62,7 +62,7 @@
  {"id":"SMCI","name":{"zh":"美超微","en":"Supermicro"},"market":"US","ticker":"SMCI","country":"US","url":"https://www.supermicro.com"},
  {"id":"DELL","name":{"zh":"戴爾","en":"Dell Technologies"},"market":"US","ticker":"DELL","country":"US","url":"https://www.dell.com"},
  {"id":"CSCO","name":{"zh":"思科","en":"Cisco"},"market":"US","ticker":"CSCO","country":"US","url":"https://www.cisco.com"},
- {"id":"AMZN","name":{"zh":"亞馬遜（AWS）","en":"Amazon (AWS)"},"market":"US","ticker":"AMZN","country":"US","url":"https://aws.amazon.com"},
+ {"id":"AMZN","name":{"zh":"亞馬遜","en":"Amazon"},"market":"US","ticker":"AMZN","country":"US","url":"https://aws.amazon.com"},
  {"id":"MSFT","name":{"zh":"微軟","en":"Microsoft"},"market":"US","ticker":"MSFT","country":"US","url":"https://www.microsoft.com"},
  {"id":"GOOGL","name":{"zh":"Google（Alphabet）","en":"Google (Alphabet)"},"market":"US","ticker":"GOOGL","country":"US","url":"https://abc.xyz"},
  {"id":"META","name":{"zh":"Meta","en":"Meta"},"market":"US","ticker":"META","country":"US","url":"https://www.meta.com"},

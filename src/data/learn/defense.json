@@ -1,0 +1,359 @@
+{
+ "slug": "defense",
+ "goals": [
+  {
+   "zh": "說出噴射引擎吸氣、壓緊、燃燒、噴出這四步在哪裡發生",
+   "en": "Point to where a jet engine does its four steps: suck, squeeze, burn and blow"
+  },
+  {
+   "zh": "用雷達實驗說明，為什麼功率加很多，距離只多一點",
+   "en": "Use the radar lab to explain why lots more power gives only a little more range"
+  },
+  {
+   "zh": "舉出一架飛機從材料到維修會經過哪幾類公司",
+   "en": "Name the kinds of companies an aircraft passes through, from materials to repair"
+  }
+ ],
+ "life": {
+  "zh": "你出國搭的飛機，要靠很多公司做材料、零件、組裝和維修。這裡用一架通用示意的教練機，看飛機怎麼飛、怎麼造。",
+  "en": "The planes you fly on depend on many firms for materials, parts, assembly and repair. A generic trainer jet here shows how aircraft fly and are built."
+ },
+ "plain": {
+  "cockpit": {
+   "zh": "飛行員開飛機的地方。儀表和螢幕告訴他飛多高、多快、朝哪裡，就像汽車儀表板，但資訊多得多。",
+   "en": "This is where the pilot flies. Instruments and screens show how high, how fast and which way, like a car dashboard with far more on it."
+  },
+  "radome": {
+   "zh": "機鼻裡藏著雷達天線，外面這頂罩子擋風擋雨，又讓無線電波穿得過去，像對電波透明的安全帽。",
+   "en": "A radar antenna hides in the nose. This cover keeps out wind and rain but lets radio waves through, like a helmet that radio can see through."
+  },
+  "wing": {
+   "zh": "機翼讓空氣把飛機托起來；翼和尾巴上的活動板改變氣流，讓飛機轉彎、抬頭，像腳踏車的把手。",
+   "en": "Wings let the air hold the aircraft up. Hinged panels on the wings and tail redirect airflow to turn and tilt it, a bit like handlebars."
+  },
+  "fuselage": {
+   "zh": "機身是飛機的軀幹，把機翼、尾巴和起落架接在一起。它像有骨架的薄殼，骨架和外皮一起撐住力量。",
+   "en": "The fuselage is the body that joins wings, tail and landing gear. It is a thin shell on a skeleton, and both share the load."
+  },
+  "intake": {
+   "zh": "引擎的嘴巴。它把外面的空氣平順地帶進去，邊緣做得圓滑，空氣才不會亂流，像吸塵器圓滑的吸嘴。",
+   "en": "The mouth of the engine. It leads outside air in smoothly, with a rounded edge so the flow stays calm, like the smooth mouth of a vacuum hose."
+  },
+  "fan-compressor": {
+   "zh": "一排排旋轉葉片把空氣越壓越緊，像打氣筒分很多段打氣。也有一部分空氣走外圈繞過去。",
+   "en": "Rows of spinning blades squeeze the air tighter and tighter, like a pump working in many steps. Some air takes the outer path instead."
+  },
+  "combustor-turbine": {
+   "zh": "燃料在這裡燃燒，熱氣衝出去時推動渦輪，就像風吹動風車；渦輪再帶動前面的葉片。",
+   "en": "Fuel burns here, and the hot gas spins the turbine on its way out, like wind turning a windmill. The turbine then drives the blades in front."
+  },
+  "nozzle": {
+   "zh": "引擎的出口。熱氣從這裡高速噴出，飛機被往前推，原理像放開吹飽的氣球。模型畫的是可調噴口。",
+   "en": "The exit of the engine. Gas rushes out here and the aircraft is pushed forward, much like letting go of an inflated balloon. The model shows an adjustable opening."
+  },
+  "landing-gear": {
+   "zh": "飛機的腳。降落時支柱像避震器吸收撞擊，輪子上的煞車讓飛機慢下來；許多飛機起飛後會收起它。",
+   "en": "The legs of the aircraft. At touchdown the struts absorb the bump like shock absorbers, and brakes on the wheels slow it down. Many aircraft fold them away in flight."
+  },
+  "machining-hall": {
+   "zh": "用電腦控制的機器，把整塊金屬削成飛機零件，像雕刻一樣把多餘的部分去掉，量好尺寸才算完成。",
+   "en": "Computer-controlled machines carve aircraft parts out of solid metal, like sculpting away the extra, then measure every part."
+  },
+  "composite-shop": {
+   "zh": "把很薄的纖維布一層層疊起來再烤硬，像做千層派，只是做出來又輕又結實。關鍵是角度和溫度要控制好。",
+   "en": "Thin fiber sheets are stacked and baked hard, like a layered pastry that comes out light and strong. The angles and temperature must be controlled."
+  },
+  "final-assembly": {
+   "zh": "各地做好的機身、機翼和引擎在這裡接成一架飛機，像組裝大型模型，每個接口都要對得準。",
+   "en": "Bodies, wings and engines made in many places are joined into one aircraft here, like a giant model kit where every joint must fit."
+  },
+  "engine-test": {
+   "zh": "引擎裝上飛機前，先固定在房間裡開起來檢查，像新車上路前的試車。感測器會記下推力和溫度。",
+   "en": "Before going on an aircraft, the engine is bolted down and run in a test room, like a test drive for a new car. Sensors record thrust and temperature."
+  },
+  "shipyard": {
+   "zh": "造船和修船的地方。大船常分成一大塊一大塊先做好，再吊起來接合，像拼大型積木。",
+   "en": "Where ships are built and repaired. Large ships are often made in big blocks, then lifted and joined like giant building bricks."
+  },
+  "mro-hangar": {
+   "zh": "飛機的健檢中心。定期打開蓋板檢查、換零件，寫下紀錄，通過後才能再飛。就像人定期健檢。",
+   "en": "A health check center for aircraft. Panels are opened, parts checked or replaced and records written before it may fly again. It is like a regular medical checkup."
+  },
+  "radar-site": {
+   "zh": "在空曠場地或特製房間測雷達天線：送出電波，量回來多少，像對著山谷喊話聽回音。",
+   "en": "Radar antennas are measured in open fields or special rooms: send a wave and measure what returns, like shouting and listening for an echo."
+  },
+  "training-center": {
+   "zh": "一座會晃動的假座艙，配上大螢幕。飛行員在裡面練習故障和壞天氣，像很逼真的體感遊戲。",
+   "en": "A mock cockpit that moves, with big screens. Pilots practice failures and bad weather inside, like a very lifelike motion game."
+  }
+ },
+ "basic": [
+  0,
+  2,
+  4
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "雷達的發射功率變成 16 倍，最遠看得到的距離會變成幾倍？",
+    "en": "If radar transmit power becomes 16 times larger, how much farther can it see?"
+   },
+   "options": [
+    {
+     "zh": "大約 16 倍",
+     "en": "About 16 times"
+    },
+    {
+     "zh": "大約 4 倍",
+     "en": "About 4 times"
+    },
+    {
+     "zh": "大約 2 倍",
+     "en": "About 2 times"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "k": 1,
+    "pt": 20,
+    "g": 32,
+    "band": "s",
+    "sg": 0,
+    "pm": -105
+   },
+   "to": {
+    "k": 16,
+    "pt": 20,
+    "g": 32,
+    "band": "s",
+    "sg": 0,
+    "pm": -105
+   },
+   "change": {
+    "zh": "功率 1 倍 → 16 倍",
+    "en": "Power 1× → 16×"
+   },
+   "watch": 0,
+   "expect": [
+    1.85,
+    2.15
+   ],
+   "why": {
+    "zh": "電波去程攤開一次、回程又攤開一次，距離只跟功率的四次方根成正比。16 的四次方根是 2。",
+    "en": "The wave spreads out going and again returning, so range grows only with the fourth root of power. The fourth root of 16 is 2."
+   }
+  },
+  {
+   "q": {
+    "zh": "目標的反射截面積大 10 倍（1 m² 變 10 m²），偵測距離會變成幾倍？",
+    "en": "The target's radar cross section grows tenfold (1 m² to 10 m²). How much does range change?"
+   },
+   "options": [
+    {
+     "zh": "大約 1.8 倍",
+     "en": "About 1.8 times"
+    },
+    {
+     "zh": "大約 3.2 倍",
+     "en": "About 3.2 times"
+    },
+    {
+     "zh": "大約 10 倍",
+     "en": "About 10 times"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "k": 1,
+    "pt": 20,
+    "g": 32,
+    "band": "s",
+    "sg": 0,
+    "pm": -105
+   },
+   "to": {
+    "k": 1,
+    "pt": 20,
+    "g": 32,
+    "band": "s",
+    "sg": 1,
+    "pm": -105
+   },
+   "change": {
+    "zh": "目標截面積 1 m² → 10 m²",
+    "en": "Cross section 1 m² → 10 m²"
+   },
+   "watch": 0,
+   "expect": [
+    1.6,
+    1.95
+   ],
+   "why": {
+    "zh": "截面積和功率一樣在公式的四次方根裡。10 的四次方根約 1.8，目標大很多，距離只多不到一倍。",
+    "en": "Cross section sits under the same fourth root as power. The fourth root of 10 is about 1.8, so a much bigger echo adds less than double the range."
+   }
+  },
+  {
+   "q": {
+    "zh": "天線增益多 6 dB（集中能力約 4 倍），偵測距離會變成幾倍？",
+    "en": "Antenna gain rises by 6 dB (about 4 times more focused). How much does range change?"
+   },
+   "options": [
+    {
+     "zh": "大約 1.4 倍",
+     "en": "About 1.4 times"
+    },
+    {
+     "zh": "大約 4 倍",
+     "en": "About 4 times"
+    },
+    {
+     "zh": "大約 2 倍",
+     "en": "About 2 times"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "k": 1,
+    "pt": 20,
+    "g": 32,
+    "band": "s",
+    "sg": 0,
+    "pm": -105
+   },
+   "to": {
+    "k": 1,
+    "pt": 20,
+    "g": 38,
+    "band": "s",
+    "sg": 0,
+    "pm": -105
+   },
+   "change": {
+    "zh": "天線增益 32 dBi → 38 dBi",
+    "en": "Antenna gain 32 dBi → 38 dBi"
+   },
+   "watch": 0,
+   "expect": [
+    1.85,
+    2.15
+   ],
+   "why": {
+    "zh": "同一支天線送出和接收各用一次，增益在公式裡是平方。4 倍增益等於回波強 16 倍，效果和功率變 16 倍一樣。",
+    "en": "The same antenna works when sending and receiving, so gain counts squared. Four times the gain gives 16 times the echo, like 16 times the power."
+   }
+  }
+ ],
+ "review": [
+  "fan-compressor",
+  "wing",
+  "combustor-turbine",
+  "radar-site",
+  "landing-gear",
+  "combustor-turbine",
+  "composite-shop",
+  "mro-hangar",
+  "intake",
+  "training-center"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "雷達的功率加倍，看得到的距離也會加倍。",
+    "en": "Doubling radar power doubles how far it can see."
+   },
+   "fact": {
+    "zh": "回波按距離的四次方變弱。其他條件不變時，功率加倍，距離只多約 19%。",
+    "en": "The echo fades with the fourth power of range. All else equal, doubling power adds only about 19% to range."
+   },
+   "src": [
+    "b26"
+   ]
+  },
+  {
+   "say": {
+    "zh": "飛機要等到出現故障，才需要進維修棚廠。",
+    "en": "Aircraft only visit the hangar after something breaks."
+   },
+   "fact": {
+    "zh": "飛機依時間或使用量排定檢查，用非破壞檢測在問題擴大前找出裂紋與腐蝕。",
+    "en": "Inspections are scheduled by time or use, and non-destructive testing finds cracks and corrosion before they grow."
+   },
+   "src": [
+    "b25",
+    "b18"
+   ]
+  },
+  {
+   "say": {
+    "zh": "纖維布一層層鋪好，複合材料零件就做好了。",
+    "en": "Once the fiber plies are laid, a composite part is finished."
+   },
+   "fact": {
+    "zh": "鋪層之後還要固化：按設定的溫度、壓力與時間讓樹脂反應，零件才有應有的強度。",
+    "en": "The lay-up still has to be cured: set temperature, pressure and time let the resin react and give the part its strength."
+   },
+   "src": [
+    "b3"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "想讓雷達看遠兩倍，加大功率、換更好的天線、讓接收機更靈敏，你會先選哪一個？",
+    "en": "To double radar range, would you first raise power, improve the antenna or sharpen the receiver?"
+   },
+   "hint": {
+    "zh": "在雷達實驗分別只調一項，比較各要改多少才會到兩倍，再想想耗電、體積和成本。",
+    "en": "In the radar lab, change one setting at a time to see how much each needs for double range, then think about energy, size and cost."
+   },
+   "src": [
+    "b26"
+   ]
+  },
+  {
+   "q": {
+    "zh": "哪些飛行練習適合在模擬機做，哪些仍然需要真的飛？",
+    "en": "Which flying skills suit a simulator, and which still need real flight?"
+   },
+   "hint": {
+    "zh": "看模擬訓練中心的說明：模擬機有視景和運動系統，也要經過鑑定分級。",
+    "en": "Read the simulator center: it has visuals and motion, and it must be qualified at a level."
+   },
+   "src": [
+    "b28",
+    "b29"
+   ]
+  },
+  {
+   "q": {
+    "zh": "零件做得更輕，可能讓檢查和維修變得更麻煩。你會怎麼取捨？",
+    "en": "Lighter parts may be harder to inspect and repair. How would you balance the two?"
+   },
+   "hint": {
+    "zh": "對照機身結構的複材比例、複材廠的製程和維修棚廠的檢測方法。",
+    "en": "Compare the composite share in the fuselage, the composite shop process and the hangar's inspection methods."
+   },
+   "src": [
+    "b8",
+    "b3"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "噴射引擎依序吸氣、壓緊、燃燒、噴出，渦輪負責帶動前面的葉片",
+   "en": "A jet engine sucks, squeezes, burns and blows, and the turbine drives the blades in front"
+  },
+  {
+   "zh": "飛機要又輕又強，材料、製程和定期檢查缺一不可",
+   "en": "Aircraft must be light and strong, which takes materials, process control and regular checks"
+  },
+  {
+   "zh": "雷達功率變 16 倍，距離才變 2 倍，因為電波一去一回",
+   "en": "Radar needs 16 times the power for double range, because the wave goes out and back"
+  }
+ ]
+}

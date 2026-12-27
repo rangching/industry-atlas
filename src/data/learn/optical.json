@@ -1,0 +1,341 @@
+{
+ "slug": "optical",
+ "goals": [
+  {
+   "zh": "說得出資料從電變成光、再變回電的步驟",
+   "en": "Trace how data turns from electricity into light and back"
+  },
+  {
+   "zh": "用損耗和靈敏度判斷一條光纖連線通不通",
+   "en": "Use loss and sensitivity to judge whether a fiber link works"
+  },
+  {
+   "zh": "指出雷射、光模組和交換器各由哪類公司做",
+   "en": "Name the kinds of companies that make lasers, modules and switches"
+  }
+ ],
+ "life": {
+  "zh": "你滑手機看到的影片，多半有一段路是用光在玻璃纖維裡傳。這個小盒子就是把電變成光、再變回電的翻譯機。",
+  "en": "The videos on your phone usually travel part of the way as light in glass fiber. This small box translates electricity into light and back."
+ },
+ "plain": {
+  "housing": {
+   "zh": "金屬外殼包住裡面的零件，幫忙散熱、擋掉電磁干擾，像手機的金屬機殼。前面的拉環用來把模組拔出來。",
+   "en": "A metal shell that holds the parts, carries heat away and blocks interference, like a phone case made of metal. The front tab pulls the module out."
+  },
+  "laser": {
+   "zh": "負責發光。它發出的光很細、顏色單純又穩定，像一支不會忽明忽暗的手電筒，資料要靠這道光帶走。",
+   "en": "It makes the light. The beam is narrow, pure in color and steady, like a flashlight that never flickers. This light carries the data away."
+  },
+  "modulator": {
+   "zh": "把電訊號「寫」到光上。它像快速開關的百葉窗，讓光一下強、一下弱，另一端看強弱就讀得出資料。",
+   "en": "It writes the electrical signal onto light. Like a very fast window blind, it makes the light strong or weak, and the far end reads the changes."
+  },
+  "lens-coupling": {
+   "zh": "把光聚起來送進光纖，好比用漏斗把水倒進很細的瓶口；位置偏一點點，很多光就漏掉了。",
+   "en": "It gathers light into the fiber, like a funnel pouring water into a very thin bottle neck. Slightly off center and much of it spills."
+  },
+  "fiber-port": {
+   "zh": "模組前端插光纖的插座，像耳機孔一樣對準插好就接上。插之前要看端面乾不乾淨，髒了光會變弱。",
+   "en": "The socket at the front for the fiber, like a headphone jack. Check the end is clean before plugging in, because dirt weakens the light."
+  },
+  "dsp": {
+   "zh": "模組裡的小電腦（DSP）。高速訊號跑久了會走樣，它負責修回清楚的樣子，像把模糊的照片修清晰。",
+   "en": "A small computer in the module, the DSP. Fast signals get smeared on the way, and it sharpens them again, like fixing a blurry photo."
+  },
+  "photodetector": {
+   "zh": "接收端的「眼睛」。它看到光就產生很小的電流，旁邊的放大器再把它放大成讀得清楚的電壓訊號。",
+   "en": "The \"eye\" on the receiving side. Light makes it give a tiny current, and an amplifier next to it boosts that into a readable voltage."
+  },
+  "gold-finger": {
+   "zh": "模組尾端那排金色接點，像插頭的插腳，插進網路設備後傳資料也供電。接點有長有短，讓接地先接上。",
+   "en": "The row of gold pads at the back, like the pins of a plug, carries data and power. Some pads are longer so that ground connects first."
+  },
+  "cpo-engine": {
+   "zh": "把收發光的部分搬到交換晶片旁邊，像把倉庫蓋在工廠隔壁，電訊號少跑很多路；缺點是壞了不好換。",
+   "en": "The optics move next to the switch chip, like a warehouse built beside the factory, so signals travel far less. The catch: harder to replace."
+  },
+  "epi-room": {
+   "zh": "在基板上長出一層層很薄的晶體薄膜，像做千層蛋糕。每層的材料和厚度，決定之後雷射發什麼顏色的光。",
+   "en": "Very thin crystal layers are grown on a base wafer, like a mille-crêpe cake. Their makeup and thickness decide what color the laser will give."
+  },
+  "chip-fab": {
+   "zh": "把長好薄膜的晶圓，用照相和蝕刻的方法做出很多雷射與偵測器，再切成一顆顆小晶片。",
+   "en": "The layered wafer is patterned with light and etched into many lasers and detectors, then cut into small chips, like cutting a sheet of stamps."
+  },
+  "die-bond": {
+   "zh": "用很準的機器把小晶片放到底板上黏牢。像貼郵票，但容許的誤差比頭髮直徑小幾十倍。",
+   "en": "A precise machine places tiny chips on a base and fixes them, like sticking stamps with errors dozens of times smaller than a hair."
+  },
+  "wire-bond": {
+   "zh": "用比頭髮還細的金屬線，把晶片上的接點和電路板連起來，像在晶片之間拉很短的電話線。",
+   "en": "Metal wires finer than a hair link the pads on a chip to the board, like stringing very short phone lines between neighbors."
+  },
+  "alignment-line": {
+   "zh": "讓元件通電發光，機器一邊量亮度一邊微調位置，像調收音機找最清楚的頻率，找到就固定住。",
+   "en": "With the part powered, a machine measures brightness while adjusting position, like tuning a radio for the clearest station, then fixes it."
+  },
+  "burn-in": {
+   "zh": "出貨前讓產品在高溫下通電一段時間，像新人先過試用期，有毛病的會早點現形、被挑出來。",
+   "en": "Before shipping, products run powered and hot, like a probation period, so faulty ones show up early and are pulled out."
+  },
+  "optical-test": {
+   "zh": "每個模組的期末考：量光夠不夠亮、顏色對不對、訊號清不清楚，沒過的就不能出貨。",
+   "en": "The final exam for each module: is the light bright enough, the color right and the signal clear? Fail, and it does not ship."
+  },
+  "shipping": {
+   "zh": "寫入身分資料、貼上標籤，光口塞上防塵塞，放進防靜電袋，像幫相機鏡頭蓋上蓋子再裝箱。",
+   "en": "Each module gets its ID data and label, a dust plug and an anti-static bag, like putting the cap on a camera lens before boxing it."
+  }
+ },
+ "basic": [
+  0,
+  1,
+  2
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "光纖從 10 公里拉長到 20 公里，路上總共變弱多少（總損耗）會怎麼變？",
+    "en": "Stretch the fiber from 10 km to 20 km. What happens to the total loss?"
+   },
+   "options": [
+    {
+     "zh": "剛好變成兩倍",
+     "en": "It exactly doubles"
+    },
+    {
+     "zh": "變多，但不到兩倍",
+     "en": "It rises, but less than double"
+    },
+    {
+     "zh": "遠超過兩倍",
+     "en": "It far more than doubles"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "bid": "1310",
+    "tx": 0,
+    "km": 10,
+    "conns": 2,
+    "sens": -14
+   },
+   "to": {
+    "bid": "1310",
+    "tx": 0,
+    "km": 20,
+    "conns": 2,
+    "sens": -14
+   },
+   "change": {
+    "zh": "光纖長度 10 → 20 km",
+    "en": "Fiber length 10 → 20 km"
+   },
+   "watch": 0,
+   "expect": [
+    1.7,
+    1.99
+   ],
+   "why": {
+    "zh": "光纖和熔接點的損耗跟著距離增加，兩端接頭的損耗卻固定不變，所以總損耗從 4.1 dB 變成 7.6 dB，不到兩倍。",
+    "en": "Fiber and splice losses grow with distance, but the connector loss stays the same. Total loss goes from 4.1 to 7.6 dB, short of double."
+   }
+  },
+  {
+   "q": {
+    "zh": "把光從 1310 nm 換成 1550 nm，其他不變，最遠能傳多遠？",
+    "en": "Switch from 1310 nm to 1550 nm, all else equal. How does the furthest reach change?"
+   },
+   "options": [
+    {
+     "zh": "差不多，波長只是顏色",
+     "en": "About the same; only the color"
+    },
+    {
+     "zh": "大約變成 1.6 倍",
+     "en": "About 1.6 times as far"
+    },
+    {
+     "zh": "大約縮短成一半",
+     "en": "About half as far"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "bid": "1310",
+    "tx": 0,
+    "km": 10,
+    "conns": 2,
+    "sens": -14
+   },
+   "to": {
+    "bid": "1550",
+    "tx": 0,
+    "km": 10,
+    "conns": 2,
+    "sens": -14
+   },
+   "change": {
+    "zh": "1310 nm → 1550 nm",
+    "en": "1310 nm → 1550 nm"
+   },
+   "watch": 3,
+   "expect": [
+    1.5,
+    1.8
+   ],
+   "why": {
+    "zh": "1550 nm 每公里只弱 0.18 dB，1310 nm 是 0.32 dB。同樣的光功率預算可以走得更遠，這就是長距離線路常用 1550 nm 的原因。",
+    "en": "At 1550 nm the fiber loses 0.18 dB per km instead of 0.32. The same power budget goes much farther, which is why long links use it."
+   }
+  },
+  {
+   "q": {
+    "zh": "把送出的光加 3 dB（約兩倍亮），最遠距離會怎麼變？",
+    "en": "Raise the launch power by 3 dB (about twice as bright). How does the reach change?"
+   },
+   "options": [
+    {
+     "zh": "也跟著變成兩倍",
+     "en": "It doubles too"
+    },
+    {
+     "zh": "只多大約兩成",
+     "en": "It grows only about 20%"
+    },
+    {
+     "zh": "完全看不出差別",
+     "en": "No visible change"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "bid": "1310",
+    "tx": 0,
+    "km": 10,
+    "conns": 2,
+    "sens": -14
+   },
+   "to": {
+    "bid": "1310",
+    "tx": 3,
+    "km": 10,
+    "conns": 2,
+    "sens": -14
+   },
+   "change": {
+    "zh": "發射功率 0 → +3 dBm",
+    "en": "Launch power 0 → +3 dBm"
+   },
+   "watch": 3,
+   "expect": [
+    1.12,
+    1.33
+   ],
+   "why": {
+    "zh": "光是按比例一路變弱的。多一倍亮度只多出 3 dB，在每公里 0.32 dB 的光纖上約多走 8 公里，原本就能走近 38 公里。",
+    "en": "Light fades by a ratio along the way. Twice the power buys only 3 dB, about 8 km more at 0.32 dB/km, on top of nearly 38 km."
+   }
+  }
+ ],
+ "review": [
+  "dsp",
+  "gold-finger",
+  "fiber-port",
+  "modulator",
+  "photodetector",
+  "alignment-line",
+  "cpo-engine",
+  "burn-in",
+  "photodetector",
+  "shipping"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "光進了光纖就不會變弱，可以傳無限遠。",
+    "en": "Light in a fiber never fades, so it can go forever."
+   },
+   "fact": {
+    "zh": "光每走一公里仍會減弱一點：這款單模光纖在 1550 nm 每公里最多 0.18 dB，走 100 公里約剩 1/63。",
+    "en": "Light still fades each kilometer. This single-mode fiber loses at most 0.18 dB/km at 1550 nm, leaving about 1/63 after 100 km."
+   },
+   "src": [
+    "b7"
+   ]
+  },
+  {
+   "say": {
+    "zh": "矽晶片技術這麼成熟，雷射直接用矽做就好。",
+    "en": "Silicon chip making is so mature that lasers could simply be made of silicon."
+   },
+   "fact": {
+    "zh": "矽很難有效發光，所以光通訊的雷射用非矽材料製成。NVIDIA（輝達）的 CPO 就把雷射放在封裝外面。",
+    "en": "Silicon is a poor light emitter, so lasers for these links use other materials. NVIDIA keeps them outside its co-packaged optics."
+   },
+   "src": [
+    "b13",
+    "b28"
+   ]
+  },
+  {
+   "say": {
+    "zh": "有了 CPO，可插拔模組很快就會消失。",
+    "en": "With CPO here, pluggable modules will soon disappear."
+   },
+   "fact": {
+    "zh": "CPO 交換器已有廠商推出，可插拔模組也仍在出新款，例如 Cisco 2026 年發表的 1.6T 模組。",
+    "en": "Vendors now offer CPO switches, yet new pluggables keep arriving, such as the 1.6T modules Cisco announced in 2026."
+   },
+   "src": [
+    "a47",
+    "a64"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "CPO 把光引擎放在交換晶片旁，壞了不好單獨換。什麼情況下你仍願意用它？",
+    "en": "CPO puts optics beside the switch chip, where they are hard to replace. When would you still use it?"
+   },
+   "hint": {
+    "zh": "比較「共同封裝光引擎」零件裡的電訊號損耗，和「外殼與拉環」可插拔的好處；想想機房比較在意省電還是好維修。",
+    "en": "Compare the electrical loss in the co-packaged engine part with the pluggable benefits in the housing part. Does the site care more about power or repair?"
+   },
+   "src": [
+    "b3",
+    "b14"
+   ]
+  },
+  {
+   "q": {
+    "zh": "要在相距 3 公里的兩棟大樓之間拉光纖，你會怎麼選波長和光纖？",
+    "en": "You need fiber between two buildings 3 km apart. Which wavelength and fiber would you choose?"
+   },
+   "hint": {
+    "zh": "用「光能走多遠」的實驗比較三種組合，看餘裕剩多少；別忘了接頭可能弄髒、日後可能多熔接幾次。",
+    "en": "Compare the three options in the experiment and check the margin. Remember connectors can get dirty and repairs may add splices."
+   },
+   "src": [
+    "b7",
+    "b8"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "光模組把電訊號寫到光上送出，收到光再變回電。",
+   "en": "The module writes electrical signals onto light and turns light back into signals."
+  },
+  {
+   "zh": "光走得越遠、接頭越多就越弱，要留足夠的餘裕。",
+   "en": "Light weakens with distance and connectors, so leave enough margin."
+  },
+  {
+   "zh": "光纖纖芯很細，把光準確對進去是量產難關。",
+   "en": "The fiber core is tiny; aligning light into it is a production hurdle."
+  }
+ ]
+}

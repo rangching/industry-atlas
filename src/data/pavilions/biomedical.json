@@ -1,7 +1,7 @@
 {
  "slug": "biomedical",
  "title": {
-  "zh": "生技醫療",
+  "zh": "生技醫療館",
   "en": "Biotech and Healthcare"
  },
  "tagline": {
@@ -21,7 +21,7 @@
    },
    "summary": {
     "zh": "研發端要找出作用目標與候選藥物，再經實驗室與動物試驗累積資料，才能申請人體試驗。藥物大致分成化學合成的小分子藥，以及用活細胞生產的生物藥，兩者的製法與檢驗方式差異很大。",
-    "en": "Developers pick a biological target, find candidate drugs and build laboratory and animal data before asking to test in people. Drugs fall broadly into chemically synthesised small molecules and biologics made in living cells, which are produced and tested very differently."
+    "en": "Developers pick a biological target, find candidate drugs and build laboratory and animal data before asking to test in people. Drugs fall broadly into chemically synthesized small molecules and biologics made in living cells, which are produced and tested very differently."
    },
    "segments": [
     {
@@ -143,7 +143,7 @@
    },
    "summary": {
     "zh": "藥品要上市，必須依序取得安全性與療效的證據，並送主管機關審查。受託研究機構協助執行臨床前與臨床試驗、整理資料；法規顧問則協助規畫開發策略、準備申請文件並與審查單位溝通。",
-    "en": "Before approval a drug needs stepwise safety and efficacy evidence reviewed by regulators. Contract research organisations help run preclinical and clinical studies and handle data; regulatory consultants help plan development, prepare submissions and talk with reviewers."
+    "en": "Before approval a drug needs stepwise safety and efficacy evidence reviewed by regulators. Contract research organizations help run preclinical and clinical studies and handle data; regulatory consultants help plan development, prepare submissions and talk with reviewers."
    },
    "segments": [
     {
@@ -181,7 +181,7 @@
        "id": "6939",
        "role": {
         "zh": "提供細胞庫鑑定、病毒清除研究等生物藥檢測",
-        "en": "Tests biologics, including cell bank characterisation and viral clearance studies"
+        "en": "Tests biologics, including cell bank characterization and viral clearance studies"
        },
        "src": [
         "a21"
@@ -201,7 +201,7 @@
        "id": "MEDP",
        "role": {
         "zh": "提供第一至第四期臨床開發的受託研究服務",
-        "en": "Provides Phase I–IV clinical development services"
+        "en": "Provides Phase 1–4 clinical development services"
        },
        "src": [
         "a23"
@@ -234,7 +234,7 @@
        "id": "ICLR",
        "role": {
         "zh": "臨床受託研究公司，另提供法規事務顧問服務",
-        "en": "A clinical research organisation that also offers regulatory affairs consulting"
+        "en": "A clinical research organization that also offers regulatory affairs consulting"
        },
        "src": [
         "a25"
@@ -252,7 +252,7 @@
    },
    "summary": {
     "zh": "許多藥廠把製程開發與生產交給專業代工廠。這一層涵蓋用細胞生產抗體等生物藥、用化學方法合成原料藥，以及在無菌環境把藥液分裝到瓶子或針筒的充填作業，全程要符合藥品優良製造規範。",
-    "en": "Many drug companies outsource process development and production. This layer covers making biologics in cells, synthesising active ingredients chemically and filling liquids into vials or syringes under sterile conditions, all under good manufacturing practice."
+    "en": "Many drug companies outsource process development and production. This layer covers making biologics in cells, synthesizing active ingredients chemically and filling liquids into vials or syringes under sterile conditions, all under good manufacturing practice."
    },
    "segments": [
     {
@@ -397,7 +397,7 @@
        "id": "vetter",
        "role": {
         "zh": "專做無菌充填與包裝的受託開發生產公司",
-        "en": "A CDMO specialising in aseptic filling and packaging"
+        "en": "A CDMO specializing in aseptic filling and packaging"
        },
        "src": [
         "a35"
@@ -595,7 +595,7 @@
        "id": "6499",
        "role": {
         "zh": "研發製造以微創手術為主軸的醫療器材",
-        "en": "Develops and makes devices centred on minimally invasive surgery"
+        "en": "Develops and makes devices centered on minimally invasive surgery"
        },
        "src": [
         "b14",
@@ -710,8 +710,8 @@
       {
        "id": "6712",
        "role": {
-        "zh": "研發免疫與幹細胞製劑（第 IIa 期等，2026/12）",
-        "en": "Develops immune and stem cell products; CAR001 in Phase IIa (checked Dec 2026)"
+        "zh": "研發免疫與幹細胞製劑（第 2a 期等，2026/12）",
+        "en": "Develops immune and stem cell products; CAR001 in Phase 2a (checked Dec 2026)"
        },
        "src": [
         "c3"
@@ -730,8 +730,8 @@
       {
        "id": "6892",
        "role": {
-        "zh": "研發細胞新藥（二、三期階段，2026/06）並接受委託開發",
-        "en": "Cell drug candidates in Phase II and III (June 2026); also offers contract development"
+        "zh": "研發細胞新藥（第 2、3 期階段，2026/06）並接受委託開發",
+        "en": "Cell drug candidates in Phase 2 and 3 (June 2026); also offers contract development"
        },
        "src": [
         "c5",
@@ -827,7 +827,7 @@
    },
    "summary": {
     "zh": "檢測是分析血液、組織等檢體提供判斷依據；智慧醫療則用資訊系統與演算法管理、判讀醫療資料。兩者都牽涉個人健康資料的保護。",
-    "en": "Diagnostics analyse samples such as blood and tissue to inform decisions. Digital health uses information systems and algorithms to manage and read medical data. Both involve protecting personal health information."
+    "en": "Diagnostics analyze samples such as blood and tissue to inform decisions. Digital health uses information systems and algorithms to manage and read medical data. Both involve protecting personal health information."
    },
    "segments": [
     {
@@ -838,14 +838,14 @@
      },
      "note": {
       "zh": "在體外分析檢體的試劑與儀器。",
-      "en": "Reagents and instruments that analyse samples outside the body."
+      "en": "Reagents and instruments that analyze samples outside the body."
      },
      "companies": [
       {
        "id": "ROG.SW",
        "role": {
         "zh": "開發製造體外診斷試劑、分析儀器與數位方案",
-        "en": "Develops and makes in vitro tests, analysers and digital solutions"
+        "en": "Develops and makes in vitro tests, analyzers and digital solutions"
        },
        "src": [
         "b20"
@@ -1071,7 +1071,7 @@
        "id": "zuellig",
        "role": {
         "zh": "在亞洲從事醫療產品配送與商業化服務",
-        "en": "Distributes and commercialises healthcare products in Asia"
+        "en": "Distributes and commercializes healthcare products in Asia"
        },
        "src": [
         "a45"
@@ -1104,7 +1104,7 @@
        "id": "4104",
        "role": {
         "zh": "代理血液透析設備耗材，經營醫療服務通路",
-        "en": "Distributes dialysis equipment and consumables and runs healthcare service channels"
+        "en": "Distributes dialysis equipment and supplies and runs a sales network for healthcare services"
        },
        "src": [
         "a47"
@@ -1173,11 +1173,11 @@
    },
    "what": {
     "zh": "真正盛裝細胞與培養液的多層塑膠薄膜袋，管路、濾器與感測器接頭預先接好，出廠前完成滅菌。培養結束後整袋卸下丟棄。",
-    "en": "The multilayer plastic film bag that actually holds cells and medium. Tubing, filters and sensor ports come pre-attached and it is sterilised before delivery. After the run the whole bag is discarded."
+    "en": "The multilayer plastic film bag that actually holds cells and medium. Tubing, filters and sensor ports come pre-attached and it is sterilized before delivery. After the run the whole bag is discarded."
    },
    "why": {
     "zh": "接觸產品的部分每批換新，可省去不鏽鋼槽的清洗與蒸氣滅菌作業，降低批次之間交叉污染的機會，換產品也較快。",
-    "en": "Replacing every product-contact surface each batch removes the cleaning and steam sterilisation of steel tanks, lowers the chance of carry-over between batches and speeds up changeovers."
+    "en": "Replacing every product-contact surface each batch removes the cleaning and steam sterilization of steel tanks, lowers the chance of carry-over between batches and speeds up changeovers."
    },
    "layer": "cdmo",
    "segments": [
@@ -1200,7 +1200,7 @@
     {
      "label": {
       "zh": "出廠滅菌方式（HyPerforma）",
-      "en": "Sterilisation (HyPerforma)"
+      "en": "Sterilization (HyPerforma)"
      },
      "value": {
       "zh": "伽瑪射線照射",
@@ -1269,7 +1269,11 @@
      },
      "src": [
       "a1"
-     ]
+     ],
+     "like": {
+      "zh": "2,000 公升的大槽每秒最多轉 1 圈多一點",
+      "en": "the 2,000 L tank turns at most a bit over once a second"
+     }
     }
    ]
   },
@@ -1281,8 +1285,8 @@
     "en": "Motor and magnetic coupling"
    },
    "what": {
-    "zh": "提供攪拌動力的裝置。一種做法是在槽底用磁力隔著袋子帶動葉輪，軸不必穿過袋壁；另一類機型則由馬達接傳動軸伸入袋內軸承座。",
-    "en": "The source of stirring power. One design drives the impeller from below by magnets through the bag, so no shaft pierces the film; other systems use a motor and drive shaft fitted into a bearing port."
+    "zh": "提供攪拌動力的裝置。一種做法是在槽底用磁力隔著袋子帶動葉輪，軸不必穿過袋壁；另一類機型則由馬達接傳動軸伸入袋內軸承座。本模型畫的是頂部磁力耦合：馬達帶動外圈磁鐵，隔著袋頂的罩子帶動裡面的磁鐵與傳動軸。",
+    "en": "The source of stirring power. One design drives the impeller from below by magnets through the bag, so no shaft pierces the film; other systems use a motor and drive shaft fitted into a bearing port. The model shows a top-mounted magnetic coupling: the motor turns outer magnets that, through a cap on top of the bag, drive inner magnets and the shaft."
    },
    "why": {
     "zh": "培養必須長時間保持無菌。磁力耦合沒有旋轉軸封，少了一個可能滲漏或污染的位置；轉速穩定則關係到混合是否一致。",
@@ -1365,7 +1369,11 @@
      },
      "src": [
       "a1"
-     ]
+     ],
+     "like": {
+      "zh": "2,000 公升培養液每分鐘最多約 400 公升氣體，約 200 支大寶特瓶",
+      "en": "for 2,000 L of liquid, up to about 400 L of gas a minute, or 200 big soda bottles"
+     }
     }
    ]
   },
@@ -1378,7 +1386,7 @@
    },
    "what": {
     "zh": "貼附或插入袋內的探頭，連續量測培養液的溶氧、酸鹼值與溫度，把讀數傳給控制系統。一次性款式隨袋體出廠，不必另外滅菌。",
-    "en": "Probes built into or inserted through the bag that continuously read dissolved oxygen, pH and temperature for the control system. Single-use versions ship with the bag and need no separate sterilisation."
+    "en": "Probes built into or inserted through the bag that continuously read dissolved oxygen, pH and temperature for the control system. Single-use versions ship with the bag and need no separate sterilization."
    },
    "why": {
     "zh": "細胞不斷耗氧並排出代謝物，環境一直在變。要有即時讀數，控制系統才能調整通氣、攪拌與加鹼，維持批次之間的一致。",
@@ -1535,7 +1543,7 @@
    },
    "what": {
     "zh": "袋頂的排氣出口裝有疏水性除菌濾器，讓氣體出去、微生物進不來。冷凝器或濾器加熱套用來處理排氣中的水氣。",
-    "en": "The exhaust outlet on top carries a hydrophobic sterilising filter that lets gas out while keeping microbes away. A condenser or filter heater deals with moisture in the off-gas."
+    "en": "The exhaust outlet on top carries a hydrophobic sterilizing filter that lets gas out while keeping microbes away. A condenser or filter heater deals with moisture in the off-gas."
    },
    "why": {
     "zh": "持續通氣就要持續排氣。濾膜若被水滴或泡沫堵住，袋內壓力會升高；先除水或保溫，可維持排氣順暢並保護無菌邊界。",
@@ -1570,7 +1578,11 @@
      },
      "src": [
       "a2"
-     ]
+     ],
+     "like": {
+      "zh": "約頭髮直徑的四百分之一",
+      "en": "about 1/400 the width of a hair"
+     }
     },
     {
      "label": {
@@ -1596,7 +1608,7 @@
    },
    "what": {
     "zh": "整套反應器的操作與控制中心，接收感測器讀數，指揮攪拌、溫度、氣體與泵，並記錄每一批次的資料供品質單位審查。",
-    "en": "The operating and control centre of the reactor. It takes sensor readings, commands stirring, temperature, gases and pumps, and records batch data for quality review."
+    "en": "The operating and control center of the reactor. It takes sensor readings, commands stirring, temperature, gases and pumps, and records batch data for quality review."
    },
    "why": {
     "zh": "藥品生產要求每批可追溯。自動控制減少人工調整的差異，完整紀錄讓偏差發生時能查出時間點與原因。",
@@ -1614,7 +1626,7 @@
      },
      "value": {
       "zh": "22 吋彩色觸控",
-      "en": "22-inch colour touch"
+      "en": "22-inch color touch"
      },
      "src": [
       "a1"
@@ -1667,7 +1679,11 @@
      },
      "src": [
       "a5"
-     ]
+     ],
+     "like": {
+      "zh": "手掌大的盤子上排了一千五百多個小孔",
+      "en": "over 1,500 tiny wells on a plate the size of your palm"
+     }
     },
     {
      "label": {
@@ -1692,8 +1708,8 @@
     "en": "Clinical trial unit"
    },
    "what": {
-    "zh": "依照審查通過的試驗計畫書，招募受試者、取得知情同意、給予研究用藥並定期追蹤，由研究醫師與研究護理師記錄各項資料。",
-    "en": "Following an approved protocol, investigators and study nurses recruit participants, obtain informed consent, give the study drug, follow participants and record the data."
+    "zh": "依照審查通過的試驗計畫書，招募受試者、取得知情同意、給予研究用藥並定期追蹤，由研究醫師與研究護理師記錄各項資料。早期試驗會逐步調整劑量、觀察藥在體內的變化，幫忙決定每次用多少、多久一次；例如間隔拉長，下次給藥前體內剩下的藥通常較少。",
+    "en": "Following an approved protocol, investigators and study nurses recruit participants, obtain informed consent, give the study drug, follow participants and record the data. Early trials adjust doses step by step and watch how the drug behaves in the body, which helps decide how much to give and how often. With a longer gap, for example, less drug is usually left just before the next dose."
    },
    "why": {
     "zh": "藥物在人體是否安全、是否有預期效果，只能透過臨床試驗回答。分期逐步擴大人數，可以先控制風險，再蒐集較完整的證據。",
@@ -1707,7 +1723,7 @@
     {
      "label": {
       "zh": "第一期常見受試人數（美國 FDA）",
-      "en": "Typical Phase 1 enrolment (US FDA)"
+      "en": "Typical Phase 1 enrollment (US FDA)"
      },
      "value": {
       "zh": "20 至 100 人",
@@ -1719,16 +1735,20 @@
     },
     {
      "label": {
-      "zh": "第三期常見受試人數（美國 FDA）",
-      "en": "Typical Phase 3 enrolment (US FDA)"
+      "zh": "第三期常見規模（美國 FDA）",
+      "en": "Typical Phase 3 size (US FDA)"
      },
      "value": {
-      "zh": "300 至 3,000 人",
-      "en": "300 to 3,000"
+      "zh": "300 至 3,000 人，歷時 1 到 4 年",
+      "en": "300 to 3,000 people, lasting 1 to 4 years"
      },
      "src": [
       "a6"
-     ]
+     ],
+     "like": {
+      "zh": "約 8 到 75 個 40 人班級",
+      "en": "about 8 to 75 classes of 40 students"
+     }
     },
     {
      "label": {
@@ -1742,6 +1762,19 @@
      "src": [
       "a7"
      ]
+    },
+    {
+     "label": {
+      "zh": "第一期看什麼",
+      "en": "What Phase 1 looks at"
+     },
+     "value": {
+      "zh": "身體能耐受多少、藥和身體如何互相作用，用來決定之後的給法（美國 FDA）",
+      "en": "How much the body can tolerate and how the drug interacts with it, to guide later dosing (US FDA)"
+     },
+     "src": [
+      "a6"
+     ]
     }
    ]
   },
@@ -1753,8 +1786,8 @@
     "en": "Bioreactor hall"
    },
    "what": {
-    "zh": "放置多座培養槽的潔淨廠房。細胞先在小容器擴增，再逐級接種到更大的反應器，於控制好的條件下生產抗體等蛋白質。",
-    "en": "A clean production hall with several culture vessels. Cells are expanded in small containers and seeded stepwise into larger reactors, where they make antibodies and other proteins under controlled conditions."
+    "zh": "放置多座培養槽的潔淨廠房。細胞先在小容器擴增，再逐級接種到更大的反應器，於控制好的條件下生產抗體等蛋白質。藥廠可以自己生產，也可以委託代工藥廠（CDMO）開發製程並生產。",
+    "en": "A clean production hall with several culture vessels. Cells are expanded in small containers and seeded stepwise into larger reactors, where they make antibodies and other proteins under controlled conditions. A drug company can produce in house or hire a contract drug maker (CDMO) to develop the process and manufacture."
    },
    "why": {
     "zh": "生物藥的產量來自活細胞，擴增需要時間，任何污染都可能讓整批作廢。廠房的分區、人流物流與紀錄都是為了保護培養。",
@@ -1776,7 +1809,11 @@
      },
      "src": [
       "a50"
-     ]
+     ],
+     "like": {
+      "zh": "最大的一槽約等於 10 個浴缸",
+      "en": "the largest holds about 10 bathtubs"
+     }
     },
     {
      "label": {
@@ -1801,12 +1838,12 @@
     "en": "Chromatography purification"
    },
    "what": {
-    "zh": "讓收穫液流過裝填樹脂的管柱，利用分子與樹脂結合力的差異，抓住目標蛋白、洗掉雜質，再改變緩衝液條件把產物洗下來。",
-    "en": "Harvested liquid passes through resin-packed columns. Differences in binding let the target protein stick while impurities wash away; a change of buffer then releases the product."
+    "zh": "收穫液先經離心或深層過濾，去掉細胞與碎片，才流進裝填樹脂（微小珠子）的管柱。目標蛋白和樹脂結合而留下，雜質被洗掉，再換緩衝液（控制酸鹼的鹽水）把產物洗下來。",
+    "en": "The harvest is first clarified by centrifugation or depth filtration to remove cells and debris, then passed through columns packed with resin (tiny beads). The target protein sticks while impurities wash away, and a change of buffer (a salt solution that holds the pH) releases it."
    },
    "why": {
-    "zh": "培養液裡混有宿主細胞蛋白、DNA 與培養基成分，必須逐步去除。抗體常先用蛋白質 A 管柱捕捉，再接其他層析與過濾步驟。",
-    "en": "The broth holds host-cell proteins, DNA and medium components that must be removed step by step. Antibodies are commonly captured on protein A, followed by further chromatography and filtration."
+    "zh": "培養液裡混有宿主細胞蛋白、DNA 與培養基成分，也要防範病毒。抗體常先用蛋白質 A 管柱捕捉，接著做病毒不活化、其他層析與除病毒過濾，最後以超濾濃縮並換成配方緩衝液。",
+    "en": "The broth holds host-cell proteins, DNA and medium components, and viruses must also be guarded against. Antibodies are usually captured on protein A, then go through virus inactivation, further chromatography and virus filtration, and are finally concentrated and moved into the formulation buffer by ultrafiltration."
    },
    "layer": "cdmo",
    "segments": [
@@ -1838,6 +1875,20 @@
      "src": [
       "a8"
      ]
+    },
+    {
+     "label": {
+      "zh": "抗體純化的常見順序",
+      "en": "Usual order of antibody purification"
+     },
+     "value": {
+      "zh": "澄清 → 蛋白質 A 捕捉 → 病毒不活化 → 再層析 → 除病毒過濾 → 超濾濃縮換液",
+      "en": "Clarification → protein A capture → virus inactivation → polishing → virus filtration → ultrafiltration"
+     },
+     "src": [
+      "c26",
+      "c27"
+     ]
     }
    ]
   },
@@ -1850,11 +1901,11 @@
    },
    "what": {
     "zh": "在高潔淨度隔離區內，把過濾除菌後的藥液分裝進小瓶或針筒，立即加塞封蓋，之後做外觀檢查、貼標與包裝。",
-    "en": "In a high-grade clean zone, sterile-filtered solution is filled into vials or syringes, stoppered and capped at once, then inspected, labelled and packed."
+    "en": "In a high-grade clean zone, sterile-filtered solution is filled into vials or syringes, stoppered and capped at once, then inspected, labeled and packed."
    },
    "why": {
     "zh": "注射藥品直接進入人體，多數蛋白質藥又不耐高溫、無法在裝瓶後滅菌，只能靠無菌環境、設備與人員訓練守住品質。",
-    "en": "Injectables go straight into the body, and most protein drugs cannot survive heat sterilisation after filling, so quality depends on sterile environments, equipment and trained staff."
+    "en": "Injectables go straight into the body, and most protein drugs cannot survive heat sterilization after filling, so quality depends on sterile environments, equipment and trained staff."
    },
    "layer": "cdmo",
    "segments": [
@@ -1868,11 +1919,15 @@
      },
      "value": {
       "zh": "每立方公尺 3,520 顆",
-      "en": "3,520 per cubic metre"
+      "en": "3,520 per cubic meter"
      },
      "src": [
       "a9"
-     ]
+     ],
+     "like": {
+      "zh": "平均每公升空氣不到 4 顆",
+      "en": "fewer than 4 particles in each liter of air"
+     }
     },
     {
      "label": {
@@ -2038,7 +2093,7 @@
    },
    "why": {
     "zh": "活細胞製品無法用高溫滅菌或一般過濾除菌，品質只能靠乾淨的環境、無菌操作與完整紀錄守住，也要避免不同批次與提供者之間混淆或交叉污染。",
-    "en": "Living cell products cannot be heat sterilised or sterile filtered, so quality rests on a clean environment, aseptic handling and full records, and on preventing mix-ups or cross-contamination between batches and donors."
+    "en": "Living cell products cannot be heat sterilized or sterile filtered, so quality rests on a clean environment, aseptic handling and full records, and on preventing mix-ups or cross-contamination between batches and donors."
    },
    "layer": "regenerative",
    "segments": [
@@ -2052,7 +2107,7 @@
      },
      "value": {
       "zh": "每立方公尺 3,520 顆",
-      "en": "3,520 particles per cubic metre"
+      "en": "3,520 particles per cubic meter"
      },
      "src": [
       "c13"
@@ -2074,7 +2129,7 @@
     {
      "label": {
       "zh": "台灣細胞操作許可效期",
-      "en": "Taiwan cell processing licence"
+      "en": "Taiwan cell processing license"
      },
      "value": {
       "zh": "三年，可申請展延",
@@ -2082,6 +2137,19 @@
      },
      "src": [
       "c14"
+     ]
+    },
+    {
+     "label": {
+      "zh": "為什麼全程要無菌",
+      "en": "Why everything must stay sterile"
+     },
+     "value": {
+      "zh": "活細胞產品無法靠過濾或加熱滅菌，整個製程都要在無菌條件下進行",
+      "en": "Living cell products cannot be sterilized by filtering or heat, so the whole process is run under sterile conditions"
+     },
+     "src": [
+      "c28"
      ]
     }
    ]
@@ -2095,7 +2163,7 @@
    },
    "what": {
     "zh": "雙層真空絕熱的桶槽，細胞分裝在凍存袋或凍存管中，放在液態氮或其上方的低溫氣相裡，搭配液位、溫度監控與自動補充。",
-    "en": "Vacuum-insulated tanks holding cells in cryobags or vials, either in liquid nitrogen or in the cold vapour above it, with level and temperature monitoring and automatic refilling."
+    "en": "Vacuum-insulated tanks holding cells in cryobags or vials, either in liquid nitrogen or in the cold vapor above it, with level and temperature monitoring and automatic refilling."
    },
    "why": {
     "zh": "低溫讓細胞代謝近乎停止，才能長期保存；每一份都要能追溯到提供者與批次。液態氮汽化後體積大增，儲存室必須通風並監測氧氣濃度。",
@@ -2112,12 +2180,16 @@
       "en": "Boiling point of liquid nitrogen"
      },
      "value": {
-      "zh": "約 −196°C",
-      "en": "About −196°C"
+      "zh": "約 −196 °C",
+      "en": "About −196 °C"
      },
      "src": [
       "c15"
-     ]
+     ],
+     "like": {
+      "zh": "比家用冷凍庫（約 −18 °C）再低約 180 度",
+      "en": "about 180 degrees colder than a home freezer (−18 °C)"
+     }
     },
     {
      "label": {
@@ -2125,8 +2197,8 @@
       "en": "Under-lid temperature, one model"
      },
      "value": {
-      "zh": "低於 −130°C（加裝選配溫度套筒）",
-      "en": "Below −130°C with optional sleeve"
+      "zh": "低於 −130 °C（加裝選配溫度套筒）",
+      "en": "Below −130 °C with optional sleeve"
      },
      "src": [
       "c15"
@@ -2156,11 +2228,11 @@
    },
    "what": {
     "zh": "進行手術的高潔淨房間，配有手術台、手術燈、麻醉與監視設備，部分另裝設機器手臂輔助系統。重複使用的器械要先清洗、滅菌才能上台。",
-    "en": "A clean room for surgery with a table, lights, anaesthesia and monitoring equipment, and sometimes a robotic-assisted system. Reusable instruments are cleaned and sterilised before use."
+    "en": "A clean room for surgery with a table, lights, anesthesia and monitoring equipment, and sometimes a robotic-assisted system. Reusable instruments are cleaned and sterilized before use."
    },
    "why": {
     "zh": "手術時組織直接暴露，空氣中的微粒與器械上的微生物都可能造成感染，所以換氣量、氣流方向與滅菌流程都有明確的指引可以依循。",
-    "en": "Tissue is exposed during surgery, and airborne particles or microbes on instruments can cause infection. Guidelines therefore cover air changes, airflow direction and sterilisation."
+    "en": "Tissue is exposed during surgery, and airborne particles or microbes on instruments can cause infection. Guidelines therefore cover air changes, airflow direction and sterilization."
    },
    "layer": "device",
    "segments": [
@@ -2170,15 +2242,15 @@
    "facts": [
     {
      "label": {
-      "zh": "每小時換氣（美國指引）",
-      "en": "Air changes per hour (US guide)"
+      "zh": "每小時換氣（美國 ASHRAE 170 設計標準）",
+      "en": "Air changes per hour (US design standard ASHRAE 170)"
      },
      "value": {
-      "zh": "至少 15 次，含外氣 3 次",
-      "en": "At least 15, including 3 of outdoor air"
+      "zh": "總換氣至少 20 次，含外氣 4 次",
+      "en": "At least 20 in total, including 4 of outdoor air"
      },
      "src": [
-      "b35"
+      "c25"
      ]
     },
     {
@@ -2200,7 +2272,7 @@
       "en": "Prevacuum steam (wrapped items)"
      },
      "value": {
-      "zh": "132°C，至少 4 分鐘",
+      "zh": "132 °C，至少 4 分鐘",
       "en": "132 °C for at least 4 minutes"
      },
      "src": [
@@ -2275,71 +2347,71 @@
   {
    "part": "support-vessel",
    "text": {
-    "zh": "旅程從主機外殼開始。這個不鏽鋼桶撐住整袋培養液，夾層裡的溫控液體讓細胞待在合適的溫度。",
-    "en": "We start with the outer shell. This steel vessel holds up the bag of medium, while fluid in its jacket keeps the cells at a suitable temperature."
-   }
-  },
-  {
-   "part": "single-use-bag",
-   "text": {
-    "zh": "桶裡是一次性袋體，細胞只接觸這層薄膜。管路與接頭出廠前接好並滅菌，一批用完就整袋更換。",
-    "en": "Inside is the single-use bag, the only surface the cells touch. Ports and tubing arrive attached and sterile, and the whole bag is replaced after one batch."
+    "zh": "這台是生物反應器：養活細胞來做藥，例如抗體藥。不鏽鋼外桶撐住裝滿培養液的軟袋，夾層還能幫忙控溫。",
+    "en": "This is a bioreactor: living cells inside it make medicines such as antibodies. The steel vessel holds up a soft bag full of liquid and helps control its temperature."
    }
   },
   {
    "part": "impeller",
    "text": {
-    "zh": "袋裡的攪拌槳緩緩轉動，把養分與氧氣帶到每個角落。轉太慢混合不勻，轉太快又可能傷到細胞。",
-    "en": "The impeller turns gently, carrying nutrients and oxygen everywhere. Too slow and mixing suffers; too fast and cells may be damaged."
+    "zh": "袋裡的攪拌葉片慢慢轉，讓養分、氧氣和溫度平均分布。轉太慢混不勻，轉太快又可能傷到細胞。這是混合的關鍵。",
+    "en": "Blades in the bag turn slowly to spread food, oxygen and heat evenly. Too slow and mixing is poor; too fast and cells may be hurt. This is the heart of mixing."
    }
   },
   {
    "part": "sparger",
    "text": {
-    "zh": "袋底冒出的氣泡替細胞供應氧氣，也帶走部分二氧化碳。氣泡大小與流量是培養控制的重點。",
-    "en": "Bubbles rising from the bottom supply oxygen and carry away some carbon dioxide. Their size and flow are key settings in the culture."
+    "zh": "底部冒出的小氣泡替細胞送氧氣，也帶走一部分二氧化碳，很像魚缸打氣。氣泡大小和氣量都要控制。",
+    "en": "Small bubbles from the bottom bring oxygen to the cells and carry off some carbon dioxide, like a fish tank air pump. Bubble size and flow are controlled."
    }
   },
   {
    "part": "sensors",
    "text": {
-    "zh": "感測器就像反應器的眼睛，持續讀取溶氧與酸鹼值，讓控制系統能依讀數調整氣體與補料。",
-    "en": "Sensors are the eyes of the reactor, reading oxygen and pH so the control system can adjust gas and feeding."
+    "zh": "感測器一直量溶氧和酸鹼值。數值偏掉時，控制系統就調整氣體或加料，像冷氣看溫度自動調整。讓每一批盡量一致。",
+    "en": "Sensors keep reading oxygen and acidity. When values drift, the controls adjust gas or feed, much as a thermostat reacts to temperature. This helps keep batches consistent."
    }
   },
   {
    "part": "feed-harvest",
    "text": {
-    "zh": "培養期間營養液分次加入；時間到了，含有產物的培養液會從袋底送往下游，準備進行純化。",
-    "en": "Nutrients are fed in portions during the run; when it ends, the broth carrying the product leaves from the bottom for purification."
+    "zh": "培養期間分好幾次補營養。養到時間後，含有藥物成分的液體從袋底送出，下一步要把雜質清掉。整個過程保持密閉。",
+    "en": "Food is added in portions while the cells grow. At the end, the liquid holding the product leaves from the bottom to be cleaned up. The system stays closed throughout."
    }
   },
   {
-   "part": "screening-lab",
+   "part": "chromatography",
    "text": {
-    "zh": "走出主機回到源頭。篩選實驗室用機械手臂與微孔盤比較大量化合物，找出值得深入研究的起點。",
-    "en": "Back to the beginning: robots and microplates in the screening lab compare many compounds to find starting points worth pursuing."
+    "zh": "液體先去掉細胞和碎片，再流過裝滿小珠子的管子。珠子抓住抗體，其他流走，最後換一種液體把抗體洗下來。",
+    "en": "Cells and debris are removed first. The liquid then runs through a tube of tiny beads that hold the antibody while the rest flows out; another liquid washes it off."
    }
   },
   {
    "part": "fill-line",
    "text": {
-    "zh": "純化後的藥液來到無菌充填線，在高潔淨度的空間裝瓶封蓋，全程盡量避免人手接近開口容器。",
-    "en": "Purified drug reaches the aseptic line, where it is filled and capped in a very clean space with hands kept away from open containers."
+    "zh": "純化好的藥液在非常乾淨的區域分裝進小瓶，立刻加塞封蓋。這類藥常要打進身體，所以盡量不讓人手靠近。",
+    "en": "The purified liquid is filled into vials in a very clean area and sealed at once. Such drugs are often injected, so hands are kept well away."
+   }
+  },
+  {
+   "part": "screening-lab",
+   "text": {
+    "zh": "回到源頭：藥是怎麼找到的？機器手臂在一盤盤小孔裡同時測試大量化合物，挑出值得繼續研究的少數。",
+    "en": "Back to the start: how is a drug found? Robot arms test many compounds in trays of tiny wells and pick the few worth studying further."
+   }
+  },
+  {
+   "part": "clinical-ward",
+   "text": {
+    "zh": "之後要在人身上試驗，找出合適的劑量和間隔。實驗分頁用虛構的口服藥示範；抗體藥多用注射，兩者不同，也不是用藥建議。",
+    "en": "Trials in people then look for a suitable dose and timing. The lab tab uses a made-up pill; antibody drugs are usually injected and differ. It is not medical advice."
    }
   },
   {
    "part": "mri-room",
    "text": {
-    "zh": "園區另一端是磁振造影室，這裡的儀器用強磁場與無線電波取得體內影像，不使用游離輻射。",
-    "en": "Elsewhere on campus, the MRI room uses a strong magnetic field and radio waves to image the body without ionising radiation."
-   }
-  },
-  {
-   "part": "cell-cleanroom",
-   "text": {
-    "zh": "最後一站是細胞製備潔淨室。細胞本身就是產品，不能高溫滅菌，每一步操作都要保持無菌並可追溯。",
-    "en": "Last stop, the cell-processing cleanroom. The cells themselves are the product and cannot be heat sterilised, so every step must be aseptic and traceable."
+    "zh": "園區另一頭是醫療器材。這台儀器用強磁場和無線電波看身體內部，不使用游離輻射。它的磁力很強，進出要管制。",
+    "en": "Across the campus are medical devices. This scanner uses a strong magnet and radio waves to see inside the body, without ionizing radiation. The magnet is strong, so entry is controlled."
    }
   }
  ],
@@ -2351,55 +2423,55 @@
    },
    "options": [
     {
-     "zh": "讓培養液完全隔絕外界光線",
-     "en": "To shut all light out of the medium"
+     "zh": "擋住照進培養液裡的光線",
+     "en": "To keep light off the liquid"
     },
     {
-     "zh": "讓整袋培養液能用高溫滅菌",
-     "en": "To heat-sterilise the filled bag"
+     "zh": "讓整袋培養液能高溫滅菌",
+     "en": "To heat-sterilize the filled bag"
     },
     {
-     "zh": "撐住軟袋中液體的重量與形狀",
-     "en": "To support the weight and shape of the bag"
+     "zh": "撐住軟袋裡液體的重量",
+     "en": "To bear the weight of the liquid"
     },
     {
-     "zh": "讓細胞直接附著在金屬表面",
-     "en": "To let cells attach to the metal"
+     "zh": "讓細胞附著在金屬表面上",
+     "en": "To give cells a metal surface"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "薄膜袋撐不住大量液體，支撐桶固定形狀，夾套同時負責控溫。",
-    "en": "A film bag cannot hold a large volume by itself; the vessel supports it and its jacket controls temperature."
+    "zh": "薄膜袋撐不住大量液體，要靠外桶固定形狀，夾層還能控溫。袋子出廠前就滅過菌，不是裝滿後連桶一起高溫處理。",
+    "en": "A thin film cannot hold that much liquid, so the vessel supports it and its jacket controls temperature. The bag arrives already sterile."
    }
   },
   {
    "q": {
-    "zh": "氣體分布器在細胞培養中的主要作用是什麼？",
-    "en": "What does the sparger mainly do in cell culture?"
+    "zh": "細胞越來越多，溶氧讀數持續下降。哪個調整最能直接改善供氧？",
+    "en": "Cells multiply and dissolved oxygen keeps falling. Which change most directly helps?"
    },
    "options": [
     {
-     "zh": "把氣體化成氣泡送進培養液",
-     "en": "Bubbles gas into the medium"
+     "zh": "提高混合氣體的氧氣比例",
+     "en": "Raise oxygen in the gas mix"
     },
     {
-     "zh": "把培養液中的細胞過濾出來",
-     "en": "Filters cells out of the medium"
+     "zh": "把夾套水溫升高到 80 °C",
+     "en": "Heat the jacket to 80 °C"
     },
     {
-     "zh": "把抗體從培養液中抓取出來",
-     "en": "Captures antibodies from the medium"
+     "zh": "停下攪拌讓細胞好好休息",
+     "en": "Stop stirring to rest the cells"
     },
     {
-     "zh": "把培養液加熱到接近沸騰",
-     "en": "Heats the medium to near boiling"
+     "zh": "封住排氣濾器以留住氣體",
+     "en": "Seal the exhaust to keep gas in"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "分布器讓氣體以氣泡形式進入液體，供應氧氣並協助排出二氧化碳。",
-    "en": "The sparger releases bubbles that supply oxygen and help remove carbon dioxide."
+    "zh": "氣體裡氧越多，溶進液體的也越多。停止攪拌看似讓細胞休息，卻會讓氣泡和養分分布變差；封住排氣則使壓力升高。",
+    "en": "More oxygen in the gas means more dissolves. Stopping the stirrer may sound restful but spreads bubbles and food poorly; sealing builds pressure."
    }
   },
   {
@@ -2410,83 +2482,83 @@
    "options": [
     {
      "zh": "提供細胞生長所需的養分",
-     "en": "Feeding the growing cells"
+     "en": "To feed the growing cells"
     },
     {
-     "zh": "測量培養液中的溶氧濃度",
-     "en": "Measuring dissolved oxygen"
+     "zh": "測量培養液裡的溶氧濃度",
+     "en": "To measure dissolved oxygen"
     },
     {
      "zh": "把藥液分裝到無菌小瓶中",
-     "en": "Filling drug into sterile vials"
+     "en": "To fill drug into sterile vials"
     },
     {
-     "zh": "從收穫液中專一捕捉抗體",
-     "en": "Selectively capturing antibody from harvest"
+     "zh": "從收穫液中抓住抗體",
+     "en": "To capture antibody from harvest"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "蛋白質 A 會與抗體結合，讓多數雜質流走，再改變緩衝液條件把抗體洗下。",
-    "en": "Protein A binds antibodies while most impurities flow through; changing the buffer then releases them."
+    "zh": "管柱上的蛋白質 A 會黏住抗體，多數雜質流走，再換緩衝液把抗體洗下。名字裡有蛋白質，但它不是給細胞吃的養分。",
+    "en": "Protein A on the column holds the antibody while most impurities flow past, then a new buffer releases it. It is not food for the cells."
    }
   },
   {
    "q": {
     "zh": "和第一期相比，新藥的第三期臨床試驗通常有什麼特徵？",
-    "en": "Compared with Phase 1, what usually characterises a Phase 3 trial?"
+    "en": "Compared with Phase 1, what usually characterizes a Phase 3 trial?"
    },
    "options": [
     {
-     "zh": "只在培養皿的細胞上進行",
-     "en": "It is done only on cultured cells"
+     "zh": "改在培養皿裡的細胞上做",
+     "en": "It moves to cultured cells"
     },
     {
-     "zh": "受試者更多，追蹤時間更長",
-     "en": "More participants and longer follow-up"
+     "zh": "受試者更多，追蹤也更久",
+     "en": "More people, longer follow-up"
     },
     {
-     "zh": "只招募少數幾位健康志願者",
-     "en": "Only a few healthy volunteers"
+     "zh": "招募少數健康的志願者",
+     "en": "A few healthy volunteers only"
     },
     {
-     "zh": "等藥品上市多年後才開始",
-     "en": "It starts years after marketing"
+     "zh": "等藥品上市多年後才進行",
+     "en": "It waits until years after sale"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "依美國 FDA 說明，第三期常見 300 至 3,000 人、歷時 1 至 4 年，用來確認效益並觀察不良反應。",
-    "en": "The FDA describes Phase 3 as typically 300 to 3,000 people over 1 to 4 years, to confirm benefit and monitor adverse reactions."
+    "zh": "美國 FDA 說明第三期常見 300 至 3,000 人、歷時 1 到 4 年，用來確認效益與監測副作用。少數健康志願者較像第一期。",
+    "en": "The US FDA cites 300 to 3,000 people over 1 to 4 years to confirm benefit and track side effects. A few healthy volunteers is more like Phase 1."
    }
   },
   {
    "q": {
-    "zh": "CDMO 公司主要提供哪一類服務？",
-    "en": "What kind of service does a CDMO mainly provide?"
+    "zh": "代工藥廠（CDMO）主要提供哪一種服務？",
+    "en": "What does a contract drug maker (CDMO) mainly do?"
    },
    "options": [
     {
-     "zh": "代替醫院替病人看診開藥",
-     "en": "Seeing patients and prescribing for hospitals"
+     "zh": "替醫院看病人並開立處方",
+     "en": "Sees patients and prescribes"
     },
     {
-     "zh": "在街邊門市零售保健食品",
-     "en": "Retailing supplements in shops"
+     "zh": "在門市零售各種保健食品",
+     "en": "Sells supplements in shops"
     },
     {
      "zh": "受託開發製程並代為生產",
-     "en": "Developing processes and manufacturing for clients"
+     "en": "Develops and makes for clients"
     },
     {
      "zh": "審查並核准藥品上市申請",
-     "en": "Reviewing and approving drug applications"
+     "en": "Reviews and approves new drugs"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "CDMO 是委託開發暨製造組織，替藥廠開發製程並生產原料藥或成品。",
-    "en": "A contract development and manufacturing organisation develops processes and makes drug substance or products for clients."
+    "zh": "CDMO 替藥廠開發製造方法，再生產原料藥或成品。審查藥品能不能上市是主管機關的工作，不是代工廠。",
+    "en": "A CDMO works out how to make a drug and then produces it for the client. Approving drugs for sale is the regulator's job, not the maker's."
    }
   },
   {
@@ -2496,55 +2568,55 @@
    },
    "options": [
     {
-     "zh": "X 光穿透組織後的強度差異",
-     "en": "Differences in X-ray absorption"
+     "zh": "X 光穿過組織的強弱差異",
+     "en": "X-rays passing through tissue"
     },
     {
-     "zh": "強磁場與射頻下的質子訊號",
-     "en": "Proton signals in a magnetic field"
+     "zh": "強磁場裡質子發出的訊號",
+     "en": "Proton signals in a magnet"
     },
     {
-     "zh": "放射性藥物在體內放出的射線",
-     "en": "Rays from a radioactive tracer"
+     "zh": "注入體內藥物放出的射線",
+     "en": "Rays from an injected tracer"
     },
     {
-     "zh": "高頻聲波在組織介面的回音",
+     "zh": "高頻聲波碰到組織的回音",
      "en": "Echoes of high-frequency sound"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "磁鐵讓質子排列一致，射頻脈衝擾動後，儀器接收質子回復時放出的訊號來成像。",
-    "en": "The magnet aligns protons; after a radiofrequency pulse, the scanner reads the signals released as they realign."
+    "zh": "磁鐵讓質子排齊，無線電波擾動後再接收它們放出的訊號。最常搞混的是 X 光，但磁振造影不使用游離輻射。",
+    "en": "The magnet lines up protons, radio waves disturb them and their signals are read. It is often confused with X-ray imaging, but uses no ionizing radiation."
    }
   },
   {
    "q": {
-    "zh": "臺灣的醫療器材依什麼分成三個等級？",
-    "en": "What determines the three classes of medical devices in Taiwan?"
+    "zh": "虛構示範藥每 8 小時給一次。只把間隔改成 24 小時，穩定後下次給藥前的濃度會怎樣？",
+    "en": "A made-up drug is given every 8 h. Change only the interval to 24 h. What happens just before the next dose?"
    },
    "options": [
     {
-     "zh": "器材的售價高低",
-     "en": "The price of the device"
+     "zh": "下降，藥有更久時間被排掉",
+     "en": "It falls: more time to clear it"
     },
     {
-     "zh": "製造廠的規模",
-     "en": "The size of the maker"
+     "zh": "上升，藥在體內停得更久",
+     "en": "It rises: the drug stays longer"
     },
     {
-     "zh": "使用它的科別",
-     "en": "The clinic that uses it"
+     "zh": "不變，每次劑量都一樣多",
+     "en": "It stays: each dose is the same"
     },
     {
-     "zh": "器材的風險程度",
-     "en": "The level of risk"
+     "zh": "降到零，之後不再上升",
+     "en": "It hits zero and never rises"
     }
    ],
-   "answer": 3,
+   "answer": 0,
    "why": {
-    "zh": "分類分級管理辦法依風險分級：第一等級低風險、第二等級中風險、第三等級高風險。",
-    "en": "The classification rules rank by risk: class 1 low, class 2 medium and class 3 high."
+    "zh": "間隔越長，下次給藥前清掉越多。常見誤解是劑量相同濃度就相同，其實間隔會改變累積量。教學用，不是用藥建議。",
+    "en": "A longer gap clears more before the next dose. The same dose does not mean the same level, because timing changes build-up. Teaching only."
    }
   },
   {
@@ -2554,11 +2626,11 @@
    },
    "options": [
     {
-     "zh": "醫療影像與相關資訊",
+     "zh": "醫療影像與相關的資訊",
      "en": "Medical images and related data"
     },
     {
-     "zh": "藥品批號與庫存紀錄",
+     "zh": "藥品批號與庫存的紀錄",
      "en": "Drug lot and stock records"
     },
     {
@@ -2567,42 +2639,42 @@
     },
     {
      "zh": "院內人員的排班資料",
-     "en": "Hospital staff rosters"
+     "en": "Hospital staff work rosters"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "DICOM 是醫療影像及相關資訊的國際標準，讓不同廠牌的影像設備與系統能交換資料。",
-    "en": "DICOM is the international standard for medical images, letting equipment and systems from different makers exchange them."
+    "zh": "DICOM 讓不同廠牌的影像設備和系統交換檔案。病歷、檢驗等其他資料的交換，臺灣另有以 FHIR 為基礎的指引。",
+    "en": "DICOM lets imaging equipment from different makers exchange files. For other records such as lab results, Taiwan has a FHIR-based guide."
    }
   },
   {
    "q": {
-    "zh": "依台灣法規，含基因、細胞及其衍生物、供人體使用的再生醫療製劑屬於哪一類？",
-    "en": "Under Taiwan law, a regenerative medicine preparation containing genes, cells or their derivatives is classed as what?"
+    "zh": "活細胞製品的品質，為什麼要靠無菌操作，而不是做好後再滅菌？",
+    "en": "Why do living cell products rely on aseptic handling instead of sterilizing at the end?"
    },
    "options": [
     {
-     "zh": "藥事法的醫療器材",
-     "en": "A medical device"
+     "zh": "活細胞禁不起高溫或過濾除菌",
+     "en": "Heat or filtering would ruin cells"
     },
     {
-     "zh": "依食品法規的健康食品",
-     "en": "A health food"
+     "zh": "細胞放久了會自己把菌清掉",
+     "en": "Cells clear germs given time"
     },
     {
-     "zh": "藥事法所稱的藥品",
-     "en": "A drug (pharmaceutical)"
+     "zh": "滅菌設備裝不下培養的袋子",
+     "en": "Sterilizers cannot fit the bags"
     },
     {
-     "zh": "衛生法規的化粧品",
-     "en": "A cosmetic"
+     "zh": "法規要求細胞都要常溫保存",
+     "en": "Rules require room temperature"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "why": {
-    "zh": "《再生醫療製劑條例》明定，再生醫療製劑屬於藥事法第六條規定的藥品。",
-    "en": "The Regenerative Medicinal Products Act states that these preparations are drugs under Article 6 of the Pharmaceutical Affairs Act."
+    "zh": "高溫會殺死細胞，一般除菌濾膜也擋住細胞，所以只能從頭到尾避免污染。別指望細胞自己清掉微生物。",
+    "en": "Heat kills the cells and sterile filters would trap them, so contamination must be kept out from the start. Cells cannot be relied on to clear germs."
    }
   },
   {
@@ -2612,26 +2684,26 @@
    },
    "options": [
     {
-     "zh": "液態氮本身帶有強烈毒性",
-     "en": "Liquid nitrogen is highly toxic"
+     "zh": "液態氮本身帶有強烈的毒性",
+     "en": "Liquid nitrogen is very toxic"
     },
     {
-     "zh": "汽化的氮氣會排擠氧氣",
-     "en": "Evaporated nitrogen displaces oxygen"
+     "zh": "汽化的氮氣會排擠掉氧氣",
+     "en": "Nitrogen gas pushes out oxygen"
     },
     {
-     "zh": "液態氮遇到空氣容易起火",
-     "en": "Liquid nitrogen ignites in air"
+     "zh": "液態氮碰到空氣會起火燃燒",
+     "en": "Liquid nitrogen burns in air"
     },
     {
-     "zh": "凍存細胞會放出有毒氣體",
-     "en": "Frozen cells release toxic gas"
+     "zh": "凍存中的細胞會放出毒氣",
+     "en": "Frozen cells give off toxic gas"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "少量液態氮汽化就會變成大量氮氣，通風不足時空氣中的氧氣比例下降，有缺氧危險。",
-    "en": "A small volume of liquid becomes a large volume of gas; without ventilation the oxygen fraction of the air drops, creating an asphyxiation hazard."
+    "zh": "少量液態氮汽化就變成很多氣體，通風不足時氧氣比例下降、有缺氧危險。氮氣沒有毒也不燃燒，所以更難察覺。",
+    "en": "A little liquid becomes a lot of gas, lowering the oxygen share in a closed room. Nitrogen is neither toxic nor flammable, so the danger is easy to miss."
    }
   }
  ],
@@ -2644,12 +2716,17 @@
    "def": {
     "zh": "在控制溫度、氣體與酸鹼值的條件下培養細胞或微生物的容器。",
     "en": "A vessel that grows cells or microbes under controlled temperature, gas and pH."
-   }
+   },
+   "alias": [
+    "反應器",
+    "bioreactors",
+    "reactor"
+   ]
   },
   {
    "term": {
     "zh": "CHO 細胞",
-    "en": "CHO cells"
+    "en": "CHO (Chinese hamster ovary) cells"
    },
    "def": {
     "zh": "中國倉鼠卵巢細胞株，常用來生產抗體等蛋白質藥物。",
@@ -2663,8 +2740,14 @@
    },
    "def": {
     "zh": "由同一細胞株產生、辨認特定目標的一致抗體分子。",
-    "en": "Identical antibody molecules from one cell line that recognise a specific target."
-   }
+    "en": "Identical antibody molecules from one cell line that recognize a specific target."
+   },
+   "alias": [
+    "抗體藥",
+    "抗體",
+    "antibody",
+    "antibodies"
+   ]
   },
   {
    "term": {
@@ -2684,32 +2767,39 @@
    "def": {
     "zh": "利用分子與填充材料作用力不同來分離物質的方法。",
     "en": "Separating substances by how differently they interact with a packing material."
-   }
+   },
+   "alias": [
+    "層析純化",
+    "chromatography"
+   ]
   },
   {
    "term": {
     "zh": "CDMO",
-    "en": "CDMO"
+    "en": "CDMO (contract development and manufacturing organization)"
    },
    "def": {
     "zh": "委託開發暨製造組織，替藥廠開發製程並代工生產。",
-    "en": "Contract development and manufacturing organisation that develops processes and produces for drug companies."
-   }
+    "en": "Contract development and manufacturing organization that develops processes and produces for drug companies."
+   },
+   "alias": [
+    "代工藥廠"
+   ]
   },
   {
    "term": {
     "zh": "CRO",
-    "en": "CRO"
+    "en": "CRO (contract research organization)"
    },
    "def": {
     "zh": "受託研究機構，替委託者執行臨床前或臨床研究與資料處理。",
-    "en": "Contract research organisation that runs preclinical or clinical studies and data work for sponsors."
+    "en": "Contract research organization that runs preclinical or clinical studies and data work for sponsors."
    }
   },
   {
    "term": {
     "zh": "GCP",
-    "en": "GCP"
+    "en": "GCP (good clinical practice)"
    },
    "def": {
     "zh": "優良臨床試驗規範，保護受試者並確保試驗資料可信。",
@@ -2723,18 +2813,22 @@
    },
    "def": {
     "zh": "與已核准生物藥高度相似、經比較性資料審查後核准的藥品。",
-    "en": "A biologic highly similar to an approved one, authorised after comparative evidence is reviewed."
+    "en": "A biologic highly similar to an approved one, authorized after comparative evidence is reviewed."
    }
   },
   {
    "term": {
     "zh": "磁振造影",
-    "en": "MRI"
+    "en": "MRI (magnetic resonance imaging)"
    },
    "def": {
     "zh": "用強磁場與射頻脈衝取得體內影像的檢查技術，不使用游離輻射。",
     "en": "Imaging that uses a strong magnetic field and radiofrequency pulses, without ionizing radiation."
-   }
+   },
+   "alias": [
+    "MRI",
+    "磁振造影儀"
+   ]
   },
   {
    "term": {
@@ -2769,17 +2863,20 @@
   {
    "term": {
     "zh": "影像儲傳系統",
-    "en": "PACS"
+    "en": "PACS (picture archiving and communication system)"
    },
    "def": {
     "zh": "集中儲存、調閱與傳送醫療影像的資訊系統。",
     "en": "A system for storing, retrieving and sending medical images."
-   }
+   },
+   "alias": [
+    "PACS"
+   ]
   },
   {
    "term": {
     "zh": "DICOM",
-    "en": "DICOM"
+    "en": "DICOM (Digital Imaging and Communications in Medicine)"
    },
    "def": {
     "zh": "醫療影像與相關資訊的國際格式與傳輸標準。",
@@ -2789,7 +2886,7 @@
   {
    "term": {
     "zh": "FHIR",
-    "en": "FHIR"
+    "en": "FHIR (Fast Healthcare Interoperability Resources)"
    },
    "def": {
     "zh": "HL7 制定的醫療資料交換標準，以一個個「資源」描述病人、檢驗等資料。",
@@ -2833,7 +2930,7 @@
    },
    "def": {
     "zh": "取出 T 細胞後加入嵌合抗原受體基因，讓細胞能辨認特定目標，培養後再輸回體內。",
-    "en": "T cells are given a gene for a chimeric antigen receptor so they recognise a chosen target, then expanded and infused."
+    "en": "T cells are given a gene for a chimeric antigen receptor so they recognize a chosen target, then expanded and infused."
    }
   },
   {
@@ -2853,8 +2950,300 @@
    },
    "def": {
     "zh": "針對危及生命或嚴重失能疾病，完成第二期臨床試驗並經審查後給予的限期許可，附有繼續驗證療效等條件。",
-    "en": "A time-limited approval for life-threatening or severely disabling diseases after Phase II and review, with conditions such as confirming efficacy."
+    "en": "A time-limited approval for life-threatening or severely disabling diseases after Phase 2 and review, with conditions such as confirming efficacy."
    }
+  },
+  {
+   "term": {
+    "zh": "半衰期",
+    "en": "Half-life"
+   },
+   "def": {
+    "zh": "血中濃度降到一半所需的時間。",
+    "en": "The time for the level of a drug in the blood to fall by half."
+   },
+   "alias": [
+    "排除半衰期",
+    "elimination half-life"
+   ]
+  },
+  {
+   "term": {
+    "zh": "清除率",
+    "en": "Clearance (CL)"
+   },
+   "def": {
+    "zh": "身體每小時能把多少公升血液裡的藥清乾淨。",
+    "en": "The volume of blood the body clears of a drug each hour."
+   },
+   "alias": [
+    "clearance"
+   ]
+  },
+  {
+   "term": {
+    "zh": "分布體積",
+    "en": "Volume of distribution (V)"
+   },
+   "def": {
+    "zh": "假想藥物平均散開時需要的體積；越大，血中濃度越低。",
+    "en": "The notional volume a drug spreads into; the larger it is, the lower the level in the blood."
+   },
+   "alias": [
+    "volume of distribution"
+   ]
+  },
+  {
+   "term": {
+    "zh": "穩態",
+    "en": "Steady state"
+   },
+   "def": {
+    "zh": "重複給藥一段時間後，每個間隔內的濃度起伏幾乎固定的狀態。",
+    "en": "The stage, after repeated doses, when each interval repeats almost the same rise and fall."
+   },
+   "alias": [
+    "steady state"
+   ]
+  },
+  {
+   "term": {
+    "zh": "GMP（藥品優良製造規範）",
+    "en": "GMP (good manufacturing practice)"
+   },
+   "def": {
+    "zh": "要求藥品每一批都照規定生產、可追溯的品質制度。",
+    "en": "Quality rules that ensure every batch is made as specified and can be traced."
+   },
+   "alias": [
+    "GMP"
+   ]
+  },
+  {
+   "term": {
+    "zh": "無菌操作",
+    "en": "Aseptic processing"
+   },
+   "def": {
+    "zh": "在不讓微生物進入的條件下處理或分裝產品。",
+    "en": "Handling or filling a product so that microbes cannot get in."
+   },
+   "alias": [
+    "aseptic",
+    "aseptically"
+   ]
+  },
+  {
+   "term": {
+    "zh": "一次性技術",
+    "en": "Single-use technology"
+   },
+   "def": {
+    "zh": "接觸產品的袋子與管路用完就丟，每批換新。",
+    "en": "Bags and tubing that touch the product are thrown away after each batch."
+   },
+   "alias": [
+    "一次性",
+    "single-use"
+   ]
+  },
+  {
+   "term": {
+    "zh": "查驗登記",
+    "en": "Marketing registration"
+   },
+   "def": {
+    "zh": "藥品或醫材上市前送主管機關審查、取得許可的程序。",
+    "en": "Submitting a drug or device to the regulator for review and permission before sale."
+   }
+  },
+  {
+   "term": {
+    "zh": "臨床試驗",
+    "en": "Clinical trial"
+   },
+   "def": {
+    "zh": "在人身上依審查通過的計畫研究藥物或器材，通常分期進行。",
+    "en": "A study in people, run to an approved plan and usually in phases."
+   },
+   "alias": [
+    "clinical trials"
+   ]
+  },
+  {
+   "term": {
+    "zh": "溶氧",
+    "en": "Dissolved oxygen"
+   },
+   "def": {
+    "zh": "溶在培養液裡、細胞可以利用的氧。",
+    "en": "Oxygen dissolved in the liquid and available to cells."
+   },
+   "alias": [
+    "dissolved oxygen"
+   ]
+  },
+  {
+   "term": {
+    "zh": "夾套",
+    "en": "Jacket"
+   },
+   "def": {
+    "zh": "容器外的夾層，讓溫水或冷水流過來控制溫度。",
+    "en": "A double wall around a vessel that carries warm or cool fluid."
+   },
+   "alias": [
+    "jacket",
+    "jacketed"
+   ]
+  },
+  {
+   "term": {
+    "zh": "磁力耦合",
+    "en": "Magnetic coupling"
+   },
+   "def": {
+    "zh": "用磁鐵隔著外殼傳遞轉動力量，軸不必穿出去。",
+    "en": "Passing rotation through a wall with magnets, so no shaft has to pierce it."
+   }
+  },
+  {
+   "term": {
+    "zh": "蛋白質 A",
+    "en": "Protein A"
+   },
+   "def": {
+    "zh": "會和多種抗體結合的蛋白質，固定在樹脂上用來抓抗體。",
+    "en": "A protein that binds many antibodies, fixed to resin to capture them."
+   },
+   "alias": [
+    "protein A"
+   ]
+  },
+  {
+   "term": {
+    "zh": "緩衝液",
+    "en": "Buffer"
+   },
+   "def": {
+    "zh": "能讓酸鹼值保持穩定的溶液。",
+    "en": "A solution that keeps acidity steady."
+   }
+  },
+  {
+   "term": {
+    "zh": "超濾",
+    "en": "Ultrafiltration"
+   },
+   "def": {
+    "zh": "用孔很小的膜留住蛋白質、讓水和小分子通過，藉此濃縮與換液。",
+    "en": "Using a fine membrane to keep protein and pass water and small molecules, to concentrate it or swap the liquid."
+   }
+  },
+  {
+   "term": {
+    "zh": "病毒不活化",
+    "en": "Virus inactivation"
+   },
+   "def": {
+    "zh": "用低酸鹼值或清潔劑等方法讓病毒失去感染力。",
+    "en": "Destroying the ability of viruses to infect, for example with low pH or detergent."
+   },
+   "alias": [
+    "virus inactivation"
+   ]
+  },
+  {
+   "term": {
+    "zh": "射頻",
+    "en": "Radiofrequency"
+   },
+   "def": {
+    "zh": "無線電波範圍的頻率；磁振造影用它擾動體內的質子。",
+    "en": "Frequencies in the radio range; MRI uses them to disturb protons in the body."
+   },
+   "alias": [
+    "radiofrequency"
+   ]
+  },
+  {
+   "term": {
+    "zh": "游離輻射",
+    "en": "Ionizing radiation"
+   },
+   "def": {
+    "zh": "能量高到能把電子打離原子的輻射，例如 X 光。",
+    "en": "Radiation energetic enough to knock electrons off atoms, such as X-rays."
+   },
+   "alias": [
+    "ionizing radiation"
+   ]
+  },
+  {
+   "term": {
+    "zh": "微孔盤",
+    "en": "Microplate"
+   },
+   "def": {
+    "zh": "排滿許多小孔的盤子，每一孔做一個小測試。",
+    "en": "A tray with many small wells, each holding one tiny test."
+   },
+   "alias": [
+    "microplates"
+   ]
+  },
+  {
+   "term": {
+    "zh": "生物安全櫃",
+    "en": "Biosafety cabinet"
+   },
+   "def": {
+    "zh": "靠過濾氣流保護樣品和操作人員的工作櫃。",
+    "en": "A work cabinet that uses filtered airflow to protect samples and staff."
+   },
+   "alias": [
+    "safety cabinets",
+    "safety cabinet"
+   ]
+  },
+  {
+   "term": {
+    "zh": "積層製造",
+    "en": "Additive manufacturing"
+   },
+   "def": {
+    "zh": "照數位模型一層層堆出零件，常稱 3D 列印。",
+    "en": "Building a part layer by layer from a digital model; often called 3D printing."
+   },
+   "alias": [
+    "3D printing"
+   ]
+  },
+  {
+   "term": {
+    "zh": "質量流量控制器",
+    "en": "Mass flow controller"
+   },
+   "def": {
+    "zh": "量測並調節氣體每分鐘通過多少量的裝置。",
+    "en": "A device that measures and sets how much gas passes each minute."
+   },
+   "alias": [
+    "mass flow controllers"
+   ]
+  },
+  {
+   "term": {
+    "zh": "吸收速率",
+    "en": "Absorption rate (ka)"
+   },
+   "def": {
+    "zh": "藥從腸胃進到血液的快慢。",
+    "en": "How quickly a drug passes from the gut into the blood."
+   },
+   "alias": [
+    "absorption rate"
+   ]
   }
  ],
  "observe": [
@@ -3647,6 +4036,30 @@
    "title": "宣捷幹細胞新藥 獲衛福部核准執行臨床一／二期試驗（2024-06）",
    "publisher": "宣捷幹細胞",
    "url": "https://www.meribank.com.tw/news-detail/NEWS20240604/",
+   "checked": "2026-12-27"
+  },
+  "c25": {
+   "title": "Addendum y to ANSI/ASHRAE/ASHE Standard 170-2025, Ventilation of Health Care Facilities (Tables 7-1, 8-1)",
+   "publisher": "ASHRAE",
+   "url": "https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/170_2025_y_20260923.pdf",
+   "checked": "2026-12-27"
+  },
+  "c26": {
+   "title": "Recovery and purification process development for monoclonal antibody production (mAbs, 2010)",
+   "publisher": "PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2958570/",
+   "checked": "2026-12-27"
+  },
+  "c27": {
+   "title": "ICH Q5A(R2) Viral safety evaluation of biotechnology products",
+   "publisher": "European Medicines Agency",
+   "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/ich-q5ar2-guideline-viral-safety-evaluation_step-5_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "c28": {
+   "title": "Design Considerations for Large-Scale Stem Cell Production Facilities (Pharmaceutical Engineering, Nov/Dec 2023)",
+   "publisher": "ISPE",
+   "url": "https://ispe.org/pharmaceutical-engineering/november-december-2023/design-considerations-large-scale-stem-cell",
    "checked": "2026-12-27"
   }
  }

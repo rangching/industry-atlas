@@ -1,0 +1,332 @@
+{
+ "slug": "ai-server",
+ "goals": [
+  {
+   "zh": "用發熱量、水流量和溫差的關係說明液冷怎麼帶走熱",
+   "en": "Use heat, water flow and temperature rise to explain liquid cooling"
+  },
+  {
+   "zh": "指出運算、互連、供電、散熱分別由哪些零件負責",
+   "en": "Point out which parts compute, connect, power and cool"
+  },
+  {
+   "zh": "說出一櫃 AI 伺服器要靠哪幾類公司才做得出來",
+   "en": "Name the kinds of companies needed to build an AI server rack"
+  }
+ ],
+ "life": {
+  "zh": "你問 AI 的每個問題，背後都有成排耗電又發熱的電腦在算。眼前這座機櫃就是它們住的地方，要供電，也要通水降溫。",
+  "en": "Every question you ask an AI is worked out by rows of power-hungry, hot computers. This rack is where they live, fed with electricity and cooled with liquid."
+ },
+ "plain": {
+  "compute-tray": {
+   "zh": "一層可以整個抽出來的扁平電腦，裡面裝著做計算的晶片。整櫃像一座書架，每一格插一台，壞了就抽出來修。",
+   "en": "A flat computer that slides out as one piece, holding the chips that do the math. The rack is like a shelf unit: one per slot, and a faulty one comes out for repair."
+  },
+  "accelerator": {
+   "zh": "真正做 AI 計算的晶片，旁邊緊貼著很快的記憶體。兩者之間的通道又寬又短，像廚師手邊就放著食材。",
+   "en": "The chip that does the AI math, with very fast memory right beside it. The link between them is wide and short, like a cook with ingredients within arm’s reach."
+  },
+  "cold-plate": {
+   "zh": "蓋在晶片上的中空金屬板，冷卻液從裡面流過把熱帶走，像貼身的退熱片。水容許升溫越多，需要流過的水越少。",
+   "en": "A hollow metal plate on the chip; liquid flows inside and takes the heat, like a cooling patch. The more the liquid may warm, the less flow is needed."
+  },
+  "manifold": {
+   "zh": "機櫃背後的兩根直立水管，一根送冷卻液、一根收熱液，像大樓的水管幹線。快接頭拔開時會自動封住。",
+   "en": "Two upright pipes at the back, one supplying coolant and one returning it warm, like a building’s water mains. Quick disconnects seal themselves when pulled apart."
+  },
+  "switch-tray": {
+   "zh": "櫃裡的交通樞紐。每顆運算晶片要交換資料，都經過這裡轉送，讓整櫃像一台大電腦一起工作。",
+   "en": "The rack’s traffic hub. When compute chips swap data, it passes through here, so the whole rack can work like one big computer."
+  },
+  "cable-spine": {
+   "zh": "機櫃背後的一大束銅線，把各層托盤接起來。距離很短，直接用電傳就好，不必先把電變成光。",
+   "en": "A big bundle of copper wire at the back that links the trays. The runs are short, so signals can stay electrical instead of being turned into light."
+  },
+  "power-shelf": {
+   "zh": "像整櫃共用的大型充電器：把牆上來的交流電轉成直流電，分給每一層。模組壞一個，其他的能頂上。",
+   "en": "Like one big charger for the whole rack: it turns AC from the building into DC for every tray. If one module fails, the others cover for it."
+  },
+  "busbar": {
+   "zh": "一根很粗的金屬條，像整櫃共用的大插座。電壓低、電流就很大，所以要做得又粗又短，才不會太熱。",
+   "en": "A thick metal bar, like one giant power strip for the rack. Low voltage means big current, so it is made thick and short to avoid overheating."
+  },
+  "rack-frame": {
+   "zh": "撐住所有東西的金屬架和滑軌，讓每層托盤沿固定路線推進去，剛好對準後面的接頭。",
+   "en": "The metal frame and rails that hold everything, guiding each tray along a set path so it lines up with the connectors at the back."
+  },
+  "data-hall": {
+   "zh": "放滿一排排機櫃的大房間。水帶不走的熱還要靠風，冷風和熱風分走不同走道，才不會混在一起。",
+   "en": "The big room full of rack rows. Heat the liquid misses still leaves by air, and cold and hot air use separate aisles so they do not mix."
+  },
+  "cdu-row": {
+   "zh": "櫃裡的冷卻液和大樓的水在這裡只交換熱、不混在一起，櫃端那一邊就能單獨保持乾淨。",
+   "en": "Here rack coolant and building water trade heat without mixing, so the rack side can be kept clean on its own."
+  },
+  "cooling-plant": {
+   "zh": "把熱丟到屋外的地方，靠冷卻塔或冰水主機。容許的水溫越高，越能少開壓縮機、越省電。",
+   "en": "Where the heat is dumped outdoors, by cooling towers or chillers. The warmer the water may be, the less the compressors run and the more power is saved."
+  },
+  "ups-room": {
+   "zh": "停電時的緊急電源，電池立刻接手，撐到發電機啟動。有些 AI 訓練機房不全裝，改靠存檔後重來。",
+   "en": "Emergency power for outages: batteries take over at once until generators start. Some AI training sites skip part of it and restart from saved progress."
+  },
+  "genset": {
+   "zh": "大型柴油發電機，像整個廠區的備用引擎。停電比較久時由它供電，燃料要事先存在油槽裡。",
+   "en": "A large diesel generator, the backup engine for the whole site. It supplies power in long outages, with fuel stored in tanks beforehand."
+  },
+  "switchyard": {
+   "zh": "整個園區的電力大門。電網送來的高壓電在這裡一段段降壓，再分給機房和散熱設備。",
+   "en": "The campus’s front door for electricity. High voltage from the grid is stepped down here, then shared with the data hall and cooling gear."
+  },
+  "network-room": {
+   "zh": "把一排排機櫃互相接起來、再接到外面網路的房間，像郵局的分信中心，把資料送對地方。",
+   "en": "The room that links rows of racks to each other and to the outside network, like a mail sorting center that sends data the right way."
+  },
+  "ops-center": {
+   "zh": "值班人員的控制室，像大樓的保全室：盯著電力、水溫、流量和漏水，一有異常就派人處理。",
+   "en": "The control room, like a building’s security desk: staff watch power, water temperature, flow and leaks, and send help when something is wrong."
+  }
+ },
+ "basic": [
+  0,
+  1,
+  2
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "機櫃功率從 60 kW 提高到 180 kW，其他不變，冷卻水流量會怎麼變？",
+    "en": "Rack power goes from 60 kW to 180 kW with nothing else changed. What happens to the water flow?"
+   },
+   "options": [
+    {
+     "zh": "大約變成九倍",
+     "en": "About nine times"
+    },
+    {
+     "zh": "大約變成 1.5 倍",
+     "en": "About 1.5 times"
+    },
+    {
+     "zh": "大約變成三倍",
+     "en": "About three times"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "kw": 60,
+    "pct": 80,
+    "dT": 10,
+    "pid": "dn40"
+   },
+   "to": {
+    "kw": 180,
+    "pct": 80,
+    "dT": 10,
+    "pid": "dn40"
+   },
+   "change": {
+    "zh": "機櫃功率 60 → 180 kW",
+    "en": "Rack power 60 → 180 kW"
+   },
+   "watch": 0,
+   "expect": [
+    2.7,
+    3.3
+   ],
+   "why": {
+    "zh": "要帶走的熱變成三倍，水的升溫不變，需要的水也就是三倍。",
+    "en": "Three times the heat at the same temperature rise needs three times the water."
+   }
+  },
+  {
+   "q": {
+    "zh": "進出水溫差從 5 度放大到 10 度，其他不變，水流量會怎麼變？",
+    "en": "The water temperature rise goes from 5 to 10 degrees with nothing else changed. What happens to the flow?"
+   },
+   "options": [
+    {
+     "zh": "大約減少一半",
+     "en": "About half"
+    },
+    {
+     "zh": "大約變成兩倍",
+     "en": "About twice"
+    },
+    {
+     "zh": "幾乎沒有變化",
+     "en": "Almost no change"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "kw": 120,
+    "pct": 80,
+    "dT": 5,
+    "pid": "dn40"
+   },
+   "to": {
+    "kw": 120,
+    "pct": 80,
+    "dT": 10,
+    "pid": "dn40"
+   },
+   "change": {
+    "zh": "進出水溫差 5 K → 10 K",
+    "en": "Temperature rise 5 K → 10 K"
+   },
+   "watch": 0,
+   "expect": [
+    0.45,
+    0.55
+   ],
+   "why": {
+    "zh": "每公升水多升溫一倍，就多帶走一倍的熱，所以水只要一半。",
+    "en": "Each liter warms twice as much and carries twice the heat, so half the water is enough."
+   }
+  },
+  {
+   "q": {
+    "zh": "液冷帶走的比例從 80% 降到 60%，需要靠風帶走熱的風量會怎麼變？",
+    "en": "The share removed by liquid drops from 80% to 60%. What happens to the airflow needed?"
+   },
+   "options": [
+    {
+     "zh": "大約多兩成",
+     "en": "About 20% more"
+    },
+    {
+     "zh": "大約變成兩倍",
+     "en": "About twice as much"
+    },
+    {
+     "zh": "大約多四分之一",
+     "en": "About a quarter more"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "kw": 120,
+    "pct": 80,
+    "dT": 10,
+    "pid": "dn40"
+   },
+   "to": {
+    "kw": 120,
+    "pct": 60,
+    "dT": 10,
+    "pid": "dn40"
+   },
+   "change": {
+    "zh": "液冷比例 80% → 60%",
+    "en": "Liquid share 80% → 60%"
+   },
+   "watch": 1,
+   "expect": [
+    1.8,
+    2.2
+   ],
+   "why": {
+    "zh": "靠風的熱從 20% 變成 40%，是兩倍，風量也跟著翻倍。只看「少了 20 個百分點」很容易低估。",
+    "en": "The heat left to air goes from 20% to 40%, so airflow doubles. “Only 20 points less” badly understates it."
+   }
+  }
+ ],
+ "review": [
+  "cold-plate",
+  "accelerator",
+  "cdu-row",
+  "busbar",
+  "cable-spine",
+  "cooling-plant",
+  "manifold",
+  "ups-room",
+  "data-hall",
+  "cooling-plant"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "液冷就是把整台伺服器泡在水裡。",
+    "en": "Liquid cooling means dunking the whole server in water."
+   },
+   "fact": {
+    "zh": "像 DGX GB200 這類直接晶片液冷，是讓冷卻液流過裝在 CPU 和 GPU 上的冷板，不是把整台泡進去。",
+    "en": "In direct-to-chip cooling such as DGX GB200, liquid runs through cold plates on the CPUs and GPUs. The server is not submerged."
+   },
+   "src": [
+    "b1"
+   ]
+  },
+  {
+   "say": {
+    "zh": "用了液冷，機房就不需要吹風了。",
+    "en": "With liquid cooling, the hall no longer needs airflow."
+   },
+   "fact": {
+    "zh": "以 DGX GB200 為例，網路元件和儲存裝置等仍靠風扇散熱，這些熱要由機房的空氣帶走。",
+    "en": "In DGX GB200, networking and storage parts are still fan cooled, so room air has to carry that heat away."
+   },
+   "src": [
+    "b1"
+   ]
+  },
+  {
+   "say": {
+    "zh": "機房停電時，一定是靠電池撐住所有伺服器。",
+    "en": "In a power cut, batteries always keep every server running."
+   },
+   "fact": {
+    "zh": "北美電力可靠度機構 NERC 指出，AI 訓練設備常不接不斷電系統，改用定期存檔點，復電後再接著算。",
+    "en": "NERC, a North American grid reliability body, notes that AI training equipment often has no UPS and resumes from checkpoints once power returns."
+   },
+   "src": [
+    "b21"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "新的 AI 資料中心，該蓋在涼爽的地方，還是靠近使用者？",
+    "en": "Should a new AI data center go somewhere cool or close to its users?"
+   },
+   "hint": {
+    "zh": "看冰水主機與冷卻塔的說明：室外越涼，越能少開壓縮機。再想想網路距離、電力供應和土地。",
+    "en": "Read about cooling towers and chillers: cooler weather means less compressor use. Then weigh network distance, power supply and land."
+   },
+   "src": [
+    "b17"
+   ]
+  },
+  {
+   "q": {
+    "zh": "資料中心用電越來越多，併網需要的設備和成本該由誰負擔？",
+    "en": "Data centers use more and more power. Who should pay for the grid equipment they need?"
+   },
+   "hint": {
+    "zh": "到受電設施看併網門檻，再看「觀察重點」的美國資料中心用電占比，分別站在電力公司、業者和居民的角度想。",
+    "en": "Check the grid thresholds under the substation and the US data center share under “What to watch”, then argue as the utility, the operator and the neighbors."
+   },
+   "src": [
+    "a79",
+    "b21"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "AI 的計算靠很多加速器一起做，它們得不停交換資料。",
+   "en": "AI math is shared by many accelerators that must swap data constantly."
+  },
+  {
+   "zh": "用掉的電幾乎都變成熱，液冷讓液體從晶片旁直接把熱帶走。",
+   "en": "Nearly all the power becomes heat, and liquid takes it away right at the chip."
+  },
+  {
+   "zh": "熱最後要排到室外；電則從電網一路降壓送進機櫃。",
+   "en": "The heat ends up outdoors, while power is stepped down from the grid to the rack."
+  }
+ ]
+}

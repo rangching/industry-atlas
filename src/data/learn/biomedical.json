@@ -1,0 +1,370 @@
+{
+ "slug": "biomedical",
+ "goals": [
+  {
+   "zh": "說出抗體藥從養細胞到裝瓶的主要步驟",
+   "en": "Trace an antibody drug from growing cells to filling vials"
+  },
+  {
+   "zh": "用虛構藥的實驗，說明劑量和間隔怎麼改變血中濃度",
+   "en": "Use the made-up drug lab to show how dose and timing change blood levels"
+  },
+  {
+   "zh": "舉出一顆新藥上市前要經過哪幾道關卡",
+   "en": "Name the gates a new drug passes before it can be sold"
+  }
+ ],
+ "life": {
+  "zh": "打進身體的抗體藥、醫院裡的掃描儀，背後都有長長的研發和生產過程。眼前這台生物反應器，是養細胞做藥的大桶子。",
+  "en": "Antibody injections and hospital scanners come from long chains of research and manufacturing. This bioreactor is a large tank where cells make drugs."
+ },
+ "plain": {
+  "support-vessel": {
+   "zh": "撐住整袋培養液的不鏽鋼外桶，還能幫忙控溫。就像熱水袋外面套了一個堅固又能保溫的桶子。",
+   "en": "A steel outer tank that holds up the whole bag of liquid and helps control temperature, like a sturdy bucket around a water bag."
+  },
+  "single-use-bag": {
+   "zh": "細胞住在這個拋棄式軟袋裡。出廠前就滅好菌，用完整袋丟掉，像用免洗餐具省去清洗。",
+   "en": "The cells live in this disposable soft bag. It arrives sterile and is thrown out after use, like disposable tableware that needs no washing."
+  },
+  "impeller": {
+   "zh": "攪拌用的葉片，讓養分和氧氣散到每個角落，像煮湯時輕輕攪動，太用力反而會傷到細胞。",
+   "en": "Stirring blades that spread food and oxygen everywhere, like gently stirring soup. Too much force would hurt the cells."
+  },
+  "drive": {
+   "zh": "讓葉片轉動的馬達。它靠磁鐵隔著罩子帶動裡面的軸，像用磁鐵移動玻璃板另一面的迴紋針。",
+   "en": "The motor that turns the blades. Magnets drive the shaft through a sealed cap, like moving a paper clip through glass with a magnet."
+  },
+  "sparger": {
+   "zh": "在袋底吹出小氣泡，替細胞送氧氣、帶走二氧化碳，很像魚缸裡的打氣石。氣泡太大或太多都不好。",
+   "en": "It blows small bubbles from the bottom to bring oxygen and carry off carbon dioxide, much like an air stone in a fish tank. Bubbles that are too big or too many cause problems."
+  },
+  "sensors": {
+   "zh": "一直量溶氧、酸鹼值和溫度，把數字告訴控制系統，像隨時貼著的體溫計。數值一偏就能發現。",
+   "en": "They keep reading oxygen, acidity and temperature and report to the controls, like a thermometer that is always on. So any drift is noticed."
+  },
+  "gas-control": {
+   "zh": "把空氣、氧氣和二氧化碳按比例調好再送進去，像飲料機依比例調飲料。比例改了，供氧也跟著變。",
+   "en": "It mixes air, oxygen and carbon dioxide in set shares before sending them in, like a drink machine blending by ratio. Changing the shares changes the oxygen supply."
+  },
+  "feed-harvest": {
+   "zh": "一組管子和幫浦，培養時分次加營養，最後把做好的液體送走，像點滴管線加上出水口。",
+   "en": "Tubes and pumps that add food in portions during the run and send the finished liquid away at the end, like a drip line plus a drain."
+  },
+  "exhaust-filter": {
+   "zh": "讓多餘的氣體排出去，又擋住外面的微生物，像一個只讓空氣通過的口罩。堵住了壓力會升高。",
+   "en": "It lets spare gas out while blocking outside microbes, like a mask that only air can pass through. If it clogs, pressure builds up."
+  },
+  "control-tower": {
+   "zh": "整台反應器的大腦，讀感測器、指揮攪拌和加料，還把每一批的過程記下來。出問題時可以回頭查。",
+   "en": "The brain of the reactor. It reads the sensors, runs stirring and feeding, and records how every batch went. The records help trace problems."
+  },
+  "screening-lab": {
+   "zh": "機器手臂拿一盤盤小孔同時做很多測試，像一次試很多把鑰匙，找出可能打得開鎖的幾把。",
+   "en": "Robot arms run many tests at once on trays of tiny wells, like trying many keys to find the few that might open a lock."
+  },
+  "clinical-ward": {
+   "zh": "讓受試者在嚴格規定下試用藥物，分期擴大人數，確認安全和效果，像新路段先小規模試通車。",
+   "en": "Volunteers take the drug under strict rules, in growing groups, to check safety and effect, like opening a new road to a few cars first."
+  },
+  "bioreactor-hall": {
+   "zh": "放很多培養槽的乾淨廠房。細胞從小瓶一路換到大槽，像幼苗換到越來越大的盆子。",
+   "en": "A clean hall with culture tanks. Cells move from small flasks to big tanks, like seedlings moving to ever larger pots."
+  },
+  "chromatography": {
+   "zh": "讓混合液流過裝滿小珠子的管子，珠子黏住想要的抗體，雜質流走，像用磁鐵吸出鐵屑。",
+   "en": "The mixture runs through a tube of tiny beads that hold the wanted antibody while impurities pass, like a magnet pulling out iron filings."
+  },
+  "fill-line": {
+   "zh": "在超乾淨的隔離區把藥液裝進小瓶並封蓋，人手盡量不靠近，像在玻璃櫃裡分裝。",
+   "en": "In a very clean enclosed zone, drug liquid is filled into vials and capped with hands kept away, like packing inside a glass case."
+  },
+  "mri-room": {
+   "zh": "用大磁鐵和無線電波看身體內部，像敲一敲西瓜聽聲音判斷裡面，只是換成電波。",
+   "en": "A big magnet and radio waves look inside the body, a bit like tapping a melon to judge the inside, but with radio instead of sound."
+  },
+  "implant-machining": {
+   "zh": "把鈦合金等材料做成人工關節和骨釘，尺寸要很精準，像替身體訂做零件。表面也要處理乾淨。",
+   "en": "It turns titanium alloys and other materials into joints and bone screws with fine accuracy, like custom parts for the body. The surfaces are cleaned too."
+  },
+  "cell-cleanroom": {
+   "zh": "在非常乾淨的房間裡處理活細胞。細胞不能高溫消毒，只能像手術一樣全程保持無菌。",
+   "en": "Living cells are handled in a very clean room. They cannot be heated to sterilize them, so everything stays sterile, as in surgery."
+  },
+  "cryo-storage": {
+   "zh": "用液態氮把細胞冰到極低溫保存，幾乎讓它暫停活動，像按下暫停鍵。每一份都要貼好標籤追溯。",
+   "en": "Liquid nitrogen keeps cells extremely cold so their activity nearly stops, like pressing a pause button. Every unit is labeled so it can be traced."
+  },
+  "or-room": {
+   "zh": "開刀用的乾淨房間，空氣一直換新並往外吹，讓灰塵和細菌不容易掉進傷口。器械上台前要先滅菌。",
+   "en": "A clean room for surgery where air is constantly renewed and pushed outward, so dust and germs are less likely to reach the wound. Instruments are sterilized beforehand."
+  },
+  "data-center": {
+   "zh": "保存病歷和影像的機房，大家用共同格式交換資料，像不同手機都能打開同一種照片檔。",
+   "en": "Servers that keep records and images. Shared formats let different systems exchange them, like any phone opening the same photo file."
+  }
+ },
+ "basic": [
+  0,
+  1,
+  4
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "每次劑量從 300 mg 改成 600 mg，只吃一次的最高濃度會怎樣？",
+    "en": "The dose goes from 300 mg to 600 mg. What happens to the peak after one dose?"
+   },
+   "options": [
+    {
+     "zh": "大約變成 1.4 倍",
+     "en": "About 1.4 times as high"
+    },
+    {
+     "zh": "大約變成 2 倍",
+     "en": "About 2 times as high"
+    },
+    {
+     "zh": "大約變成 4 倍",
+     "en": "About 4 times as high"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "dose": 300,
+    "tau": 8,
+    "ka": 1,
+    "cl": 4,
+    "v": 40
+   },
+   "to": {
+    "dose": 600,
+    "tau": 8,
+    "ka": 1,
+    "cl": 4,
+    "v": 40
+   },
+   "change": {
+    "zh": "每次劑量 300 mg → 600 mg",
+    "en": "Dose 300 mg → 600 mg"
+   },
+   "watch": 0,
+   "expect": [
+    1.85,
+    2.15
+   ],
+   "why": {
+    "zh": "在這個簡化模型裡，濃度和劑量成正比：藥量加倍，曲線每一點都加倍。真實藥物不一定這麼單純。",
+    "en": "In this simple model the level is proportional to dose, so doubling the amount doubles every point. Real drugs are not always so simple."
+   }
+  },
+  {
+   "q": {
+    "zh": "給藥間隔從 8 小時拉長到 24 小時，穩定後的最高濃度會剩多少？",
+    "en": "The interval grows from 8 h to 24 h. How much of the steady peak remains?"
+   },
+   "options": [
+    {
+     "zh": "大約剩三分之一",
+     "en": "About one third"
+    },
+    {
+     "zh": "大約剩六成左右",
+     "en": "About 60 percent"
+    },
+    {
+     "zh": "幾乎沒有改變",
+     "en": "Almost all of it"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "dose": 300,
+    "tau": 8,
+    "ka": 1,
+    "cl": 4,
+    "v": 40
+   },
+   "to": {
+    "dose": 300,
+    "tau": 24,
+    "ka": 1,
+    "cl": 4,
+    "v": 40
+   },
+   "change": {
+    "zh": "給藥間隔 8 小時 → 24 小時",
+    "en": "Interval 8 h → 24 h"
+   },
+   "watch": 3,
+   "expect": [
+    0.52,
+    0.63
+   ],
+   "why": {
+    "zh": "一天給藥次數變成三分之一，最高濃度卻還有約六成，因為單次那一劑本身就有高峰；下降更多的是下次給藥前的濃度。教學示範，不是用藥建議。",
+    "en": "Doses per day drop to a third, yet about 60 percent of the peak remains, since one dose makes its own peak. The low point falls far more. Demo only, not advice."
+   }
+  },
+  {
+   "q": {
+    "zh": "分布體積從 40 公升變成 80 公升，清掉一半所需的時間會怎樣？",
+    "en": "Volume of distribution goes from 40 L to 80 L. What happens to the time to clear half?"
+   },
+   "options": [
+    {
+     "zh": "大約縮短成一半",
+     "en": "About half as long"
+    },
+    {
+     "zh": "幾乎維持不變",
+     "en": "Nearly the same"
+    },
+    {
+     "zh": "大約拉長成 2 倍",
+     "en": "About twice as long"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "dose": 300,
+    "tau": 8,
+    "ka": 1,
+    "cl": 4,
+    "v": 40
+   },
+   "to": {
+    "dose": 300,
+    "tau": 8,
+    "ka": 1,
+    "cl": 4,
+    "v": 80
+   },
+   "change": {
+    "zh": "分布體積 40 公升 → 80 公升",
+    "en": "Volume 40 L → 80 L"
+   },
+   "watch": 2,
+   "expect": [
+    1.85,
+    2.15
+   ],
+   "why": {
+    "zh": "藥散到更大的空間，血中濃度變低；身體每小時清的血液量沒變，清掉一半就要花兩倍時間。",
+    "en": "The drug spreads into more space, so blood levels drop. The body still clears the same volume of blood each hour, so halving takes twice as long."
+   }
+  }
+ ],
+ "review": [
+  "support-vessel",
+  "gas-control",
+  "chromatography",
+  "clinical-ward",
+  "bioreactor-hall",
+  "mri-room",
+  "clinical-ward",
+  "data-center",
+  "cell-cleanroom",
+  "cryo-storage"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "磁振造影和 X 光一樣，都是靠游離輻射拍出影像。",
+    "en": "MRI, like X-ray, uses ionizing radiation to make images."
+   },
+   "fact": {
+    "zh": "磁振造影靠強磁場和無線電波，不使用游離輻射；但強磁場會吸引鐵製物品，進出要管制。",
+    "en": "MRI uses a strong magnetic field and radio waves, not ionizing radiation, but the field pulls on iron objects, so access is controlled."
+   },
+   "src": [
+    "b30"
+   ]
+  },
+  {
+   "say": {
+    "zh": "細胞製品做好之後，再高溫滅菌一次就安全了。",
+    "en": "A cell product can be made safe by heat-sterilizing it at the end."
+   },
+   "fact": {
+    "zh": "活細胞禁不起高溫，也不能用一般除菌過濾，品質要靠無菌環境、無菌操作和完整紀錄守住。",
+    "en": "Living cells cannot take heat or sterile filtering, so quality depends on a clean environment, aseptic handling and full records."
+   },
+   "src": [
+    "c28"
+   ]
+  },
+  {
+   "say": {
+    "zh": "抗體從培養液流過一次層析管柱，就可以直接裝瓶了。",
+    "en": "One pass through a column and the antibody is ready to bottle."
+   },
+   "fact": {
+    "zh": "通常要先澄清，再經蛋白質 A 捕捉、病毒不活化、其他層析、除病毒過濾與超濾等多步。",
+    "en": "It usually takes clarification, protein A capture, virus inactivation, more chromatography, virus filtration and ultrafiltration."
+   },
+   "src": [
+    "c26",
+    "c27"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "決定一種藥每次用多少、多久用一次，只看濃度曲線夠嗎？還需要知道什麼？",
+    "en": "Is a level curve enough to decide how much drug to give and how often? What else is needed?"
+   },
+   "hint": {
+    "zh": "先在實驗分頁看虛構藥的曲線，再看臨床試驗中心：人的反應要靠試驗觀察。這不是用藥建議。",
+    "en": "Look at the made-up drug curve in the lab, then the clinical unit: how people respond has to be observed in trials. This is not medical advice."
+   },
+   "src": [
+    "a6"
+   ]
+  },
+  {
+   "q": {
+    "zh": "一次性袋子省下清洗和滅菌，但會產生塑膠廢棄物。你會怎麼取捨？",
+    "en": "Single-use bags skip cleaning and sterilizing but create plastic waste. How would you weigh this?"
+   },
+   "hint": {
+    "zh": "看一次性袋體的材質和好處，再想想不鏽鋼槽清洗要用的水、蒸氣和時間。",
+    "en": "Check the bag's materials and benefits, then think about the water, steam and time needed to clean steel tanks."
+   },
+   "src": [
+    "a1",
+    "a2",
+    "a3"
+   ]
+  },
+  {
+   "q": {
+    "zh": "病歷和影像能跨院交換很方便，隱私要怎麼保護？",
+    "en": "Sharing records and images between hospitals is convenient. How should privacy be protected?"
+   },
+   "hint": {
+    "zh": "看醫療資訊中心提到的存取權限、加密、備援和資料存放地。",
+    "en": "See what the data center says about access control, encryption, backup and where data is stored."
+   },
+   "src": [
+    "b38",
+    "b39"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "生物藥靠活細胞製造，要控好溫度、氧氣、酸鹼值和無菌",
+   "en": "Biologics are made by living cells, so temperature, oxygen, pH and sterility matter"
+  },
+  {
+   "zh": "做出來的液體要經多道純化，才能在乾淨環境裝瓶",
+   "en": "The liquid goes through several purification steps before clean filling"
+  },
+  {
+   "zh": "劑量和間隔靠臨床試驗決定，實驗分頁只是虛構示範",
+   "en": "Clinical trials set dose and timing; the lab tab is only a made-up demo"
+  }
+ ]
+}

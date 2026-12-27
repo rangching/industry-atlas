@@ -1,0 +1,326 @@
+{
+ "slug": "leo-satellite",
+ "life": {
+  "zh": "在沒有光纖的山區和海上，可以靠頭頂飛過的衛星上網。眼前這台低軌衛星，就是天上接力傳資料的其中一站。",
+  "en": "Where there is no cable, satellites passing overhead can provide internet. This LEO satellite is one link in that relay in the sky."
+ },
+ "goals": [
+  {
+   "zh": "用軌道高度解釋訊號延遲和覆蓋範圍的取捨",
+   "en": "Use orbit height to explain the trade-off between delay and coverage"
+  },
+  {
+   "zh": "說出一則訊息從屋頂天線傳到網際網路的路線",
+   "en": "Trace a message from a rooftop antenna to the internet"
+  },
+  {
+   "zh": "舉出衛星在太空中用電、轉向與散熱的方法",
+   "en": "Describe how a satellite gets power, turns and sheds heat"
+  }
+ ],
+ "recap": [
+  {
+   "zh": "低軌衛星離地近、延遲短，但飛得快，要很多顆接力。",
+   "en": "Low orbit means short delay, but satellites move fast and must relay."
+  },
+  {
+   "zh": "資料經天線、雷射和閘道站，才回到地面網路。",
+   "en": "Data reaches the ground network through antennas, lasers and gateways."
+  },
+  {
+   "zh": "上太空前要通過振動、熱真空和天線測試。",
+   "en": "Before launch come vibration, thermal vacuum and antenna tests."
+  }
+ ],
+ "plain": {
+  "solar-array": {
+   "zh": "衛星的發電廠。展開的大板子把陽光變成電，用不完的存進電池，像屋頂的太陽能板配上行動電源。",
+   "en": "The satellite’s power station. Unfolded panels turn sunlight into electricity and store the surplus in a battery, like rooftop solar with a power bank."
+  },
+  "phased-array": {
+   "zh": "衛星對地面說話的地方。很多小天線稍微錯開時間送出訊號，電波就能轉向，像一排人依序拍手，聲音的方向跟著偏。",
+   "en": "Where the satellite talks to the ground. Many small antennas send a tiny moment apart, so the beam turns with nothing moving, like a row of people clapping in turn."
+  },
+  "gateway-antenna": {
+   "zh": "把很多人的資料一起送回地面網路的大天線，像公車把乘客載到轉運站，再分頭前往各地。",
+   "en": "The antenna that carries many people’s data back to the ground network, like a bus taking passengers to a transfer station."
+  },
+  "laser-terminal": {
+   "zh": "衛星用紅外線雷射互相傳資料，像兩個人在夜裡用手電筒打訊號，只是光束細得多，得瞄得很準。",
+   "en": "Satellites pass data by infrared laser, like signaling with a flashlight at night, except the beam is far narrower and must be aimed precisely."
+  },
+  "star-tracker": {
+   "zh": "衛星的認路相機。它拍下星星，比對星圖，就知道自己正朝哪裡，像古代水手看星星辨方向。",
+   "en": "The satellite’s direction-finding camera. It photographs stars and matches them to a chart, as sailors once read the sky."
+  },
+  "reaction-wheel": {
+   "zh": "衛星裡的飛輪。輪子往一邊加速，衛星就往反方向轉，像坐在旋轉椅上甩手臂，身體會跟著反轉。",
+   "en": "A spinning wheel inside. Speed it up one way and the satellite turns the other, like swinging your arms on a swivel chair."
+  },
+  "propulsion": {
+   "zh": "用電把氣體噴出去的小引擎。力氣很小，卻能推很久，像坐在小船上一直輕輕往後撥水，持續久了也能走很遠。",
+   "en": "A small engine that uses electricity to throw out gas. It pushes gently for a long time, like steady light paddling that slowly carries a boat far."
+  },
+  "avionics": {
+   "zh": "衛星的大腦和配電盤。它負責控制飛行、處理資料、分配電力，太空裡的輻射會干擾它，所以要有備援。",
+   "en": "The satellite’s brain and fuse box. It flies the craft, handles data and shares out power, with backups because radiation can upset it."
+  },
+  "structure": {
+   "zh": "衛星的骨架和保溫衣。骨架撐住零件，隔熱毯和散熱面讓它不會太冷或太熱，像保溫瓶配上散熱片。",
+   "en": "The satellite’s skeleton and clothing. The frame holds the parts, while blankets and radiators keep them from getting too cold or hot."
+  },
+  "clean-assembly": {
+   "zh": "組裝衛星的乾淨工廠。人員穿防塵衣，因為一粒灰塵上了太空也擦不掉，像貼手機保護貼時怕進灰。",
+   "en": "A very clean factory for assembly. Staff wear dust-free suits, as when you keep dust from under a phone screen protector, because nobody can wipe parts in orbit."
+  },
+  "vibration-test": {
+   "zh": "把衛星鎖在會劇烈搖晃的台子上，先模擬火箭發射，像出貨前把包裹用力搖一搖，看會不會壞。",
+   "en": "The satellite is bolted to a powerful shaking table that mimics launch, like shaking a parcel hard before shipping it."
+  },
+  "thermal-vacuum": {
+   "zh": "抽掉空氣的大艙，裡面忽冷忽熱。衛星在裡面開機運轉，像上太空前的彩排，確認到了那裡也能工作。",
+   "en": "A big chamber with the air pumped out, swung between hot and cold while the satellite runs, like a dress rehearsal for space."
+  },
+  "antenna-range": {
+   "zh": "四面貼滿吸收電波材料的房間，量天線的電波朝哪裡、有多強，像在沒有回音的房間裡聽喇叭。",
+   "en": "A room lined to soak up radio waves, where the antenna’s aim and strength are measured, like testing a speaker in a room with no echo."
+  },
+  "launch-pad": {
+   "zh": "火箭出發的地方。好幾顆衛星疊在火箭頂端一起上去，像共乘一班車，到了再各自分開。",
+   "en": "Where the rocket leaves. Several satellites ride together at the top, like sharing one bus, then separate on arrival."
+  },
+  "gateway-station": {
+   "zh": "衛星網路和地面網路的交界。大天線接住衛星送下的資料，再送進光纖，像港口把貨物轉上卡車。",
+   "en": "Where the satellite network meets the ground network. Dishes catch data and pass it into fiber, like a port moving cargo to trucks."
+  },
+  "control-center": {
+   "zh": "地面的值班室。大部分工作由電腦自動處理，人員盯著整批衛星是否健康，需要時下令閃避。",
+   "en": "The ground duty room. Computers do most of the work while staff watch the fleet’s health and order dodges when needed."
+  },
+  "user-site": {
+   "zh": "你家或船上的平板天線。它不必轉動，就能用電子方式追著衛星，再像家裡的分享器一樣把網路分出去。",
+   "en": "The flat antenna on a house or ship. It follows satellites electronically without turning, then shares the connection like a home Wi-Fi router."
+  }
+ },
+ "basic": [
+  0,
+  1,
+  2
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "衛星從 550 公里低軌搬到地球靜止軌道，訊號單向最短延遲會變成多少倍？",
+    "en": "Move the satellite from 550 km to geostationary orbit. How does the shortest one-way delay change?"
+   },
+   "options": [
+    {
+     "zh": "幾乎一樣，因為電波很快",
+     "en": "About the same; radio is fast"
+    },
+    {
+     "zh": "多一些，大約變成 5 倍",
+     "en": "Longer, about 5 times"
+    },
+    {
+     "zh": "多很多，大約變成 65 倍",
+     "en": "Far longer, about 65 times"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "orbit": "leo",
+    "alt": 550,
+    "elev": 25
+   },
+   "to": {
+    "orbit": "geo",
+    "alt": 550,
+    "elev": 25
+   },
+   "change": {
+    "zh": "低軌 550 公里 → 靜止軌道",
+    "en": "550 km LEO → GEO"
+   },
+   "watch": 1,
+   "expect": [
+    58,
+    72
+   ],
+   "why": {
+    "zh": "延遲等於距離除以光速。35,786 公里大約是 550 公里的 65 倍，電波再快，路遠了就要花更多時間。",
+    "en": "Delay is distance divided by the speed of light. 35,786 km is about 65 times 550 km, so even light-speed radio takes much longer."
+   }
+  },
+  {
+   "q": {
+    "zh": "把軌道高度從 550 公里加倍到 1,100 公里，繞地球一圈的時間會怎麼變？",
+    "en": "Double the altitude from 550 km to 1,100 km. What happens to the time for one orbit?"
+   },
+   "options": [
+    {
+     "zh": "大約變成兩倍",
+     "en": "It about doubles"
+    },
+    {
+     "zh": "只多大約一成",
+     "en": "It rises only about a tenth"
+    },
+    {
+     "zh": "反而變短一些",
+     "en": "It gets a bit shorter"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "orbit": "leo",
+    "alt": 550,
+    "elev": 25
+   },
+   "to": {
+    "orbit": "leo",
+    "alt": 1100,
+    "elev": 25
+   },
+   "change": {
+    "zh": "高度 550 → 1,100 公里",
+    "en": "Altitude 550 → 1,100 km"
+   },
+   "watch": 0,
+   "expect": [
+    1.05,
+    1.2
+   ],
+   "why": {
+    "zh": "公式裡用的是到地心的距離。加上約 6,378 公里的地球半徑後，軌道半徑只大約多 8%，週期增加約 12%。",
+    "en": "The formula uses distance from Earth’s center. With Earth’s 6,378 km radius added, the orbit radius grows only about 8%, and the period about 12%."
+   }
+  },
+  {
+   "q": {
+    "zh": "高度不變，把最低仰角從 25 度調高到 40 度，一顆衛星的覆蓋半徑會怎麼變？",
+    "en": "Keep the altitude and raise the minimum elevation from 25° to 40°. What happens to the footprint radius?"
+   },
+   "options": [
+    {
+     "zh": "縮小到大約六成",
+     "en": "It shrinks to about 60%"
+    },
+    {
+     "zh": "不變，因為高度沒變",
+     "en": "No change; same altitude"
+    },
+    {
+     "zh": "變大，因為看得更高",
+     "en": "It grows; you look higher"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "orbit": "leo",
+    "alt": 550,
+    "elev": 25
+   },
+   "to": {
+    "orbit": "leo",
+    "alt": 550,
+    "elev": 40
+   },
+   "change": {
+    "zh": "最低仰角 25° → 40°",
+    "en": "Elevation 25° → 40°"
+   },
+   "watch": 2,
+   "expect": [
+    0.55,
+    0.67
+   ],
+   "why": {
+    "zh": "天線只接受天空較高處的衛星，只有衛星正下方附近的人符合，可用範圍因此縮小，不只由高度決定。",
+    "en": "Antennas now accept only satellites high in the sky, so only places nearer the point below qualify. Altitude is not the only factor."
+   }
+  }
+ ],
+ "review": [
+  "user-site",
+  "control-center",
+  "phased-array",
+  "user-site",
+  "laser-terminal",
+  "reaction-wheel",
+  "structure",
+  "thermal-vacuum",
+  "user-site",
+  "propulsion"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "衛星上網一定很慢，因為訊號要飛很遠。",
+    "en": "Satellite internet must be slow because the signal travels so far."
+   },
+   "fact": {
+    "zh": "低軌衛星離地近，每一段電波只要約 1.8–3.6 毫秒。實際延遲還要加上處理和地面路由；星鏈公開的目標是中位數 20 毫秒。",
+    "en": "Low-orbit satellites are close: each radio leg takes about 1.8–3.6 ms. Processing and ground routing add more; Starlink has published a goal of 20 ms median latency."
+   },
+   "src": [
+    "b3"
+   ]
+  },
+  {
+   "say": {
+    "zh": "低軌衛星會停在你家上空，天線對準一次就好。",
+    "en": "A LEO satellite hovers over your home, so you aim once."
+   },
+   "fact": {
+    "zh": "低軌衛星每秒約飛 7.8 公里、約 90 分鐘繞地球一圈，很快飛過去，要很多顆輪流接手。看起來固定的是靜止軌道衛星。",
+    "en": "LEO satellites fly about 7.8 km per second and circle Earth in about 90 minutes, so many take turns. It is geostationary satellites that appear fixed."
+   },
+   "src": [
+    "b6"
+   ]
+  },
+  {
+   "say": {
+    "zh": "太空很冷，衛星不必擔心過熱。",
+    "en": "Space is cold, so satellites need not worry about overheating."
+   },
+   "fact": {
+    "zh": "真空中沒有空氣對流，熱只能靠傳導和輻射帶走。設備發的熱要靠散熱設計排出去。",
+    "en": "A vacuum has no convection, so heat moves only by conduction and radiation. The heat from electronics needs a designed path out."
+   },
+   "src": [
+    "b10"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "偏鄉和離島的備援網路，應該靠纜線還是衛星？",
+    "en": "Should backup links for remote areas and islands rely on cables or satellites?"
+   },
+   "hint": {
+    "zh": "比較兩者怕什麼：纜線怕斷，衛星終端怕遮蔽。可用「使用者端」零件和仰角實驗當證據。",
+    "en": "Compare what each fears: cables can be cut, terminals can be blocked. Use the user terminal part and the elevation experiment as evidence."
+   },
+   "src": [
+    "a71"
+   ]
+  },
+  {
+   "q": {
+    "zh": "天上的衛星越來越多，誰該負責避免相撞和太空垃圾？",
+    "en": "With ever more satellites, who should be responsible for avoiding collisions and debris?"
+   },
+   "hint": {
+    "zh": "看看控制中心怎麼閃避、推進器怎麼在退役時降軌，再想想只靠各家公司自律夠不夠。",
+    "en": "Look at how the control center dodges and how thrusters lower retired satellites, then ask whether company self-discipline is enough."
+   },
+   "src": [
+    "b2",
+    "c14"
+   ]
+  }
+ ]
+}

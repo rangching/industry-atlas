@@ -2,15 +2,15 @@
  "slug": "ai-server",
  "title": {
   "zh": "AI 伺服器館",
-  "en": "AI Server Pavilion"
+  "en": "AI Servers"
  },
  "tagline": {
   "zh": "一座機櫃裡的運算、供電與散熱",
   "en": "Compute, power and cooling inside one rack"
  },
  "intro": {
-  "zh": "訓練與使用大型 AI 模型，需要把許多加速器緊密連在一起。一台 AI 伺服器牽涉晶片、記憶體、電路板、電源、散熱、組裝，最後放進資料中心運轉。臺灣有不少公司投入電路板、電源、散熱、機構件與系統組裝。本館分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
-  "en": "Training and running large AI models means wiring many accelerators tightly together. An AI server involves chips, memory, circuit boards, power, cooling and assembly before it runs in a data center. Many Taiwanese firms work on boards, power, cooling, mechanics and system assembly. This pavilion explains seven layers and the companies in them. It is educational and not investment advice."
+  "zh": "訓練與使用大型 AI 模型，需要把許多加速器緊密連在一起。一台 AI 伺服器牽涉晶片、記憶體、電路板、電源、散熱、組裝，最後放進資料中心運轉。臺灣有不少公司投入電路板、電源、散熱、機構件與系統組裝。本館分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。本館的機櫃模型與數字以 2024 年公布的 GB200 NVL72 為範例；NVIDIA（輝達）下一代 Vera Rubin NVL72 已在 2026 年投產，規格不同。",
+  "en": "Training and running large AI models means wiring many accelerators tightly together. An AI server involves chips, memory, circuit boards, power, cooling and assembly before it runs in a data center. Many Taiwanese firms work on boards, power, cooling, mechanics and system assembly. This pavilion explains seven layers and the companies in them. It is educational and not investment advice. The rack model and figures here use the GB200 NVL72, announced in 2024, as the example. NVIDIA’s next generation, Vera Rubin NVL72, entered production in 2026 and has different specifications."
  },
  "layers": [
   {
@@ -1363,8 +1363,8 @@
     "en": "Accelerator and HBM"
    },
    "what": {
-    "zh": "專門做大量平行矩陣運算的晶片，旁邊緊貼著多疊高頻寬記憶體（HBM），兩者透過先進封裝放在同一塊中介層上。",
-    "en": "A chip built for massively parallel matrix math, surrounded by stacks of high-bandwidth memory (HBM); advanced packaging places them together on one interposer."
+    "zh": "專門做大量平行矩陣運算的晶片，例如 GPU（繪圖處理器），旁邊緊貼著多疊高頻寬記憶體（HBM），兩者透過先進封裝放在同一塊中介層上。右側的放大展示台只畫出 4 顆 GPU 中的 2 顆，沒有畫 CPU。",
+    "en": "A chip built for massively parallel matrix math, such as a GPU (graphics processing unit), surrounded by stacks of high-bandwidth memory (HBM); advanced packaging places them together on one interposer. The enlarged display on the right shows only 2 of the 4 GPUs and no CPUs."
    },
    "why": {
     "zh": "訓練與推論要不停搬移大量資料。把記憶體擺到運算晶片旁、用很寬的介面相連，才能讓運算單元不必空等。",
@@ -1388,7 +1388,11 @@
      },
      "src": [
       "a1"
-     ]
+     ],
+     "like": {
+      "zh": "約 50 支 256 GB 手機的容量",
+      "en": "about the storage of 50 phones with 256 GB each"
+     }
     },
     {
      "label": {
@@ -1430,8 +1434,8 @@
     "en": "A metal plate mounted on a hot chip, with fine internal channels that coolant flows through, carrying heat from the chip into the liquid and out of the tray."
    },
    "why": {
-    "zh": "液體單位體積能帶走的熱遠多於空氣。高功率晶片只靠風扇很難壓住溫度，直接貼在晶片上的液冷能支撐更高的機櫃功率密度。",
-    "en": "A volume of liquid carries far more heat than the same volume of air. Fans alone struggle with high-power chips, while direct-to-chip liquid supports denser racks."
+    "zh": "液體單位體積能帶走的熱遠多於空氣。高功率晶片只靠風扇很難壓住溫度，直接貼在晶片上的液冷能支撐更高的機櫃功率密度。帶走同樣的熱，容許水升溫越多，需要的水流量就越少。",
+    "en": "A volume of liquid carries far more heat than the same volume of air. Fans alone struggle with high-power chips, while direct-to-chip liquid supports denser racks. For the same heat, the more the water is allowed to warm up, the less flow is needed."
    },
    "layer": "cooling",
    "segments": [
@@ -1444,12 +1448,16 @@
       "en": "Flow design target (OCP OAI guideline, PG25)"
      },
      "value": {
-      "zh": "約每 kW 熱量 1.5 L/min，對應溫升 10°C",
-      "en": "About 1.5 L/min per kW of heat, for a 10°C temperature rise"
+      "zh": "約每 kW 熱量 1.5 L/min，對應溫升 10 °C",
+      "en": "About 1.5 L/min per kW of heat, for a 10 °C temperature rise"
      },
      "src": [
       "b11"
-     ]
+     ],
+     "like": {
+      "zh": "每 1 kW 的熱，每分鐘約要一瓶 1.5 公升寶特瓶的水",
+      "en": "each kW of heat needs about a 1.5-liter bottle of water every minute"
+     }
     },
     {
      "label": {
@@ -1474,8 +1482,8 @@
     "en": "Manifold and quick disconnects"
    },
    "what": {
-    "zh": "機櫃背面的直立供液管與回液管，把冷卻液分送到每個托盤。托盤靠快接頭連接，插拔時接頭兩端自動封閉。",
-    "en": "Vertical supply and return pipes at the rear of the rack that feed coolant to every tray. Trays attach through quick disconnects that seal on both sides when unplugged."
+    "zh": "機櫃背面的直立供液管與回液管，把冷卻液分送到每個托盤。托盤靠快接頭連接，插拔時接頭兩端自動封閉。它們就像大樓裡的水管幹線。",
+    "en": "Vertical supply and return pipes at the rear of the rack that feed coolant to every tray. Trays attach through quick disconnects that seal on both sides when unplugged. They work like the water mains of a building."
    },
    "why": {
     "zh": "一櫃有很多個液冷托盤，需要平均分流，又要能單獨抽換。盲插式接頭讓托盤推到定位就接通，維修時不必放掉整櫃液體。",
@@ -1535,8 +1543,8 @@
     "en": "Switch tray"
    },
    "what": {
-    "zh": "裝有高速交換晶片的托盤，負責讓整櫃的 GPU 彼此直接交換資料，運作起來像一個大型的共用運算單元。",
-    "en": "A tray carrying high-speed switch chips that let every GPU in the rack exchange data directly, so the whole rack can work like one large processor."
+    "zh": "裝有高速交換晶片的托盤，負責讓整櫃的 GPU（繪圖處理器）彼此直接交換資料，運作起來像一個大型的共用運算單元。它只在櫃內用後方銅纜互連 GPU；要連到別的機櫃，走的是運算托盤上的網路卡與光纖。",
+    "en": "A tray carrying high-speed switch chips that let every GPU in the rack exchange data directly, so the whole rack can work like one large processor. It links GPUs only inside the rack, over the copper cables at the back. Traffic to other racks leaves through the network cards in the compute trays over optical fiber."
    },
    "why": {
     "zh": "大型模型會拆到許多 GPU 上分工，每一步都得互傳結果。交換頻寬不足時，GPU 大部分時間只能等資料。",
@@ -1585,7 +1593,11 @@
      },
      "src": [
       "a1"
-     ]
+     ],
+     "like": {
+      "zh": "約 100 萬條 1 Gbps 家用網路同時傳輸",
+      "en": "like about a million 1 Gbps home internet lines at once"
+     }
     }
    ]
   },
@@ -1695,7 +1707,11 @@
      },
      "src": [
       "b1"
-     ]
+     ],
+     "like": {
+      "zh": "約 60 台 2 kW 電暖器同時開",
+      "en": "like 60 space heaters of 2 kW running at once"
+     }
     }
    ]
   },
@@ -1707,8 +1723,8 @@
     "en": "Busbar"
    },
    "what": {
-    "zh": "沿著機櫃背面直立的粗金屬導體，電源櫃層把直流電送上去，各托盤推入時直接夾住取電，不用一條條接電源線。",
-    "en": "A thick vertical conductor at the back of the rack. Power shelves feed DC onto it, and trays clip on as they slide in, with no individual power cords."
+    "zh": "沿著機櫃背面直立的粗金屬導體，電源櫃層把直流電送上去，各托盤推入時直接夾住取電，不用一條條接電源線。它就像整櫃共用的大插座。",
+    "en": "A thick vertical conductor at the back of the rack. Power shelves feed DC onto it, and trays clip on as they slide in, with no individual power cords. Think of it as one giant power strip shared by the whole rack."
    },
    "why": {
     "zh": "功率相同時，電壓越低電流越大，導體損耗與電流平方成正比。匯流排截面大、路徑短，能承受大電流並減少壓降。",
@@ -1744,7 +1760,11 @@
      },
      "src": [
       "b2"
-     ]
+     ],
+     "like": {
+      "zh": "約 70 個 20 A 家用插座迴路的電流",
+      "en": "about the current of 70 household circuits rated 20 A"
+     }
     },
     {
      "label": {
@@ -1782,6 +1802,20 @@
     "rail"
    ],
    "facts": [
+    {
+     "label": {
+      "zh": "範例世代",
+      "en": "Example generation"
+     },
+     "value": {
+      "zh": "本館以 2024 年公布的 GB200 NVL72 為例；下一代 Vera Rubin NVL72 已在 2026 年投產",
+      "en": "This pavilion uses the GB200 NVL72, announced in 2024; the next generation, Vera Rubin NVL72, entered production in 2026"
+     },
+     "src": [
+      "b24",
+      "b25"
+     ]
+    },
     {
      "label": {
       "zh": "層高單位（OCP ORv3 基礎規格）",
@@ -1835,8 +1869,8 @@
     "en": "The main room holding rows of racks, with raised floor or overhead services for power, cooling water and cabling, plus fire protection and access control."
    },
    "why": {
-    "zh": "即使採液冷，櫃內仍有部分零件靠風扇散熱。常見做法是把進風的冷通道與排風的熱通道分開，避免冷熱空氣混在一起。",
-    "en": "Even with liquid cooling, some parts still rely on fans. Operators commonly separate cold intake aisles from hot exhaust aisles so the air streams do not mix."
+    "zh": "即使採液冷，櫃內仍有部分零件靠風扇散熱。常見做法是把進風的冷通道與排風的熱通道分開，避免冷熱空氣混在一起。假如一櫃用電 120 kW、液冷帶走八成的熱，剩下約 24 kW 仍要靠空氣帶走。",
+    "en": "Even with liquid cooling, some parts still rely on fans. Operators commonly separate cold intake aisles from hot exhaust aisles so the air streams do not mix. If a rack draws 120 kW and liquid removes 80% of the heat, about 24 kW must still be carried away by air."
    },
    "layer": "cloud",
    "segments": [
@@ -1850,8 +1884,8 @@
       "en": "Recommended inlet air (ASHRAE 2021, air cooling)"
      },
      "value": {
-      "zh": "18–27°C",
-      "en": "18–27°C"
+      "zh": "18–27 °C",
+      "en": "18–27 °C"
      },
      "src": [
       "b17"
@@ -1868,7 +1902,11 @@
      },
      "src": [
       "a79"
-     ]
+     ],
+     "like": {
+      "zh": "美國每用約 23 度電，就有 1 度給資料中心",
+      "en": "about 1 of every 23 units of US electricity goes to data centers"
+     }
     }
    ]
   },
@@ -1903,7 +1941,11 @@
      },
      "src": [
       "b16"
-     ]
+     ],
+     "like": {
+      "zh": "約 1,000 台 2 kW 電暖器的熱",
+      "en": "the heat of about 1,000 space heaters of 2 kW"
+     }
     },
     {
      "label": {
@@ -1911,8 +1953,8 @@
       "en": "Approach temperature (same spec)"
      },
      "value": {
-      "zh": "3°C",
-      "en": "3°C"
+      "zh": "3 °C",
+      "en": "3 °C"
      },
      "src": [
       "b16"
@@ -1945,8 +1987,8 @@
     "en": "The facility's heat rejection gear: cooling towers dump heat outdoors through evaporation and airflow, while chillers use a compression cycle to make colder water."
    },
    "why": {
-    "zh": "伺服器用掉的電幾乎都變成熱，最後得排到室外。容許水溫越高，越有機會少開或不開壓縮機，直接自然冷卻。",
-    "en": "Nearly all server power becomes heat that must leave the site. The warmer the allowed water, the more often compressors can idle in favor of free cooling."
+    "zh": "伺服器用掉的電幾乎都變成熱，最後得排到室外。容許水溫越高，越有機會少開或不開壓縮機，直接自然冷卻。資料中心常用 PUE（總用電除以資訊設備用電）衡量這件事，冷卻越省電，數值越接近 1。",
+    "en": "Nearly all server power becomes heat that must leave the site. The warmer the allowed water, the more often compressors can idle in favor of free cooling. Data centers often track this with PUE (total energy divided by IT energy), which moves toward 1 as cooling uses less power."
    },
    "layer": "cooling",
    "segments": [
@@ -1985,8 +2027,8 @@
       "en": "Chilled water temperature (DOE best practices)"
      },
      "value": {
-      "zh": "供水 55°F（約 13°C）以上可提升冰水主機效率",
-      "en": "Supply water at 55°F (about 13°C) or higher improves chiller efficiency"
+      "zh": "供水 55 °F（約 13 °C）以上可提升冰水主機效率",
+      "en": "Supply water at 55 °F (about 13 °C) or higher improves chiller efficiency"
      },
      "src": [
       "b17"
@@ -2104,7 +2146,7 @@
     "en": "Where the campus meets the grid: high-voltage switchgear, main transformers and protective relays step transmission voltage down for on-site distribution."
    },
    "why": {
-    "zh": "大型 AI 資料中心的用電動輒數十至數百 MW，一般配電線路供不起，常需專用變電站，併網時程也會影響何時能啟用。",
+    "zh": "大型 AI 資料中心的用電動輒數十至數百 MW（百萬瓦），一般配電線路供不起，常需專用變電站，併網時程也會影響何時能啟用。",
     "en": "Large AI data centers can draw tens to hundreds of MW, beyond ordinary distribution lines. They often need a dedicated substation, and grid hookup timing affects opening dates."
    },
    "layer": "cloud",
@@ -2132,11 +2174,12 @@
       "en": "Taiwan voltage levels (Taipower)"
      },
      "value": {
-      "zh": "輸電系統 345／161／69 kV，配電系統 22／11 kV 與低壓",
-      "en": "Transmission 345/161/69 kV; distribution 22/11 kV and low voltage"
+      "zh": "輸電系統 345／161／69 kV；配電約 11–23 kV（常見 11.4 與 22.8 kV）與低壓",
+      "en": "Transmission 345/161/69 kV; distribution about 11–23 kV (commonly 11.4 and 22.8 kV) and low voltage"
      },
      "src": [
-      "b22"
+      "b22",
+      "b26"
      ]
     }
    ]
@@ -2257,95 +2300,95 @@
   {
    "part": "compute-tray",
    "text": {
-    "zh": "從一層可抽換的托盤開始。以 DGX GB200 NVL72 為例，一櫃有 18 層運算托盤，每層放著 CPU、GPU、網路卡與儲存裝置。",
-    "en": "Start with one swappable tray. In a DGX GB200 NVL72, 18 compute trays each carry CPUs, GPUs, network cards and storage."
+    "zh": "你問 AI 一個問題，答案常是在這種比人還高的鐵櫃裡算出來的。櫃裡有 18 層可抽換的扁平電腦，叫做運算托盤。",
+    "en": "Ask an AI a question and the answer is often worked out in a cabinet like this, taller than a person. It holds 18 flat, slide-out computers called compute trays."
    }
   },
   {
    "part": "accelerator",
    "text": {
-    "zh": "掀開托盤，看到真正做運算的加速器。高頻寬記憶體緊貼在旁，讓大量資料能快速進出。",
-    "en": "Open the tray to find the accelerators doing the math, with high-bandwidth memory packed alongside so data can move fast."
+    "zh": "拉開一層，最忙的是這幾顆專門做大量計算的晶片。旁邊緊貼著特別快的記憶體，資料不必跑遠，晶片就不用空等。",
+    "en": "Pull one out. The busiest parts are chips built for huge amounts of math. Very fast memory sits right beside them, so data travels only a short way and the chips do not wait."
    }
   },
   {
    "part": "cold-plate",
    "text": {
-    "zh": "晶片越快，熱越集中。冷板貼在晶片上，讓冷卻液在細小流道裡把熱帶走。",
-    "en": "The faster the chip, the more concentrated its heat. A cold plate sits on top and lets coolant carry it off through fine channels."
+    "zh": "晶片一忙就很燙，只靠風扇吹不夠。晶片上蓋著中空的金屬板，讓冷卻液從裡面的細溝流過，把熱帶走。",
+    "en": "Busy chips run very hot, and fans alone are not enough. A hollow metal plate sits on each chip, and liquid flows through fine channels inside to carry the heat away."
    }
   },
   {
    "part": "manifold",
    "text": {
-    "zh": "帶著熱的液體經快接頭流到機櫃背面的回液管，冷液同時由供液管送進每一層。",
-    "en": "Warmed liquid leaves through quick disconnects into the rear return pipe while the supply pipe feeds cool liquid to every tray."
+    "zh": "機櫃背後有兩根直立的水管：一根把冷卻液送進每一層，一根收回變熱的液體。接頭拔開會自動封住，不會一路滴。",
+    "en": "Two upright pipes run down the back: one sends coolant to every tray and one collects it warm. The couplings seal themselves when pulled apart, so they do not keep dripping."
    }
   },
   {
    "part": "cable-spine",
    "text": {
-    "zh": "托盤之間靠後方的銅纜匣交換資料，搭配交換托盤，讓整櫃 GPU 像一個整體。",
-    "en": "Trays trade data through copper cartridges at the back; with the switch trays, the rack's GPUs act as one."
+    "zh": "櫃裡 72 顆運算晶片要一起解題，得不停交換資料。後方大量銅線把它們接起來，中間由專門的交換托盤轉送。",
+    "en": "The 72 compute chips work on one problem together and swap data constantly. Masses of copper wire at the back connect them, with special switch trays passing data along."
    }
   },
   {
    "part": "power-shelf",
    "text": {
-    "zh": "這一切都要電。電源櫃層把交流電轉成直流電送上匯流排，整櫃約需 120 kW（DGX GB200 NVL72）。",
-    "en": "All of it needs power. Shelves turn AC into DC for the busbar; the rack draws about 120 kW (DGX GB200 NVL72)."
+    "zh": "算這麼多很耗電：整櫃約 120 kW，像 60 台 2 kW 電暖器同時開。這幾層把牆上來的交流電轉成直流電，再分給大家。",
+    "en": "All that math uses lots of power: about 120 kW, like 60 space heaters of 2 kW at once. These shelves turn AC from the building into DC and share it out."
    }
   },
   {
    "part": "cdu-row",
    "text": {
-    "zh": "走出機櫃進到園區。冷卻分配單元把機櫃端迴路和廠房水路隔開，只讓熱量通過。",
-    "en": "Step out into the campus. Coolant distribution units separate the rack loop from facility water, letting only heat cross."
+    "zh": "走出機櫃看整座機房。這排櫃子讓櫃裡的冷卻液和大樓的水各走各的、不混在一起，只把熱交給對方。",
+    "en": "Step out into the data hall. In this row, rack coolant and building water stay on separate paths without mixing, and only the heat passes across."
    }
   },
   {
    "part": "cooling-plant",
    "text": {
-    "zh": "廠房水把熱送到室外，由冷卻塔排掉，需要更低水溫時再啟動冰水主機。",
-    "en": "Facility water carries the heat outside to the cooling towers, with chillers joining when colder water is needed."
+    "zh": "大樓的水把熱帶到屋外，靠冷卻塔吹風、蒸發散掉。需要更冷的水時，才開像大冰箱一樣的冰水主機幫忙。",
+    "en": "Building water takes the heat outdoors, where cooling towers shed it with airflow and evaporation. Refrigerator-like chillers help only when colder water is needed."
    }
   },
   {
    "part": "switchyard",
    "text": {
-    "zh": "最後回到源頭：電網的高壓電從受電設施進入園區，逐級降壓後送往機房與冷卻設備。",
-    "en": "Finally, back to the source: grid power enters through the substation and is stepped down for the data hall and cooling plant."
+    "zh": "最後回到電的源頭。電網送來的電壓很高，要在這裡一段一段降下來，才能分給機房和散熱設備使用。",
+    "en": "Finally, back to where the power starts. The grid delivers very high voltage, which is stepped down here before it reaches the data hall and the cooling gear."
    }
   }
  ],
  "quiz": [
   {
    "q": {
-    "zh": "熱負載與冷卻液都不變，若把進出水溫差從 5°C 提高到 10°C，理論上所需流量會如何？",
-    "en": "With the same heat load and coolant, raising the temperature difference from 5°C to 10°C changes the required flow how?"
+    "zh": "發熱量和冷卻液不變，把進出水的溫差從 5 度提高到 10 度，需要的水流量會怎樣？",
+    "en": "With the same heat and coolant, the water temperature rise goes from 5 to 10 degrees. What happens to the required flow?"
    },
    "options": [
     {
-     "zh": "增加為原本的兩倍左右",
-     "en": "Roughly doubles"
+     "zh": "大約變成兩倍",
+     "en": "About twice as much"
     },
     {
-     "zh": "減少為原本的一半左右",
-     "en": "Roughly halves"
+     "zh": "大約變成一半",
+     "en": "About half as much"
     },
     {
-     "zh": "維持原本的流量不變",
-     "en": "Stays about the same"
+     "zh": "大致維持不變",
+     "en": "About the same"
     },
     {
-     "zh": "減少為原本的四分之一",
-     "en": "Drops to about a quarter"
+     "zh": "大約剩四分之一",
+     "en": "About a quarter"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "由 Q＝ṁ·cp·ΔT，熱量 Q 與比熱 cp 固定時，質量流量 ṁ 與溫差 ΔT 成反比。實務上還要確認晶片溫度是否仍在限值內。",
-    "en": "From Q = ṁ·cp·ΔT, with Q and cp fixed, mass flow is inversely proportional to ΔT. In practice, chip temperature limits must still be met."
+    "zh": "帶走同樣的熱，每公升水升溫兩倍，需要的水就剩一半。選兩倍是把方向弄反了：水溫升得越多，代表每公升帶走越多熱。",
+    "en": "If each liter warms twice as much, it carries twice the heat, so half the water will do. “Twice as much” has it backward: a bigger rise means less flow."
    }
   },
   {
@@ -2355,258 +2398,258 @@
    },
    "options": [
     {
-     "zh": "讓記憶體可替晶片分擔一半熱量",
-     "en": "So memory absorbs half the chip's heat"
+     "zh": "讓記憶體幫晶片分攤熱量",
+     "en": "So memory shares the heat"
     },
     {
-     "zh": "讓使用者之後能自行插拔升級",
-     "en": "So users can plug in upgrades later"
+     "zh": "方便使用者自行拔插升級",
+     "en": "So users can plug in upgrades"
     },
     {
-     "zh": "讓記憶體斷電後仍能保存資料",
-     "en": "So data survives when power is cut"
+     "zh": "讓斷電後資料還能保存",
+     "en": "So data survives power loss"
     },
     {
-     "zh": "讓寬介面短距離連接、傳得更快",
-     "en": "So a wide, short link moves data faster"
+     "zh": "用又寬又短的通道傳資料",
+     "en": "So a wide, short link is used"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "很寬的介面需要大量走線，放在同一中介層上、距離很短，才能做到高頻寬。",
-    "en": "A very wide interface needs many wires, which are practical over short distances on a shared interposer."
+    "zh": "放在同一塊中介層上、距離很短，才能拉很多條線，一次傳很多資料。它不是拿來分攤熱量的；散熱靠的是冷板。",
+    "en": "On a shared interposer the distance is tiny, so many wires fit and lots of data moves at once. The memory is not there to share heat; cold plates handle cooling."
    }
   },
   {
    "q": {
-    "zh": "冷卻分配單元（CDU）把機櫃端與廠房水路分開，主要目的為何？",
-    "en": "What is the main reason a CDU separates the rack loop from facility water?"
+    "zh": "冷卻分配單元把機櫃端冷卻液和廠房水路分開，主要是為了什麼？",
+    "en": "Why does a coolant distribution unit keep rack coolant separate from facility water?"
    },
    "options": [
     {
-     "zh": "控制機櫃端水質、溫度與壓力",
-     "en": "To control rack-side water quality and pressure"
+     "zh": "單獨管好櫃端的水質和壓力",
+     "en": "To control rack-side water"
     },
     {
-     "zh": "把廠房水的熱能直接轉成電力",
-     "en": "To turn facility water heat into electricity"
+     "zh": "讓兩邊的水混在一起再降溫",
+     "en": "To mix waters and cool faster"
     },
     {
-     "zh": "讓機房完全不需要任何泵浦",
-     "en": "So the data hall needs no pumps at all"
+     "zh": "把水降到比室外冷很多",
+     "en": "To chill far below outdoor air"
     },
     {
-     "zh": "讓冷卻塔可以搬進機櫃內部",
-     "en": "So cooling towers can sit inside racks"
+     "zh": "讓櫃端的水不必靠泵浦推",
+     "en": "To let water flow unpumped"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "兩個迴路只在熱交換器傳熱，機櫃端能維持乾淨並獨立控制，保護冷板的細流道。",
-    "en": "The loops meet only at a heat exchanger, so the rack side stays clean and separately controlled, protecting fine channels."
+    "zh": "冷板的流道很細，怕髒和腐蝕，所以櫃端自成乾淨的迴路，只在熱交換器把熱交給廠房水。兩邊的水並不混合，泵浦也照樣需要。",
+    "en": "Cold plate channels are fine and hate dirt and corrosion, so the rack keeps its own clean loop and passes only heat across. The two waters never mix, and pumps are still needed."
    }
   },
   {
    "q": {
-    "zh": "機櫃功率很高時，用匯流排配電要特別注意什麼物理現象？",
-    "en": "With a high-power rack, what physical effect matters most for busbar design?"
+    "zh": "整櫃功率很高、匯流排電壓只有約 50 V，設計匯流排時最要注意什麼？",
+    "en": "A powerful rack feeds a busbar at only about 50 V. What matters most in designing it?"
    },
    "options": [
     {
-     "zh": "電壓越低，相同功率的電流越小",
-     "en": "Lower voltage means less current"
+     "zh": "電壓低，所以電流也會很小",
+     "en": "Low voltage means low current"
     },
     {
-     "zh": "導體損耗與電流大小完全無關",
-     "en": "Conductor loss is unrelated to current"
+     "zh": "損耗只看長度，和電流無關",
+     "en": "Only length decides the loss"
     },
     {
-     "zh": "導體損耗大致與電流平方成正比",
-     "en": "Conductor loss scales with current squared"
+     "zh": "電流很大，發熱隨平方增加",
+     "en": "Big current, heat grows as I²"
     },
     {
-     "zh": "直流電在銅導體中不會產生熱",
-     "en": "DC produces no heat in copper"
+     "zh": "直流電流過銅條並不會發熱",
+     "en": "DC makes no heat in copper"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "功率等於電壓乘電流，導體損耗約為 I²R。大電流需要大截面、短路徑的導體。",
-    "en": "Power is voltage times current, and conductor loss is about I²R, so high current needs thick, short conductors."
+    "zh": "功率是電壓乘電流，電壓低就得用大電流；導體損耗約和電流平方成正比，所以要做得粗又短。以為低電壓等於小電流，正好相反。",
+    "en": "Power is voltage times current, so low voltage forces high current, and loss grows with current squared. Thinking low voltage means low current gets it backward."
    }
   },
   {
    "q": {
-    "zh": "櫃內 GPU 互連採用銅纜匣，而不是每段都用光纖，一個主要理由是什麼？",
-    "en": "Why do in-rack GPU links use copper cartridges rather than optics everywhere?"
+    "zh": "櫃內 GPU 互連用銅纜而不是每段都用光纖，一個主要理由是什麼？",
+    "en": "Why do in-rack GPU links use copper rather than optics everywhere?"
    },
    "options": [
     {
-     "zh": "銅纜傳訊號的距離沒有任何限制",
-     "en": "Copper has no distance limit at all"
+     "zh": "銅線能把訊號傳到很遠的地方",
+     "en": "Copper carries signals very far"
     },
     {
-     "zh": "短距離免做光電轉換，較省電",
-     "en": "Short links skip optical conversion and save power"
+     "zh": "短距離省去光電轉換較省電",
+     "en": "Short runs skip optical gear"
     },
     {
-     "zh": "銅纜重量一定比光纖輕很多",
-     "en": "Copper is always much lighter than fiber"
+     "zh": "銅纜比同樣長的光纖輕很多",
+     "en": "Copper weighs less than fiber"
     },
     {
-     "zh": "銅纜可以同時用來輸送冷卻液",
-     "en": "Copper cables can also carry coolant"
+     "zh": "銅纜可以順便輸送冷卻液",
+     "en": "Copper cables carry coolant too"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "櫃內距離短，銅纜即可傳高速訊號；距離拉長後損耗變大，才需要光纖。",
-    "en": "In-rack distances are short enough for copper; over longer runs losses grow and fiber is used."
+    "zh": "櫃內只有短短一段，銅線就傳得動，省下把電變成光再變回來的元件和電力。距離一拉長，銅線訊號衰減變大，反而要改用光纖。",
+    "en": "In-rack runs are short enough for copper, which saves the parts and power that turn electricity into light. Over long runs copper loses signal, so fiber wins there."
    }
   },
   {
    "q": {
-    "zh": "資料中心的 PUE 是怎麼算的？",
-    "en": "How is a data center's PUE calculated?"
+    "zh": "資料中心的用電效率指標 PUE 是怎麼算的？",
+    "en": "How is the data center efficiency figure PUE calculated?"
    },
    "options": [
     {
-     "zh": "資料中心總用電除以資訊設備用電",
-     "en": "Total facility energy divided by IT energy"
+     "zh": "全部用電除以資訊設備用電",
+     "en": "Total energy over IT energy"
     },
     {
-     "zh": "資訊設備用電除以資料中心總用電",
-     "en": "IT energy divided by total facility energy"
+     "zh": "資訊設備用電除以全部用電",
+     "en": "IT energy over total energy"
     },
     {
-     "zh": "冷卻設備用電除以發電機裝置容量",
-     "en": "Cooling energy divided by generator rating"
+     "zh": "冷卻設備用電除以全部用電",
+     "en": "Cooling energy over total"
     },
     {
-     "zh": "伺服器運算次數除以全站耗水量",
-     "en": "Server operations divided by water used"
+     "zh": "伺服器運算量除以全部用電",
+     "en": "Computing done over total"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "PUE＝總能耗／資訊設備能耗，理想下限是 1.0，代表沒有電花在冷卻、照明等其他地方。",
-    "en": "PUE is total energy over IT energy; the floor is 1.0, meaning nothing is spent on cooling or other overhead."
+    "zh": "PUE 越接近 1.0，代表花在冷卻、照明等地方的電越少。把分子分母顛倒是最常見的錯，那樣算出來會小於 1。它也看不出伺服器算得多快。",
+    "en": "A PUE near 1.0 means little energy goes to cooling or lighting. Flipping the fraction is the usual mistake and gives a number below 1. PUE also says nothing about computing speed."
    }
   },
   {
    "q": {
-    "zh": "快接頭（quick disconnect）在液冷機櫃裡最重要的功能是什麼？",
-    "en": "What is the key job of quick disconnects in a liquid-cooled rack?"
+    "zh": "液冷機櫃的一層托盤故障，維修員直接抽出來，其他層照常運作，也沒有大量漏液。主要靠什麼？",
+    "en": "A faulty tray is pulled from a liquid-cooled rack; the others keep running and little leaks. Why?"
    },
    "options": [
     {
-     "zh": "自動把冷卻液加熱到固定溫度",
-     "en": "Automatically heating coolant to a set point"
+     "zh": "冷板裡很細很密的流道",
+     "en": "Tiny channels in cold plates"
     },
     {
-     "zh": "把交流電轉成托盤用的直流電",
-     "en": "Converting AC into DC for the trays"
+     "zh": "分開兩個水路的分配單元",
+     "en": "A unit splitting two loops"
     },
     {
-     "zh": "取代泵浦推動整櫃冷卻液循環",
-     "en": "Replacing pumps to drive coolant flow"
+     "zh": "能承受大電流的匯流排",
+     "en": "A busbar for high current"
     },
     {
-     "zh": "插拔時自動封閉，方便單獨抽換",
-     "en": "Sealing when unplugged for easy servicing"
+     "zh": "拔開時自動封住的快接頭",
+     "en": "Couplings that self-seal"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "接頭分離時兩端閥門關閉，只殘留極少量液體，托盤可以單獨維修。",
-    "en": "Both halves close on separation, leaving very little fluid behind, so a tray can be serviced alone."
+    "zh": "快接頭分離時兩端閥門自動關上，所以能單獨抽換一層。分配單元分開的是機櫃和廠房兩個水路，擋不住拔托盤時的漏液。",
+    "en": "Both halves of a quick disconnect close as they separate, so one tray can come out alone. The distribution unit splits rack and building loops; it does not stop drips at a tray."
    }
   },
   {
    "q": {
-    "zh": "市電中斷時，電池式不斷電系統與柴油發電機如何分工？",
-    "en": "When utility power fails, how do battery UPS and diesel generators share the job?"
+    "zh": "市電突然中斷時，有裝不斷電系統的機房，電池和柴油發電機怎麼分工？",
+    "en": "In a hall with UPS, how do batteries and diesel generators share a sudden power cut?"
    },
    "options": [
     {
-     "zh": "發電機瞬間接手，電池之後才供電",
-     "en": "Generators act instantly, batteries later"
+     "zh": "發電機瞬間接手，電池後供電",
+     "en": "Generators first, then battery"
     },
     {
-     "zh": "電池獨力供電數天，發電機不需啟動",
-     "en": "Batteries last days, generators stay off"
+     "zh": "電池供電數天，發電機不啟動",
+     "en": "Batteries alone last for days"
     },
     {
-     "zh": "電池先撐住缺口，發電機再接手",
-     "en": "Batteries bridge the gap, then generators take over"
+     "zh": "電池先撐住，發電機再接手",
+     "en": "Batteries first, then engines"
     },
     {
-     "zh": "兩者都只負責照明，不供伺服器",
-     "en": "Both only power lighting, not servers"
+     "zh": "電池管伺服器，發電機管照明",
+     "en": "Engines only power the lights"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "電池能立即供電但容量有限；發電機需要啟動時間，之後靠現場油料可長時間運轉。部分 AI 訓練負載則不接 UPS。",
-    "en": "Batteries respond at once but hold little; generators need time to start and then run long on stored fuel. Some AI training loads skip UPS."
+    "zh": "電池反應快但存量小，發電機要花時間啟動，之後靠油料長時間運轉。發電機無法瞬間接手；有些 AI 訓練設備則不接電池，靠存檔點重來。",
+    "en": "Batteries react instantly but hold little; generators need time to start, then run long on fuel. They cannot take over instantly. Some AI training gear skips UPS and uses checkpoints."
    }
   },
   {
    "q": {
-    "zh": "液冷機櫃的部分零件仍採氣冷，代表機房設計上需要什麼？",
-    "en": "Some parts in liquid-cooled racks stay air cooled. What does that mean for the data hall?"
+    "zh": "假設一櫃用電 120 kW，液冷帶走 80% 的熱。機房的空氣大約還要帶走多少熱？",
+    "en": "A rack draws 120 kW and liquid removes 80% of the heat. How much must the room air still remove?"
    },
    "options": [
     {
-     "zh": "仍需安排冷熱通道與一定的風量",
-     "en": "It still needs aisle layout and airflow"
+     "zh": "大約 24 kW",
+     "en": "About 24 kW"
     },
     {
-     "zh": "可以完全拆掉所有空氣冷卻設備",
-     "en": "All air cooling gear can be removed"
+     "zh": "大約 0 kW",
+     "en": "About 0 kW"
     },
     {
-     "zh": "必須把整個機房抽成接近真空",
-     "en": "The hall must be kept near vacuum"
+     "zh": "大約 96 kW",
+     "en": "About 96 kW"
     },
     {
-     "zh": "機櫃必須整櫃浸在冷卻液裡面",
-     "en": "Racks must be fully immersed in coolant"
+     "zh": "大約 120 kW",
+     "en": "About 120 kW"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "例如 DGX GB200 運算托盤的儲存裝置等元件靠風扇散熱，這部分熱量仍要由空氣帶走。",
-    "en": "In DGX GB200 compute trays, for example, storage and other parts rely on fans, so air must still remove that heat."
+    "zh": "120 × 20%＝24 kW 仍要靠空氣帶走，所以照樣要安排風量和冷熱通道。96 kW 是液冷帶走的部分；以為是 0，忽略了靠風扇散熱的元件。",
+    "en": "Air must still remove 120 × 20% = 24 kW, so airflow and aisles remain necessary. 96 kW is the liquid share, and zero forgets the parts that are still fan cooled."
    }
   },
   {
    "q": {
-    "zh": "液冷水溫等級 W45 和 W17 相比，下列敘述哪個正確？",
+    "zh": "液冷水溫等級 W45 和 W17 相比，哪個敘述正確？",
     "en": "Comparing liquid cooling classes W45 and W17, which statement is right?"
    },
    "options": [
     {
-     "zh": "W45 代表冷卻水流量是 W17 的數倍",
-     "en": "W45 means several times the flow of W17"
+     "zh": "水流量需要大上好幾倍",
+     "en": "It needs several times the flow"
     },
     {
-     "zh": "W45 代表可用機櫃功率固定為 45 kW",
-     "en": "W45 means racks are fixed at 45 kW"
+     "zh": "整櫃功率固定在 45 kW",
+     "en": "It fixes rack power at 45 kW"
     },
     {
-     "zh": "W45 允許的供水溫度上限比較高",
-     "en": "W45 allows a higher maximum supply temperature"
+     "zh": "允許的供水溫度上限較高",
+     "en": "It allows warmer supply water"
     },
     {
-     "zh": "W45 只能使用冰水主機才能達成",
-     "en": "W45 can only be met with chillers"
+     "zh": "整年都要開冰水主機才行",
+     "en": "It needs chillers all year"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "W 後的數字是供水溫度上限（°C）。水溫容許越高，越能利用室外環境散熱，但晶片的散熱餘裕變小。",
-    "en": "The number is the upper supply temperature in °C. Warmer water allows more free cooling but leaves less thermal margin at the chip."
+    "zh": "W 後面的數字是供水溫度上限（°C），不是功率。容許的水越溫，越能靠室外空氣散熱、少開壓縮機，所以 W45 通常更不需要冰水主機。",
+    "en": "The number is the upper supply temperature in °C, not a power rating. Warmer water can often be cooled by outdoor air, so W45 usually needs chillers less, not more."
    }
   }
  ],
@@ -2619,27 +2662,41 @@
    "def": {
     "zh": "為大量平行運算設計的晶片，例如 GPU 或客製的 ASIC，用來訓練與執行 AI 模型。",
     "en": "A chip built for massively parallel math, such as a GPU or custom ASIC, used to train and run AI models."
-   }
+   },
+   "alias": [
+    "加速器",
+    "accelerator",
+    "accelerators"
+   ]
   },
   {
    "term": {
     "zh": "高頻寬記憶體（HBM）",
-    "en": "High-bandwidth memory (HBM)"
+    "en": "HBM (high-bandwidth memory)"
    },
    "def": {
     "zh": "把多層 DRAM 晶粒垂直堆疊、用很寬介面連接運算晶片的記憶體。",
     "en": "Memory made of vertically stacked DRAM dies with a very wide link to the processor."
-   }
+   },
+   "alias": [
+    "高頻寬記憶體",
+    "HBM3E",
+    "HBM4",
+    "high-bandwidth memory"
+   ]
   },
   {
    "term": {
     "zh": "矽穿孔（TSV）",
-    "en": "Through-silicon via (TSV)"
+    "en": "TSV (through-silicon via)"
    },
    "def": {
     "zh": "貫穿矽晶粒的垂直導線，讓堆疊的晶粒上下相通。",
     "en": "Vertical connections through a silicon die that link stacked dies."
-   }
+   },
+   "alias": [
+    "through-silicon via"
+   ]
   },
   {
    "term": {
@@ -2659,17 +2716,26 @@
    "def": {
     "zh": "讓冷卻液流過貼在晶片上的冷板，直接把熱帶走的散熱方式。",
     "en": "Cooling by running liquid through cold plates mounted directly on chips."
-   }
+   },
+   "alias": [
+    "液冷",
+    "direct liquid cooling",
+    "liquid cooling",
+    "liquid-cooled"
+   ]
   },
   {
    "term": {
     "zh": "技術冷卻系統（TCS）",
-    "en": "Technology cooling system (TCS)"
+    "en": "TCS (technology cooling system)"
    },
    "def": {
     "zh": "從冷卻分配單元到機櫃冷板的那一段冷卻液迴路。",
     "en": "The coolant loop from the distribution unit to the cold plates in the racks."
-   }
+   },
+   "alias": [
+    "technology cooling system"
+   ]
   },
   {
    "term": {
@@ -2689,7 +2755,10 @@
    "def": {
     "zh": "把一路供液分到多個支路、再把回液收集起來的管件。",
     "en": "A pipe assembly that splits supply flow into branches and collects the return."
-   }
+   },
+   "alias": [
+    "manifolds"
+   ]
   },
   {
    "term": {
@@ -2729,7 +2798,12 @@
    "def": {
     "zh": "機櫃的層高單位：EIA 的 RU 為 44.45 mm，OCP 的 OpenU 為 48 mm。",
     "en": "Rack height units: an EIA RU is 44.45 mm and an OCP OpenU is 48 mm."
-   }
+   },
+   "alias": [
+    "RU",
+    "OpenU",
+    "rack units"
+   ]
   },
   {
    "term": {
@@ -2744,32 +2818,43 @@
   {
    "term": {
     "zh": "不斷電系統（UPS）",
-    "en": "Uninterruptible power supply (UPS)"
+    "en": "UPS (uninterruptible power supply)"
    },
    "def": {
     "zh": "市電中斷或異常時立即以儲能供電的設備。",
     "en": "Equipment that supplies stored energy the moment utility power fails or wavers."
-   }
+   },
+   "alias": [
+    "uninterruptible power supply",
+    "uninterruptible power supplies"
+   ]
   },
   {
    "term": {
     "zh": "電池備援模組（BBU）",
-    "en": "Battery backup unit (BBU)"
+    "en": "BBU (battery backup unit)"
    },
    "def": {
     "zh": "裝在機櫃或伺服器內的電池模組，停電時短暫供電。",
     "en": "A battery module inside a rack or server that provides short backup power."
-   }
+   },
+   "alias": [
+    "battery backup unit"
+   ]
   },
   {
    "term": {
     "zh": "PUE",
-    "en": "Power usage effectiveness (PUE)"
+    "en": "PUE (power usage effectiveness)"
    },
    "def": {
     "zh": "資料中心總能耗除以資訊設備能耗，用來衡量非運算用電的比重。",
     "en": "Total facility energy divided by IT energy, showing how much goes to non-computing uses."
-   }
+   },
+   "alias": [
+    "用電效率指標",
+    "power usage effectiveness"
+   ]
   },
   {
    "term": {
@@ -2794,12 +2879,15 @@
   {
    "term": {
     "zh": "基板管理控制器（BMC）",
-    "en": "Baseboard management controller (BMC)"
+    "en": "BMC (baseboard management controller)"
    },
    "def": {
     "zh": "獨立於主處理器的管理晶片，可遠端監看溫度、電力並控制開關機。",
     "en": "A management chip separate from the main CPU that monitors temperature and power and controls the machine remotely."
-   }
+   },
+   "alias": [
+    "baseboard management controller"
+   ]
   },
   {
    "term": {
@@ -2810,6 +2898,282 @@
     "zh": "把電網高壓電降壓、切換與保護後供園區使用的設施。",
     "en": "A facility that steps down, switches and protects grid power for a campus."
    }
+  },
+  {
+   "term": {
+    "zh": "冷卻分配單元（CDU）",
+    "en": "CDU (coolant distribution unit)"
+   },
+   "def": {
+    "zh": "用泵浦與熱交換器把機櫃端冷卻液和廠房水路分開的設備。",
+    "en": "Pumps and a heat exchanger that keep rack coolant separate from building water."
+   },
+   "alias": [
+    "冷卻分配單元",
+    "coolant distribution unit"
+   ]
+  },
+  {
+   "term": {
+    "zh": "冷板",
+    "en": "Cold plate"
+   },
+   "def": {
+    "zh": "貼在晶片上、內部有細流道讓冷卻液帶走熱的金屬板。",
+    "en": "A metal plate on a chip with small channels where coolant carries heat away."
+   },
+   "alias": [
+    "cold plates"
+   ]
+  },
+  {
+   "term": {
+    "zh": "NVLink",
+    "en": "NVLink"
+   },
+   "def": {
+    "zh": "NVIDIA 讓多顆 GPU 直接高速交換資料的連接技術。",
+    "en": "NVIDIA’s link for fast direct data exchange between GPUs."
+   }
+  },
+  {
+   "term": {
+    "zh": "訓練與推論",
+    "en": "Training and inference"
+   },
+   "def": {
+    "zh": "訓練是用大量資料調整模型；推論是用訓練好的模型回答問題。",
+    "en": "Training adjusts a model using large data; inference uses the trained model to answer."
+   },
+   "alias": [
+    "訓練",
+    "推論",
+    "inference"
+   ]
+  },
+  {
+   "term": {
+    "zh": "快接頭",
+    "en": "QD (quick disconnect)"
+   },
+   "def": {
+    "zh": "分開時兩端自動封閉、可快速插拔的液管接頭。",
+    "en": "A coolant coupling that seals both ends automatically when pulled apart."
+   },
+   "alias": [
+    "quick disconnect",
+    "quick disconnects"
+   ]
+  },
+  {
+   "term": {
+    "zh": "功率半導體",
+    "en": "Power semiconductor"
+   },
+   "def": {
+    "zh": "負責開關與轉換電力的晶片元件；除了矽，也用碳化矽（SiC）與氮化鎵（GaN），它們在高電壓或快速開關時較省電。",
+    "en": "Chips that switch and convert electric power. Besides silicon they use silicon carbide (SiC) and gallium nitride (GaN), which waste less energy at high voltage or fast switching."
+   },
+   "alias": [
+    "SiC",
+    "GaN",
+    "碳化矽",
+    "氮化鎵",
+    "功率元件",
+    "power semiconductors"
+   ]
+  },
+  {
+   "term": {
+    "zh": "裸晶（也稱晶粒）",
+    "en": "Die (bare die)"
+   },
+   "def": {
+    "zh": "從晶圓切下、尚未封裝的單顆晶片。",
+    "en": "A single chip cut from the wafer, not yet packaged."
+   },
+   "alias": [
+    "裸晶",
+    "晶粒",
+    "dies"
+   ]
+  },
+  {
+   "term": {
+    "zh": "GPU（繪圖處理器）",
+    "en": "GPU (graphics processing unit)"
+   },
+   "def": {
+    "zh": "原本用來畫圖、很擅長同時做大量計算的晶片，現在是 AI 的主力。",
+    "en": "A chip first built for graphics that does many calculations at once; now the workhorse of AI."
+   },
+   "alias": [
+    "繪圖處理器",
+    "graphics processing unit"
+   ]
+  },
+  {
+   "term": {
+    "zh": "CPU（中央處理器）",
+    "en": "CPU (central processing unit)"
+   },
+   "def": {
+    "zh": "電腦裡負責指揮與一般運算的處理器。",
+    "en": "The general-purpose processor that directs a computer’s work."
+   },
+   "alias": [
+    "中央處理器",
+    "central processing unit"
+   ]
+  },
+  {
+   "term": {
+    "zh": "交換晶片",
+    "en": "Switch chip"
+   },
+   "def": {
+    "zh": "像交通樞紐一樣，把資料轉送到正確目的地的晶片。",
+    "en": "A chip that forwards data to the right destination, like a traffic hub."
+   },
+   "alias": [
+    "switch chips",
+    "NVSwitch"
+   ]
+  },
+  {
+   "term": {
+    "zh": "網路卡",
+    "en": "NIC (network interface card)"
+   },
+   "def": {
+    "zh": "讓電腦接上網路、收送資料的元件。",
+    "en": "The part that connects a computer to a network and sends and receives data."
+   },
+   "alias": [
+    "network cards",
+    "network card",
+    "ConnectX-7",
+    "BlueField-3"
+   ]
+  },
+  {
+   "term": {
+    "zh": "冷卻塔",
+    "en": "Cooling tower"
+   },
+   "def": {
+    "zh": "靠吹風和水的蒸發，把熱排到空氣中的塔。",
+    "en": "A tower that releases heat to the air with airflow and evaporation."
+   },
+   "alias": [
+    "cooling towers"
+   ]
+  },
+  {
+   "term": {
+    "zh": "冰水主機",
+    "en": "Chiller"
+   },
+   "def": {
+    "zh": "用壓縮機把水降到較低溫度的機器，原理類似冰箱。",
+    "en": "A machine that uses a compressor to cool water, much like a refrigerator."
+   },
+   "alias": [
+    "chillers"
+   ]
+  },
+  {
+   "term": {
+    "zh": "冷熱通道",
+    "en": "Hot and cold aisles"
+   },
+   "def": {
+    "zh": "把伺服器進風和排風分在不同走道，避免冷熱空氣混合。",
+    "en": "Separate aisles for server intake and exhaust so cold and hot air do not mix."
+   },
+   "alias": [
+    "冷通道",
+    "熱通道",
+    "cold intake aisles",
+    "hot exhaust aisles"
+   ]
+  },
+  {
+   "term": {
+    "zh": "保護電驛",
+    "en": "Protective relay"
+   },
+   "def": {
+    "zh": "偵測電路異常並下令切斷電源的裝置。",
+    "en": "A device that detects faults in a circuit and orders the power cut off."
+   },
+   "alias": [
+    "protective relays"
+   ]
+  },
+  {
+   "term": {
+    "zh": "存檔點",
+    "en": "Checkpoint"
+   },
+   "def": {
+    "zh": "訓練中定期保存的進度；中斷後可從那裡接著做。",
+    "en": "Saved training progress that work can restart from after an interruption."
+   },
+   "alias": [
+    "checkpoints"
+   ]
+  },
+  {
+   "term": {
+    "zh": "OCP（開放運算計畫）",
+    "en": "OCP (Open Compute Project)"
+   },
+   "def": {
+    "zh": "多家公司一起制定資料中心硬體公開規格的組織。",
+    "en": "A group of companies that writes open hardware specifications for data centers."
+   },
+   "alias": [
+    "開放運算計畫",
+    "Open Compute Project"
+   ]
+  },
+  {
+   "term": {
+    "zh": "比熱",
+    "en": "Specific heat"
+   },
+   "def": {
+    "zh": "讓 1 公斤物質升高 1 度需要的熱量；水的比熱很大。",
+    "en": "The heat needed to warm 1 kg of a substance by 1 degree; water’s is large."
+   }
+  },
+  {
+   "term": {
+    "zh": "DN（公稱管徑）",
+    "en": "DN (nominal diameter)"
+   },
+   "def": {
+    "zh": "水管尺寸的標示法，數字大約是管子內徑的毫米數。",
+    "en": "A pipe size label whose number is roughly the bore in millimeters."
+   },
+   "alias": [
+    "公稱尺寸",
+    "nominal size"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱交換器",
+    "en": "Heat exchanger"
+   },
+   "def": {
+    "zh": "讓兩股液體或氣體只交換熱、彼此不混合的裝置。",
+    "en": "A device that lets two fluids trade heat without mixing."
+   },
+   "alias": [
+    "heat exchangers"
+   ]
   }
  ],
  "observe": [
@@ -3491,6 +3855,24 @@
    "title": "Redfish for Liquid Cooling Equipment (DSP2064 1.1.0)",
    "publisher": "DMTF",
    "url": "https://dmtf.org/sites/default/files/standards/documents/DSP2064_1.1.0.pdf",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing (2024-03-18)",
+   "publisher": "NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing",
+   "checked": "2026-12-27"
+  },
+  "b25": {
+   "title": "NVIDIA Vera Rubin Ramps Into Full Production to Power Agentic AI Factories Worldwide (2026-05-31)",
+   "publisher": "NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory",
+   "checked": "2026-12-27"
+  },
+  "b26": {
+   "title": "台灣電力股份有限公司 IEC 61850 互操作性試驗作業辦法（第 4 版）",
+   "publisher": "台灣電力公司",
+   "url": "https://service.taipower.com.tw/TPRI/media/zsiie3kc/%E5%8F%B0%E7%81%A3%E9%9B%BB%E5%8A%9B%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8iec-61850%E4%BA%92%E6%93%8D%E4%BD%9C%E6%80%A7%E8%A9%A6%E9%A9%97%E4%BD%9C%E6%A5%AD%E8%BE%A6%E6%B3%95-%E7%AC%AC4%E7%89%88%E5%85%AC%E5%91%8A%E7%89%88-_1130702.pdf?mediaDL=true",
    "checked": "2026-12-27"
   }
  }

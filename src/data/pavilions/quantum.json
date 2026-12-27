@@ -2,7 +2,7 @@
  "slug": "quantum",
  "title": {
   "zh": "量子計算館",
-  "en": "Quantum Computing Pavilion"
+  "en": "Quantum Computing"
  },
  "tagline": {
   "zh": "從接近絕對零度的晶片，到抵擋未來解密的新密碼",
@@ -545,7 +545,7 @@
      },
      "note": {
       "zh": "透過光纖或衛星傳送量子訊號建立金鑰，竊聽會留下可偵測的擾動。台廠部分僅見政府網站研析點名，未查得公司公告。",
-      "en": "Keys are established with quantum signals over fibre or satellite; eavesdropping leaves detectable disturbance. For some Taiwanese firms we found only a government-site analysis, no company announcement."
+      "en": "Keys are established with quantum signals over fiber or satellite; eavesdropping leaves detectable disturbance. For some Taiwanese firms we found only a government-site analysis, no company announcement."
      },
      "companies": [
       {
@@ -563,7 +563,7 @@
        "id": "toshiba",
        "role": {
         "zh": "開發以光纖傳送的量子金鑰分發系統",
-        "en": "Develops quantum key distribution systems over optical fibre"
+        "en": "Develops quantum key distribution systems over optical fiber"
        },
        "src": [
         "s30"
@@ -741,8 +741,8 @@
       {
        "id": "2357",
        "role": {
-        "zh": "自研後量子密碼演算法通過 NIST 演算法驗證",
-        "en": "Its in-house PQC implementations passed NIST algorithm validation"
+        "zh": "自行開發的後量子密碼演算法實作，通過 NIST 密碼演算法驗證（CAVP）",
+        "en": "Its in-house implementations of post-quantum algorithms passed NIST cryptographic algorithm validation (CAVP)"
        },
        "src": [
         "s44"
@@ -832,7 +832,7 @@
        "id": "niar",
        "role": {
         "zh": "旗下半導體中心啟用驗證平台，國網中心籌建量子電腦",
-        "en": "Its TSRI opened a quantum testbed; its NCHC is building a quantum computer"
+        "en": "Its Taiwan Semiconductor Research Institute (TSRI) has opened a quantum testbed, and its National Center for High-performance Computing (NCHC) is building a quantum computer"
        },
        "src": [
         "s50",
@@ -931,7 +931,11 @@
      },
      "src": [
       "s56"
-     ]
+     ],
+     "like": {
+      "zh": "不到一大氣壓的一億分之一",
+      "en": "less than one hundred-millionth of normal air pressure"
+     }
     },
     {
      "label": {
@@ -1055,11 +1059,11 @@
    },
    "what": {
     "zh": "稀釋單元上方的腔室與冷盤。泵浦在這裡把氦三從液體中蒸發抽走，室內另有小型加熱器，讓蒸氣壓足夠高、循環得以進行。",
-    "en": "The chamber and plate at the top of the dilution unit. Pumps draw helium-3 out of the liquid here, while a small heater keeps the vapour pressure high enough for circulation."
+    "en": "The chamber and plate at the top of the dilution unit. Pumps draw helium-3 out of the liquid here, while a small heater keeps the vapor pressure high enough for circulation."
    },
    "why": {
-    "zh": "氦三比氦四容易蒸發，蒸餾室因此能把氦三分離出來送回循環。抽得動多少氦三，直接影響混合室能帶走多少熱。",
-    "en": "Helium-3 evaporates more readily than helium-4, so the still separates it and sends it back around the loop. How much can be pumped sets how much heat the mixing chamber removes."
+    "zh": "氦三比氦四容易蒸發，蒸餾室因此能把氦三分離出來送回循環。抽得動多少氦三，直接影響混合室能帶走多少熱。抽出的氦三經室溫的泵浦與淨化後再送回，沿途預冷，重新進入混合室。",
+    "en": "Helium-3 evaporates more readily than helium-4, so the still separates it and sends it back around the loop. How much can be pumped sets how much heat the mixing chamber removes. The pumped helium-3 is cleaned by room-temperature pumps, sent back down, precooled on the way, and returned to the mixing chamber."
    },
    "layer": "cryogenics",
    "segments": [
@@ -1069,7 +1073,7 @@
     {
      "label": {
       "zh": "蒸氣中的氦三比例（廠商說明的典型值）",
-      "en": "Helium-3 share of the vapour (typical, per vendor)"
+      "en": "Helium-3 share of the vapor (typical, per vendor)"
      },
      "value": {
       "zh": "約 90%",
@@ -1186,8 +1190,13 @@
       "en": "10 mK base; 14 µW at 20 mK"
      },
      "src": [
-      "s60"
-     ]
+      "s60",
+      "s76"
+     ],
+     "like": {
+      "zh": "外太空的背景溫度（約 2.7 K）大約是 10 mK 的 270 倍",
+      "en": "The 2.7 K background of outer space is about 270 times warmer than 10 mK (in kelvin)"
+     }
     }
    ]
   },
@@ -1223,7 +1232,11 @@
      },
      "src": [
       "s56"
-     ]
+     ],
+     "like": {
+      "zh": "60 dB 代表訊號功率只剩一百萬分之一",
+      "en": "60 dB leaves one millionth of the signal power"
+     }
     },
     {
      "label": {
@@ -1248,12 +1261,12 @@
     "en": "Cryogenic amplifiers and circulators"
    },
    "what": {
-    "zh": "讀取訊號非常微弱，常見配置是先經混合室的近量子極限參數放大器，再到 4 K 的高電子遷移率電晶體放大器；循環器與隔離器讓訊號單向通過。",
+    "zh": "讀取訊號非常微弱，常見配置是先經混合室的近量子極限參數放大器，再到 4 K 的高電子遷移率電晶體（HEMT）放大器；循環器與隔離器讓訊號單向通過。",
     "en": "Readout signals are very weak. Commonly a near-quantum-limited parametric amplifier at the mixing chamber is followed by a HEMT amplifier at 4 K, while circulators and isolators pass signals one way."
    },
    "why": {
     "zh": "放大器本身的雜訊若蓋過訊號，就分不出量子位元是 0 或 1。單向元件則阻擋放大器雜訊倒灌回晶片，保護量子狀態。",
-    "en": "If amplifier noise swamps the signal, a qubit's 0 and 1 cannot be told apart. One-way components keep amplifier noise from travelling back to the chip and disturbing quantum states."
+    "en": "If amplifier noise swamps the signal, a qubit's 0 and 1 cannot be told apart. One-way components keep amplifier noise from traveling back to the chip and disturbing quantum states."
    },
    "layer": "control",
    "segments": [
@@ -1272,12 +1285,16 @@
      },
      "src": [
       "s56"
-     ]
+     ],
+     "like": {
+      "zh": "40 dB 代表訊號功率放大約 1 萬倍",
+      "en": "40 dB means the signal power grows about 10,000 times"
+     }
     },
     {
      "label": {
       "zh": "混合室行波參數放大器增益（同一系統）",
-      "en": "Travelling-wave parametric amplifier gain (same setup)"
+      "en": "Traveling-wave parametric amplifier gain (same setup)"
      },
      "value": {
       "zh": "20–30 dB，頻寬 3–12 GHz",
@@ -1301,8 +1318,8 @@
     "en": "The superconducting chip sits in a metal package with microwave connectors, surrounded by magnetic shielding and infrared filtering. Its qubits are typically built around Josephson junctions."
    },
    "why": {
-    "zh": "外界磁場起伏與雜散紅外光都會縮短量子位元維持狀態的時間。封裝設計要同時顧到訊號進出、散熱與屏蔽，直接影響運算品質。",
-    "en": "Magnetic field fluctuations and stray infrared light shorten how long qubits keep their state. Packaging must handle signals, heat removal and shielding at once, affecting computation quality."
+    "zh": "外界磁場起伏與雜散紅外光都會縮短量子位元維持狀態的時間。封裝設計要同時顧到訊號進出、散熱與屏蔽，直接影響運算品質。T₁ 是能量撐多久，T₂ 是相位（疊加中 0 與 1 的步調關係）撐多久，T₂ 最多是 T₁ 的兩倍。",
+    "en": "Magnetic field fluctuations and stray infrared light shorten how long qubits keep their state. Packaging must handle signals, heat removal and shielding at once, affecting computation quality. T1 is how long energy lasts and T2 how long phase (the timing between the 0 and 1 parts) lasts; T2 is at most twice T1."
    },
    "layer": "material-chip",
    "segments": [
@@ -1321,7 +1338,11 @@
      },
      "src": [
       "s61"
-     ]
+     ],
+     "like": {
+      "zh": "68 µs 約是一秒的一萬五千分之一",
+      "en": "68 µs is about one fifteen-thousandth of a second"
+     }
     },
     {
      "label": {
@@ -1409,11 +1430,11 @@
    },
    "what": {
     "zh": "室溫端的任意波形產生器、微波訊號源與讀取分析儀。它們把量子閘翻成精準的脈衝送進冷凍機，再把回傳訊號數位化判讀。",
-    "en": "Room-temperature waveform generators, microwave sources and readout analysers. They turn quantum gates into precisely timed pulses for the cryostat and digitise the returning signals."
+    "en": "Room-temperature waveform generators, microwave sources and readout analyzers. They turn quantum gates into precisely timed pulses for the cryostat and digitize the returning signals."
    },
    "why": {
     "zh": "脈衝的振幅、相位與時間誤差都會變成閘錯誤。位元數增加時，通道數、同步與即時回饋的需求一起上升，是擴充規模的工程重點。",
-    "en": "Errors in pulse amplitude, phase or timing become gate errors. More qubits mean more channels, tighter synchronisation and faster feedback, a central engineering task in scaling up."
+    "en": "Errors in pulse amplitude, phase or timing become gate errors. More qubits mean more channels, tighter synchronization and faster feedback, a central engineering task in scaling up."
    },
    "layer": "control",
    "segments": [
@@ -1476,11 +1497,15 @@
      },
      "value": {
       "zh": "18 公升",
-      "en": "18 litres"
+      "en": "18 liters"
      },
      "src": [
       "s60"
-     ]
+     ],
+     "like": {
+      "zh": "約 9 瓶 2 公升大寶特瓶的體積",
+      "en": "the volume of nine 2-liter bottles"
+     }
     },
     {
      "label": {
@@ -1687,7 +1712,7 @@
      },
      "value": {
       "zh": "尋找問題的低能量狀態，例如最佳化",
-      "en": "Seeks low-energy states of a problem, such as optimisation"
+      "en": "Seeks low-energy states of a problem, such as optimization"
      },
      "src": [
       "s68"
@@ -1704,10 +1729,10 @@
    },
    "what": {
     "zh": "以光纖連接的兩端設備，用單一光子等級的光訊號建立共享金鑰；同一實驗室也常測試以數學難題為基礎的後量子密碼。",
-    "en": "Two end stations joined by optical fibre use photon-level light signals to create a shared key. Such labs often also test post-quantum cryptography based on mathematical problems."
+    "en": "Two end stations joined by optical fiber use photon-level light signals to create a shared key. Such labs often also test post-quantum cryptography based on mathematical problems."
    },
    "why": {
-    "zh": "大型量子電腦可能威脅現行公開金鑰密碼。量子金鑰分發需要專用硬體且仍須另行驗證身分，後量子密碼則在一般電腦上執行。",
+    "zh": "大型量子電腦可能威脅現行公開金鑰密碼。量子金鑰分發（QKD）需要專用硬體且仍須另行驗證身分，後量子密碼則在一般電腦上執行。",
     "en": "Large quantum computers could threaten today's public-key cryptography. Quantum key distribution needs dedicated hardware and separate authentication; post-quantum algorithms run on ordinary computers."
    },
    "layer": "security",
@@ -1719,7 +1744,7 @@
     {
      "label": {
       "zh": "光纖直連 QKD 的實用距離（廠商 ID Quantique 說明）",
-      "en": "Practical range of direct fibre QKD (vendor ID Quantique)"
+      "en": "Practical range of direct fiber QKD (vendor ID Quantique)"
      },
      "value": {
       "zh": "約 60–150 公里",
@@ -1727,7 +1752,11 @@
      },
      "src": [
       "s28"
-     ]
+     ],
+     "like": {
+      "zh": "短的約是台北到新竹的直線距離，長的比台北到台中再遠一點",
+      "en": "from about Taipei–Hsinchu to a bit farther than Taipei–Taichung, in a straight line"
+     }
     },
     {
      "label": {
@@ -1762,64 +1791,71 @@
   {
    "part": "vacuum-can",
    "text": {
-    "zh": "先從外殼看起。真空與一層層隔熱屏把室溫擋在外面，裡面的冷盤由上往下愈來愈冷。",
-    "en": "Start with the shell. Vacuum and nested shields keep room temperature out, and the plates inside get colder from top to bottom."
+    "zh": "一般電腦的位元不是 0 就是 1；量子位元可以是兩者的組合，有些難題（例如模擬分子）可能因此算得快。它很怕熱，所以這座大機器主要是冰箱。",
+    "en": "A normal bit is 0 or 1. A qubit can be a blend of both, which may speed up some hard problems such as simulating molecules. It hates heat, so this machine is mostly a fridge."
    }
   },
   {
    "part": "pulse-tube",
    "text": {
-    "zh": "脈衝管冷凍機完成第一段降溫，把上面兩片冷盤帶到約 50 K 與 4 K 級。",
-    "en": "The pulse tube does the first stretch of cooling, bringing the top two plates to the 50 K and 4 K stages."
+    "zh": "為什麼要這麼冷？一點熱就會讓晶片亂跳，蓋掉原本的資料。這支冷頭像超強冷氣，先把上面兩層降到攝氏零下兩百多度。",
+    "en": "Why so cold? A little heat makes the chip jump around and lose its data. This cold head works like a super air conditioner, taking the top two plates below −200 °C."
    }
   },
   {
    "part": "still-plate",
    "text": {
-    "zh": "進入稀釋單元。蒸餾室把氦三抽出來，推動整個封閉循環。",
-    "en": "Enter the dilution unit. The still pumps out helium-3 and drives the closed loop."
+    "zh": "往下進入製冷的核心。泵浦從這個小腔室抽走一種稀有的氦氣（氦三），清乾淨後再送回底部，一直繞圈。",
+    "en": "Now the heart of the cooling. Pumps draw a rare gas, helium-3, out of this small chamber, clean it and send it back to the bottom, round and round."
    }
   },
   {
    "part": "mixing-chamber",
    "text": {
-    "zh": "最底部的混合室靠氦三跨過相界面吸熱，取得毫克耳文等級的低溫。",
-    "en": "At the bottom, helium-3 crossing the phase boundary absorbs heat and reaches millikelvin temperatures."
+    "zh": "最底層靠兩種氦混合來吸熱，有點像汗水蒸發帶走熱，把溫度降到只比絕對零度高百分之一度，是整台機器最冷的地方。",
+    "en": "At the bottom, two kinds of helium mix and soak up heat, a bit like sweat evaporating, reaching about a hundredth of a degree above absolute zero, the coldest spot in the machine."
    }
   },
   {
    "part": "wiring",
    "text": {
-    "zh": "控制訊號沿同軸線往下走，沿途逐級衰減，避免室溫雜訊直達晶片。",
-    "en": "Control signals travel down coax and are attenuated stage by stage so room-temperature noise does not reach the chip."
+    "zh": "控制訊號沿細電纜往下送。室溫的電線自帶熱雜訊，所以每下一層就故意把訊號削弱，雜訊也跟著變小。",
+    "en": "Control signals run down thin cables. Warm wires carry heat noise, so the signal is deliberately weakened at each level, and the noise shrinks with it."
    }
   },
   {
    "part": "qpu",
    "text": {
-    "zh": "終點是量子晶片。封裝與屏蔽替它隔開磁場起伏與雜散輻射。",
-    "en": "The destination is the quantum chip, shielded by its package from magnetic fluctuations and stray radiation."
+    "zh": "終點是這片量子晶片，真正的計算在這裡。外面包著金屬盒和磁屏蔽，擋掉磁場干擾和雜散光，讓資料撐久一點。",
+    "en": "The destination is the quantum chip, where the computing happens. A metal box and magnetic shield block stray fields and light, so data lasts longer."
+   }
+  },
+  {
+   "part": "amplifier",
+   "text": {
+    "zh": "晶片回傳的訊號非常微弱，要在低溫下一級級放大才讀得出來；中間的單向元件不讓雜訊倒流回晶片。",
+    "en": "The signal coming back is extremely faint. It is amplified step by step in the cold, while one-way parts stop noise from flowing back to the chip."
    }
   },
   {
    "part": "control-racks",
    "text": {
-    "zh": "走出冷凍機。機櫃把程式中的量子閘變成微波脈衝，再把回傳訊號讀成 0 與 1。",
-    "en": "Step outside the cryostat. The racks turn programmed gates into microwave pulses and read returning signals as 0s and 1s."
+    "zh": "走出冰箱。機櫃把程式的每個步驟變成一段段微波脈衝送下去，再把傳回的訊號讀成 0 或 1。",
+    "en": "Step outside the fridge. These racks turn each step of a program into short microwave pulses, then read what comes back as 0 or 1."
    }
   },
   {
    "part": "chip-lab",
    "text": {
-    "zh": "晶片從這裡誕生：鍍膜、圖形化、製作接面，再送低溫量測回饋製程。",
-    "en": "Chips are born here: films, patterning and junctions, followed by cold tests that feed back into the process."
+    "zh": "晶片是怎麼做的？在無塵室裡鍍膜、畫圖形、做出超導電路，再拿到低溫下量測，結果回頭改進製程。",
+    "en": "How are chips made? In a cleanroom, films are laid down and patterned into superconducting circuits, then tested cold, and the results improve the process."
    }
   },
   {
    "part": "qkd-link",
    "text": {
-    "zh": "最後來到通訊實驗室，認識量子金鑰分發與後量子密碼兩條不同的資安路線。",
-    "en": "Finally, the communication lab shows two different security routes: quantum key distribution and post-quantum cryptography."
+    "zh": "最後看資安。大型量子電腦將來可能破解現在網路常用的加密方法，所以有兩條路：用量子訊號傳鑰匙，或改用新的數學密碼。",
+    "en": "Last, security. A large quantum computer might one day break common internet encryption. Two answers: share keys with quantum signals, or switch to new math."
    }
   }
  ],
@@ -1831,287 +1867,287 @@
    },
    "options": [
     {
-     "zh": "液態氮不斷蒸發帶走熱量",
-     "en": "Liquid nitrogen boiling away heat"
+     "zh": "液態氮不斷蒸發帶走熱",
+     "en": "Liquid nitrogen slowly boiling off"
     },
     {
-     "zh": "超導磁鐵反覆通電與斷電",
-     "en": "A superconducting magnet cycling on and off"
+     "zh": "超導磁鐵反覆通電斷電",
+     "en": "A magnet switching on and off again"
     },
     {
-     "zh": "氦三跨入稀相時吸收熱量",
-     "en": "Helium-3 absorbing heat entering the dilute phase"
+     "zh": "氦三進入稀相時吸熱",
+     "en": "Helium-3 entering the dilute phase"
     },
     {
-     "zh": "半導體晶片通電單向搬熱",
-     "en": "A semiconductor chip pumping heat one way"
+     "zh": "晶片通電把熱單向搬走",
+     "en": "A chip pumping heat out one way"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "混合室中，氦三從濃相進入以氦四為主的稀相需要能量，這份熱量取自周圍，使冷盤降溫。",
-    "en": "In the mixing chamber, moving helium-3 into the helium-4-rich dilute phase takes energy, drawn from the surroundings."
+    "zh": "混合室裡，氦三從濃相穿到稀相需要能量，就從周圍吸熱。常被選的液態氮溫度遠高於這台機器底部，做不到接近絕對零度。",
+    "en": "In the mixing chamber, helium-3 needs energy to cross into the dilute phase and takes it from around. Liquid nitrogen is far too warm to get near absolute zero."
    }
   },
   {
    "q": {
-    "zh": "脈衝管冷凍機主要負責哪一段降溫？",
-    "en": "Which part of the cooldown is mainly the pulse tube's job?"
+    "zh": "超導量子晶片為什麼要放在這麼冷的地方？",
+    "en": "Why must a superconducting quantum chip be kept so cold?"
    },
    "options": [
     {
-     "zh": "預冷 50 K 與 4 K 兩級冷盤",
-     "en": "Cooling the 50 K and 4 K plates"
+     "zh": "熱會擾亂量子位元的狀態",
+     "en": "Heat disturbs the qubit states"
     },
     {
-     "zh": "把混合室直接冷到十毫克耳文以下",
-     "en": "Cooling the mixing chamber below 10 mK"
+     "zh": "冷了以後時脈才能跑更快",
+     "en": "Cold lets the clock run faster"
     },
     {
-     "zh": "替室溫端的控制機櫃做水冷散熱",
-     "en": "Removing heat from room-temperature racks"
+     "zh": "怕晶片發燙燒壞整個機櫃",
+     "en": "A hot chip could burn the racks"
     },
     {
-     "zh": "把晶片傳回的讀取訊號放大",
-     "en": "Amplifying the returning readout signals"
+     "zh": "低溫能讓晶片存更多檔案",
+     "en": "Cold lets a chip store more data"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "兩級脈衝管分別冷卻 50 K 與 4 K 冷盤；更低溫要靠稀釋循環。",
-    "en": "The two stages cool the 50 K and 4 K plates; colder stages rely on the dilution cycle."
+    "zh": "量子位元兩個能階差很小，一點熱就可能讓它自己跳到別的狀態。常見誤解是「怕過熱燒壞」：晶片發熱極少，低溫是為了安靜。",
+    "en": "The two energy levels of a qubit are very close, so a little heat can flip it. The common mistake is overheating: the chip makes little heat; cold brings quiet."
    }
   },
   {
    "q": {
-    "zh": "驅動線上為什麼要在各級冷盤裝衰減器？",
-    "en": "Why are attenuators placed on drive lines at several stages?"
+    "zh": "脈衝管冷凍機在這台機器裡主要負責哪一段？",
+    "en": "Which part of the cooling is the pulse tube mainly responsible for?"
    },
    "options": [
     {
-     "zh": "提高訊號功率，讓脈衝傳得更遠",
-     "en": "To boost power so pulses travel farther"
+     "zh": "把晶片直接冷到 10 mK",
+     "en": "Cooling the chip straight to 10 mK"
     },
     {
-     "zh": "改變訊號頻率，配合晶片設計值",
-     "en": "To shift frequency to match the chip"
+     "zh": "把上層冷盤預冷到 4 K",
+     "en": "Precooling the top plates to 4 K"
     },
     {
-     "zh": "儲存脈衝能量，供下一個閘使用",
-     "en": "To store pulse energy for the next gate"
+     "zh": "幫室溫的控制機櫃散熱",
+     "en": "Cooling the room-temperature racks"
     },
     {
-     "zh": "削弱來自較熱端的熱雜訊光子",
-     "en": "To suppress thermal noise photons from warmer stages"
-    }
-   ],
-   "answer": 3,
-   "why": {
-    "zh": "室溫線路帶著熱雜訊，逐級衰減並就地導熱，可讓到達晶片的雜訊遠低於一個光子。",
-    "en": "Lines carry thermal noise from room temperature; staged attenuation brings it well below one photon at the chip."
-   }
-  },
-  {
-   "q": {
-    "zh": "低溫讀取鏈中，循環器與隔離器的作用是什麼？",
-    "en": "What do circulators and isolators do in the cryogenic readout chain?"
-   },
-   "options": [
-    {
-     "zh": "讓氦氣只沿固定方向循環流動",
-     "en": "Make helium flow in one direction only"
-    },
-    {
-     "zh": "讓微波訊號單向通過，擋住倒灌",
-     "en": "Pass microwaves one way and block backflow"
-    },
-    {
-     "zh": "把微波訊號直接轉成數位資料",
-     "en": "Convert microwaves straight into digital data"
-    },
-    {
-     "zh": "替量子位元定期重新充入能量",
-     "en": "Periodically recharge the qubits with energy"
+     "zh": "把晶片傳回的訊號放大",
+     "en": "Boosting the signals from the chip"
     }
    ],
    "answer": 1,
    "why": {
-    "zh": "它們讓讀取訊號往放大器走，同時阻擋放大器雜訊回到晶片。",
-    "en": "They let readout signals reach the amplifiers while keeping amplifier noise from the chip."
+    "zh": "脈衝管先帶走 50 K 與 4 K 兩層冷盤的熱。常誤選「直接冷到 10 mK」：脈衝管降不到那麼低，最後一段要靠氦三和氦四的稀釋循環。",
+    "en": "The pulse tube removes heat from the 50 K and 4 K plates. It cannot reach 10 mK on its own; that last stretch needs the helium-3 and helium-4 dilution cycle."
    }
   },
   {
    "q": {
-    "zh": "下列哪一項是 T1、T2 兩個時間的正確關係？",
-    "en": "Which statement about T1 and T2 is correct?"
+    "zh": "送訊號到晶片的線路上，為什麼故意裝衰減器削弱訊號？",
+    "en": "Why are attenuators deliberately put on the lines to the chip?"
    },
    "options": [
     {
-     "zh": "T2 一定等於 T1 的四倍以上",
-     "en": "T2 is always at least four times T1"
+     "zh": "讓訊號變強好傳得更遠",
+     "en": "To make signals travel farther"
     },
     {
-     "zh": "T2 不會超過 T1 的兩倍",
-     "en": "T2 cannot exceed twice T1"
+     "zh": "把訊號頻率改成晶片要的",
+     "en": "To shift it to the chip frequency"
     },
     {
-     "zh": "T2 與 T1 永遠是相同的數值",
-     "en": "T2 and T1 are always the same number"
+     "zh": "把熱雜訊跟著一起削弱",
+     "en": "To weaken the heat noise as well"
     },
     {
-     "zh": "T2 只由閘的操作次數決定",
-     "en": "T2 depends only on the number of gates"
+     "zh": "把多的能量存著下次用",
+     "en": "To store spare energy for later"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "why": {
-    "zh": "能量弛豫本身就會破壞相位，所以 T2 ≤ 2·T1；沒有額外去相位時才達到上限。",
-    "en": "Energy relaxation itself destroys phase, so T2 ≤ 2·T1, with equality only without extra dephasing."
+    "zh": "室溫的線路帶著熱雜訊，在各級削弱後雜訊大幅降低，訊號只要一開始送強一點就夠。選「讓訊號變強」是把衰減器和放大器搞反了。",
+    "en": "Warm lines carry heat noise, and weakening at each stage cuts it greatly; the signal just starts stronger. Choosing boost confuses attenuators with amplifiers."
    }
   },
   {
    "q": {
-    "zh": "若各閘錯誤率固定且彼此獨立，電路加深時整體成功率大致如何？",
-    "en": "If gate errors are independent and occur at a fixed rate, how does success change as circuits grow deeper?"
+    "zh": "讀取路線上的循環器和隔離器有什麼作用？",
+    "en": "What do circulators and isolators do on the readout path?"
    },
    "options": [
     {
-     "zh": "維持不變，與閘的數目無關",
-     "en": "It stays flat regardless of gate count"
+     "zh": "讓氦氣固定往同一方向流",
+     "en": "Make helium flow in one direction"
     },
     {
-     "zh": "逐步上升，因為誤差互相抵消",
-     "en": "It rises because errors cancel out"
+     "zh": "把微波直接變成數位資料",
+     "en": "Turn microwaves into digital data"
     },
     {
-     "zh": "只在最後一層才突然降為零",
-     "en": "It drops to zero only at the last layer"
+     "zh": "定期幫量子位元補充能量",
+     "en": "Recharge the qubits now and then"
     },
     {
-     "zh": "隨閘數增加呈指數形式下降",
-     "en": "It falls exponentially with the number of gates"
+     "zh": "讓訊號單向走並擋住雜訊",
+     "en": "Pass signals one way, block noise"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "簡化模型中成功率約為 (1−p) 的閘數次方，閘愈多下降愈多；實際雜訊可能有關聯，僅供估算。",
-    "en": "A simple model gives (1−p) raised to the gate count. Real noise can be correlated, so it is only an estimate."
+    "zh": "它們像單向閘門，讓讀出訊號往放大器走，不讓放大器的雜訊回到晶片。「讓氦氣單向流」是被名字誤導，它們處理的是微波訊號。",
+    "en": "Like one-way gates, they send readout signals to the amplifiers and keep amplifier noise off the chip. They handle microwaves, not helium, despite the name."
    }
   },
   {
    "q": {
-    "zh": "關於氦三在稀釋冷凍機中的使用，哪個說法正確？",
-    "en": "Which statement about helium-3 in dilution refrigerators is correct?"
+    "zh": "量子位元準備好之後，放得越久通常會怎樣？",
+    "en": "After a qubit is prepared, what usually happens the longer it waits?"
    },
    "options": [
     {
-     "zh": "在封閉迴路中循環並回收使用",
-     "en": "It circulates in a closed, recovered loop"
+     "zh": "越穩定而且越不會出錯",
+     "en": "It settles down and errs less often"
     },
     {
-     "zh": "每次降溫後直接排放到大氣中",
-     "en": "It is vented to air after each cooldown"
+     "zh": "越容易忘掉原本的狀態",
+     "en": "It is more likely to lose its state"
     },
     {
-     "zh": "可由一般空氣冷凝大量取得",
-     "en": "It is condensed in bulk from ordinary air"
+     "zh": "自己慢慢修正先前的錯",
+     "en": "It slowly fixes its earlier errors"
     },
     {
-     "zh": "只用來替室溫端儀器做散熱",
-     "en": "It only cools room-temperature instruments"
+     "zh": "狀態不變，跟時間無關",
+     "en": "It stays the same, whatever the time"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "能量會流失、相位會變亂，等越久越可能忘掉，T₁、T₂ 就是描述這個快慢。「跟時間無關」是用硬碟的經驗去想，量子狀態很脆弱。",
+    "en": "Energy leaks and phase scrambles, so waiting loses the state; T1 and T2 measure how fast. “Stays the same” is how a hard drive behaves; quantum states are fragile."
+   }
+  },
+  {
+   "q": {
+    "zh": "每一步出錯機率固定且互不影響時，步驟越多，全部做對的機會？",
+    "en": "With a fixed, independent error chance per step, what happens to an error-free run?"
+   },
+   "options": [
+    {
+     "zh": "不變，跟做幾步沒有關係",
+     "en": "Unchanged for any number of steps"
+    },
+    {
+     "zh": "升高，因為錯誤互相抵消",
+     "en": "Rises, since the errors cancel out"
+    },
+    {
+     "zh": "前面不掉，最後一步歸零",
+     "en": "Flat, then zero at the last step"
+    },
+    {
+     "zh": "每多一步就再打一次折扣",
+     "en": "Each extra step discounts it again"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "簡化模型裡成功機率約是 (1−p) 一直相乘，每多一步就再打一次折。常以為錯誤會互相抵消，實際上沒有糾錯時只會累積。",
+    "en": "In a simple model success is (1−p) multiplied again and again, so every step shaves off more. Errors do not cancel out; without correction they pile up."
+   }
+  },
+  {
+   "q": {
+    "zh": "稀釋冷凍機裡的氦三，為什麼要在密閉管路裡一再循環？",
+    "en": "Why does helium-3 keep circulating in a closed loop?"
+   },
+   "options": [
+    {
+     "zh": "要持續吸熱，而且氦三稀少",
+     "en": "It keeps cooling and is scarce"
+    },
+    {
+     "zh": "氦三有放射性，怕輻射外洩",
+     "en": "It is radioactive and could leak"
+    },
+    {
+     "zh": "氦三碰到空氣就會起火燃燒",
+     "en": "It would catch fire if it met air"
+    },
+    {
+     "zh": "不循環的話機器會冷過頭",
+     "en": "Without flow it would get too cold"
     }
    ],
    "answer": 0,
    "why": {
-    "zh": "氦三稀少，由氣體處理系統在密閉迴路中循環、純化並收存。",
-    "en": "Helium-3 is scarce, so the gas handling system circulates, purifies and stores it in a closed loop."
+    "zh": "混合室靠氦三不斷進入稀相來冷卻，抽出後要淨化再送回；它稀少昂貴，不能排掉。常誤以為有放射性：氦三是穩定的，也不會燃燒。",
+    "en": "Cooling needs helium-3 to keep entering the dilute phase, and it is too scarce and costly to vent. Helium-3 is neither radioactive nor flammable."
    }
   },
   {
    "q": {
-    "zh": "量子金鑰分發（QKD）與後量子密碼（PQC）的差別，哪個正確？",
-    "en": "Which correctly contrasts QKD and PQC?"
+    "zh": "量子金鑰分發（QKD）和後量子密碼（PQC）的差別，哪個正確？",
+    "en": "Which correctly contrasts quantum key distribution (QKD) and PQC?"
    },
    "options": [
     {
      "zh": "兩者都只能在量子電腦上執行",
-     "en": "Both can run only on quantum computers"
+     "en": "Both run only on quantum computers"
     },
     {
-     "zh": "PQC 需要單光子源與專用光纖",
-     "en": "PQC needs single-photon sources and dedicated fibre"
+     "zh": "PQC 需要單光子和專用的光纖",
+     "en": "PQC needs single photons and fiber"
     },
     {
-     "zh": "QKD 靠物理，PQC 靠數學難題",
-     "en": "QKD relies on quantum physics; PQC on hard math"
+     "zh": "QKD 靠物理、PQC 靠數學",
+     "en": "QKD is physics; PQC is hard math"
     },
     {
-     "zh": "QKD 本身就能完成身分驗證",
-     "en": "QKD by itself authenticates the parties"
+     "zh": "QKD 本身就能確認對方的身分",
+     "en": "QKD alone proves who you talk to"
     }
    ],
    "answer": 2,
    "why": {
-    "zh": "QKD 以量子訊號建立金鑰，需要專用設備並另行驗證身分；PQC 是可在一般電腦執行的密碼演算法。",
-    "en": "QKD builds keys with quantum signals, needing special equipment and separate authentication; PQC runs on ordinary computers."
+    "zh": "QKD 用量子訊號建立金鑰，需要專用設備，身分還得另外驗證；PQC 是一般電腦就能跑的新密碼。名字有「量子」不代表要量子電腦。",
+    "en": "QKD builds keys with quantum signals, needs special gear and still needs separate identity checks. PQC is new math that runs on ordinary computers."
    }
   },
   {
    "q": {
-    "zh": "量子退火與閘模型量子電腦的關係，下列何者正確？",
-    "en": "How does quantum annealing relate to gate-based quantum computing?"
+    "zh": "超導量子晶片外面，為什麼要加磁屏蔽和紅外線濾波？",
+    "en": "Why add magnetic shielding and infrared filters around the chip?"
    },
    "options": [
     {
-     "zh": "只是同一種機器的兩個商品名稱",
-     "en": "They are two brand names for one machine"
+     "zh": "增加重量，避免晶片跟著晃",
+     "en": "Add weight so it will not shake"
     },
     {
-     "zh": "退火是冷凍機回到室溫的過程",
-     "en": "Annealing is the cryostat warming back up"
+     "zh": "讓晶片在室溫也保持超導",
+     "en": "Keep it superconducting when warm"
     },
     {
-     "zh": "兩者都靠依序執行通用量子閘",
-     "en": "Both run sequences of universal quantum gates"
+     "zh": "把多餘微波變成電給晶片",
+     "en": "Turn spare microwaves into power"
     },
     {
-     "zh": "退火是另一模型，用於找低能量解",
-     "en": "Annealing is a separate model seeking low-energy solutions"
+     "zh": "減少干擾，狀態別太快流失",
+     "en": "Cut disturbances so states last"
     }
    ],
    "answer": 3,
    "why": {
-    "zh": "量子退火讓系統演化到問題的低能量狀態，常用於最佳化與取樣，不是逐一執行量子閘。",
-    "en": "Annealing evolves a system toward low-energy states for optimisation and sampling rather than running gates one by one."
-   }
-  },
-  {
-   "q": {
-    "zh": "超導量子晶片外為何要加磁屏蔽與紅外線濾波？",
-    "en": "Why add magnetic shielding and infrared filtering around a superconducting chip?"
-   },
-   "options": [
-    {
-     "zh": "減少干擾，避免量子狀態太快流失",
-     "en": "To reduce disturbances that erode quantum states"
-    },
-    {
-     "zh": "增加晶片重量，避免它隨泵浦晃動",
-     "en": "To add weight so pumps cannot shake it"
-    },
-    {
-     "zh": "讓晶片在室溫下也能維持超導",
-     "en": "To keep it superconducting at room temperature"
-    },
-    {
-     "zh": "把多餘微波轉成電力供晶片使用",
-     "en": "To turn spare microwaves into chip power"
-    }
-   ],
-   "answer": 0,
-   "why": {
-    "zh": "磁場起伏與紅外光會造成去相干與能量損失，屏蔽與濾波可降低影響。",
-    "en": "Magnetic fluctuations and infrared light cause decoherence and energy loss, which shielding and filtering reduce."
+    "zh": "磁場起伏和紅外光會讓量子位元提早失去狀態或吸收能量。常誤選「室溫超導」：屏蔽不會提高超導溫度，晶片照樣要冷到極低溫。",
+    "en": "Magnetic ripples and infrared light make qubits lose their state early. Shielding does not raise the superconducting temperature; the chip still has to be very cold."
    }
   }
  ],
@@ -2122,9 +2158,13 @@
     "en": "Qubit"
    },
    "def": {
-    "zh": "量子資訊的基本單位，可處於 0 與 1 的疊加態，量測時得到其中一個結果。",
-    "en": "The basic unit of quantum information; it can be in a superposition of 0 and 1 and yields one of them when measured."
-   }
+    "zh": "量子電腦的基本單位，可以是 0 與 1 的組合（疊加），量的時候只得到其中一個。",
+    "en": "The basic unit of a quantum computer. It can be a blend (superposition) of 0 and 1, and measuring gives just one."
+   },
+   "alias": [
+    "qubit",
+    "qubits"
+   ]
   },
   {
    "term": {
@@ -2132,8 +2172,8 @@
     "en": "Superposition"
    },
    "def": {
-    "zh": "量子狀態同時含有多個基底成分的性質，各成分帶有振幅與相位。",
-    "en": "The property of a state containing several basis components, each with an amplitude and phase."
+    "zh": "量子狀態同時含有多種可能的成分，各有大小與相位。",
+    "en": "A state holding several possibilities at once, each with a size and a phase."
    }
   },
   {
@@ -2154,7 +2194,12 @@
    "def": {
     "zh": "改變量子位元狀態的基本操作，超導系統中常以微波脈衝實現。",
     "en": "A basic operation on qubit states, often implemented with microwave pulses in superconducting systems."
-   }
+   },
+   "alias": [
+    "閘錯誤",
+    "quantum gate",
+    "gates"
+   ]
   },
   {
    "term": {
@@ -2168,23 +2213,29 @@
   },
   {
    "term": {
-    "zh": "T1",
-    "en": "T1"
+    "zh": "T1（能量弛豫時間）",
+    "en": "T1 (energy relaxation time)"
    },
    "def": {
-    "zh": "能量弛豫時間，激發態衰減回基態的特徵時間。",
-    "en": "Energy relaxation time: the characteristic time for the excited state to decay to the ground state."
-   }
+    "zh": "量子位元能量能撐多久：激發態掉回基態的時間尺度。",
+    "en": "How long a qubit keeps its energy before the excited state decays to the ground state."
+   },
+   "alias": [
+    "T₁"
+   ]
   },
   {
    "term": {
-    "zh": "T2",
-    "en": "T2"
+    "zh": "T2（相位相干時間）",
+    "en": "T2 (phase coherence time)"
    },
    "def": {
-    "zh": "相位相干時間，疊加態保有相位關係的特徵時間，上限為 2·T1。",
-    "en": "Coherence time: how long a superposition keeps its phase relation; bounded by 2·T1."
-   }
+    "zh": "疊加中的相位關係能維持多久，最多是 T1 的兩倍。",
+    "en": "How long a superposition keeps its phase relation; at most twice T1."
+   },
+   "alias": [
+    "T₂"
+   ]
   },
   {
    "term": {
@@ -2229,12 +2280,17 @@
   {
    "term": {
     "zh": "毫克耳文（mK）",
-    "en": "Millikelvin (mK)"
+    "en": "mK (millikelvin)"
    },
    "def": {
-    "zh": "千分之一克耳文；絕對零度為 0 K，約等於攝氏零下 273.15 度。",
+    "zh": "千分之一克耳文；絕對零度是 0 K，約為攝氏零下 273.15 度。",
     "en": "One thousandth of a kelvin; absolute zero is 0 K, about −273.15 °C."
-   }
+   },
+   "alias": [
+    "mK",
+    "millikelvin",
+    "毫克耳文"
+   ]
   },
   {
    "term": {
@@ -2293,27 +2349,266 @@
    },
    "def": {
     "zh": "讓量子系統演化到問題的低能量狀態，用於最佳化與取樣的運算方式。",
-    "en": "Computing by evolving a quantum system toward low-energy states, used for optimisation and sampling."
+    "en": "Computing by evolving a quantum system toward low-energy states, used for optimization and sampling."
    }
   },
   {
    "term": {
     "zh": "量子金鑰分發（QKD）",
-    "en": "Quantum key distribution (QKD)"
+    "en": "QKD (quantum key distribution)"
    },
    "def": {
     "zh": "以量子態傳送建立共享金鑰，竊聽會留下可偵測的擾動；身分驗證須另外處理。",
     "en": "Creating a shared key with quantum states so eavesdropping leaves detectable disturbance; authentication is handled separately."
-   }
+   },
+   "alias": [
+    "QKD",
+    "量子金鑰分發",
+    "quantum key distribution"
+   ]
   },
   {
    "term": {
     "zh": "後量子密碼（PQC）",
-    "en": "Post-quantum cryptography (PQC)"
+    "en": "PQC (post-quantum cryptography)"
    },
    "def": {
     "zh": "設計來抵抗量子電腦攻擊、可在一般電腦上執行的密碼演算法。",
     "en": "Cryptographic algorithms designed to resist quantum attacks while running on ordinary computers."
+   },
+   "alias": [
+    "PQC",
+    "後量子密碼",
+    "後量子",
+    "post-quantum"
+   ]
+  },
+  {
+   "term": {
+    "zh": "相干（去相干）",
+    "en": "Coherence (decoherence)"
+   },
+   "def": {
+    "zh": "量子位元保持可用量子狀態的能力；被環境干擾而流失叫去相干。",
+    "en": "A qubit’s ability to keep its quantum state; losing it to the environment is decoherence."
+   },
+   "alias": [
+    "相干",
+    "去相干",
+    "coherence",
+    "decoherence"
+   ]
+  },
+  {
+   "term": {
+    "zh": "相位",
+    "en": "Relative phase"
+   },
+   "def": {
+    "zh": "波走到週期的哪個位置；在量子位元裡，指疊加中 0 和 1 兩個成分之間的步調關係。",
+    "en": "Where a wave is in its cycle; for a qubit, the timing between the 0 and 1 parts of a superposition."
+   }
+  },
+  {
+   "term": {
+    "zh": "冷盤",
+    "en": "Cold stage (plate)"
+   },
+   "def": {
+    "zh": "冷凍機裡一層層的金屬圓盤，各自維持在不同低溫。",
+    "en": "Stacked metal plates inside the refrigerator, each held at a different low temperature."
+   },
+   "alias": [
+    "cold plate",
+    "cold stage"
+   ]
+  },
+  {
+   "term": {
+    "zh": "脈衝管冷凍機",
+    "en": "Pulse tube cooler"
+   },
+   "def": {
+    "zh": "靠氦氣反覆壓縮與膨脹來製冷，把系統預冷到約 4 K。",
+    "en": "A cooler that compresses and expands helium to precool the system to about 4 K."
+   },
+   "alias": [
+    "脈衝管",
+    "pulse tube"
+   ]
+  },
+  {
+   "term": {
+    "zh": "氦三",
+    "en": "Helium-3"
+   },
+   "def": {
+    "zh": "氦的稀有同位素，和氦四混合後可製造極低溫。",
+    "en": "A rare helium isotope that, mixed with helium-4, produces extreme cold."
+   },
+   "alias": [
+    "helium-3"
+   ]
+  },
+  {
+   "term": {
+    "zh": "相界面",
+    "en": "Phase boundary"
+   },
+   "def": {
+    "zh": "氦三較多和較少的兩層液體之間的交界。",
+    "en": "The boundary between the helium-3-rich layer and the dilute layer."
+   }
+  },
+  {
+   "term": {
+    "zh": "邏輯量子位元",
+    "en": "Logical qubit"
+   },
+   "def": {
+    "zh": "用許多實體量子位元合力組成、能偵測並修正錯誤的一個位元。",
+    "en": "One error-correctable qubit built from many physical qubits."
+   }
+  },
+  {
+   "term": {
+    "zh": "微波",
+    "en": "Microwave"
+   },
+   "def": {
+    "zh": "頻率比可見光低得多的電磁波，用來操作超導量子位元。",
+    "en": "Radio waves of very high frequency, used to control superconducting qubits."
+   }
+  },
+  {
+   "term": {
+    "zh": "同軸線",
+    "en": "Coaxial cable"
+   },
+   "def": {
+    "zh": "中心導體外包著絕緣層與金屬屏蔽的訊號線。",
+    "en": "A cable with a center wire inside insulation and a metal shield."
+   },
+   "alias": [
+    "coax"
+   ]
+  },
+  {
+   "term": {
+    "zh": "HEMT（高電子遷移率電晶體）",
+    "en": "HEMT (high-electron-mobility transistor)"
+   },
+   "def": {
+    "zh": "一種雜訊很低的電晶體，常做成低溫放大器。",
+    "en": "A very low-noise transistor often used in cryogenic amplifiers."
+   },
+   "alias": [
+    "HEMT"
+   ]
+  },
+  {
+   "term": {
+    "zh": "參數放大器",
+    "en": "Parametric amplifier"
+   },
+   "def": {
+    "zh": "雜訊很小的超導放大器，放在最冷的一級先放大訊號。",
+    "en": "A very quiet superconducting amplifier placed at the coldest stage."
+   },
+   "alias": [
+    "TWPA",
+    "行波參數放大器"
+   ]
+  },
+  {
+   "term": {
+    "zh": "循環器與隔離器",
+    "en": "Circulator and isolator"
+   },
+   "def": {
+    "zh": "讓微波訊號只照固定方向走的元件。",
+    "en": "Parts that let microwaves travel only in set directions."
+   },
+   "alias": [
+    "循環器",
+    "隔離器",
+    "circulators",
+    "isolators",
+    "circulator",
+    "isolator"
+   ]
+  },
+  {
+   "term": {
+    "zh": "熱交換器",
+    "en": "Heat exchanger"
+   },
+   "def": {
+    "zh": "讓冷、熱兩股流體隔著壁交換熱量的元件。",
+    "en": "A part that passes heat between warm and cold flows without mixing them."
+   }
+  },
+  {
+   "term": {
+    "zh": "隔熱屏",
+    "en": "Radiation shield"
+   },
+   "def": {
+    "zh": "擋住較熱表面熱輻射的金屬罩。",
+    "en": "A metal shell that blocks heat radiation from warmer surfaces."
+   },
+   "alias": [
+    "radiation shields",
+    "thermal shield"
+   ]
+  },
+  {
+   "term": {
+    "zh": "公開金鑰密碼",
+    "en": "Public-key cryptography"
+   },
+   "def": {
+    "zh": "用公開的鑰匙加密、私下的鑰匙解開的密碼方式，網路安全常用。",
+    "en": "Encrypting with a public key and unlocking with a private one, common online."
+   },
+   "alias": [
+    "公鑰密碼",
+    "public-key"
+   ]
+  },
+  {
+   "term": {
+    "zh": "NIST",
+    "en": "NIST (National Institute of Standards and Technology)"
+   },
+   "def": {
+    "zh": "美國國家標準與技術研究院，制定密碼等技術標準。",
+    "en": "The US agency that sets standards, including those for cryptography."
+   }
+  },
+  {
+   "term": {
+    "zh": "交換閘（SWAP）",
+    "en": "SWAP gate"
+   },
+   "def": {
+    "zh": "把兩個量子位元的狀態互換的操作。",
+    "en": "An operation that exchanges the states of two qubits."
+   },
+   "alias": [
+    "交換閘",
+    "SWAP",
+    "swap gates"
+   ]
+  },
+  {
+   "term": {
+    "zh": "錯誤緩解",
+    "en": "Error mitigation"
+   },
+   "def": {
+    "zh": "不增加量子位元，靠重複實驗與資料處理減少錯誤影響。",
+    "en": "Reducing the effect of errors through repeats and data processing, without extra qubits."
    }
   }
  ],
@@ -2390,8 +2685,8 @@
     "en": "Taiwan's quantum platforms"
    },
    "text": {
-    "zh": "量子國家計畫第二期於 2026 年 3 月啟動；中研院 2026 年 1 月發表 20 量子位元超導量子電腦。中央社 2026 年 7 月報導，國網中心量子電腦預計次年完成建置。",
-    "en": "The second phase of Taiwan's national quantum programme began in March 2026, and Academia Sinica unveiled a 20-qubit machine in January 2026. In July 2026 CNA reported the NCHC quantum computer was expected the following year."
+    "zh": "量子國家計畫第二期於 2026 年 3 月啟動；中研院 2026 年 1 月發表 20 量子位元超導量子電腦。中央社 2026 年 7 月報導，國網中心量子電腦預計 2027 年完成建置。",
+    "en": "The second phase of Taiwan's national quantum program began in March 2026, and Academia Sinica unveiled a 20-qubit machine in January 2026. In July 2026 CNA reported the NCHC quantum computer was expected in 2027."
    },
    "src": [
     "s5",
@@ -2843,6 +3138,18 @@
    "title": "對抗量子電腦 金管會指引助金融業推動新加密機制",
    "publisher": "中央社",
    "url": "https://www.cna.com.tw/news/afe/202606180393.aspx",
+   "checked": "2026-12-27"
+  },
+  "s75": {
+   "title": "Quantum Computing Explained",
+   "publisher": "NIST",
+   "url": "https://www.nist.gov/quantum-information-science/quantum-computing-explained",
+   "checked": "2026-12-27"
+  },
+  "s76": {
+   "title": "Cosmology: The Present (CMB at 2.725 K)",
+   "publisher": "NASA Goddard",
+   "url": "https://asd.gsfc.nasa.gov/archive/mather/cosmology/present.html",
    "checked": "2026-12-27"
   }
  }

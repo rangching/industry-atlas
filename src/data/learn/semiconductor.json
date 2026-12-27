@@ -1,0 +1,316 @@
+{
+ "slug": "semiconductor",
+ "goals": [
+  {
+   "zh": "說得出 EUV 光從雷射到晶圓經過哪些步驟，為什麼要抽真空、用反射鏡",
+   "en": "Trace EUV light from the laser to the wafer, and say why it needs vacuum and mirrors"
+  },
+  {
+   "zh": "用波長和鏡頭開口說明，線條為什麼能印得更細",
+   "en": "Use wavelength and lens opening to explain how lines get finer"
+  },
+  {
+   "zh": "說出一顆晶片從設計到封裝會經過哪幾類公司",
+   "en": "Name the kinds of companies a chip passes through, from design to packaging"
+  }
+ ],
+ "life": {
+  "zh": "你手機裡的晶片，是用光把電路一層層「印」在矽片上做出來的。眼前這台 EUV 微影機（曝光機），負責印最細的那幾層。",
+  "en": "The chips in your phone are made by printing circuits onto silicon with light, layer by layer. This EUV machine prints the finest layers."
+ },
+ "plain": {
+  "drive-laser": {
+   "zh": "替機器造光提供能量。它把一道很弱的雷射一級一級放大，像接力加油，最後強到能把金屬錫滴瞬間變成發光的電漿。",
+   "en": "It supplies the energy for making the light. It boosts a weak laser pulse stage by stage until it can turn a drop of tin into glowing plasma."
+  },
+  "tin-source": {
+   "zh": "這裡負責「點燈」。機器噴出一顆顆比頭髮還細的錫滴，雷射先把它打扁，再打一次，讓它發出眼睛看不見的極紫外光。",
+   "en": "This is where the light is lit. The machine fires tin droplets thinner than a hair. A laser first flattens each one, then hits it again so it gives off light our eyes cannot see."
+  },
+  "collector": {
+   "zh": "像手電筒燈泡後面的反光碗。錫滴的光往四面八方散開，這面大鏡子把光收回來，集中送往同一個方向。",
+   "en": "Like the reflector bowl behind a flashlight bulb. Light from the tin scatters in all directions, and this large mirror gathers it into one beam."
+  },
+  "illuminator": {
+   "zh": "把光整理得又均勻又整齊。如果光一邊亮一邊暗，印出來的線條就會有粗有細。",
+   "en": "It evens out the light. If one side were brighter than the other, the printed lines would come out uneven."
+  },
+  "reticle-stage": {
+   "zh": "光罩就像照片的底片，上面有要印的電路圖。載台帶著它快速來回移動；新型機台一次只能印一半的範圍，所以要跑得更快。",
+   "en": "The reticle is like a photo negative carrying the circuit. This stage moves it quickly back and forth. Newer tools print only half the area per shot, so it must move even faster."
+  },
+  "projection": {
+   "zh": "一組反射鏡把光罩上的圖案縮小後印到晶圓上。透鏡會把這種光吸掉，所以只能用鏡子。鏡組收光的開口越大，線就越細。",
+   "en": "A set of mirrors shrinks the pattern onto the wafer. Lenses would soak up this light, so only mirrors work. The wider the opening that gathers light, the finer the lines."
+  },
+  "wafer-stage": {
+   "zh": "載著晶圓的平台有兩個，一個在曝光時，另一個先量好下一片。就像兩個砧板輪流用，廚師不用停下來等。",
+   "en": "There are two platforms for wafers. While one is being exposed, the other measures the next wafer, like a cook alternating between two cutting boards."
+  },
+  "vacuum": {
+   "zh": "EUV 光連空氣都會吸收，所以整條光走的路都要把空氣抽掉。這個大箱子負責維持沒有空氣的環境。",
+   "en": "Even air absorbs EUV light, so the air has to be pumped out of the whole light path. This large chamber keeps it that way."
+  },
+  "wafer-handler": {
+   "zh": "自動把晶圓送進送出的機械手臂，像工廠裡的專屬送件員。全程不用人手碰，才不會沾到灰塵。",
+   "en": "A robot arm that moves wafers in and out, like a dedicated courier inside the machine. No human hand touches them, which keeps dust away."
+  },
+  "bay-litho": {
+   "zh": "晶圓廠裡「印電路圖」的區域。先塗上一層感光材料，再照光、顯影，很像沖洗底片。",
+   "en": "The area where circuit patterns are printed. A light-sensitive coating goes on, then the wafer is exposed and developed, much like photographic film."
+  },
+  "bay-etch": {
+   "zh": "上一站只是把圖案印在表面，這一站才真的刻下去。沒有被保護的地方會被電漿或化學液移除。",
+   "en": "The last step only printed the pattern on the surface. Here it is actually carved in, as plasma or chemicals remove whatever is not protected."
+  },
+  "bay-depo": {
+   "zh": "替晶圓加上很薄的新材料，像在蛋糕上抹奶油。有一種做法每一輪只長一層原子，重複幾輪就決定厚度。",
+   "en": "It adds very thin new layers to the wafer, like icing a cake. In one method each round grows just one layer of atoms, so the number of rounds sets the thickness."
+  },
+  "bay-cmp": {
+   "zh": "一層一層往上疊，表面會高低不平。這裡把它磨平、洗乾淨，下一層才印得準。",
+   "en": "Stacking layers leaves the surface bumpy. Here it is polished flat and cleaned so the next layer prints accurately."
+  },
+  "bay-metro": {
+   "zh": "工廠的檢查站。用光和電子束量線寬、找缺陷，早點發現問題，就能少報廢幾片晶圓。",
+   "en": "The factory’s checkpoint. Light and electron beams measure line widths and find defects early, so fewer wafers are wasted."
+  },
+  "amhs": {
+   "zh": "天花板上的無人小車，沿著軌道把裝晶圓的盒子送到下一台機器。晶圓要往返很多次，這樣搬比人推車乾淨又省地。",
+   "en": "Driverless carts on ceiling tracks carry boxes of wafers to the next machine. Wafers make many trips, and this is cleaner and saves more floor than people pushing carts."
+  },
+  "subfab": {
+   "zh": "藏在無塵室樓下的「機房」。真空幫浦和廢氣處理設備都在這裡，讓樓上保持乾淨安靜。",
+   "en": "The plant room hidden below the cleanroom. Vacuum pumps and exhaust treatment run here so the floor above stays clean."
+  },
+  "packaging-line": {
+   "zh": "把運算晶片和記憶體緊緊靠在一起，裝成一大顆。距離越近，資料往返越快也越省電。",
+   "en": "Compute chips and memory are placed side by side in one package. The closer they sit, the faster and more efficiently data moves."
+  },
+  "final-test": {
+   "zh": "出貨前的考試。機器讓每顆晶片通電「作答」，逐項檢查功能，不合格的就挑掉。",
+   "en": "The exam before shipping. Machines power up every chip, check its functions one by one and remove the ones that fail."
+  }
+ },
+ "basic": [
+  0,
+  1,
+  2
+ ],
+ "predict": [
+  {
+   "q": {
+    "zh": "要印 40 奈米的線，光源從 ArF 浸潤式（193 奈米）換成 EUV（13.5 奈米），成像對比會怎麼變？",
+    "en": "To print 40 nm lines, you switch the light from ArF immersion (193 nm) to EUV (13.5 nm). What happens to image contrast?"
+   },
+   "options": [
+    {
+     "zh": "大幅變低，線條更糊",
+     "en": "It drops a lot and lines blur"
+    },
+    {
+     "zh": "差不多，看不出差別",
+     "en": "It stays about the same"
+    },
+    {
+     "zh": "大幅變高，線條清楚",
+     "en": "It rises a lot and lines sharpen"
+    }
+   ],
+   "answer": 2,
+   "from": {
+    "sid": "arfi",
+    "na": 1.35,
+    "hp": 40
+   },
+   "to": {
+    "sid": "euv",
+    "na": 0.33,
+    "hp": 40
+   },
+   "change": {
+    "zh": "ArF 浸潤式 → EUV",
+    "en": "ArF immersion → EUV"
+   },
+   "watch": 2,
+   "expect": [
+    8,
+    30
+   ],
+   "why": {
+    "zh": "波長越短，越能分得出細線。EUV 的波長不到 ArF 的十分之一，所以鏡頭開口比較小，對比仍然高很多。",
+    "en": "Shorter wavelengths can separate finer lines. EUV is less than a tenth of the ArF wavelength, so contrast is far higher even with a smaller lens opening."
+   }
+  },
+  {
+   "q": {
+    "zh": "光源不變，把鏡頭開口（NA）從 0.33 放大到 0.55，單次曝光能印的最細線寬會怎麼變？",
+    "en": "Keep the same light and widen the lens opening (NA) from 0.33 to 0.55. What happens to the finest line one exposure can print?"
+   },
+   "options": [
+    {
+     "zh": "變細，大約剩六成",
+     "en": "Finer, about 60% as wide"
+    },
+    {
+     "zh": "變粗，大約多六成",
+     "en": "Coarser, about 60% wider"
+    },
+    {
+     "zh": "不變，只和波長有關",
+     "en": "Same; only wavelength matters"
+    }
+   ],
+   "answer": 0,
+   "from": {
+    "sid": "euv",
+    "na": 0.33,
+    "hp": 16
+   },
+   "to": {
+    "sid": "euv",
+    "na": 0.55,
+    "hp": 16
+   },
+   "change": {
+    "zh": "NA 0.33 → 0.55",
+    "en": "NA 0.33 → 0.55"
+   },
+   "watch": 0,
+   "expect": [
+    0.55,
+    0.65
+   ],
+   "why": {
+    "zh": "極限線寬＝0.25 × 波長 ÷ NA。開口變大 1.67 倍，極限線寬就縮成 0.6 倍。",
+    "en": "Finest line = 0.25 × wavelength ÷ NA. Opening up by 1.67 times shrinks the limit to 0.6 times."
+   }
+  },
+  {
+   "q": {
+    "zh": "鏡頭開口變大有沒有代價？看看景深（對焦容許的上下誤差）會怎麼變。",
+    "en": "Is there a price for a wider opening? Watch the depth of focus, the height error the focus can tolerate."
+   },
+   "options": [
+    {
+     "zh": "變深，更容易對焦",
+     "en": "Deeper, easier to focus"
+    },
+    {
+     "zh": "變淺，更難對焦",
+     "en": "Shallower, harder to focus"
+    },
+    {
+     "zh": "不變，和開口無關",
+     "en": "Same, whatever the opening"
+    }
+   ],
+   "answer": 1,
+   "from": {
+    "sid": "euv",
+    "na": 0.33,
+    "hp": 16
+   },
+   "to": {
+    "sid": "euv",
+    "na": 0.55,
+    "hp": 16
+   },
+   "change": {
+    "zh": "NA 0.33 → 0.55",
+    "en": "NA 0.33 → 0.55"
+   },
+   "watch": 3,
+   "expect": [
+    0.3,
+    0.42
+   ],
+   "why": {
+    "zh": "景深和 NA 的平方成反比，開口放大到 1.67 倍，景深只剩約三分之一。線印得更細，晶圓就要更平、對焦要更準。",
+    "en": "Depth of focus falls with the square of NA, so a 1.67 times wider opening leaves about a third. Finer lines demand a flatter wafer and more exact focus."
+   }
+  }
+ ],
+ "review": [
+  "vacuum",
+  "tin-source",
+  "projection",
+  "projection",
+  "reticle-stage",
+  "wafer-stage",
+  "bay-depo",
+  "bay-cmp",
+  "amhs",
+  "packaging-line"
+ ],
+ "myths": [
+  {
+   "say": {
+    "zh": "晶片是用很細的刀刻出來的。",
+    "en": "Chips are carved with a very fine blade."
+   },
+   "fact": {
+    "zh": "圖案是用光印到感光材料上，再用化學方法移除沒被保護的部分（蝕刻），沒有刀具去刻線路。",
+    "en": "Patterns are printed with light into a sensitive coating, then chemical processes remove the unprotected parts (etching). No blade cuts the circuit."
+   },
+   "src": [
+    "b14"
+   ]
+  },
+  {
+   "say": {
+    "zh": "有了 EUV，舊的曝光機就沒用了。",
+    "en": "EUV made older scanners obsolete."
+   },
+   "fact": {
+    "zh": "一顆晶片有很多層，只有最精細的幾層需要 EUV，其他層仍用 DUV 機台印。",
+    "en": "A chip has many layers. Only the finest ones need EUV, and DUV machines still print the rest."
+   },
+   "src": [
+    "b2"
+   ]
+  }
+ ],
+ "discuss": [
+  {
+   "q": {
+    "zh": "一台曝光機要靠不只一個國家的公司合作才做得出來。這對臺灣是優勢還是風險？",
+    "en": "A scanner depends on companies in more than one country. Is that a strength or a risk for Taiwan?"
+   },
+   "hint": {
+    "zh": "優勢可以談分工與專精，風險可以談斷料、管制與替代時間。到「公司圖譜」數一數，設備這一層有哪些國家的公司，拿來當證據。",
+    "en": "For strengths, think of specialization; for risks, think of supply cuts, export rules and how long a replacement takes. Count the countries in the equipment layer of the company map as evidence."
+   },
+   "src": [
+    "b11"
+   ]
+  },
+  {
+   "q": {
+    "zh": "如果你是工廠主管，會把所有產品都改用最先進的 EUV 嗎？",
+    "en": "If you ran a fab, would you move every product to the most advanced EUV?"
+   },
+   "hint": {
+    "zh": "想想哪些產品真的需要最細的線，哪些更在意價格與穩定。實驗裡把線寬拉到 100 奈米，看看舊光源夠不夠用。",
+    "en": "Ask which products truly need the finest lines and which care more about cost and stability. Set the line width to 100 nm in the experiment and see whether older light is enough."
+   },
+   "src": [
+    "b2"
+   ]
+  }
+ ],
+ "recap": [
+  {
+   "zh": "晶片的電路是用光一層層印出來的，不是用刀刻的。",
+   "en": "A chip’s circuits are printed with light, layer by layer, not carved with a blade."
+  },
+  {
+   "zh": "光的波長越短、鏡頭開口越大，線條就能印得越細。",
+   "en": "Shorter wavelengths and wider lens openings print finer lines."
+  },
+  {
+   "zh": "一座晶圓廠要靠設備、材料、設計、封裝測試等許多公司分工。",
+   "en": "A fab depends on many kinds of companies: equipment, materials, design, packaging and test."
+  }
+ ]
+}
