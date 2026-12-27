@@ -1,0 +1,22 @@
+import type { Bi, Pavilion } from '../schema'
+
+export type PavilionEntry = {
+  slug: string; ready: boolean; name: Bi; machine: Bi; campus: Bi; lab: Bi
+  load?: () => Promise<{ default: Pavilion }>
+}
+const b = (zh: string, en: string): Bi => ({ zh, en })
+
+/** 館別登錄表：新增一館＝補 <slug>.json、3D 模組（src/three/pavilions/registry.ts），再把 ready 改成 true */
+export const PAVILIONS: PavilionEntry[] = [
+  { slug: 'semiconductor', ready: true, name: b('半導體', 'Semiconductors'), machine: b('EUV 微影機', 'EUV scanner'), campus: b('晶圓廠', 'Wafer fab'), lab: b('解析度實驗', 'Resolution lab'), load: () => import('./semiconductor.json') as never },
+  { slug: 'ai-server', ready: false, name: b('AI 伺服器', 'AI servers'), machine: b('液冷機櫃', 'Liquid-cooled rack'), campus: b('資料中心', 'Data center'), lab: b('冷卻流量', 'Cooling flow') },
+  { slug: 'optical', ready: false, name: b('光通訊', 'Optical links'), machine: b('光模組', 'Optical module'), campus: b('光模組廠', 'Module factory'), lab: b('鏈路預算', 'Link budget') },
+  { slug: 'grid-power', ready: false, name: b('重電電網', 'Grid power'), machine: b('電力變壓器', 'Power transformer'), campus: b('變電所', 'Substation'), lab: b('線路損耗', 'Line loss') },
+  { slug: 'humanoid-robot', ready: false, name: b('人形機器人', 'Humanoid robots'), machine: b('全身關節', 'Joints and actuators'), campus: b('組裝測試場', 'Assembly hall'), lab: b('減速比', 'Gear ratio') },
+  { slug: 'leo-satellite', ready: false, name: b('低軌衛星', 'LEO satellites'), machine: b('通訊衛星', 'Comms satellite'), campus: b('發射與地面站', 'Launch and ground'), lab: b('軌道延遲', 'Orbit latency') },
+  { slug: 'drone', ready: false, name: b('無人機', 'Drones'), machine: b('多旋翼機', 'Multirotor'), campus: b('製造試飛場', 'Build and flight range'), lab: b('滯空時間', 'Endurance') },
+  { slug: 'quantum', ready: false, name: b('量子計算', 'Quantum computing'), machine: b('稀釋冷凍機', 'Dilution refrigerator'), campus: b('量子運算中心', 'Quantum center'), lab: b('閘錯誤率', 'Gate errors') },
+  { slug: 'defense', ready: false, name: b('軍工國防', 'Defense'), machine: b('教練機與引擎', 'Trainer jet and engine'), campus: b('航太與造船', 'Aerospace and shipyard'), lab: b('雷達距離', 'Radar range') },
+  { slug: 'biomedical', ready: false, name: b('生技醫療', 'Biomedical'), machine: b('生物反應器', 'Bioreactor'), campus: b('生技園區', 'Biotech park'), lab: b('血中濃度', 'Drug concentration') },
+]
+export const entryOf = (slug: string) => PAVILIONS.find(p => p.slug === slug)

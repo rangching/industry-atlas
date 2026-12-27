@@ -1,0 +1,1753 @@
+{
+ "title": {
+  "zh": "半導體館",
+  "en": "Semiconductor Pavilion"
+ },
+ "tagline": {
+  "zh": "一顆晶片，從設計圖走到你手上的裝置",
+  "en": "How a chip travels from design file to the device in your hand"
+ },
+ "intro": {
+  "zh": "半導體產業分工很細：有人畫電路、有人造機台、有人供材料，晶圓廠把圖案一層層做到矽晶圓上，封測廠再切割、封裝與檢驗。臺灣在晶圓代工與封測環節聚集大量公司，也與歐美日韓的設備、材料、軟體供應商緊密相連。本館依生產順序分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Chipmaking is finely divided: some draw circuits, some build tools, some supply materials; fabs pattern silicon layer by layer, and packaging and test firms cut, assemble and check the result. Taiwan hosts many foundry, packaging and test companies, closely tied to equipment, materials and software suppliers in the US, Europe, Japan and Korea. This pavilion walks through seven layers in production order. It is educational and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "design",
+   "name": {
+    "zh": "設計、IP 與 EDA",
+    "en": "Design, IP and EDA"
+   },
+   "summary": {
+    "zh": "晶片在進晶圓廠之前，要先決定功能與電路。這一層包含推出自有晶片的設計公司、提供現成電路模組與代客設計的業者，以及設計時必備的自動化軟體。",
+    "en": "Before a chip reaches a fab, its functions and circuits have to be defined. This layer covers chip designers, suppliers of reusable circuit blocks and custom design services, and the design software they rely on."
+   },
+   "segments": [
+    {
+     "id": "ic-design",
+     "name": {
+      "zh": "IC 設計",
+      "en": "Fabless chip design"
+     },
+     "note": {
+      "zh": "自行定義與設計晶片，製造多半委託晶圓代工與封測廠。",
+      "en": "Companies that define and design their own chips and typically outsource manufacturing, packaging and test."
+     },
+     "companies": [
+      {
+       "id": "2454",
+       "role": {
+        "zh": "設計手機、車用、物聯網與資料中心等用途的晶片",
+        "en": "Designs chips for mobile, automotive, IoT and data-center uses"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "2379",
+       "role": {
+        "zh": "設計網通、電腦周邊與多媒體應用的晶片",
+        "en": "Designs ICs for networking, PC peripherals and multimedia"
+       },
+       "src": [
+        "a2"
+       ]
+      },
+      {
+       "id": "3034",
+       "role": {
+        "zh": "設計顯示器驅動晶片與影音多媒體系統單晶片",
+        "en": "Designs display driver ICs and multimedia system-on-chips"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "NVDA",
+       "role": {
+        "zh": "發展加速運算與繪圖技術的晶片與軟體平台",
+        "en": "Develops chips and platforms for accelerated computing and graphics"
+       },
+       "src": [
+        "a4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ip-asic",
+     "name": {
+      "zh": "矽智財與客製化晶片服務",
+      "en": "Silicon IP and ASIC services"
+     },
+     "note": {
+      "zh": "矽智財是可重複授權使用的電路設計；ASIC 服務則協助客戶把專用晶片做出來。",
+      "en": "Silicon IP is circuit design licensed for reuse; ASIC service firms help customers turn a custom chip into silicon."
+     },
+     "companies": [
+      {
+       "id": "3443",
+       "role": {
+        "zh": "提供 ASIC 設計服務，協助客戶完成客製晶片",
+        "en": "Provides ASIC design services for customers’ custom chips"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "3661",
+       "role": {
+        "zh": "提供高效能運算 ASIC 的設計與量產服務",
+        "en": "Offers design and turnkey services for high-performance ASICs"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "3529",
+       "role": {
+        "zh": "授權嵌入式非揮發性記憶體矽智財給晶片設計者",
+        "en": "Licenses embedded non-volatile memory IP to chip designers"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "6643",
+       "role": {
+        "zh": "開發並授權積體電路矽智財，供晶片設計整合",
+        "en": "Develops and licenses silicon IP for integration into chips"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "ARM",
+       "role": {
+        "zh": "授權處理器架構與核心設計，供他人打造晶片",
+        "en": "Licenses processor architecture and core designs to chip builders"
+       },
+       "src": [
+        "a9"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eda",
+     "name": {
+      "zh": "電子設計自動化軟體",
+      "en": "Electronic design automation"
+     },
+     "note": {
+      "zh": "晶片電晶體數量龐大，佈局、模擬與驗證都得靠 EDA 軟體完成。",
+      "en": "With huge transistor counts, layout, simulation and verification all depend on EDA software."
+     },
+     "companies": [
+      {
+       "id": "SNPS",
+       "role": {
+        "zh": "提供晶片設計、驗證用的 EDA 軟體與矽智財",
+        "en": "Supplies EDA software and IP for chip design and verification"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "CDNS",
+       "role": {
+        "zh": "提供電子設計用的運算軟體、硬體與矽智財",
+        "en": "Supplies computational software, hardware and IP for electronic design"
+       },
+       "src": [
+        "a11"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "equipment",
+   "name": {
+    "zh": "設備",
+    "en": "Equipment"
+   },
+   "summary": {
+    "zh": "晶圓廠裡的每一道步驟都靠專用機台：畫線路、長薄膜、挖溝槽、磨平、清洗、量測。廠房的無塵室、管路與搬運系統也屬於這一層。",
+    "en": "Every fab step runs on specialised tools: patterning, film growth, etching, polishing, cleaning and measurement. Cleanrooms, piping and material handling belong here too."
+   },
+   "segments": [
+    {
+     "id": "litho",
+     "name": {
+      "zh": "微影",
+      "en": "Lithography"
+     },
+     "note": {
+      "zh": "用光把電路圖案轉印到晶圓上的光阻，前後需搭配塗佈與顯影。",
+      "en": "Light transfers circuit patterns into photoresist on the wafer, with coating before and developing after."
+     },
+     "companies": [
+      {
+       "id": "ASML",
+       "role": {
+        "zh": "供應晶片製造用的 EUV 與 DUV 微影系統",
+        "en": "Supplies EUV and DUV lithography systems to chipmakers"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "zeiss-smt",
+       "role": {
+        "zh": "製造微影機台所用的投影光學系統",
+        "en": "Makes the projection optics used inside lithography tools"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "8035.T",
+       "role": {
+        "zh": "供應塗佈顯影機，處理曝光前後的光阻",
+        "en": "Supplies coater/developers that handle resist around exposure"
+       },
+       "src": [
+        "a14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "deposition-etch",
+     "name": {
+      "zh": "沉積與蝕刻",
+      "en": "Deposition and etch"
+     },
+     "note": {
+      "zh": "沉積把材料一層層鋪上去，蝕刻再依圖案移除多餘部分，兩者在製程中反覆交替。",
+      "en": "Deposition adds layers of material and etch removes what the pattern does not keep; the two repeat many times."
+     },
+     "companies": [
+      {
+       "id": "AMAT",
+       "role": {
+        "zh": "供應沉積、蝕刻、離子植入等晶圓製程設備",
+        "en": "Supplies deposition, etch, ion implant and other wafer process tools"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "LRCX",
+       "role": {
+        "zh": "供應薄膜沉積、電漿蝕刻與晶圓清洗設備",
+        "en": "Supplies thin-film deposition, plasma etch and wafer clean tools"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "8035.T",
+       "role": {
+        "zh": "供應熱處理、化學氣相沉積與乾式蝕刻設備",
+        "en": "Supplies thermal, CVD deposition and dry etch systems"
+       },
+       "src": [
+        "a14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cmp-clean",
+     "name": {
+      "zh": "研磨與清洗",
+      "en": "CMP and cleaning"
+     },
+     "note": {
+      "zh": "化學機械研磨把表面磨平，清洗則去除微粒與殘留，避免缺陷帶到下一步。",
+      "en": "CMP flattens the surface; cleaning removes particles and residue so defects do not carry into the next step."
+     },
+     "companies": [
+      {
+       "id": "AMAT",
+       "role": {
+        "zh": "供應化學機械研磨設備，讓晶圓表面平坦化",
+        "en": "Supplies chemical mechanical planarization equipment"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "7735.T",
+       "role": {
+        "zh": "供應單晶圓與批次式晶圓清洗設備",
+        "en": "Supplies single-wafer and batch wafer cleaning systems"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "3131",
+       "role": {
+        "zh": "製造單晶片旋轉清洗與金屬蝕刻等濕製程設備",
+        "en": "Builds wet-process tools such as spin cleaners and metal etchers"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "3583",
+       "role": {
+        "zh": "供應批次與單晶圓濕製程設備，並做晶圓再生",
+        "en": "Supplies batch and single-wafer wet tools and reclaims wafers"
+       },
+       "src": [
+        "a19"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "metrology",
+     "name": {
+      "zh": "量測檢測",
+      "en": "Metrology and inspection"
+     },
+     "note": {
+      "zh": "在製程中途量尺寸、找缺陷，讓問題在整片晶圓做完之前就被發現。",
+      "en": "Measuring dimensions and finding defects mid-process catches problems before the wafer is finished."
+     },
+     "companies": [
+      {
+       "id": "KLAC",
+       "role": {
+        "zh": "供應製程控制用的缺陷檢測與量測設備",
+        "en": "Supplies defect inspection and metrology for process control"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "ASML",
+       "role": {
+        "zh": "供應搭配微影使用的量測與檢測系統",
+        "en": "Supplies metrology and inspection systems that support lithography"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "AMAT",
+       "role": {
+        "zh": "在半導體設備中包含量測與檢測機台",
+        "en": "Offers metrology and inspection among its semiconductor tools"
+       },
+       "src": [
+        "a15"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "facility",
+     "name": {
+      "zh": "廠務與自動搬運",
+      "en": "Fab facilities and automation"
+     },
+     "note": {
+      "zh": "無塵室、機電、氣體與化學品供應系統，以及在機台間運送晶圓盒的自動化系統。",
+      "en": "Cleanrooms, electrical and mechanical works, gas and chemical delivery, and automation that moves wafer pods between tools."
+     },
+     "companies": [
+      {
+       "id": "2404",
+       "role": {
+        "zh": "承做工程系統整合、二次配管線與廠務運轉維護",
+        "en": "Handles engineering integration, tool hook-up and facility operation"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "6196",
+       "role": {
+        "zh": "承做高科技廠務工程，並代工製造半導體設備",
+        "en": "Builds high-tech fab facility systems and contract-manufactures tools"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "6139",
+       "role": {
+        "zh": "承做無塵室的設計、建造與相關製造",
+        "en": "Designs, builds and manufactures cleanroom technology"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "2464",
+       "role": {
+        "zh": "提供晶圓盒倉儲與空中走行搬運等自動化系統",
+        "en": "Provides FOUP stockers and overhead hoist transport systems"
+       },
+       "src": [
+        "a24"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "materials",
+   "name": {
+    "zh": "材料與耗材",
+    "en": "Materials and consumables"
+   },
+   "summary": {
+    "zh": "晶圓、光罩、光阻、特殊氣體與研磨耗材是製程的原料與消耗品。純度與一致性直接影響良率。",
+    "en": "Wafers, photomasks, resists, specialty gases and polishing consumables feed the process. Their purity and consistency bear directly on yield."
+   },
+   "segments": [
+    {
+     "id": "wafer",
+     "name": {
+      "zh": "矽晶圓",
+      "en": "Silicon wafers"
+     },
+     "note": {
+      "zh": "把高純度矽拉成單晶棒，再切片、研磨、拋光，是晶片的基底。",
+      "en": "High-purity silicon is grown into single-crystal ingots, then sliced and polished into the base of every chip."
+     },
+     "companies": [
+      {
+       "id": "6488",
+       "role": {
+        "zh": "生產 3 至 12 吋矽晶圓，含磊晶等加值產品",
+        "en": "Makes 3- to 12-inch silicon wafers, including epitaxial products"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "3532",
+       "role": {
+        "zh": "生產 8 吋與 12 吋矽晶圓",
+        "en": "Produces 8-inch and 12-inch silicon wafers"
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "6182",
+       "role": {
+        "zh": "供應拋光、磊晶與 SOI 等客製化矽晶圓",
+        "en": "Supplies polished, epitaxial and SOI silicon wafers"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "4063.T",
+       "role": {
+        "zh": "以高純度多晶矽製造半導體單晶矽晶圓",
+        "en": "Makes semiconductor single-crystal wafers from high-purity silicon"
+       },
+       "src": [
+        "a28"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mask",
+     "name": {
+      "zh": "光罩與光罩盒",
+      "en": "Photomasks and pods"
+     },
+     "note": {
+      "zh": "光罩是電路圖案的母版；光罩盒負責在運送與儲存時擋住微塵。",
+      "en": "A photomask is the master of the circuit pattern; pods keep it free of particles in transit and storage."
+     },
+     "companies": [
+      {
+       "id": "2338",
+       "role": {
+        "zh": "研發、製造與銷售半導體製程用光罩",
+        "en": "Develops, makes and sells photomasks"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "3680",
+       "role": {
+        "zh": "供應光罩盒（含 EUV 光罩盒）與晶圓載具",
+        "en": "Supplies reticle pods, including EUV pods, and wafer carriers"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "7741.T",
+       "role": {
+        "zh": "供應半導體用空白光罩基板與光罩",
+        "en": "Supplies mask blanks and photomasks for chipmaking"
+       },
+       "src": [
+        "a31"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chemicals",
+     "name": {
+      "zh": "光阻、氣體與化學品",
+      "en": "Resists, gases and chemicals"
+     },
+     "note": {
+      "zh": "光阻用來顯像，特殊氣體用於鍍膜與蝕刻，高純度化學品與溶劑用於清洗與顯影。",
+      "en": "Resists record the image, specialty gases serve deposition and etch, and high-purity chemicals are used to clean and develop."
+     },
+     "companies": [
+      {
+       "id": "4772",
+       "role": {
+        "zh": "生產矽乙烷等半導體特殊氣體",
+        "en": "Produces specialty gases such as disilane for chipmaking"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "1773",
+       "role": {
+        "zh": "生產半導體製程用的高純度電子級溶劑",
+        "en": "Produces electronic-grade high-purity solvents for chipmaking"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "4749",
+       "role": {
+        "zh": "研製半導體前段與先進封裝用的特用化學品",
+        "en": "Develops specialty chemicals for front-end and advanced packaging"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "4186.T",
+       "role": {
+        "zh": "供應光阻等電晶體與細線路製程用化學品",
+        "en": "Supplies photoresists and other chemicals for transistor and wiring steps"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "5434",
+       "role": {
+        "zh": "代理整合半導體所需材料、製程設備與零組件",
+        "en": "Distributes and integrates materials, tools and parts for fabs"
+       },
+       "src": [
+        "a36"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "consumables",
+     "name": {
+      "zh": "研磨耗材",
+      "en": "Polishing consumables"
+     },
+     "note": {
+      "zh": "研磨墊在使用中會鈍化，需要鑽石碟持續修整表面。",
+      "en": "Polishing pads glaze over in use and need diamond disks to keep their surface conditioned."
+     },
+     "companies": [
+      {
+       "id": "1560",
+       "role": {
+        "zh": "供應化學機械研磨製程用的鑽石碟",
+        "en": "Supplies diamond disks used in chemical mechanical polishing"
+       },
+       "src": [
+        "a37"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foundry",
+   "name": {
+    "zh": "晶圓製造",
+    "en": "Wafer fabrication"
+   },
+   "summary": {
+    "zh": "把設計圖做成晶圓上的電路。有專做代工的公司，也有自己設計兼製造的整合元件廠；除了矽，還有化合物半導體。",
+    "en": "Designs become circuits on wafers here. Some firms are pure foundries, others design and manufacture in-house, and compound semiconductors sit alongside silicon."
+   },
+   "segments": [
+    {
+     "id": "advanced-logic",
+     "name": {
+      "zh": "先進邏輯製程",
+      "en": "Leading-edge logic"
+     },
+     "note": {
+      "zh": "製造處理器與加速器等運算晶片，製程技術世代更新快。",
+      "en": "Manufacturing processors and accelerators, where process generations move quickly."
+     },
+     "companies": [
+      {
+       "id": "2330",
+       "role": {
+        "zh": "專業晶圓代工，依客戶設計製造晶片",
+        "en": "Pure-play foundry that manufactures chips to customer designs"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "005930.KS",
+       "role": {
+        "zh": "設有晶圓代工事業，提供先進邏輯製程",
+        "en": "Runs a foundry business offering advanced logic processes"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "INTC",
+       "role": {
+        "zh": "以 Intel Foundry 提供先進製程與封裝代工",
+        "en": "Offers leading process and packaging services through Intel Foundry"
+       },
+       "src": [
+        "a40"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mature-specialty",
+     "name": {
+      "zh": "成熟與特殊製程",
+      "en": "Mature and specialty processes"
+     },
+     "note": {
+      "zh": "電源管理、驅動、微控制器等晶片多用成熟節點，重點在高壓、嵌入式記憶體等特殊技術。",
+      "en": "Power, driver and microcontroller chips mostly use mature nodes with specialty options such as high voltage and embedded memory."
+     },
+     "companies": [
+      {
+       "id": "2303",
+       "role": {
+        "zh": "晶圓代工，製造各類應用的積體電路",
+        "en": "Foundry manufacturing ICs for a broad range of applications"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "5347",
+       "role": {
+        "zh": "專注特殊製程的晶圓代工服務",
+        "en": "Provides specialty IC foundry services"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "6770",
+       "role": {
+        "zh": "提供記憶體、邏輯與分離式元件晶圓代工",
+        "en": "Offers memory, logic and discrete-device foundry services"
+       },
+       "src": [
+        "a43"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "compound",
+     "name": {
+      "zh": "化合物半導體",
+      "en": "Compound semiconductors"
+     },
+     "note": {
+      "zh": "砷化鎵適合高頻通訊與光電，碳化矽與氮化鎵常見於功率元件。",
+      "en": "Gallium arsenide suits RF and optoelectronics; silicon carbide and gallium nitride are common in power devices."
+     },
+     "companies": [
+      {
+       "id": "3105",
+       "role": {
+        "zh": "砷化鎵等化合物半導體晶圓代工",
+        "en": "Foundry for gallium arsenide and other compound semiconductors"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "8086",
+       "role": {
+        "zh": "以六吋晶圓代工射頻與光電化合物半導體元件",
+        "en": "Six-inch compound semiconductor foundry for RF and optical devices"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "3707",
+       "role": {
+        "zh": "代工碳化矽與氮化鎵等化合物半導體",
+        "en": "Foundry for silicon carbide and gallium nitride devices"
+       },
+       "src": [
+        "a46"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "name": {
+    "zh": "記憶體",
+    "en": "Memory"
+   },
+   "summary": {
+    "zh": "負責存放資料的晶片。DRAM 供運算時暫存，快閃記憶體在斷電後仍保留資料；控制晶片與模組把它們變成可用的產品。",
+    "en": "Chips that hold data. DRAM serves as working memory, flash keeps data without power, and controllers and modules turn them into usable products."
+   },
+   "segments": [
+    {
+     "id": "dram-hbm",
+     "name": {
+      "zh": "DRAM 與高頻寬記憶體",
+      "en": "DRAM and HBM"
+     },
+     "note": {
+      "zh": "HBM 把多層 DRAM 垂直堆疊，放在運算晶片旁邊以加大傳輸頻寬。",
+      "en": "HBM stacks DRAM dies vertically next to the processor to widen the data path."
+     },
+     "companies": [
+      {
+       "id": "005930.KS",
+       "role": {
+        "zh": "生產 DRAM（含 HBM）等記憶體產品",
+        "en": "Produces DRAM, including HBM, and other memory"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "000660.KS",
+       "role": {
+        "zh": "開發生產 DRAM 與高頻寬記憶體 HBM",
+        "en": "Develops and produces DRAM and high-bandwidth memory"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "MU",
+       "role": {
+        "zh": "生產 HBM、DRAM 與快閃記憶體及儲存產品",
+        "en": "Makes HBM, DRAM, NAND and storage products"
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "2408",
+       "role": {
+        "zh": "研發、製造與銷售 DRAM 產品",
+        "en": "Designs, manufactures and sells DRAM"
+       },
+       "src": [
+        "a49"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "flash-niche",
+     "name": {
+      "zh": "快閃與利基型記憶體",
+      "en": "Flash and specialty memory"
+     },
+     "note": {
+      "zh": "容量較小但供貨週期長的記憶體，用於車用、工控、通訊與消費電子。",
+      "en": "Lower-density memory with long supply lifetimes for automotive, industrial, networking and consumer use."
+     },
+     "companies": [
+      {
+       "id": "2344",
+       "role": {
+        "zh": "供應利基型 DRAM 與快閃記憶體產品",
+        "en": "Supplies specialty DRAM and flash memory"
+       },
+       "src": [
+        "a50"
+       ]
+      },
+      {
+       "id": "2337",
+       "role": {
+        "zh": "供應唯讀記憶體與 NOR Flash 等非揮發性記憶體",
+        "en": "Supplies ROM and NOR Flash non-volatile memory"
+       },
+       "src": [
+        "a51"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "controller-module",
+     "name": {
+      "zh": "控制晶片與模組",
+      "en": "Controllers and modules"
+     },
+     "note": {
+      "zh": "控制晶片管理資料讀寫與錯誤修正，模組廠把記憶體顆粒組成記憶體條與固態硬碟。",
+      "en": "Controllers manage reads, writes and error correction; module makers assemble chips into memory sticks and SSDs."
+     },
+     "companies": [
+      {
+       "id": "8299",
+       "role": {
+        "zh": "設計 NAND 快閃記憶體控制晶片與儲存方案",
+        "en": "Designs NAND flash controllers and storage solutions"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "3260",
+       "role": {
+        "zh": "供應 DRAM 模組、固態硬碟等儲存產品",
+        "en": "Supplies DRAM modules, solid-state drives and other storage"
+       },
+       "src": [
+        "a53"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "packaging",
+   "name": {
+    "zh": "封裝、測試與載板",
+    "en": "Packaging, test and substrates"
+   },
+   "summary": {
+    "zh": "晶圓切成晶粒後要接線、保護、散熱並逐一驗證。AI 晶片把多顆晶粒封在一起，讓這一層的技術分量提高。",
+    "en": "Dies are connected, protected, cooled and verified after the wafer stage. AI chips combine several dies in one package, adding to the technical weight of this layer."
+   },
+   "segments": [
+    {
+     "id": "osat",
+     "name": {
+      "zh": "專業封裝代工",
+      "en": "Outsourced assembly"
+     },
+     "note": {
+      "zh": "接受晶片公司委託，完成凸塊、打線或覆晶等封裝作業。",
+      "en": "Contract firms that handle bumping, wire bonding, flip chip and assembly for chip companies."
+     },
+     "companies": [
+      {
+       "id": "3711",
+       "role": {
+        "zh": "提供晶片封裝、測試到成品的一元化服務",
+        "en": "Offers turnkey packaging and testing services"
+       },
+       "src": [
+        "a54"
+       ]
+      },
+      {
+       "id": "6239",
+       "role": {
+        "zh": "提供晶圓針測、封裝到測試的整合服務",
+        "en": "Provides turnkey chip probing, packaging and testing"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "6147",
+       "role": {
+        "zh": "提供凸塊與驅動晶片的封裝測試服務",
+        "en": "Provides bumping, packaging and test for driver ICs"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "AMKR",
+       "role": {
+        "zh": "提供半導體封裝與測試代工服務",
+        "en": "Provides outsourced semiconductor packaging and test"
+       },
+       "src": [
+        "a57"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "advanced-packaging",
+     "name": {
+      "zh": "先進封裝",
+      "en": "Advanced packaging"
+     },
+     "note": {
+      "zh": "以中介層、重佈線層或立體堆疊把多顆晶粒緊密連接，需要專用製程與設備。",
+      "en": "Interposers, redistribution layers or 3D stacking link several dies closely, using dedicated processes and tools."
+     },
+     "companies": [
+      {
+       "id": "2330",
+       "role": {
+        "zh": "提供 CoWoS、InFO、SoIC 等先進封裝服務",
+        "en": "Offers CoWoS, InFO and SoIC advanced packaging"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "6187",
+       "role": {
+        "zh": "製造點膠、貼合等先進封裝製程設備",
+        "en": "Builds dispensing, bonding and other advanced packaging tools"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "3583",
+       "role": {
+        "zh": "供應面板級封裝與暫時性貼合剝離設備",
+        "en": "Supplies panel-level and temporary bond/debond equipment"
+       },
+       "src": [
+        "a19"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "test",
+     "name": {
+      "zh": "測試與測試介面",
+      "en": "Test and test interfaces"
+     },
+     "note": {
+      "zh": "測試機台送出訊號判斷晶片好壞，探針卡與測試座是機台與晶片之間的接點。",
+      "en": "Testers send signals to judge each chip; probe cards and sockets are the contacts between tester and chip."
+     },
+     "companies": [
+      {
+       "id": "2449",
+       "role": {
+        "zh": "提供晶圓針測、成品測試與預燒測試服務",
+        "en": "Provides wafer probe, final test and burn-in services"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "6515",
+       "role": {
+        "zh": "供應積體電路測試用的測試介面產品",
+        "en": "Supplies test interface products for IC testing"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "6223",
+       "role": {
+        "zh": "供應探針卡與半導體測試相關設備",
+        "en": "Supplies probe cards and semiconductor test equipment"
+       },
+       "src": [
+        "a62"
+       ]
+      },
+      {
+       "id": "6857.T",
+       "role": {
+        "zh": "供應檢驗晶片功能用的自動測試設備",
+        "en": "Supplies automated test equipment for chips"
+       },
+       "src": [
+        "a63"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "substrate",
+     "name": {
+      "zh": "載板",
+      "en": "IC substrates"
+     },
+     "note": {
+      "zh": "載板是晶粒與電路板之間的多層線路板，負責把細密接點扇開。",
+      "en": "A substrate is a multilayer board between die and circuit board that fans out very fine contacts."
+     },
+     "companies": [
+      {
+       "id": "3037",
+       "role": {
+        "zh": "生產印刷電路板與晶片用 IC 載板",
+        "en": "Makes printed circuit boards and IC substrates"
+       },
+       "src": [
+        "a64"
+       ]
+      },
+      {
+       "id": "8046",
+       "role": {
+        "zh": "生產印刷電路板與覆晶、打線等 IC 載板",
+        "en": "Makes PCBs and flip-chip and wire-bond IC substrates"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "3189",
+       "role": {
+        "zh": "開發生產球閘陣列與覆晶等 IC 載板",
+        "en": "Develops and makes BGA and flip-chip IC substrates"
+       },
+       "src": [
+        "a66"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demand",
+   "name": {
+    "zh": "通路與終端需求",
+    "en": "Distribution and end demand"
+   },
+   "summary": {
+    "zh": "晶片最後透過代理通路或直接供貨，裝進伺服器、手機、電腦與各種電子產品。終端的出貨節奏會沿著供應鏈往回傳。",
+    "en": "Chips reach servers, phones, computers and other electronics through distributors or direct supply. End-market shipment cycles ripple back up the chain."
+   },
+   "segments": [
+    {
+     "id": "distribution",
+     "name": {
+      "zh": "半導體通路",
+      "en": "Semiconductor distribution"
+     },
+     "note": {
+      "zh": "代理原廠產品，提供備貨、資金周轉與技術支援。",
+      "en": "Distributors carry suppliers’ products and provide inventory, financing and technical support."
+     },
+     "companies": [
+      {
+       "id": "3702",
+       "role": {
+        "zh": "代理分銷半導體零組件，服務亞太市場",
+        "en": "Distributes semiconductor components across Asia-Pacific"
+       },
+       "src": [
+        "a67"
+       ]
+      },
+      {
+       "id": "3036",
+       "role": {
+        "zh": "代理半導體元件並提供供應鏈管理服務",
+        "en": "Distributes semiconductors with supply-chain management services"
+       },
+       "src": [
+        "a68"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "systems",
+     "name": {
+      "zh": "伺服器與電子代工",
+      "en": "Server and system assembly"
+     },
+     "note": {
+      "zh": "把晶片、電路板與散熱組成整機與機櫃，是運算晶片的主要出口之一。",
+      "en": "Chips, boards and cooling become complete systems and racks, a major outlet for compute chips."
+     },
+     "companies": [
+      {
+       "id": "2317",
+       "role": {
+        "zh": "電子製造服務商，產品線含雲端網路設備",
+        "en": "Electronics manufacturer whose lines include cloud and networking products"
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "2382",
+       "role": {
+        "zh": "組裝筆記型電腦並提供雲端運算伺服器方案",
+        "en": "Builds notebooks and supplies cloud computing server solutions"
+       },
+       "src": [
+        "a70"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "devices",
+     "name": {
+      "zh": "品牌終端裝置",
+      "en": "Branded devices"
+     },
+     "note": {
+      "zh": "品牌廠決定產品規格與出貨量，部分也自行設計晶片。",
+      "en": "Device brands set specifications and volumes, and some design their own chips."
+     },
+     "companies": [
+      {
+       "id": "AAPL",
+       "role": {
+        "zh": "銷售手機等裝置，並自行設計部分晶片",
+        "en": "Sells phones and other devices and designs some of its own chips"
+       },
+       "src": [
+        "a71"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "台積電每月營收",
+    "en": "TSMC monthly revenue"
+   },
+   "text": {
+    "zh": "台積電每月公布合併營收，是觀察晶圓代工出貨節奏的高頻數據。2026 年 11 月約新臺幣 5,619.1 億元，較前一月減少 4.3%，較 2025 年同月增加 63.5%。",
+    "en": "TSMC publishes consolidated revenue monthly, a frequent read on foundry shipments. November 2026 was about NT$561.91 billion, down 4.3% from October and up 63.5% from a year earlier."
+   },
+   "src": [
+    "a72"
+   ]
+  },
+  {
+   "title": {
+    "zh": "半導體設備出貨金額",
+    "en": "Equipment billings"
+   },
+   "text": {
+    "zh": "SEMI 每季公布全球半導體設備出貨金額，可看各地擴建產線的投入。2026 年第三季為 488.4 億美元，年增 45%、季增 21%。",
+    "en": "SEMI reports worldwide equipment billings each quarter, a gauge of capacity build-out. Q3 2026 was US$48.84 billion, up 45% year on year and 21% quarter on quarter."
+   },
+   "src": [
+    "a73"
+   ]
+  },
+  {
+   "title": {
+    "zh": "矽晶圓出貨面積",
+    "en": "Silicon wafer shipments"
+   },
+   "text": {
+    "zh": "晶圓出貨面積反映晶圓廠的實際投料需求。SEMI 統計 2026 年第三季為 37.56 億平方英吋，年增 13.4%、季增 5.1%。",
+    "en": "Wafer shipment area reflects what fabs are actually loading. SEMI counted 3,756 million square inches in Q3 2026, up 13.4% year on year and 5.1% sequentially."
+   },
+   "src": [
+    "a74"
+   ]
+  },
+  {
+   "title": {
+    "zh": "全球半導體市場預測",
+    "en": "Global market forecast"
+   },
+   "text": {
+    "zh": "WSTS 秋季預測 2026 年全球半導體市場約 1.8 兆美元，2027 年約 2.6 兆美元，記憶體與邏輯是主要成長來源。這是預測值，後續可能修訂。",
+    "en": "The WSTS autumn forecast puts the global market near US$1.8 trillion in 2026 and US$2.6 trillion in 2027, led by memory and logic. These are forecasts and may be revised."
+   },
+   "src": [
+    "a75"
+   ]
+  },
+  {
+   "title": {
+    "zh": "臺灣電子產品外銷訂單",
+    "en": "Taiwan export orders for electronics"
+   },
+   "text": {
+    "zh": "經濟部每月公布外銷訂單。2026 年 11 月電子產品接單年增 104.9%，資訊通信產品年增 85.1%。訂單是接單金額，與實際出貨營收不同。",
+    "en": "Taiwan’s economics ministry reports export orders monthly. In November 2026 electronics orders rose 104.9% year on year and ICT products 85.1%. Orders are not the same as shipped revenue."
+   },
+   "src": [
+    "a76"
+   ]
+  },
+  {
+   "title": {
+    "zh": "出口管制規則變動",
+    "en": "Export control rules"
+   },
+   "text": {
+    "zh": "美國商務部產業安全局的規則會改變設備與晶片可出貨的對象。2026 年 1 月調整部分先進運算晶片對中國與澳門的許可審查政策，11 月另就遠端存取發布暫行最終規定。",
+    "en": "US Commerce Department rules affect where tools and chips may ship. In January 2026 the licence review policy for certain advanced computing chips to China and Macau changed; in November an interim final rule addressed remote access."
+   },
+   "src": [
+    "a77",
+    "a78"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "MediaTek: About Us",
+   "publisher": "MediaTek",
+   "url": "https://www.mediatek.com/who-we-are",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "TWSE Company Profile: 2379 Realtek Semiconductor",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2379_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "關於聯詠總覽",
+   "publisher": "聯詠科技",
+   "url": "https://www.novatek.com.tw/zh-TW/Html/aboutus_overview",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "About NVIDIA",
+   "publisher": "NVIDIA",
+   "url": "https://www.nvidia.com/en-us/about-nvidia/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "ASIC Design Service",
+   "publisher": "創意電子 GUC",
+   "url": "https://www.guc-asic.com/en/solutions/ASICDesignService",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "Alchip Technologies",
+   "publisher": "世芯電子 Alchip",
+   "url": "https://www.alchip.com/en",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "力旺電子榮獲台積公司 2026 年度 OIP 開放創新平台年度矽智財方案合作夥伴獎",
+   "publisher": "iThome",
+   "url": "https://www.ithome.com.tw/pr/179277",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "About M31",
+   "publisher": "円星科技 M31",
+   "url": "https://www.m31tech.com/company/about-m31/",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "About Arm",
+   "publisher": "Arm",
+   "url": "https://www.arm.com/company",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "About Us",
+   "publisher": "Synopsys",
+   "url": "https://www.synopsys.com/company.html",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "Cadence Design Systems Form 10-K (FY2023)",
+   "publisher": "U.S. SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367224000034/cdns-20231231.htm",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "About ASML",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/about-asml",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Lithography Optics",
+   "publisher": "ZEISS SMT",
+   "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/products/lithography-optics.html",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "Products and Services (semiconductor production process)",
+   "publisher": "Tokyo Electron",
+   "url": "https://www.tel.com/product/",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "Applied Materials Form 10-K (FY2026)",
+   "publisher": "U.S. SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "Lam Research Form 10-K (FY2026)",
+   "publisher": "U.S. SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Products",
+   "publisher": "SCREEN Semiconductor Solutions",
+   "url": "https://www.screen.co.jp/spe/en/products",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "關於弘塑",
+   "publisher": "弘塑科技",
+   "url": "https://www.gptc.com.tw/about/about-us/",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "認識我們",
+   "publisher": "辛耘企業",
+   "url": "https://www.scientech.com.tw/zh-hant/AboutUs/Overview/Profile",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "Company",
+   "publisher": "KLA",
+   "url": "https://www.kla.com/company",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "TWSE Company Profile: 2404 United Integrated Services",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2404_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "公司簡介",
+   "publisher": "帆宣系統科技",
+   "url": "https://www.micb2b.com/about/introduction/",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "TWSE Company Profile: 6139 L&K Engineering",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/6139_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "盟立集團首頁（半導體智能工廠自動化解決方案）",
+   "publisher": "盟立自動化",
+   "url": "https://www.mirle.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "Group Profile",
+   "publisher": "環球晶圓",
+   "url": "https://www.sas-globalwafers.com/en/group-profile/",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "TWSE Company Profile: 3532 Formosa Sumco Technology",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/3532_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "以客為本的半導體材料供應商",
+   "publisher": "合晶科技",
+   "url": "https://www.waferworks.com/tw/",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "Silicon Wafers",
+   "publisher": "Shin-Etsu Chemical",
+   "url": "https://www.shinetsu.co.jp/en/products/electronics-materials/silicon-wafers/",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "TWSE Company Profile: 2338 Taiwan Mask Corp.",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2338_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "家登精密首頁（產品範疇）",
+   "publisher": "家登精密",
+   "url": "https://www.gudeng.com/",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "Information Technology",
+   "publisher": "HOYA",
+   "url": "https://www.hoya.com/en/business/informationtechnology/",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "台特化在紅什麼？超前卡位特殊氣體",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/82206/tsc-gas-stock",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "產品及服務",
+   "publisher": "勝一化工",
+   "url": "https://www.shinychem.com.tw/zh-tw/html/product",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "公司簡介",
+   "publisher": "新應材",
+   "url": "https://www.aemc.com.tw/about/14/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "Semiconductor Manufacturing Field",
+   "publisher": "東京應化工業 TOK",
+   "url": "https://www.tok.co.jp/eng/products/semiconductor-pre",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "崇越概述",
+   "publisher": "崇越科技",
+   "url": "https://www.topco-global.com/about/overview",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "中砂鑽石碟 迎高階封裝商機",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20261222700188-430501",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "Dedicated IC Foundry",
+   "publisher": "台積公司 TSMC",
+   "url": "https://www.tsmc.com/english/dedicatedFoundry",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "Business Areas",
+   "publisher": "Samsung Semiconductor",
+   "url": "https://semiconductor.samsung.com/about-us/business-area/",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "Intel Foundry",
+   "publisher": "Intel",
+   "url": "https://www.intel.com/content/www/us/en/foundry/overview.html",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "TWSE Company Profile: 2303 United Microelectronics",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2303_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "About VIS",
+   "publisher": "世界先進 VIS",
+   "url": "https://www.vis.com.tw/en/about",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "公司簡介",
+   "publisher": "力積電 PSMC",
+   "url": "https://www.powerchip.com/zh-tw/staticpage/company-profile",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "「砷化鎵台積電」穩懋如何再創高峰？",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/67094/winfoundry-2022",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "公司簡介",
+   "publisher": "宏捷科技",
+   "url": "https://www.awsc.com.tw/profile.aspx?Lang=Chinese",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "漢磊科技首頁",
+   "publisher": "漢磊科技",
+   "url": "https://www.episil.com/",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "SK hynix Completes Development and Begins Mass Production of HBM4E",
+   "publisher": "SK hynix Newsroom",
+   "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "Company",
+   "publisher": "Micron",
+   "url": "https://www.micron.com/about/company",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "Our Company",
+   "publisher": "南亞科技",
+   "url": "https://www.nanya.com/en/About",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "Winbond Product Brochure (2022)",
+   "publisher": "華邦電子",
+   "url": "https://www.winbond.com/export/sites/winbond/product-selection-guide/file/2022-Winbond-Product-Brochure-CHT.pdf",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "TWSE Company Profile: 2337 Macronix International",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2337_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "About",
+   "publisher": "群聯電子 Phison",
+   "url": "https://www.phison.com/about/",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "ADATA Industrial",
+   "publisher": "威剛科技",
+   "url": "https://industrial.adata.com/en",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "日月光投控永續報告：營運模式",
+   "publisher": "日月光投控",
+   "url": "https://www.aseglobal.com/ch/pdf/2025-aseh-csr-operating-model-ch.pdf",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Powertech Technology",
+   "publisher": "力成科技",
+   "url": "https://www.pti.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "頎邦科技首頁",
+   "publisher": "頎邦科技",
+   "url": "https://www.chipbond.com.tw/zh-tw",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "Semiconductor Packaging & Test Services",
+   "publisher": "Amkor Technology",
+   "url": "https://amkor.com/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Advanced Packaging Services",
+   "publisher": "台積公司 TSMC",
+   "url": "https://www.tsmc.com/english/dedicatedFoundry/services/advanced-packaging",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "公司簡介",
+   "publisher": "萬潤科技",
+   "url": "https://www.allring-tech.com.tw/about1.htm",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "京元電子首頁",
+   "publisher": "京元電子",
+   "url": "https://www.kyec.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "TWSE Company Profile: 6515 WinWay Technology",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/6515_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "MPI Corporation",
+   "publisher": "旺矽科技",
+   "url": "https://www.mpi.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "Corporate Overview",
+   "publisher": "Advantest",
+   "url": "https://www.advantest.com/en/about/overview/",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "TWSE Company Profile: 3037 Unimicron Technology",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/3037_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "南電首頁",
+   "publisher": "南亞電路板",
+   "url": "https://www.nanyapcb.com.tw/nypcb/Chinese/index",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "TWSE Company Profile: 3189 Kinsus Interconnect Technology",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/3189_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "控股簡介",
+   "publisher": "大聯大控股",
+   "url": "https://www.wpgholdings.com/about/info/zhtw/about-group",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "TWSE Company Profile: 3036 WT Microelectronics",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/3036_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "About Hon Hai",
+   "publisher": "鴻海科技集團",
+   "url": "https://www.foxconn.com/en-us/about/group-profile",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "About Quanta",
+   "publisher": "廣達電腦",
+   "url": "https://www.quantatw.com/Quanta/english/about/company.aspx",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "Apple debuts iPhone 16e",
+   "publisher": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "TSMC November 2026 Revenue Report (Form 6-K)",
+   "publisher": "U.S. SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports",
+   "publisher": "SEMI 新聞稿（PRNewswire，TechNode Global 轉載）",
+   "url": "https://technode.global/prnasia/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports/",
+   "checked": "2026-12-27"
+  },
+  "a74": {
+   "title": "Worldwide Silicon Wafer Shipments Increase 13.4% Year-on-Year in Q3 2026, SEMI Reports",
+   "publisher": "SEMI 新聞稿（PRNewswire，TechNode Global 轉載）",
+   "url": "https://technode.global/prnasia/worldwide-silicon-wafer-shipments-increase-13-4-year-on-year-in-q3-2026-semi-reports/",
+   "checked": "2026-12-27"
+  },
+  "a75": {
+   "title": "Global Semiconductor Market More Than Doubles to $1.8T in 2026, Projected to Reach $2.6T in 2027",
+   "publisher": "WSTS 世界半導體貿易統計組織",
+   "url": "https://www.wsts.org/76/Global-Semiconductor-Market-More-Than-Doubles-to-18T-in-2026-Projected-to-Reach-26T-in-2027",
+   "checked": "2026-12-27"
+  },
+  "a76": {
+   "title": "11月外銷訂單1309億美元續創高 累計前11月破1兆美元大關",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612220183.aspx",
+   "checked": "2026-12-27"
+  },
+  "a77": {
+   "title": "Revision to License Review Policy for Advanced Computing Commodities (91 FR, 2026-00789)",
+   "publisher": "U.S. Federal Register (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm",
+   "checked": "2026-12-27"
+  },
+  "a78": {
+   "title": "BIS Issues Interim Final Rule Addressing Remote Access",
+   "publisher": "King & Spalding",
+   "url": "https://www.kslaw.com/insights/articles/bis-issues-interim-final-rule-addressing-remote-access-to-american-super-intelligence-technology",
+   "checked": "2026-12-27"
+  }
+ }
+}

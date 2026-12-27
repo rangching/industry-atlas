@@ -1,0 +1,772 @@
+[
+ {
+  "id": "2454",
+  "name": {
+   "zh": "聯發科",
+   "en": "MediaTek"
+  },
+  "market": "TWSE",
+  "ticker": "2454",
+  "country": "TW",
+  "url": "https://www.mediatek.com"
+ },
+ {
+  "id": "2379",
+  "name": {
+   "zh": "瑞昱",
+   "en": "Realtek"
+  },
+  "market": "TWSE",
+  "ticker": "2379",
+  "country": "TW",
+  "url": "https://www.realtek.com"
+ },
+ {
+  "id": "3034",
+  "name": {
+   "zh": "聯詠",
+   "en": "Novatek"
+  },
+  "market": "TWSE",
+  "ticker": "3034",
+  "country": "TW",
+  "url": "https://www.novatek.com.tw"
+ },
+ {
+  "id": "NVDA",
+  "name": {
+   "zh": "輝達",
+   "en": "NVIDIA"
+  },
+  "market": "US",
+  "ticker": "NVDA",
+  "country": "US",
+  "url": "https://www.nvidia.com"
+ },
+ {
+  "id": "3443",
+  "name": {
+   "zh": "創意",
+   "en": "GUC"
+  },
+  "market": "TWSE",
+  "ticker": "3443",
+  "country": "TW",
+  "url": "https://www.guc-asic.com"
+ },
+ {
+  "id": "3661",
+  "name": {
+   "zh": "世芯-KY",
+   "en": "Alchip"
+  },
+  "market": "TWSE",
+  "ticker": "3661",
+  "country": "TW",
+  "url": "https://www.alchip.com"
+ },
+ {
+  "id": "3529",
+  "name": {
+   "zh": "力旺",
+   "en": "eMemory"
+  },
+  "market": "TPEX",
+  "ticker": "3529",
+  "country": "TW",
+  "url": "https://www.ememory.com.tw"
+ },
+ {
+  "id": "6643",
+  "name": {
+   "zh": "M31",
+   "en": "M31 Technology"
+  },
+  "market": "TPEX",
+  "ticker": "6643",
+  "country": "TW",
+  "url": "https://www.m31tech.com"
+ },
+ {
+  "id": "ARM",
+  "name": {
+   "zh": "安謀",
+   "en": "Arm"
+  },
+  "market": "US",
+  "ticker": "ARM",
+  "country": "GB",
+  "url": "https://www.arm.com"
+ },
+ {
+  "id": "SNPS",
+  "name": {
+   "zh": "新思科技",
+   "en": "Synopsys"
+  },
+  "market": "US",
+  "ticker": "SNPS",
+  "country": "US",
+  "url": "https://www.synopsys.com"
+ },
+ {
+  "id": "CDNS",
+  "name": {
+   "zh": "益華電腦",
+   "en": "Cadence"
+  },
+  "market": "US",
+  "ticker": "CDNS",
+  "country": "US",
+  "url": "https://www.cadence.com"
+ },
+ {
+  "id": "ASML",
+  "name": {
+   "zh": "艾司摩爾",
+   "en": "ASML"
+  },
+  "market": "EU",
+  "ticker": "ASML",
+  "country": "NL",
+  "url": "https://www.asml.com"
+ },
+ {
+  "id": "zeiss-smt",
+  "name": {
+   "zh": "蔡司半導體製造技術",
+   "en": "ZEISS SMT"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/home.html"
+ },
+ {
+  "id": "8035.T",
+  "name": {
+   "zh": "東京威力科創",
+   "en": "Tokyo Electron"
+  },
+  "market": "JP",
+  "ticker": "8035",
+  "country": "JP",
+  "url": "https://www.tel.com"
+ },
+ {
+  "id": "AMAT",
+  "name": {
+   "zh": "應用材料",
+   "en": "Applied Materials"
+  },
+  "market": "US",
+  "ticker": "AMAT",
+  "country": "US",
+  "url": "https://www.appliedmaterials.com"
+ },
+ {
+  "id": "LRCX",
+  "name": {
+   "zh": "科林研發",
+   "en": "Lam Research"
+  },
+  "market": "US",
+  "ticker": "LRCX",
+  "country": "US",
+  "url": "https://www.lamresearch.com"
+ },
+ {
+  "id": "7735.T",
+  "name": {
+   "zh": "SCREEN 控股",
+   "en": "SCREEN Holdings"
+  },
+  "market": "JP",
+  "ticker": "7735",
+  "country": "JP",
+  "url": "https://www.screen.co.jp"
+ },
+ {
+  "id": "3131",
+  "name": {
+   "zh": "弘塑",
+   "en": "Grand Process Technology"
+  },
+  "market": "TPEX",
+  "ticker": "3131",
+  "country": "TW",
+  "url": "https://www.gptc.com.tw"
+ },
+ {
+  "id": "3583",
+  "name": {
+   "zh": "辛耘",
+   "en": "Scientech"
+  },
+  "market": "TWSE",
+  "ticker": "3583",
+  "country": "TW",
+  "url": "https://www.scientech.com.tw"
+ },
+ {
+  "id": "KLAC",
+  "name": {
+   "zh": "科磊",
+   "en": "KLA"
+  },
+  "market": "US",
+  "ticker": "KLAC",
+  "country": "US",
+  "url": "https://www.kla.com"
+ },
+ {
+  "id": "2404",
+  "name": {
+   "zh": "漢唐",
+   "en": "United Integrated Services"
+  },
+  "market": "TWSE",
+  "ticker": "2404",
+  "country": "TW",
+  "url": "https://www.uisco.com.tw"
+ },
+ {
+  "id": "6196",
+  "name": {
+   "zh": "帆宣",
+   "en": "Marketech International"
+  },
+  "market": "TWSE",
+  "ticker": "6196",
+  "country": "TW",
+  "url": "https://www.micb2b.com"
+ },
+ {
+  "id": "6139",
+  "name": {
+   "zh": "亞翔",
+   "en": "L&K Engineering"
+  },
+  "market": "TWSE",
+  "ticker": "6139",
+  "country": "TW",
+  "url": "https://www.lkeng.com.tw"
+ },
+ {
+  "id": "2464",
+  "name": {
+   "zh": "盟立",
+   "en": "Mirle Automation"
+  },
+  "market": "TWSE",
+  "ticker": "2464",
+  "country": "TW",
+  "url": "https://www.mirle.com.tw"
+ },
+ {
+  "id": "6488",
+  "name": {
+   "zh": "環球晶",
+   "en": "GlobalWafers"
+  },
+  "market": "TPEX",
+  "ticker": "6488",
+  "country": "TW",
+  "url": "https://www.sas-globalwafers.com"
+ },
+ {
+  "id": "3532",
+  "name": {
+   "zh": "台勝科",
+   "en": "Formosa Sumco Technology"
+  },
+  "market": "TWSE",
+  "ticker": "3532",
+  "country": "TW",
+  "url": "https://www.fstech.com.tw"
+ },
+ {
+  "id": "6182",
+  "name": {
+   "zh": "合晶",
+   "en": "Wafer Works"
+  },
+  "market": "TPEX",
+  "ticker": "6182",
+  "country": "TW",
+  "url": "https://www.waferworks.com"
+ },
+ {
+  "id": "4063.T",
+  "name": {
+   "zh": "信越化學",
+   "en": "Shin-Etsu Chemical"
+  },
+  "market": "JP",
+  "ticker": "4063",
+  "country": "JP",
+  "url": "https://www.shinetsu.co.jp"
+ },
+ {
+  "id": "2338",
+  "name": {
+   "zh": "光罩",
+   "en": "Taiwan Mask"
+  },
+  "market": "TWSE",
+  "ticker": "2338",
+  "country": "TW",
+  "url": "https://www.tmcnet.com.tw"
+ },
+ {
+  "id": "3680",
+  "name": {
+   "zh": "家登",
+   "en": "Gudeng Precision"
+  },
+  "market": "TPEX",
+  "ticker": "3680",
+  "country": "TW",
+  "url": "https://www.gudeng.com"
+ },
+ {
+  "id": "7741.T",
+  "name": {
+   "zh": "HOYA",
+   "en": "HOYA"
+  },
+  "market": "JP",
+  "ticker": "7741",
+  "country": "JP",
+  "url": "https://www.hoya.com"
+ },
+ {
+  "id": "4772",
+  "name": {
+   "zh": "台特化",
+   "en": "Taiwan Speciality Chemicals"
+  },
+  "market": "TPEX",
+  "ticker": "4772",
+  "country": "TW",
+  "url": "https://www.tscs.com.tw"
+ },
+ {
+  "id": "1773",
+  "name": {
+   "zh": "勝一",
+   "en": "Shiny Chemical"
+  },
+  "market": "TWSE",
+  "ticker": "1773",
+  "country": "TW",
+  "url": "https://www.shinychem.com.tw"
+ },
+ {
+  "id": "4749",
+  "name": {
+   "zh": "新應材",
+   "en": "Advanced Echem Materials"
+  },
+  "market": "TPEX",
+  "ticker": "4749",
+  "country": "TW",
+  "url": "https://www.aemc.com.tw"
+ },
+ {
+  "id": "4186.T",
+  "name": {
+   "zh": "東京應化工業",
+   "en": "Tokyo Ohka Kogyo"
+  },
+  "market": "JP",
+  "ticker": "4186",
+  "country": "JP",
+  "url": "https://www.tok.co.jp"
+ },
+ {
+  "id": "5434",
+  "name": {
+   "zh": "崇越",
+   "en": "Topco Scientific"
+  },
+  "market": "TWSE",
+  "ticker": "5434",
+  "country": "TW",
+  "url": "https://www.topco-global.com"
+ },
+ {
+  "id": "1560",
+  "name": {
+   "zh": "中砂",
+   "en": "Kinik"
+  },
+  "market": "TWSE",
+  "ticker": "1560",
+  "country": "TW",
+  "url": "https://www.kinik.com.tw"
+ },
+ {
+  "id": "2330",
+  "name": {
+   "zh": "台積電",
+   "en": "TSMC"
+  },
+  "market": "TWSE",
+  "ticker": "2330",
+  "country": "TW",
+  "url": "https://www.tsmc.com"
+ },
+ {
+  "id": "005930.KS",
+  "name": {
+   "zh": "三星電子",
+   "en": "Samsung Electronics"
+  },
+  "market": "KR",
+  "ticker": "005930",
+  "country": "KR",
+  "url": "https://semiconductor.samsung.com"
+ },
+ {
+  "id": "INTC",
+  "name": {
+   "zh": "英特爾",
+   "en": "Intel"
+  },
+  "market": "US",
+  "ticker": "INTC",
+  "country": "US",
+  "url": "https://www.intel.com"
+ },
+ {
+  "id": "2303",
+  "name": {
+   "zh": "聯電",
+   "en": "UMC"
+  },
+  "market": "TWSE",
+  "ticker": "2303",
+  "country": "TW",
+  "url": "https://www.umc.com"
+ },
+ {
+  "id": "5347",
+  "name": {
+   "zh": "世界",
+   "en": "Vanguard International Semiconductor"
+  },
+  "market": "TPEX",
+  "ticker": "5347",
+  "country": "TW",
+  "url": "https://www.vis.com.tw"
+ },
+ {
+  "id": "6770",
+  "name": {
+   "zh": "力積電",
+   "en": "Powerchip Semiconductor Manufacturing"
+  },
+  "market": "TWSE",
+  "ticker": "6770",
+  "country": "TW",
+  "url": "https://www.powerchip.com"
+ },
+ {
+  "id": "3105",
+  "name": {
+   "zh": "穩懋",
+   "en": "WIN Semiconductors"
+  },
+  "market": "TPEX",
+  "ticker": "3105",
+  "country": "TW",
+  "url": "https://www.winfoundry.com"
+ },
+ {
+  "id": "8086",
+  "name": {
+   "zh": "宏捷科",
+   "en": "Advanced Wireless Semiconductor"
+  },
+  "market": "TPEX",
+  "ticker": "8086",
+  "country": "TW",
+  "url": "https://www.awsc.com.tw"
+ },
+ {
+  "id": "3707",
+  "name": {
+   "zh": "漢磊",
+   "en": "Episil Technologies"
+  },
+  "market": "TPEX",
+  "ticker": "3707",
+  "country": "TW",
+  "url": "https://www.episil.com"
+ },
+ {
+  "id": "000660.KS",
+  "name": {
+   "zh": "SK 海力士",
+   "en": "SK hynix"
+  },
+  "market": "KR",
+  "ticker": "000660",
+  "country": "KR",
+  "url": "https://www.skhynix.com"
+ },
+ {
+  "id": "MU",
+  "name": {
+   "zh": "美光",
+   "en": "Micron"
+  },
+  "market": "US",
+  "ticker": "MU",
+  "country": "US",
+  "url": "https://www.micron.com"
+ },
+ {
+  "id": "2408",
+  "name": {
+   "zh": "南亞科",
+   "en": "Nanya Technology"
+  },
+  "market": "TWSE",
+  "ticker": "2408",
+  "country": "TW",
+  "url": "https://www.nanya.com"
+ },
+ {
+  "id": "2344",
+  "name": {
+   "zh": "華邦電",
+   "en": "Winbond Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "2344",
+  "country": "TW",
+  "url": "https://www.winbond.com"
+ },
+ {
+  "id": "2337",
+  "name": {
+   "zh": "旺宏",
+   "en": "Macronix"
+  },
+  "market": "TWSE",
+  "ticker": "2337",
+  "country": "TW",
+  "url": "https://www.macronix.com"
+ },
+ {
+  "id": "8299",
+  "name": {
+   "zh": "群聯",
+   "en": "Phison Electronics"
+  },
+  "market": "TPEX",
+  "ticker": "8299",
+  "country": "TW",
+  "url": "https://www.phison.com"
+ },
+ {
+  "id": "3260",
+  "name": {
+   "zh": "威剛",
+   "en": "ADATA Technology"
+  },
+  "market": "TPEX",
+  "ticker": "3260",
+  "country": "TW",
+  "url": "https://www.adata.com"
+ },
+ {
+  "id": "3711",
+  "name": {
+   "zh": "日月光投控",
+   "en": "ASE Technology Holding"
+  },
+  "market": "TWSE",
+  "ticker": "3711",
+  "country": "TW",
+  "url": "https://www.aseglobal.com"
+ },
+ {
+  "id": "6239",
+  "name": {
+   "zh": "力成",
+   "en": "Powertech Technology"
+  },
+  "market": "TWSE",
+  "ticker": "6239",
+  "country": "TW",
+  "url": "https://www.pti.com.tw"
+ },
+ {
+  "id": "6147",
+  "name": {
+   "zh": "頎邦",
+   "en": "Chipbond Technology"
+  },
+  "market": "TPEX",
+  "ticker": "6147",
+  "country": "TW",
+  "url": "https://www.chipbond.com.tw"
+ },
+ {
+  "id": "AMKR",
+  "name": {
+   "zh": "艾克爾",
+   "en": "Amkor Technology"
+  },
+  "market": "US",
+  "ticker": "AMKR",
+  "country": "US",
+  "url": "https://amkor.com"
+ },
+ {
+  "id": "6187",
+  "name": {
+   "zh": "萬潤",
+   "en": "All Ring Tech"
+  },
+  "market": "TPEX",
+  "ticker": "6187",
+  "country": "TW",
+  "url": "https://www.allring-tech.com.tw"
+ },
+ {
+  "id": "2449",
+  "name": {
+   "zh": "京元電子",
+   "en": "King Yuan Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "2449",
+  "country": "TW",
+  "url": "https://www.kyec.com.tw"
+ },
+ {
+  "id": "6515",
+  "name": {
+   "zh": "穎崴",
+   "en": "WinWay Technology"
+  },
+  "market": "TWSE",
+  "ticker": "6515",
+  "country": "TW",
+  "url": "https://www.winwayglobal.com"
+ },
+ {
+  "id": "6223",
+  "name": {
+   "zh": "旺矽",
+   "en": "MPI Corporation"
+  },
+  "market": "TPEX",
+  "ticker": "6223",
+  "country": "TW",
+  "url": "https://www.mpi.com.tw"
+ },
+ {
+  "id": "6857.T",
+  "name": {
+   "zh": "愛德萬測試",
+   "en": "Advantest"
+  },
+  "market": "JP",
+  "ticker": "6857",
+  "country": "JP",
+  "url": "https://www.advantest.com"
+ },
+ {
+  "id": "3037",
+  "name": {
+   "zh": "欣興",
+   "en": "Unimicron"
+  },
+  "market": "TWSE",
+  "ticker": "3037",
+  "country": "TW",
+  "url": "https://www.unimicron.com"
+ },
+ {
+  "id": "8046",
+  "name": {
+   "zh": "南電",
+   "en": "Nan Ya PCB"
+  },
+  "market": "TWSE",
+  "ticker": "8046",
+  "country": "TW",
+  "url": "https://www.nanyapcb.com.tw"
+ },
+ {
+  "id": "3189",
+  "name": {
+   "zh": "景碩",
+   "en": "Kinsus Interconnect"
+  },
+  "market": "TWSE",
+  "ticker": "3189",
+  "country": "TW",
+  "url": "https://www.kinsus.com.tw"
+ },
+ {
+  "id": "3702",
+  "name": {
+   "zh": "大聯大",
+   "en": "WPG Holdings"
+  },
+  "market": "TWSE",
+  "ticker": "3702",
+  "country": "TW",
+  "url": "https://www.wpgholdings.com"
+ },
+ {
+  "id": "3036",
+  "name": {
+   "zh": "文曄",
+   "en": "WT Microelectronics"
+  },
+  "market": "TWSE",
+  "ticker": "3036",
+  "country": "TW",
+  "url": "https://www.wtmec.com"
+ },
+ {
+  "id": "2317",
+  "name": {
+   "zh": "鴻海",
+   "en": "Foxconn (Hon Hai)"
+  },
+  "market": "TWSE",
+  "ticker": "2317",
+  "country": "TW",
+  "url": "https://www.foxconn.com"
+ },
+ {
+  "id": "2382",
+  "name": {
+   "zh": "廣達",
+   "en": "Quanta Computer"
+  },
+  "market": "TWSE",
+  "ticker": "2382",
+  "country": "TW",
+  "url": "https://www.quantatw.com"
+ },
+ {
+  "id": "AAPL",
+  "name": {
+   "zh": "蘋果",
+   "en": "Apple"
+  },
+  "market": "US",
+  "ticker": "AAPL",
+  "country": "US",
+  "url": "https://www.apple.com"
+ }
+]

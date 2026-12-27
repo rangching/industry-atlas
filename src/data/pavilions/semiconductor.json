@@ -1,0 +1,3579 @@
+{
+ "slug": "semiconductor",
+ "title": {
+  "zh": "半導體館",
+  "en": "Semiconductor Pavilion"
+ },
+ "tagline": {
+  "zh": "一顆晶片，從設計圖走到你手上的裝置",
+  "en": "How a chip travels from design file to the device in your hand"
+ },
+ "intro": {
+  "zh": "半導體產業分工很細：有人畫電路、有人造機台、有人供材料，晶圓廠把圖案一層層做到矽晶圓上，封測廠再切割、封裝與檢驗。臺灣在晶圓代工與封測環節聚集大量公司，也與歐美日韓的設備、材料、軟體供應商緊密相連。本館依生產順序分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Chipmaking is finely divided: some draw circuits, some build tools, some supply materials; fabs pattern silicon layer by layer, and packaging and test firms cut, assemble and check the result. Taiwan hosts many foundry, packaging and test companies, closely tied to equipment, materials and software suppliers in the US, Europe, Japan and Korea. This pavilion walks through seven layers in production order. It is educational and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "design",
+   "name": {
+    "zh": "設計、IP 與 EDA",
+    "en": "Design, IP and EDA"
+   },
+   "summary": {
+    "zh": "晶片在進晶圓廠之前，要先決定功能與電路。這一層包含推出自有晶片的設計公司、提供現成電路模組與代客設計的業者，以及設計時必備的自動化軟體。",
+    "en": "Before a chip reaches a fab, its functions and circuits have to be defined. This layer covers chip designers, suppliers of reusable circuit blocks and custom design services, and the design software they rely on."
+   },
+   "segments": [
+    {
+     "id": "ic-design",
+     "name": {
+      "zh": "IC 設計",
+      "en": "Fabless chip design"
+     },
+     "note": {
+      "zh": "自行定義與設計晶片，製造多半委託晶圓代工與封測廠。",
+      "en": "Companies that define and design their own chips and typically outsource manufacturing, packaging and test."
+     },
+     "companies": [
+      {
+       "id": "2454",
+       "role": {
+        "zh": "設計手機、車用、物聯網與資料中心等用途的晶片",
+        "en": "Designs chips for mobile, automotive, IoT and data-center uses"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "2379",
+       "role": {
+        "zh": "設計網通、電腦周邊與多媒體應用的晶片",
+        "en": "Designs ICs for networking, PC peripherals and multimedia"
+       },
+       "src": [
+        "a2"
+       ]
+      },
+      {
+       "id": "3034",
+       "role": {
+        "zh": "設計顯示器驅動晶片與影音多媒體系統單晶片",
+        "en": "Designs display driver ICs and multimedia system-on-chips"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "NVDA",
+       "role": {
+        "zh": "發展加速運算與繪圖技術的晶片與軟體平台",
+        "en": "Develops chips and platforms for accelerated computing and graphics"
+       },
+       "src": [
+        "a4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ip-asic",
+     "name": {
+      "zh": "矽智財與客製化晶片服務",
+      "en": "Silicon IP and ASIC services"
+     },
+     "note": {
+      "zh": "矽智財是可重複授權使用的電路設計；ASIC 服務則協助客戶把專用晶片做出來。",
+      "en": "Silicon IP is circuit design licensed for reuse; ASIC service firms help customers turn a custom chip into silicon."
+     },
+     "companies": [
+      {
+       "id": "3443",
+       "role": {
+        "zh": "提供 ASIC 設計服務，協助客戶完成客製晶片",
+        "en": "Provides ASIC design services for customers’ custom chips"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "3661",
+       "role": {
+        "zh": "提供高效能運算 ASIC 的設計與量產服務",
+        "en": "Offers design and turnkey services for high-performance ASICs"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "3529",
+       "role": {
+        "zh": "授權嵌入式非揮發性記憶體矽智財給晶片設計者",
+        "en": "Licenses embedded non-volatile memory IP to chip designers"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "6643",
+       "role": {
+        "zh": "開發並授權積體電路矽智財，供晶片設計整合",
+        "en": "Develops and licenses silicon IP for integration into chips"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "ARM",
+       "role": {
+        "zh": "授權處理器架構與核心設計，供他人打造晶片",
+        "en": "Licenses processor architecture and core designs to chip builders"
+       },
+       "src": [
+        "a9"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "eda",
+     "name": {
+      "zh": "電子設計自動化軟體",
+      "en": "Electronic design automation"
+     },
+     "note": {
+      "zh": "晶片電晶體數量龐大，佈局、模擬與驗證都得靠 EDA 軟體完成。",
+      "en": "With huge transistor counts, layout, simulation and verification all depend on EDA software."
+     },
+     "companies": [
+      {
+       "id": "SNPS",
+       "role": {
+        "zh": "提供晶片設計、驗證用的 EDA 軟體與矽智財",
+        "en": "Supplies EDA software and IP for chip design and verification"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "CDNS",
+       "role": {
+        "zh": "提供電子設計用的運算軟體、硬體與矽智財",
+        "en": "Supplies computational software, hardware and IP for electronic design"
+       },
+       "src": [
+        "a11"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "equipment",
+   "name": {
+    "zh": "設備",
+    "en": "Equipment"
+   },
+   "summary": {
+    "zh": "晶圓廠裡的每一道步驟都靠專用機台：畫線路、長薄膜、挖溝槽、磨平、清洗、量測。廠房的無塵室、管路與搬運系統也屬於這一層。",
+    "en": "Every fab step runs on specialised tools: patterning, film growth, etching, polishing, cleaning and measurement. Cleanrooms, piping and material handling belong here too."
+   },
+   "segments": [
+    {
+     "id": "litho",
+     "name": {
+      "zh": "微影",
+      "en": "Lithography"
+     },
+     "note": {
+      "zh": "用光把電路圖案轉印到晶圓上的光阻，前後需搭配塗佈與顯影。",
+      "en": "Light transfers circuit patterns into photoresist on the wafer, with coating before and developing after."
+     },
+     "companies": [
+      {
+       "id": "ASML",
+       "role": {
+        "zh": "供應晶片製造用的 EUV 與 DUV 微影系統",
+        "en": "Supplies EUV and DUV lithography systems to chipmakers"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "zeiss-smt",
+       "role": {
+        "zh": "製造微影機台所用的投影光學系統",
+        "en": "Makes the projection optics used inside lithography tools"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "8035.T",
+       "role": {
+        "zh": "供應塗佈顯影機，處理曝光前後的光阻",
+        "en": "Supplies coater/developers that handle resist around exposure"
+       },
+       "src": [
+        "a14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "deposition-etch",
+     "name": {
+      "zh": "沉積與蝕刻",
+      "en": "Deposition and etch"
+     },
+     "note": {
+      "zh": "沉積把材料一層層鋪上去，蝕刻再依圖案移除多餘部分，兩者在製程中反覆交替。",
+      "en": "Deposition adds layers of material and etch removes what the pattern does not keep; the two repeat many times."
+     },
+     "companies": [
+      {
+       "id": "AMAT",
+       "role": {
+        "zh": "供應沉積、蝕刻、離子植入等晶圓製程設備",
+        "en": "Supplies deposition, etch, ion implant and other wafer process tools"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "LRCX",
+       "role": {
+        "zh": "供應薄膜沉積、電漿蝕刻與晶圓清洗設備",
+        "en": "Supplies thin-film deposition, plasma etch and wafer clean tools"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "8035.T",
+       "role": {
+        "zh": "供應熱處理、化學氣相沉積與乾式蝕刻設備",
+        "en": "Supplies thermal, CVD deposition and dry etch systems"
+       },
+       "src": [
+        "a14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cmp-clean",
+     "name": {
+      "zh": "研磨與清洗",
+      "en": "CMP and cleaning"
+     },
+     "note": {
+      "zh": "化學機械研磨把表面磨平，清洗則去除微粒與殘留，避免缺陷帶到下一步。",
+      "en": "CMP flattens the surface; cleaning removes particles and residue so defects do not carry into the next step."
+     },
+     "companies": [
+      {
+       "id": "AMAT",
+       "role": {
+        "zh": "供應化學機械研磨設備，讓晶圓表面平坦化",
+        "en": "Supplies chemical mechanical planarization equipment"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "7735.T",
+       "role": {
+        "zh": "供應單晶圓與批次式晶圓清洗設備",
+        "en": "Supplies single-wafer and batch wafer cleaning systems"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "3131",
+       "role": {
+        "zh": "製造單晶片旋轉清洗與金屬蝕刻等濕製程設備",
+        "en": "Builds wet-process tools such as spin cleaners and metal etchers"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "3583",
+       "role": {
+        "zh": "供應批次與單晶圓濕製程設備，並做晶圓再生",
+        "en": "Supplies batch and single-wafer wet tools and reclaims wafers"
+       },
+       "src": [
+        "a19"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "metrology",
+     "name": {
+      "zh": "量測檢測",
+      "en": "Metrology and inspection"
+     },
+     "note": {
+      "zh": "在製程中途量尺寸、找缺陷，讓問題在整片晶圓做完之前就被發現。",
+      "en": "Measuring dimensions and finding defects mid-process catches problems before the wafer is finished."
+     },
+     "companies": [
+      {
+       "id": "KLAC",
+       "role": {
+        "zh": "供應製程控制用的缺陷檢測與量測設備",
+        "en": "Supplies defect inspection and metrology for process control"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "ASML",
+       "role": {
+        "zh": "供應搭配微影使用的量測與檢測系統",
+        "en": "Supplies metrology and inspection systems that support lithography"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "AMAT",
+       "role": {
+        "zh": "在半導體設備中包含量測與檢測機台",
+        "en": "Offers metrology and inspection among its semiconductor tools"
+       },
+       "src": [
+        "a15"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "facility",
+     "name": {
+      "zh": "廠務與自動搬運",
+      "en": "Fab facilities and automation"
+     },
+     "note": {
+      "zh": "無塵室、機電、氣體與化學品供應系統，以及在機台間運送晶圓盒的自動化系統。",
+      "en": "Cleanrooms, electrical and mechanical works, gas and chemical delivery, and automation that moves wafer pods between tools."
+     },
+     "companies": [
+      {
+       "id": "2404",
+       "role": {
+        "zh": "承做工程系統整合、二次配管線與廠務運轉維護",
+        "en": "Handles engineering integration, tool hook-up and facility operation"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "6196",
+       "role": {
+        "zh": "承做高科技廠務工程，並代工製造半導體設備",
+        "en": "Builds high-tech fab facility systems and contract-manufactures tools"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "6139",
+       "role": {
+        "zh": "承做無塵室的設計、建造與相關製造",
+        "en": "Designs, builds and manufactures cleanroom technology"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "2464",
+       "role": {
+        "zh": "提供晶圓盒倉儲與空中走行搬運等自動化系統",
+        "en": "Provides FOUP stockers and overhead hoist transport systems"
+       },
+       "src": [
+        "a24"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "materials",
+   "name": {
+    "zh": "材料與耗材",
+    "en": "Materials and consumables"
+   },
+   "summary": {
+    "zh": "晶圓、光罩、光阻、特殊氣體與研磨耗材是製程的原料與消耗品。純度與一致性直接影響良率。",
+    "en": "Wafers, photomasks, resists, specialty gases and polishing consumables feed the process. Their purity and consistency bear directly on yield."
+   },
+   "segments": [
+    {
+     "id": "wafer",
+     "name": {
+      "zh": "矽晶圓",
+      "en": "Silicon wafers"
+     },
+     "note": {
+      "zh": "把高純度矽拉成單晶棒，再切片、研磨、拋光，是晶片的基底。",
+      "en": "High-purity silicon is grown into single-crystal ingots, then sliced and polished into the base of every chip."
+     },
+     "companies": [
+      {
+       "id": "6488",
+       "role": {
+        "zh": "生產 3 至 12 吋矽晶圓，含磊晶等加值產品",
+        "en": "Makes 3- to 12-inch silicon wafers, including epitaxial products"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "3532",
+       "role": {
+        "zh": "生產 8 吋與 12 吋矽晶圓",
+        "en": "Produces 8-inch and 12-inch silicon wafers"
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "6182",
+       "role": {
+        "zh": "供應拋光、磊晶與 SOI 等客製化矽晶圓",
+        "en": "Supplies polished, epitaxial and SOI silicon wafers"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "4063.T",
+       "role": {
+        "zh": "以高純度多晶矽製造半導體單晶矽晶圓",
+        "en": "Makes semiconductor single-crystal wafers from high-purity silicon"
+       },
+       "src": [
+        "a28"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mask",
+     "name": {
+      "zh": "光罩與光罩盒",
+      "en": "Photomasks and pods"
+     },
+     "note": {
+      "zh": "光罩是電路圖案的母版；光罩盒負責在運送與儲存時擋住微塵。",
+      "en": "A photomask is the master of the circuit pattern; pods keep it free of particles in transit and storage."
+     },
+     "companies": [
+      {
+       "id": "2338",
+       "role": {
+        "zh": "研發、製造與銷售半導體製程用光罩",
+        "en": "Develops, makes and sells photomasks"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "3680",
+       "role": {
+        "zh": "供應光罩盒（含 EUV 光罩盒）與晶圓載具",
+        "en": "Supplies reticle pods, including EUV pods, and wafer carriers"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "7741.T",
+       "role": {
+        "zh": "供應半導體用空白光罩基板與光罩",
+        "en": "Supplies mask blanks and photomasks for chipmaking"
+       },
+       "src": [
+        "a31"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chemicals",
+     "name": {
+      "zh": "光阻、氣體與化學品",
+      "en": "Resists, gases and chemicals"
+     },
+     "note": {
+      "zh": "光阻用來顯像，特殊氣體用於鍍膜與蝕刻，高純度化學品與溶劑用於清洗與顯影。",
+      "en": "Resists record the image, specialty gases serve deposition and etch, and high-purity chemicals are used to clean and develop."
+     },
+     "companies": [
+      {
+       "id": "4772",
+       "role": {
+        "zh": "生產矽乙烷等半導體特殊氣體",
+        "en": "Produces specialty gases such as disilane for chipmaking"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "1773",
+       "role": {
+        "zh": "生產半導體製程用的高純度電子級溶劑",
+        "en": "Produces electronic-grade high-purity solvents for chipmaking"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "4749",
+       "role": {
+        "zh": "研製半導體前段與先進封裝用的特用化學品",
+        "en": "Develops specialty chemicals for front-end and advanced packaging"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "4186.T",
+       "role": {
+        "zh": "供應光阻等電晶體與細線路製程用化學品",
+        "en": "Supplies photoresists and other chemicals for transistor and wiring steps"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "5434",
+       "role": {
+        "zh": "整合供應半導體與光電所需的材料、製程設備與零組件",
+        "en": "Supplies and integrates materials, tools and parts for chip and optoelectronics makers"
+       },
+       "src": [
+        "a36"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "consumables",
+     "name": {
+      "zh": "研磨耗材",
+      "en": "Polishing consumables"
+     },
+     "note": {
+      "zh": "研磨墊在使用中會鈍化，需要鑽石碟持續修整表面。",
+      "en": "Polishing pads glaze over in use and need diamond disks to keep their surface conditioned."
+     },
+     "companies": [
+      {
+       "id": "1560",
+       "role": {
+        "zh": "供應化學機械研磨製程用的鑽石碟",
+        "en": "Supplies diamond disks used in chemical mechanical polishing"
+       },
+       "src": [
+        "a37"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foundry",
+   "name": {
+    "zh": "晶圓製造",
+    "en": "Wafer fabrication"
+   },
+   "summary": {
+    "zh": "把設計圖做成晶圓上的電路。有專做代工的公司，也有自己設計兼製造的整合元件廠；除了矽，還有化合物半導體。",
+    "en": "Designs become circuits on wafers here. Some firms are pure foundries, others design and manufacture in-house, and compound semiconductors sit alongside silicon."
+   },
+   "segments": [
+    {
+     "id": "advanced-logic",
+     "name": {
+      "zh": "先進邏輯製程",
+      "en": "Leading-edge logic"
+     },
+     "note": {
+      "zh": "製造處理器與加速器等運算晶片，製程技術世代更新快。",
+      "en": "Manufacturing processors and accelerators, where process generations move quickly."
+     },
+     "companies": [
+      {
+       "id": "2330",
+       "role": {
+        "zh": "專業晶圓代工，依客戶設計製造晶片",
+        "en": "Pure-play foundry that manufactures chips to customer designs"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "005930.KS",
+       "role": {
+        "zh": "設有晶圓代工事業，提供先進邏輯製程",
+        "en": "Runs a foundry business offering advanced logic processes"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "INTC",
+       "role": {
+        "zh": "以 Intel Foundry 提供先進製程與封裝代工",
+        "en": "Offers leading process and packaging services through Intel Foundry"
+       },
+       "src": [
+        "a40"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mature-specialty",
+     "name": {
+      "zh": "成熟與特殊製程",
+      "en": "Mature and specialty processes"
+     },
+     "note": {
+      "zh": "電源管理、驅動、微控制器等晶片多用成熟節點，重點在高壓、嵌入式記憶體等特殊技術。",
+      "en": "Power, driver and microcontroller chips mostly use mature nodes with specialty options such as high voltage and embedded memory."
+     },
+     "companies": [
+      {
+       "id": "2303",
+       "role": {
+        "zh": "晶圓代工，製造各類應用的積體電路",
+        "en": "Foundry manufacturing ICs for a broad range of applications"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "5347",
+       "role": {
+        "zh": "專注特殊製程的晶圓代工服務",
+        "en": "Provides specialty IC foundry services"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "6770",
+       "role": {
+        "zh": "提供記憶體、邏輯與分離式元件晶圓代工",
+        "en": "Offers memory, logic and discrete-device foundry services"
+       },
+       "src": [
+        "a43"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "compound",
+     "name": {
+      "zh": "化合物半導體",
+      "en": "Compound semiconductors"
+     },
+     "note": {
+      "zh": "砷化鎵適合高頻通訊與光電，碳化矽與氮化鎵常見於功率元件。",
+      "en": "Gallium arsenide suits RF and optoelectronics; silicon carbide and gallium nitride are common in power devices."
+     },
+     "companies": [
+      {
+       "id": "3105",
+       "role": {
+        "zh": "砷化鎵等化合物半導體晶圓代工",
+        "en": "Foundry for gallium arsenide and other compound semiconductors"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "8086",
+       "role": {
+        "zh": "以六吋晶圓代工射頻與光電化合物半導體元件",
+        "en": "Six-inch compound semiconductor foundry for RF and optical devices"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "3707",
+       "role": {
+        "zh": "代工碳化矽與氮化鎵等化合物半導體",
+        "en": "Foundry for silicon carbide and gallium nitride devices"
+       },
+       "src": [
+        "a46"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "name": {
+    "zh": "記憶體",
+    "en": "Memory"
+   },
+   "summary": {
+    "zh": "負責存放資料的晶片。DRAM 供運算時暫存，快閃記憶體在斷電後仍保留資料；控制晶片與模組把它們變成可用的產品。",
+    "en": "Chips that hold data. DRAM serves as working memory, flash keeps data without power, and controllers and modules turn them into usable products."
+   },
+   "segments": [
+    {
+     "id": "dram-hbm",
+     "name": {
+      "zh": "DRAM 與高頻寬記憶體",
+      "en": "DRAM and HBM"
+     },
+     "note": {
+      "zh": "HBM 把多層 DRAM 垂直堆疊，放在運算晶片旁邊以加大傳輸頻寬。",
+      "en": "HBM stacks DRAM dies vertically next to the processor to widen the data path."
+     },
+     "companies": [
+      {
+       "id": "005930.KS",
+       "role": {
+        "zh": "生產 DRAM（含 HBM）等記憶體產品",
+        "en": "Produces DRAM, including HBM, and other memory"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "000660.KS",
+       "role": {
+        "zh": "開發生產 DRAM 與高頻寬記憶體 HBM",
+        "en": "Develops and produces DRAM and high-bandwidth memory"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "MU",
+       "role": {
+        "zh": "生產 HBM、DRAM 與快閃記憶體及儲存產品",
+        "en": "Makes HBM, DRAM, NAND and storage products"
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "2408",
+       "role": {
+        "zh": "研發、製造與銷售 DRAM 產品",
+        "en": "Designs, manufactures and sells DRAM"
+       },
+       "src": [
+        "a49"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "flash-niche",
+     "name": {
+      "zh": "快閃與利基型記憶體",
+      "en": "Flash and specialty memory"
+     },
+     "note": {
+      "zh": "容量較小但供貨週期長的記憶體，用於車用、工控、通訊與消費電子。",
+      "en": "Lower-density memory with long supply lifetimes for automotive, industrial, networking and consumer use."
+     },
+     "companies": [
+      {
+       "id": "2344",
+       "role": {
+        "zh": "供應利基型 DRAM 與快閃記憶體產品",
+        "en": "Supplies specialty DRAM and flash memory"
+       },
+       "src": [
+        "a50"
+       ]
+      },
+      {
+       "id": "2337",
+       "role": {
+        "zh": "供應唯讀記憶體與 NOR Flash 等非揮發性記憶體",
+        "en": "Supplies ROM and NOR Flash non-volatile memory"
+       },
+       "src": [
+        "a51"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "controller-module",
+     "name": {
+      "zh": "控制晶片與模組",
+      "en": "Controllers and modules"
+     },
+     "note": {
+      "zh": "控制晶片管理資料讀寫與錯誤更正，模組廠把記憶體顆粒組成記憶體模組與固態硬碟。",
+      "en": "Controllers manage reads, writes and error correction; module makers assemble chips into memory sticks and SSDs."
+     },
+     "companies": [
+      {
+       "id": "8299",
+       "role": {
+        "zh": "設計 NAND 快閃記憶體控制晶片與儲存方案",
+        "en": "Designs NAND flash controllers and storage solutions"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "3260",
+       "role": {
+        "zh": "供應 DRAM 模組、固態硬碟等儲存產品",
+        "en": "Supplies DRAM modules, solid-state drives and other storage"
+       },
+       "src": [
+        "a53"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "packaging",
+   "name": {
+    "zh": "封裝、測試與載板",
+    "en": "Packaging, test and substrates"
+   },
+   "summary": {
+    "zh": "晶圓切成晶粒後要接線、保護、散熱並逐一驗證。AI 晶片把多顆晶粒封在一起，讓這一層的技術分量提高。",
+    "en": "Dies are connected, protected, cooled and verified after the wafer stage. AI chips combine several dies in one package, adding to the technical weight of this layer."
+   },
+   "segments": [
+    {
+     "id": "osat",
+     "name": {
+      "zh": "專業封裝代工",
+      "en": "Outsourced assembly"
+     },
+     "note": {
+      "zh": "接受晶片公司委託，完成凸塊、打線或覆晶等封裝作業。",
+      "en": "Contract firms that handle bumping, wire bonding, flip chip and assembly for chip companies."
+     },
+     "companies": [
+      {
+       "id": "3711",
+       "role": {
+        "zh": "提供晶片封裝、測試到成品的一元化服務",
+        "en": "Offers turnkey packaging and testing services"
+       },
+       "src": [
+        "a54"
+       ]
+      },
+      {
+       "id": "6239",
+       "role": {
+        "zh": "提供晶圓針測、封裝到測試的整合服務",
+        "en": "Provides turnkey chip probing, packaging and testing"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "6147",
+       "role": {
+        "zh": "提供凸塊與驅動晶片的封裝測試服務",
+        "en": "Provides bumping, packaging and test for driver ICs"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "AMKR",
+       "role": {
+        "zh": "提供半導體封裝與測試代工服務",
+        "en": "Provides outsourced semiconductor packaging and test"
+       },
+       "src": [
+        "a57"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "advanced-packaging",
+     "name": {
+      "zh": "先進封裝",
+      "en": "Advanced packaging"
+     },
+     "note": {
+      "zh": "以中介層、重佈線層或立體堆疊把多顆晶粒緊密連接，需要專用製程與設備。",
+      "en": "Interposers, redistribution layers or 3D stacking link several dies closely, using dedicated processes and tools."
+     },
+     "companies": [
+      {
+       "id": "2330",
+       "role": {
+        "zh": "提供 CoWoS、InFO、SoIC 等先進封裝服務",
+        "en": "Offers CoWoS, InFO and SoIC advanced packaging"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "6187",
+       "role": {
+        "zh": "製造點膠、貼合等先進封裝製程設備",
+        "en": "Builds dispensing, bonding and other advanced packaging tools"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "3583",
+       "role": {
+        "zh": "供應面板級封裝與暫時性貼合剝離設備",
+        "en": "Supplies panel-level and temporary bond/debond equipment"
+       },
+       "src": [
+        "a19"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "test",
+     "name": {
+      "zh": "測試與測試介面",
+      "en": "Test and test interfaces"
+     },
+     "note": {
+      "zh": "測試機台送出訊號判斷晶片好壞，探針卡與測試座是機台與晶片之間的接點。",
+      "en": "Testers send signals to judge each chip; probe cards and sockets are the contacts between tester and chip."
+     },
+     "companies": [
+      {
+       "id": "2449",
+       "role": {
+        "zh": "提供晶圓針測、成品測試與預燒測試服務",
+        "en": "Provides wafer probe, final test and burn-in services"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "6515",
+       "role": {
+        "zh": "供應積體電路測試用的測試介面產品",
+        "en": "Supplies test interface products for IC testing"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "6223",
+       "role": {
+        "zh": "供應探針卡與半導體測試相關設備",
+        "en": "Supplies probe cards and semiconductor test equipment"
+       },
+       "src": [
+        "a62"
+       ]
+      },
+      {
+       "id": "6857.T",
+       "role": {
+        "zh": "供應檢驗晶片功能用的自動測試設備",
+        "en": "Supplies automated test equipment for chips"
+       },
+       "src": [
+        "a63"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "substrate",
+     "name": {
+      "zh": "載板",
+      "en": "IC substrates"
+     },
+     "note": {
+      "zh": "載板是晶粒與電路板之間的多層線路板，負責把細密接點扇開。",
+      "en": "A substrate is a multilayer board between die and circuit board that fans out very fine contacts."
+     },
+     "companies": [
+      {
+       "id": "3037",
+       "role": {
+        "zh": "生產印刷電路板與晶片用 IC 載板",
+        "en": "Makes printed circuit boards and IC substrates"
+       },
+       "src": [
+        "a64"
+       ]
+      },
+      {
+       "id": "8046",
+       "role": {
+        "zh": "生產印刷電路板與覆晶、打線等 IC 載板",
+        "en": "Makes PCBs and flip-chip and wire-bond IC substrates"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "3189",
+       "role": {
+        "zh": "開發生產球閘陣列與覆晶等 IC 載板",
+        "en": "Develops and makes BGA and flip-chip IC substrates"
+       },
+       "src": [
+        "a66"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demand",
+   "name": {
+    "zh": "通路與終端需求",
+    "en": "Distribution and end demand"
+   },
+   "summary": {
+    "zh": "晶片最後透過代理通路或直接供貨，裝進伺服器、手機、電腦與各種電子產品。終端的出貨節奏會沿著供應鏈往回傳。",
+    "en": "Chips reach servers, phones, computers and other electronics through distributors or direct supply. End-market shipment cycles ripple back up the chain."
+   },
+   "segments": [
+    {
+     "id": "distribution",
+     "name": {
+      "zh": "半導體通路",
+      "en": "Semiconductor distribution"
+     },
+     "note": {
+      "zh": "代理原廠產品，提供備貨、資金周轉與技術支援。",
+      "en": "Distributors carry suppliers’ products and provide inventory, financing and technical support."
+     },
+     "companies": [
+      {
+       "id": "3702",
+       "role": {
+        "zh": "代理分銷半導體零組件，服務亞太市場",
+        "en": "Distributes semiconductor components across Asia-Pacific"
+       },
+       "src": [
+        "a67"
+       ]
+      },
+      {
+       "id": "3036",
+       "role": {
+        "zh": "代理半導體元件並提供供應鏈管理服務",
+        "en": "Distributes semiconductors with supply-chain management services"
+       },
+       "src": [
+        "a68"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "systems",
+     "name": {
+      "zh": "伺服器與電子代工",
+      "en": "Server and system assembly"
+     },
+     "note": {
+      "zh": "把晶片、電路板與散熱組成整機與機櫃，是運算晶片的主要出口之一。",
+      "en": "Chips, boards and cooling become complete systems and racks, a major outlet for compute chips."
+     },
+     "companies": [
+      {
+       "id": "2317",
+       "role": {
+        "zh": "電子製造服務商，產品線含雲端網路設備",
+        "en": "Electronics manufacturer whose lines include cloud and networking products"
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "2382",
+       "role": {
+        "zh": "組裝筆記型電腦並提供雲端運算伺服器方案",
+        "en": "Builds notebooks and supplies cloud computing server solutions"
+       },
+       "src": [
+        "a70"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "devices",
+     "name": {
+      "zh": "品牌終端裝置",
+      "en": "Branded devices"
+     },
+     "note": {
+      "zh": "品牌廠決定產品規格與出貨量，部分也自行設計晶片。",
+      "en": "Device brands set specifications and volumes, and some design their own chips."
+     },
+     "companies": [
+      {
+       "id": "AAPL",
+       "role": {
+        "zh": "銷售手機等裝置，並自行設計部分晶片",
+        "en": "Sells phones and other devices and designs some of its own chips"
+       },
+       "src": [
+        "a71"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": [
+  {
+   "id": "drive-laser",
+   "view": "machine",
+   "name": {
+    "zh": "驅動雷射",
+    "en": "Drive laser"
+   },
+   "what": {
+    "zh": "為 EUV 光源提供能量的高功率二氧化碳雷射系統，把原本很弱的雷射脈衝逐級放大，再送進光源腔打向錫滴。",
+    "en": "A high-power CO2 laser system that powers the EUV source. It amplifies a weak pulse stage by stage and sends it into the source vessel to hit flying tin droplets."
+   },
+   "why": {
+    "zh": "量產用的 EUV 光來自電漿，雷射就是把錫加熱成電漿的能量來源。雷射的功率與脈衝穩定度，直接影響可用的曝光光量與產能。",
+    "en": "In production tools EUV light comes from a plasma, and the laser supplies the energy that creates it. Laser power and pulse stability directly affect how much light, and output, the tool has."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "放大級數",
+      "en": "Amplifier stages"
+     },
+     "value": {
+      "zh": "五級，把脈衝放大超過 10,000 倍",
+      "en": "Five stages, amplifying the pulse more than 10,000 times"
+     },
+     "src": [
+      "b10"
+     ]
+    },
+    {
+     "label": {
+      "zh": "CO2 雷射功率",
+      "en": "CO2 laser power"
+     },
+     "value": {
+      "zh": "超過 10 kW",
+      "en": "Over ten kilowatts"
+     },
+     "src": [
+      "b10"
+     ]
+    },
+    {
+     "label": {
+      "zh": "打靶頻率",
+      "en": "Firing rate"
+     },
+     "value": {
+      "zh": "每秒 50,000 次擊中錫滴",
+      "en": "Hits tin droplets 50,000 times per second"
+     },
+     "src": [
+      "b10",
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tin-source",
+   "view": "machine",
+   "name": {
+    "zh": "錫滴與光源腔",
+    "en": "Tin droplets and source vessel"
+   },
+   "what": {
+    "zh": "產生器把熔融的錫噴成微小液滴。第一道雷射脈衝先把液滴壓扁，第二道較強的脈衝把它汽化成電漿，電漿放出 EUV 光。",
+    "en": "A generator fires tiny droplets of molten tin. A first laser pulse flattens each one, and a stronger second pulse vaporises it into a plasma that emits EUV light."
+   },
+   "why": {
+    "zh": "波長 13.5 奈米的光無法用一般燈泡或準分子雷射取得，量產曝光機改用雷射打錫滴產生電漿，曝光用的光全都從這裡來。",
+    "en": "Light at 13.5 nm cannot be obtained from ordinary lamps or excimer lasers. Production scanners instead fire a laser at tin droplets; the resulting plasma supplies all the exposure light."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "錫滴大小與速度",
+      "en": "Droplet size and speed"
+     },
+     "value": {
+      "zh": "直徑約 25 微米，以每秒 70 公尺噴出",
+      "en": "About 25 µm across, ejected at 70 m/s"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "電漿溫度",
+      "en": "Plasma temperature"
+     },
+     "value": {
+      "zh": "約攝氏 220,000 度",
+      "en": "Around 220,000 °C"
+     },
+     "src": [
+      "b11"
+     ]
+    },
+    {
+     "label": {
+      "zh": "光的波長",
+      "en": "Light wavelength"
+     },
+     "value": {
+      "zh": "13.5 奈米",
+      "en": "13.5 nm"
+     },
+     "src": [
+      "b1",
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collector",
+   "view": "machine",
+   "name": {
+    "zh": "集光鏡",
+    "en": "Collector mirror"
+   },
+   "what": {
+    "zh": "光源腔裡的一面大型多層膜反射鏡，把電漿向四周放出的 EUV 光收集起來，聚焦到照明系統的入口。",
+    "en": "A large multilayer mirror inside the source vessel. It gathers the EUV light the plasma throws out and focuses it into the entrance of the illumination system."
+   },
+   "why": {
+    "zh": "它是離電漿最近的光學元件，只要沾上幾奈米的污染就可能失效。要靠氫氣阻隔與調整光源條件來保護，壽命會影響機台可用時間。",
+    "en": "It is the optic closest to the plasma, and a few nanometres of contamination can ruin it. Hydrogen gas and tuned source conditions protect it, and its lifetime affects uptime."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "離電漿的遠近",
+      "en": "Closeness to the plasma"
+     },
+     "value": {
+      "zh": "最靠近電漿的光學元件，與錫滴只隔一小段距離和少量氫氣",
+      "en": "The optic closest to the plasma; only a short distance and a bit of hydrogen separate it from the tin"
+     },
+     "src": [
+      "b9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "污染容忍度",
+      "en": "Contamination tolerance"
+     },
+     "value": {
+      "zh": "僅幾奈米的污染就可能毀掉鏡面",
+      "en": "Just a few nanometres of contamination can ruin it"
+     },
+     "src": [
+      "b9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "EUV 多層膜反射鏡",
+      "en": "EUV multilayer mirrors"
+     },
+     "value": {
+      "zh": "鉬與矽交疊，最多約 100 層，反射率最高約 70%",
+      "en": "Alternating Mo/Si layers, up to about 100, reflecting up to 70%"
+     },
+     "src": [
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "illuminator",
+   "view": "machine",
+   "name": {
+    "zh": "照明光學",
+    "en": "Illumination optics"
+   },
+   "what": {
+    "zh": "一組反射鏡，把集光鏡送來的 EUV 光整理成需要的形狀、角度與強度分布，再均勻照到光罩上。",
+    "en": "A set of mirrors that shapes the EUV light from the collector into the required form, angles and intensity, then lights the reticle evenly."
+   },
+   "why": {
+    "zh": "光罩上每一處照得是否均勻、光從哪些角度進來，都會改變印出來的線條品質。照明設定是配合不同圖案調整解析度的重要手段。",
+    "en": "How evenly the reticle is lit, and from which angles, changes the quality of the printed lines. Illumination settings are a key way to tune resolution for each pattern."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "0.33 NA 機型照明系統",
+      "en": "Illumination system, 0.33 NA EUV"
+     },
+     "value": {
+      "zh": "約 15,000 個零件，重 1.5 公噸",
+      "en": "About 15,000 parts, 1.5 t"
+     },
+     "src": [
+      "b11"
+     ]
+    },
+    {
+     "label": {
+      "zh": "0.55 NA 機型照明系統",
+      "en": "Illumination system, 0.55 NA EUV"
+     },
+     "value": {
+      "zh": "超過 25,000 個零件，重逾 6 公噸",
+      "en": "More than 25,000 parts, over 6 t"
+     },
+     "src": [
+      "b12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reticle-stage",
+   "view": "machine",
+   "name": {
+    "zh": "光罩載台",
+    "en": "Reticle stage"
+   },
+   "what": {
+    "zh": "夾住光罩並高速掃描的平台。EUV 光罩不透光，是靠多層膜把帶有電路圖案的光反射出去，曝光時與晶圓同步移動。",
+    "en": "The platform that holds the reticle and scans it at high speed. An EUV reticle is a multilayer reflector, not a transparent plate, and moves in step with the wafer."
+   },
+   "why": {
+    "zh": "光罩是晶片圖案的母版。載台只要和晶圓載台稍有不同步，圖案就會模糊或錯位，所以要在高加速度下維持奈米級同步。",
+    "en": "The reticle is the master copy of the chip pattern. Any mismatch with the wafer stage blurs or shifts it, so both must stay synchronised to the nanometre while accelerating hard."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho",
+    "mask"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "0.33 NA 縮小倍率",
+      "en": "Demagnification, 0.33 NA"
+     },
+     "value": {
+      "zh": "光罩圖案縮小為四分之一",
+      "en": "Reticle pattern shrunk by a factor of four"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "0.55 NA 縮小倍率",
+      "en": "Demagnification, 0.55 NA"
+     },
+     "value": {
+      "zh": "一個方向 4 倍、另一方向 8 倍",
+      "en": "4x in one direction and 8x in the other"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "0.55 NA 光罩載台加速度",
+      "en": "Reticle stage acceleration, 0.55 NA"
+     },
+     "value": {
+      "zh": "32 g，是 0.33 NA 機型的四倍",
+      "en": "32 g, four times that of the 0.33 NA systems"
+     },
+     "src": [
+      "b5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "projection",
+   "view": "machine",
+   "name": {
+    "zh": "投影光學",
+    "en": "Projection optics"
+   },
+   "what": {
+    "zh": "由多面高精度反射鏡依序排列而成的光學系統，把光罩反射來的電路圖案縮小後，成像到塗了光阻的晶圓上。",
+    "en": "A train of ultra-precise mirrors that takes the pattern reflected off the reticle, shrinks it, and images it onto the resist-coated wafer."
+   },
+   "why": {
+    "zh": "能印出多細的線，主要由波長與數值孔徑決定。把 NA 從 0.33 提高到 0.55，需要更大、更重的鏡組，解析度也隨之提升。",
+    "en": "The finest printable line depends mainly on wavelength and numerical aperture. Raising NA from 0.33 to 0.55 needs larger, heavier optics and gives finer resolution."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "解析度",
+      "en": "Resolution"
+     },
+     "value": {
+      "zh": "0.33 NA（NXE:3800E）13 奈米；0.55 NA（EXE:5000）8 奈米",
+      "en": "0.33 NA (NXE:3800E): 13 nm; 0.55 NA (EXE:5000): 8 nm"
+     },
+     "src": [
+      "b3",
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "0.33 NA 投影鏡組",
+      "en": "Projection optics, 0.33 NA"
+     },
+     "value": {
+      "zh": "約 20,000 個零件，重 2 公噸",
+      "en": "About 20,000 parts, 2 t"
+     },
+     "src": [
+      "b11"
+     ]
+    },
+    {
+     "label": {
+      "zh": "0.55 NA 投影鏡組",
+      "en": "Projection optics, 0.55 NA"
+     },
+     "value": {
+      "zh": "超過 40,000 個零件，重約 12 公噸",
+      "en": "More than 40,000 parts, about 12 t"
+     },
+     "src": [
+      "b12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wafer-stage",
+   "view": "machine",
+   "name": {
+    "zh": "雙晶圓載台",
+    "en": "Dual wafer stage"
+   },
+   "what": {
+    "zh": "兩個以磁浮方式移動的晶圓平台。一片晶圓在曝光時，另一片同時在量測位置，量完後兩者交換，減少機器空等。",
+    "en": "Two magnetically levitated wafer tables. While one wafer is exposed, the other is measured, then they swap, so the machine spends less time waiting."
+   },
+   "why": {
+    "zh": "晶片由許多層疊起來，每一層都要對準前一層。載台的定位精度決定疊對好壞，移動速度則決定每小時能處理幾片晶圓。",
+    "en": "A chip is built from many layers that must each line up with the one below. Stage accuracy sets overlay quality, and stage speed sets how many wafers pass per hour."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "0.33 NA 定位能力",
+      "en": "Positioning, 0.33 NA"
+     },
+     "value": {
+      "zh": "定位到四分之一奈米，每秒檢查調整 20,000 次",
+      "en": "Positions to a quarter nanometre, checking and adjusting 20,000 times a second"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "雙載台架構",
+      "en": "Dual-stage design"
+     },
+     "value": {
+      "zh": "一片曝光、另一片同時量測（TWINSCAN）",
+      "en": "One wafer exposes while another is measured (TWINSCAN)"
+     },
+     "src": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "zh": "NXE:3800E（0.33 NA）產能",
+      "en": "NXE:3800E (0.33 NA) throughput"
+     },
+     "value": {
+      "zh": "每小時至少 220 片（劑量 30 mJ/cm²）",
+      "en": "At least 220 wafers per hour at 30 mJ/cm²"
+     },
+     "src": [
+      "b3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vacuum",
+   "view": "machine",
+   "name": {
+    "zh": "真空腔體與框架",
+    "en": "Vacuum chamber and frame"
+   },
+   "what": {
+    "zh": "包住整條光路的大型真空腔，以及支撐反射鏡與量測基準的高剛性結構，讓光源、光學與晶圓在同一個受控環境中運作。",
+    "en": "A large vacuum chamber around the whole light path, plus stiff structures that carry the mirrors and reference points, keeping source, optics and wafer in a controlled space."
+   },
+   "why": {
+    "zh": "EUV 光會被空氣和幾乎所有材料吸收，不抽真空就傳不到晶圓。支撐結構夠穩，鏡片與晶圓的相對位置才不會因振動跑掉。",
+    "en": "EUV light is absorbed by air and nearly all materials, so without vacuum it never reaches the wafer. Stable structures keep vibration from shifting mirrors against the wafer."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho",
+    "facility"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "真空範圍",
+      "en": "Vacuum coverage"
+     },
+     "value": {
+      "zh": "從光源到晶圓的整條光路都在高真空中",
+      "en": "The whole light path, from source to wafer, is in high vacuum"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "支撐結構",
+      "en": "Support structure"
+     },
+     "value": {
+      "zh": "鏡塊是高精度承載結構，確保光罩與晶圓精確對位",
+      "en": "Mirror blocks are high-precision carriers that keep mask and wafer alignment exact"
+     },
+     "src": [
+      "b11"
+     ]
+    },
+    {
+     "label": {
+      "zh": "整機規模（2022 年 ZEISS 介紹）",
+      "en": "Whole system (ZEISS, 2022)"
+     },
+     "value": {
+      "zh": "約 200 公噸，大小如一輛校車",
+      "en": "About 200 t, the size of a school bus"
+     },
+     "src": [
+      "b13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wafer-handler",
+   "view": "machine",
+   "name": {
+    "zh": "晶圓傳送",
+    "en": "Wafer handler"
+   },
+   "what": {
+    "zh": "精密機械手臂把晶圓經由氣閘送進、送出真空環境，並在交給載台前控制好晶圓的位置與溫度。",
+    "en": "Precision robot arms move wafers into and out of the vacuum through an air lock, setting their position and temperature before handing them to the stage."
+   },
+   "why": {
+    "zh": "晶圓位置偏差或溫度不均都會讓圖案變形。傳送夠快又夠穩，曝光機才不必停下來等晶圓，產能也才能維持。",
+    "en": "A misplaced or unevenly warm wafer distorts the pattern. Fast, steady handling also means the scanner does not stop to wait for wafers, which keeps output up."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "定位精度",
+      "en": "Positioning accuracy"
+     },
+     "value": {
+      "zh": "25 微米以內",
+      "en": "Within 25 µm"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "晶圓表面溫度均勻度",
+      "en": "Wafer surface temperature uniformity"
+     },
+     "value": {
+      "zh": "2 mK（千分之二度）以內",
+      "en": "Within 2 mK"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "NXE:3800E 的改良",
+      "en": "NXE:3800E upgrade"
+     },
+     "value": {
+      "zh": "新晶圓傳送器，模組與 0.55 NA 平台共用",
+      "en": "New wafer handler, in a module shared with the 0.55 NA platform"
+     },
+     "src": [
+      "b3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bay-litho",
+   "view": "campus",
+   "name": {
+    "zh": "微影區",
+    "en": "Lithography bay"
+   },
+   "what": {
+    "zh": "放置曝光機與光阻塗佈顯影設備的區域。晶圓在這裡塗上光阻、曝光、顯影，把電路圖案轉印到表面。",
+    "en": "The area with scanners and resist coating and developing tools. Wafers are coated, exposed and developed here to transfer the circuit pattern onto them."
+   },
+   "why": {
+    "zh": "每一層電路都要先在這裡定義圖形，後面的蝕刻與沉積才有依據。最細的層用 EUV，其餘多數層仍由 DUV 完成。",
+    "en": "Every layer is first defined here, which guides the later etching and deposition. The most intricate layers use EUV, while most others are still printed with DUV."
+   },
+   "layer": "equipment",
+   "segments": [
+    "litho",
+    "chemicals",
+    "mask"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "分工",
+      "en": "Division of work"
+     },
+     "value": {
+      "zh": "EUV 印最精細的層，其他層用各種 DUV 系統",
+      "en": "EUV prints the most intricate layers; other layers use DUV systems"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "ArF 光源波長",
+      "en": "ArF DUV wavelength"
+     },
+     "value": {
+      "zh": "193 奈米",
+      "en": "193 nm"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "浸潤式 DUV 數值孔徑",
+      "en": "Immersion DUV numerical aperture"
+     },
+     "value": {
+      "zh": "可達 1.35",
+      "en": "Up to 1.35"
+     },
+     "src": [
+      "b6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bay-etch",
+   "view": "campus",
+   "name": {
+    "zh": "蝕刻區",
+    "en": "Etch bay"
+   },
+   "what": {
+    "zh": "用電漿氣體或化學液，把沒有被光阻保護的材料移除，讓曝光顯影後的圖案真正刻進薄膜或矽裡。",
+    "en": "Plasma gases or liquid chemicals remove material not protected by resist, so the developed pattern is actually carved into the film or silicon."
+   },
+   "why": {
+    "zh": "曝光只是畫出圖樣，蝕刻才把它變成立體結構。3D NAND 這類堆疊很高的元件，要挖出又深又直的孔，難度特別高。",
+    "en": "Exposure only draws the pattern; etching turns it into a 3D structure. Tall stacked devices such as 3D NAND need very deep, straight holes, which is especially hard."
+   },
+   "layer": "equipment",
+   "segments": [
+    "deposition-etch"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "蝕刻的作用",
+      "en": "What etch does"
+     },
+     "value": {
+      "zh": "移除不再被光阻覆蓋的材料，讓圖案浮現",
+      "en": "Removes material no longer covered by resist so the pattern emerges"
+     },
+     "src": [
+      "b14"
+     ]
+    },
+    {
+     "label": {
+      "zh": "深孔蝕刻實例（TEL，2023）",
+      "en": "Deep-hole example (TEL, 2023)"
+     },
+     "value": {
+      "zh": "低溫製程 33 分鐘蝕刻 10 微米深",
+      "en": "10 µm deep in 33 minutes with a cryogenic process"
+     },
+     "src": [
+      "b15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "目標堆疊層數",
+      "en": "Target stack height"
+     },
+     "value": {
+      "zh": "超過 400 層的 3D NAND",
+      "en": "3D NAND with over 400 layers"
+     },
+     "src": [
+      "b15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bay-depo",
+   "view": "campus",
+   "name": {
+    "zh": "薄膜沉積區",
+    "en": "Deposition bay"
+   },
+   "what": {
+    "zh": "在晶圓表面長出或鍍上導電、絕緣、半導體薄膜，常見做法有化學氣相沉積、物理氣相沉積與原子層沉積。",
+    "en": "Conducting, insulating or semiconducting films are formed on the wafer, commonly by chemical vapour, physical vapour or atomic layer deposition."
+   },
+   "why": {
+    "zh": "電晶體與金屬導線都是一層層薄膜堆出來的。結構越立體、越細小，越需要厚度精準、能均勻包覆側壁的鍍膜方法。",
+    "en": "Transistors and metal wiring are built up film by film. The smaller and more 3D the structure, the more it needs films of exact thickness that coat sidewalls evenly."
+   },
+   "layer": "equipment",
+   "segments": [
+    "deposition-etch"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "ALD 成長方式",
+      "en": "How ALD grows films"
+     },
+     "value": {
+      "zh": "一次一個原子層，以反覆循環控制厚度",
+      "en": "One atomic layer at a time; thickness set by repeating cycles"
+     },
+     "src": [
+      "b16"
+     ]
+    },
+    {
+     "label": {
+      "zh": "CVD 原理",
+      "en": "CVD principle"
+     },
+     "value": {
+      "zh": "氣體在晶圓上反應或分解成固態薄膜",
+      "en": "Gases react or decompose on the wafer into a solid film"
+     },
+     "src": [
+      "b14"
+     ]
+    },
+    {
+     "label": {
+      "zh": "製程重複",
+      "en": "Process repetition"
+     },
+     "value": {
+      "zh": "沉積、微影、蝕刻、摻雜等步驟重複數百次",
+      "en": "Deposition, lithography, etch and doping repeat hundreds of times"
+     },
+     "src": [
+      "b14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bay-cmp",
+   "view": "campus",
+   "name": {
+    "zh": "研磨清洗區",
+    "en": "CMP and cleaning bay"
+   },
+   "what": {
+    "zh": "化學機械研磨用研磨墊和研磨液把表面磨平；清洗機則用化學液、純水與刷子，去除顆粒與殘留物。",
+    "en": "Chemical mechanical planarisation flattens the surface with a pad and slurry; cleaners remove particles and residues with chemicals, pure water and brushes."
+   },
+   "why": {
+    "zh": "表面不平，下一層曝光就無法清楚對焦；一顆微粒也可能讓電路短路或斷線。所以磨平與清洗會在各層之間一再出現。",
+    "en": "An uneven surface keeps the next exposure from focusing, and one particle can short or break a circuit. So planarising and cleaning recur between layers."
+   },
+   "layer": "equipment",
+   "segments": [
+    "cmp-clean"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "CMP 使用頻率",
+      "en": "How often CMP is used"
+     },
+     "value": {
+      "zh": "晶圓的每一層都會多次使用",
+      "en": "Used multiple times at each layer of the wafer"
+     },
+     "src": [
+      "b17"
+     ]
+    },
+    {
+     "label": {
+      "zh": "研磨液顆粒大小",
+      "en": "Slurry particle size"
+     },
+     "value": {
+      "zh": "矽土或氧化鋁顆粒，平均直徑約 10–200 奈米",
+      "en": "Silica or alumina particles, mean diameter about 10–200 nm"
+     },
+     "src": [
+      "b18"
+     ]
+    },
+    {
+     "label": {
+      "zh": "單晶圓清洗機實例",
+      "en": "Single-wafer cleaner example"
+     },
+     "value": {
+      "zh": "SCREEN SU-3400：24 個腔室，每小時最多 1,200 片",
+      "en": "SCREEN SU-3400: 24 chambers, up to 1,200 wafers per hour"
+     },
+     "src": [
+      "b19"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bay-metro",
+   "view": "campus",
+   "name": {
+    "zh": "量測區",
+    "en": "Metrology and inspection bay"
+   },
+   "what": {
+    "zh": "以光學或電子束設備量測線寬、層間疊對，並找出晶圓上的缺陷，把結果回饋給前後製程。",
+    "en": "Optical and electron-beam tools measure line widths and layer overlay and find defects, then feed the results back to other process steps."
+   },
+   "why": {
+    "zh": "晶片要經過數百道步驟，問題若到最後測試才發現，整批可能已經報廢。邊做邊量，才能及早修正、提高良率。",
+    "en": "A chip goes through hundreds of steps. If a fault shows up only at final test, whole lots may be lost, so measuring along the way allows early fixes and better yield."
+   },
+   "layer": "equipment",
+   "segments": [
+    "metrology"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "電子束檢測解析度（ASML）",
+      "en": "E-beam inspection resolution (ASML)"
+     },
+     "value": {
+      "zh": "1 奈米",
+      "en": "1 nm"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "多電子束檢測",
+      "en": "Multibeam inspection"
+     },
+     "value": {
+      "zh": "3×3 電子束系統，處理量約可提高九倍",
+      "en": "A 3x3 multibeam system can raise throughput about ninefold"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "光學繞射量測",
+      "en": "Diffraction-based metrology"
+     },
+     "value": {
+      "zh": "用反射光判讀疊對與對焦等參數",
+      "en": "Reads overlay, focus and other parameters from reflected light"
+     },
+     "src": [
+      "b8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amhs",
+   "view": "campus",
+   "name": {
+    "zh": "天車搬運系統",
+    "en": "Overhead transport (AMHS)"
+   },
+   "what": {
+    "zh": "沿天花板軌道行走的無人天車，吊運裝晶圓的密閉晶圓盒（FOUP），依派工系統指示送到各台機器。",
+    "en": "Driverless vehicles on ceiling tracks carry sealed wafer pods (FOUPs) to each tool, following instructions from the dispatching system."
+   },
+   "why": {
+    "zh": "一片晶圓要在機台之間往返很多次，靠人搬既慢又容易帶入灰塵。天車走上方空間，省下地面面積，也讓生產排程更可控。",
+    "en": "A wafer moves between tools many times. Carrying by hand is slow and brings dust, while overhead vehicles save floor space and make scheduling more controllable."
+   },
+   "layer": "equipment",
+   "segments": [
+    "facility"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "晶圓盒容量",
+      "en": "Pod capacity"
+     },
+     "value": {
+      "zh": "標準 300 mm FOUP 可裝 25 片（另有 13 片規格）",
+      "en": "A standard 300 mm FOUP holds 25 wafers (a 13-wafer format also exists)"
+     },
+     "src": [
+      "b22"
+     ]
+    },
+    {
+     "label": {
+      "zh": "天車工作方式",
+      "en": "How the hoist works"
+     },
+     "value": {
+      "zh": "把 FOUP 從製程機台直接送往下一站或儲位",
+      "en": "Moves FOUPs straight from a tool to the next station or storage"
+     },
+     "src": [
+      "b21"
+     ]
+    },
+    {
+     "label": {
+      "zh": "台積電的運用",
+      "en": "Use at TSMC"
+     },
+     "value": {
+      "zh": "自動搬運系統已擴展到串接多座大型晶圓廠",
+      "en": "AMHS has been expanded to connect multiple mega fabs"
+     },
+     "src": [
+      "b20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "subfab",
+   "view": "campus",
+   "name": {
+    "zh": "廠務層",
+    "en": "Sub-fab"
+   },
+   "what": {
+    "zh": "位在無塵室下方的樓層，放置真空幫浦、尾氣處理設備等支援系統，替上方機台抽氣並處理排出的氣體。",
+    "en": "The level below the cleanroom that holds vacuum pumps, gas abatement and other support systems, evacuating tools above and treating their exhaust."
+   },
+   "why": {
+    "zh": "製程腔體的真空與排氣一旦中斷，上方機台就得停機。這些設備數量多又耗電，也關係到晶圓廠的能源與排放表現。",
+    "en": "If vacuum or exhaust fails, the tools above must stop. These systems are numerous and power-hungry, so they also shape a fab's energy use and emissions."
+   },
+   "layer": "equipment",
+   "segments": [
+    "facility"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "設備數量",
+      "en": "Equipment count"
+     },
+     "value": {
+      "zh": "單一晶圓廠可能有數千台真空幫浦與尾氣處理設備",
+      "en": "A single fab may contain thousands of vacuum pumps and abatement units"
+     },
+     "src": [
+      "b23"
+     ]
+    },
+    {
+     "label": {
+      "zh": "耗能占比（Edwards 引用估計）",
+      "en": "Energy share (estimate cited by Edwards)"
+     },
+     "value": {
+      "zh": "真空與尾氣處理約占全廠能耗 20%",
+      "en": "Vacuum and abatement: about 20% of facility energy"
+     },
+     "src": [
+      "b23"
+     ]
+    },
+    {
+     "label": {
+      "zh": "常見配置",
+      "en": "Typical setup"
+     },
+     "value": {
+      "zh": "每個製程腔配一台乾式幫浦，每台多腔機台共用尾氣處理",
+      "en": "One dry pump per process chamber; one abatement system shared per multi-chamber tool"
+     },
+     "src": [
+      "b23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "packaging-line",
+   "view": "campus",
+   "name": {
+    "zh": "先進封裝線",
+    "en": "Advanced packaging line"
+   },
+   "what": {
+    "zh": "把運算晶片與高頻寬記憶體等多顆裸晶，透過中介層或堆疊方式接在一起，再裝到基板上成為一個封裝。",
+    "en": "Multiple dies, such as compute chips and high-bandwidth memory, are joined through an interposer or by stacking, then mounted on a substrate as one package."
+   },
+   "why": {
+    "zh": "單一晶片的面積有上限，資料在晶片間傳輸也耗能。把多顆裸晶靠得很近地整合，是提升 AI 與高效能運算效能的重要途徑。",
+    "en": "A single die has a size limit, and moving data between chips costs energy. Integrating several dies closely is a key way to raise AI and high-performance computing speed."
+   },
+   "layer": "packaging",
+   "segments": [
+    "advanced-packaging",
+    "substrate"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "台積電 3DFabric 技術",
+      "en": "TSMC 3DFabric technologies"
+     },
+     "value": {
+      "zh": "包含 TSMC-SoIC、CoWoS 與 InFO",
+      "en": "Includes TSMC-SoIC, CoWoS and InFO"
+     },
+     "src": [
+      "a58"
+     ]
+    },
+    {
+     "label": {
+      "zh": "CoWoS 現況（2026 年公布）",
+      "en": "CoWoS status (announced 2026)"
+     },
+     "value": {
+      "zh": "已量產 5.5 倍光罩尺寸",
+      "en": "Producing the 5.5-reticle size"
+     },
+     "src": [
+      "b24"
+     ]
+    },
+    {
+     "label": {
+      "zh": "CoWoS 規劃（2028 年量產）",
+      "en": "CoWoS plan (production in 2028)"
+     },
+     "value": {
+      "zh": "14 倍光罩尺寸，可整合約 10 顆大型運算晶粒與 20 個 HBM 堆疊",
+      "en": "14-reticle size: about 10 large compute dies and 20 HBM stacks"
+     },
+     "src": [
+      "b24"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final-test",
+   "view": "campus",
+   "name": {
+    "zh": "測試區",
+    "en": "Test area"
+   },
+   "what": {
+    "zh": "用自動測試設備在晶圓階段與封裝完成後送入電訊號，檢查每顆晶片的功能與性能，挑出不合格品。",
+    "en": "Automated test equipment sends electrical signals at wafer stage and after packaging to check each chip's function and performance and screen out failures."
+   },
+   "why": {
+    "zh": "先篩掉壞的裸晶，才不會把它和好的晶片一起封裝而浪費整組。出貨前的最後測試，則是把關交到客戶手上的品質。",
+    "en": "Screening bad dies first avoids packaging them with good ones and wasting the set. The final test before shipping guards the quality customers receive."
+   },
+   "layer": "packaging",
+   "segments": [
+    "test",
+    "osat"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "兩個測試階段",
+      "en": "Two test stages"
+     },
+     "value": {
+      "zh": "晶圓測試與最終測試（V93000 兩者皆有配置）",
+      "en": "Wafer sort and final test (V93000 offers configurations for both)"
+     },
+     "src": [
+      "b26"
+     ]
+    },
+    {
+     "label": {
+      "zh": "單一平台整合",
+      "en": "One platform"
+     },
+     "value": {
+      "zh": "可測數位、射頻、類比與電源功能",
+      "en": "Covers digital, RF, analog and power testing"
+     },
+     "src": [
+      "b26"
+     ]
+    },
+    {
+     "label": {
+      "zh": "台積電測試方案",
+      "en": "TSMC testing"
+     },
+     "value": {
+      "zh": "含探針卡與熱管理技術",
+      "en": "Includes probe card and thermal management technologies"
+     },
+     "src": [
+      "a58"
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "drive-laser",
+   "text": {
+    "zh": "旅程從能量開始。這套雷射把微弱的脈衝放大一萬倍以上，準備瞄準每秒飛過的五萬顆錫滴。",
+    "en": "The journey starts with energy. This laser amplifies a faint pulse more than ten thousand times, ready to strike 50,000 tin droplets a second."
+   }
+  },
+  {
+   "part": "tin-source",
+   "text": {
+    "zh": "每顆錫滴要挨兩下：先被壓扁，再被打成約攝氏二十二萬度的電漿，放出 13.5 奈米的 EUV 光。",
+    "en": "Each droplet is hit twice: flattened first, then turned into a plasma of about 220,000 °C that gives off 13.5 nm EUV light."
+   }
+  },
+  {
+   "part": "collector",
+   "text": {
+    "zh": "電漿的光往四面八方散開，集光鏡把它收回並聚焦。它離錫滴很近，乾淨與否關係到機台能運轉多久。",
+    "en": "The plasma shines in all directions, and the collector gathers and focuses it. Sitting close to the tin, its cleanliness decides how long the tool can run."
+   }
+  },
+  {
+   "part": "reticle-stage",
+   "text": {
+    "zh": "光整理均勻後照到光罩。EUV 光罩像一面帶圖案的鏡子，一邊掃描、一邊把電路圖反射出去。",
+    "en": "Evened out, the light reaches the reticle. An EUV reticle works like a patterned mirror, reflecting the circuit while it scans."
+   }
+  },
+  {
+   "part": "projection",
+   "text": {
+    "zh": "接著由一連串反射鏡把圖案縮小。0.33 NA 機型解析度 13 奈米，0.55 NA 機型提高到 8 奈米。",
+    "en": "A series of mirrors then shrinks the pattern. The 0.33 NA systems resolve 13 nm; the 0.55 NA systems reach 8 nm."
+   }
+  },
+  {
+   "part": "wafer-stage",
+   "text": {
+    "zh": "最後落在晶圓上。一個載台曝光時，另一個同時量測下一片，讓高精度與高產能可以兼顧。",
+    "en": "Finally it lands on the wafer. While one stage exposes, the other measures the next wafer, combining precision with output."
+   }
+  },
+  {
+   "part": "amhs",
+   "text": {
+    "zh": "走出曝光機看整座廠。天車把晶圓盒沿著天花板軌道送往下一台機器，晶圓在各區之間一再往返。",
+    "en": "Step out into the fab. Overhead vehicles carry wafer pods along ceiling tracks to the next tool, and wafers circle between bays again and again."
+   }
+  },
+  {
+   "part": "bay-etch",
+   "text": {
+    "zh": "曝光畫好的圖案要靠蝕刻刻進材料。沉積、微影、蝕刻這些步驟重複數百次，晶片才一層層長出來。",
+    "en": "Etching carves the exposed pattern into the material. Deposition, lithography and etch repeat hundreds of times to build the chip layer by layer."
+   }
+  },
+  {
+   "part": "packaging-line",
+   "text": {
+    "zh": "晶圓完成後切成裸晶。先進封裝把運算晶片與記憶體緊密接在一起，成為伺服器裡看到的那顆大晶片。",
+    "en": "Finished wafers are diced. Advanced packaging joins compute dies and memory tightly into the large chip you find in a server."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "EUV 曝光機的整條光路為什麼要在真空中？",
+    "en": "Why must the whole EUV light path be in vacuum?"
+   },
+   "options": [
+    {
+     "zh": "降低機台運轉時的噪音",
+     "en": "To reduce the noise of the machine"
+    },
+    {
+     "zh": "空氣會吸收 EUV 光",
+     "en": "Air absorbs EUV light"
+    },
+    {
+     "zh": "讓晶圓載台可以浮起來",
+     "en": "So the wafer stage can levitate"
+    },
+    {
+     "zh": "讓雷射脈衝跑得更快",
+     "en": "So laser pulses travel faster"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "EUV 光幾乎會被所有材料吸收，連空氣也是，因此從光源到晶圓都要抽成高真空。",
+    "en": "EUV is absorbed by almost everything, air included, so the path from source to wafer is kept in high vacuum."
+   }
+  },
+  {
+   "q": {
+    "zh": "EUV 光源裡，第一道雷射脈衝的作用是什麼？",
+    "en": "What does the first laser pulse do in the EUV source?"
+   },
+   "options": [
+    {
+     "zh": "把晶圓表面加熱到定溫",
+     "en": "Heats the wafer surface to a set point"
+    },
+    {
+     "zh": "清除集光鏡上的錫污染",
+     "en": "Cleans tin off the collector"
+    },
+    {
+     "zh": "量測光罩目前的位置",
+     "en": "Measures where the reticle is"
+    },
+    {
+     "zh": "把錫滴壓扁成鬆餅狀",
+     "en": "Flattens the tin droplet like a pancake"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "先用低強度脈衝把錫滴壓扁，再用較強的主脈衝把它汽化成放出 EUV 光的電漿。",
+    "en": "A low-intensity pulse flattens the droplet, then a stronger main pulse vaporises it into a plasma that emits EUV."
+   }
+  },
+  {
+   "q": {
+    "zh": "EUV 曝光機為什麼用反射鏡而不用透鏡？",
+    "en": "Why do EUV scanners use mirrors instead of lenses?"
+   },
+   "options": [
+    {
+     "zh": "透鏡材料會把 EUV 光吸收掉",
+     "en": "Lens materials would absorb the EUV light"
+    },
+    {
+     "zh": "反射鏡的價格比透鏡便宜",
+     "en": "Mirrors cost less than lenses"
+    },
+    {
+     "zh": "透鏡無法放進大型機台",
+     "en": "Lenses do not fit in large machines"
+    },
+    {
+     "zh": "反射鏡完全不需要對準",
+     "en": "Mirrors never need alignment"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "多數材料都吸收 EUV 光，所以改用鉬與矽交疊的多層膜反射鏡來導引光線。",
+    "en": "Most materials absorb EUV, so multilayer Mo/Si mirrors guide the light instead."
+   }
+  },
+  {
+   "q": {
+    "zh": "0.55 NA 的 EUV 機型相較 0.33 NA 機型，主要改變是什麼？",
+    "en": "What mainly changes from 0.33 NA to 0.55 NA EUV?"
+   },
+   "options": [
+    {
+     "zh": "改用波長更長的光源",
+     "en": "It switches to a longer wavelength"
+    },
+    {
+     "zh": "改用直徑更大的晶圓",
+     "en": "It moves to larger wafers"
+    },
+    {
+     "zh": "解析度提高、線條更細",
+     "en": "It resolves finer features"
+    },
+    {
+     "zh": "不必再於真空中曝光",
+     "en": "It no longer needs vacuum"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "兩者都用 13.5 奈米的光；數值孔徑提高後，解析度由 13 奈米細到 8 奈米。",
+    "en": "Both use 13.5 nm light; the higher aperture improves resolution from 13 nm to 8 nm."
+   }
+  },
+  {
+   "q": {
+    "zh": "0.55 NA 機型為什麼需要更快的光罩與晶圓載台？",
+    "en": "Why do 0.55 NA systems need faster reticle and wafer stages?"
+   },
+   "options": [
+    {
+     "zh": "因為光源波長變得更短",
+     "en": "Because the wavelength got shorter"
+    },
+    {
+     "zh": "因為光阻必須加熱更久",
+     "en": "Because resist must bake longer"
+    },
+    {
+     "zh": "因為晶圓盒改裝得更多片",
+     "en": "Because pods hold more wafers"
+    },
+    {
+     "zh": "因為每次曝光範圍只有一半",
+     "en": "Because each exposure field is half as large"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "變形光學使曝光範圍減半，一片晶圓要曝兩倍次數，載台要更快才能維持產能。",
+    "en": "Anamorphic optics halve the field, so a wafer needs twice the exposures; faster stages protect output."
+   }
+  },
+  {
+   "q": {
+    "zh": "雙晶圓載台（TWINSCAN）的主要用意是什麼？",
+    "en": "What is the main point of the dual wafer stage (TWINSCAN)?"
+   },
+   "options": [
+    {
+     "zh": "同時對兩片晶圓曝光",
+     "en": "Expose two wafers at once"
+    },
+    {
+     "zh": "一片曝光時先量測下一片",
+     "en": "Measure the next wafer while one is exposed"
+    },
+    {
+     "zh": "讓一個載台當備品使用",
+     "en": "Keep one stage as a spare"
+    },
+    {
+     "zh": "分別處理晶圓的正反面",
+     "en": "Process the front and back separately"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "量測和曝光同時進行，換片時直接交換，減少機器空等。",
+    "en": "Measuring runs in parallel with exposure, then the stages swap, cutting idle time."
+   }
+  },
+  {
+   "q": {
+    "zh": "原子層沉積（ALD）是怎麼控制薄膜厚度的？",
+    "en": "How does atomic layer deposition control film thickness?"
+   },
+   "options": [
+    {
+     "zh": "調整研磨墊往下壓的力道",
+     "en": "By changing polishing pad pressure"
+    },
+    {
+     "zh": "改變曝光時使用的光量",
+     "en": "By changing the exposure dose"
+    },
+    {
+     "zh": "控制反應循環重複的次數",
+     "en": "By the number of reaction cycles"
+    },
+    {
+     "zh": "改變晶圓盒停放的時間",
+     "en": "By how long the pod is stored"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "ALD 每個循環形成受自我限制的一層，重複幾次就決定厚度。",
+    "en": "Each self-limiting ALD cycle adds one layer, so the cycle count sets the thickness."
+   }
+  },
+  {
+   "q": {
+    "zh": "化學機械研磨（CMP）主要解決什麼問題？",
+    "en": "What problem does chemical mechanical planarisation mainly solve?"
+   },
+   "options": [
+    {
+     "zh": "把晶圓表面磨平以利下一層",
+     "en": "Flattens the surface for the next layer"
+    },
+    {
+     "zh": "把電路圖案曝光到光阻上",
+     "en": "Exposes the circuit onto resist"
+    },
+    {
+     "zh": "把雜質離子打進矽晶格裡",
+     "en": "Implants dopant ions into silicon"
+    },
+    {
+     "zh": "把晶圓切割成一顆顆裸晶",
+     "en": "Cuts the wafer into dies"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "CMP 用研磨墊與研磨液移除多餘材料，做出平坦表面。",
+    "en": "CMP uses a pad and slurry to remove excess material and leave a smooth surface."
+   }
+  },
+  {
+   "q": {
+    "zh": "晶圓廠的天車主要搬運什麼？",
+    "en": "What do the overhead vehicles in a fab mainly carry?"
+   },
+   "options": [
+    {
+     "zh": "封裝完成、準備出貨的晶片",
+     "en": "Packaged chips ready to ship"
+    },
+    {
+     "zh": "裝著晶圓的密閉晶圓盒",
+     "en": "Sealed pods holding wafers"
+    },
+    {
+     "zh": "更換用的大型反射鏡組",
+     "en": "Replacement mirror assemblies"
+    },
+    {
+     "zh": "廠務層排出的廢氣鋼瓶",
+     "en": "Exhaust gas cylinders"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "天車吊運 FOUP，把晶圓在機台與儲位之間移動。",
+    "en": "The hoists carry FOUPs, moving wafers between tools and storage."
+   }
+  },
+  {
+   "q": {
+    "zh": "先進封裝（例如 CoWoS）主要在做什麼？",
+    "en": "What does advanced packaging such as CoWoS mainly do?"
+   },
+   "options": [
+    {
+     "zh": "在晶圓上畫出最細的線路",
+     "en": "Draws the finest lines on a wafer"
+    },
+    {
+     "zh": "把矽砂提煉成高純度晶棒",
+     "en": "Refines sand into silicon ingots"
+    },
+    {
+     "zh": "回收無塵室使用過的純水",
+     "en": "Recycles cleanroom water"
+    },
+    {
+     "zh": "把多顆裸晶緊密整合在一起",
+     "en": "Integrates several dies closely together"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "CoWoS 屬於先進封裝，把運算晶粒與 HBM 等整合在同一封裝中。",
+    "en": "CoWoS is advanced packaging that brings compute dies and HBM into one package."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "晶圓",
+    "en": "Wafer"
+   },
+   "def": {
+    "zh": "高純度矽切成的圓形薄片，上面會同時做出許多顆晶片。",
+    "en": "A thin round slice of very pure silicon on which many chips are made at once."
+   }
+  },
+  {
+   "term": {
+    "zh": "微影",
+    "en": "Lithography"
+   },
+   "def": {
+    "zh": "用光把電路圖案轉印到晶圓光阻上的製程。",
+    "en": "Transferring a circuit pattern into resist on a wafer using light."
+   }
+  },
+  {
+   "term": {
+    "zh": "極紫外光",
+    "en": "EUV"
+   },
+   "def": {
+    "zh": "波長 13.5 奈米的光，用來印最先進晶片中最精細的層。",
+    "en": "Light of 13.5 nm wavelength, used for the most intricate layers of leading chips."
+   }
+  },
+  {
+   "term": {
+    "zh": "深紫外光",
+    "en": "DUV"
+   },
+   "def": {
+    "zh": "波長比 EUV 長的紫外光，例如 248 或 193 奈米；用它曝光的 DUV 微影仍負責多數層。",
+    "en": "Ultraviolet light of longer wavelength than EUV, such as 248 or 193 nm; DUV lithography still prints most layers."
+   }
+  },
+  {
+   "term": {
+    "zh": "數值孔徑",
+    "en": "Numerical aperture (NA)"
+   },
+   "def": {
+    "zh": "光學系統收集與聚焦光線能力的指標，越大通常能印得越細。",
+    "en": "A measure of how much light optics can gather and focus; higher usually means finer printing."
+   }
+  },
+  {
+   "term": {
+    "zh": "高數值孔徑 EUV",
+    "en": "High NA EUV"
+   },
+   "def": {
+    "zh": "把 NA 由 0.33 提高到 0.55 的新一代 EUV 曝光技術。",
+    "en": "The newer EUV generation that raises NA from 0.33 to 0.55."
+   }
+  },
+  {
+   "term": {
+    "zh": "光罩",
+    "en": "Reticle / photomask"
+   },
+   "def": {
+    "zh": "帶有電路圖案的母版；EUV 光罩以反射方式運作。",
+    "en": "The master plate carrying the circuit pattern; EUV reticles work by reflection."
+   }
+  },
+  {
+   "term": {
+    "zh": "光阻",
+    "en": "Photoresist"
+   },
+   "def": {
+    "zh": "塗在晶圓上的感光材料，曝光後可顯影出圖案。",
+    "en": "A light-sensitive coating on the wafer that is developed into a pattern after exposure."
+   }
+  },
+  {
+   "term": {
+    "zh": "電漿",
+    "en": "Plasma"
+   },
+   "def": {
+    "zh": "氣體或物質被高能量游離後的狀態，可放光也可用於蝕刻。",
+    "en": "Matter ionised by high energy; it can emit light or be used to etch."
+   }
+  },
+  {
+   "term": {
+    "zh": "多層膜反射鏡",
+    "en": "Multilayer mirror"
+   },
+   "def": {
+    "zh": "由多層極薄材料交疊而成，利用干涉提高 EUV 反射率的鏡子。",
+    "en": "A mirror of many ultra-thin layers that uses interference to reflect more EUV."
+   }
+  },
+  {
+   "term": {
+    "zh": "疊對",
+    "en": "Overlay"
+   },
+   "def": {
+    "zh": "晶片上下兩層圖案對齊的準確度。",
+    "en": "How accurately one patterned layer lines up with the layer below."
+   }
+  },
+  {
+   "term": {
+    "zh": "薄膜沉積",
+    "en": "Deposition"
+   },
+   "def": {
+    "zh": "在晶圓表面形成薄膜材料的製程。",
+    "en": "Forming thin films of material on the wafer surface."
+   }
+  },
+  {
+   "term": {
+    "zh": "原子層沉積",
+    "en": "ALD"
+   },
+   "def": {
+    "zh": "以交替通入反應物的方式，一層原子、一層原子長出薄膜。",
+    "en": "Growing a film one atomic layer at a time by alternating reactant pulses."
+   }
+  },
+  {
+   "term": {
+    "zh": "蝕刻",
+    "en": "Etch"
+   },
+   "def": {
+    "zh": "移除指定區域的材料，把圖案刻進晶圓。",
+    "en": "Removing material from chosen areas to carve the pattern into the wafer."
+   }
+  },
+  {
+   "term": {
+    "zh": "化學機械研磨",
+    "en": "CMP"
+   },
+   "def": {
+    "zh": "同時用化學作用與機械研磨把晶圓表面磨平。",
+    "en": "Flattening the wafer with combined chemical action and mechanical polishing."
+   }
+  },
+  {
+   "term": {
+    "zh": "良率",
+    "en": "Yield"
+   },
+   "def": {
+    "zh": "一批晶片中功能合格者所占的比例。",
+    "en": "The share of chips that work properly."
+   }
+  },
+  {
+   "term": {
+    "zh": "晶圓傳送盒",
+    "en": "FOUP"
+   },
+   "def": {
+    "zh": "300 mm 晶圓使用的前開式密閉盒，保護晶圓並讓機台自動取放。",
+    "en": "A sealed front-opening pod for 300 mm wafers that protects them and allows automatic loading."
+   }
+  },
+  {
+   "term": {
+    "zh": "自動化物料搬運系統",
+    "en": "AMHS"
+   },
+   "def": {
+    "zh": "晶圓廠內自動運送與暫存晶圓盒的系統，包含天車。",
+    "en": "The automated system, including overhead hoists, that moves and stores pods in a fab."
+   }
+  },
+  {
+   "term": {
+    "zh": "廠務層",
+    "en": "Sub-fab"
+   },
+   "def": {
+    "zh": "無塵室下方放置幫浦、尾氣處理等支援設備的樓層。",
+    "en": "The floor under the cleanroom that houses pumps, abatement and other support systems."
+   }
+  },
+  {
+   "term": {
+    "zh": "裸晶",
+    "en": "Die"
+   },
+   "def": {
+    "zh": "從晶圓切下、尚未封裝的單顆晶片。",
+    "en": "A single chip cut from a wafer before packaging."
+   }
+  },
+  {
+   "term": {
+    "zh": "高頻寬記憶體",
+    "en": "HBM"
+   },
+   "def": {
+    "zh": "把多顆 DRAM 堆疊起來、資料傳輸寬度很大的記憶體。",
+    "en": "Memory made of stacked DRAM dies with a very wide data path."
+   }
+  },
+  {
+   "term": {
+    "zh": "中介層",
+    "en": "Interposer"
+   },
+   "def": {
+    "zh": "放在裸晶與基板之間、提供高密度連線的元件。",
+    "en": "A layer between dies and substrate that provides dense wiring."
+   }
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "台積電每月營收",
+    "en": "TSMC monthly revenue"
+   },
+   "text": {
+    "zh": "台積電每月公布合併營收，是觀察晶圓代工出貨節奏的高頻數據。2026 年 11 月約新臺幣 5,619.1 億元，較前一月減少 4.3%，較 2025 年同月增加 63.5%。",
+    "en": "TSMC publishes consolidated revenue monthly, a frequent read on foundry shipments. November 2026 was about NT$561.91 billion, down 4.3% from October and up 63.5% from a year earlier."
+   },
+   "src": [
+    "a72"
+   ]
+  },
+  {
+   "title": {
+    "zh": "半導體設備出貨金額",
+    "en": "Equipment billings"
+   },
+   "text": {
+    "zh": "SEMI 每季公布全球半導體設備出貨金額，可看各地擴建產線的投入。2026 年第三季為 488.4 億美元，年增 45%、季增 21%。",
+    "en": "SEMI reports worldwide equipment billings each quarter, a gauge of capacity build-out. Q3 2026 was US$48.84 billion, up 45% year on year and 21% quarter on quarter."
+   },
+   "src": [
+    "a73"
+   ]
+  },
+  {
+   "title": {
+    "zh": "矽晶圓出貨面積",
+    "en": "Silicon wafer shipments"
+   },
+   "text": {
+    "zh": "晶圓出貨面積反映晶圓廠的實際投料需求。SEMI 統計 2026 年第三季為 37.56 億平方英吋，年增 13.4%、季增 5.1%。",
+    "en": "Wafer shipment area reflects what fabs are actually loading. SEMI counted 3,756 million square inches in Q3 2026, up 13.4% year on year and 5.1% sequentially."
+   },
+   "src": [
+    "a74"
+   ]
+  },
+  {
+   "title": {
+    "zh": "全球半導體市場預測",
+    "en": "Global market forecast"
+   },
+   "text": {
+    "zh": "WSTS 秋季預測 2026 年全球半導體市場約 1.8 兆美元，2027 年約 2.6 兆美元，記憶體與邏輯是主要成長來源。這是預測值，後續可能修訂。",
+    "en": "The WSTS autumn forecast puts the global market near US$1.8 trillion in 2026 and US$2.6 trillion in 2027, led by memory and logic. These are forecasts and may be revised."
+   },
+   "src": [
+    "a75"
+   ]
+  },
+  {
+   "title": {
+    "zh": "臺灣電子產品外銷訂單",
+    "en": "Taiwan export orders for electronics"
+   },
+   "text": {
+    "zh": "經濟部每月公布外銷訂單。2026 年 11 月電子產品接單年增 104.9%，資訊通信產品年增 85.1%。訂單是接單金額，與實際出貨營收不同。",
+    "en": "Taiwan’s economics ministry reports export orders monthly. In November 2026 electronics orders rose 104.9% year on year and ICT products 85.1%. Orders are not the same as shipped revenue."
+   },
+   "src": [
+    "a76"
+   ]
+  },
+  {
+   "title": {
+    "zh": "出口管制規則變動",
+    "en": "Export control rules"
+   },
+   "text": {
+    "zh": "美國商務部產業安全局的規則會改變設備與晶片可出貨的對象。2026 年 1 月調整部分先進運算晶片對中國與澳門的許可審查政策，11 月另就遠端存取發布暫行最終規定。",
+    "en": "US Commerce Department rules affect where tools and chips may ship. In January 2026 the licence review policy for certain advanced computing chips to China and Macau changed; in November an interim final rule addressed remote access."
+   },
+   "src": [
+    "a77",
+    "a78"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "MediaTek: About Us",
+   "publisher": "MediaTek",
+   "url": "https://www.mediatek.com/who-we-are",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "TWSE Company Profile: 2379 Realtek Semiconductor",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2379_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "關於聯詠總覽",
+   "publisher": "聯詠科技",
+   "url": "https://www.novatek.com.tw/zh-TW/Html/aboutus_overview",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "About NVIDIA",
+   "publisher": "NVIDIA",
+   "url": "https://www.nvidia.com/en-us/about-nvidia/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "ASIC Design Service",
+   "publisher": "創意電子 GUC",
+   "url": "https://www.guc-asic.com/en/solutions/ASICDesignService",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "About Alchip: Company",
+   "publisher": "世芯電子 Alchip",
+   "url": "https://www.alchip.com/en/About_Alchip/company",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "力旺電子榮獲台積公司 2026 年度 OIP 開放創新平台年度矽智財方案合作夥伴獎",
+   "publisher": "iThome",
+   "url": "https://www.ithome.com.tw/pr/179277",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "About M31",
+   "publisher": "円星科技 M31",
+   "url": "https://www.m31tech.com/company/about-m31/",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "About Arm",
+   "publisher": "Arm",
+   "url": "https://www.arm.com/company",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "About Us",
+   "publisher": "Synopsys",
+   "url": "https://www.synopsys.com/company.html",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "Cadence Design Systems Form 10-K (FY2023)",
+   "publisher": "U.S. SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367224000034/cdns-20231231.htm",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "About ASML",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/about-asml",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Lithography Optics",
+   "publisher": "ZEISS SMT",
+   "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/products/lithography-optics.html",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "Products and Services (semiconductor production process)",
+   "publisher": "Tokyo Electron",
+   "url": "https://www.tel.com/product/",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "Applied Materials Form 10-K (FY2026)",
+   "publisher": "U.S. SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "Lam Research Form 10-K (FY2026)",
+   "publisher": "U.S. SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Products",
+   "publisher": "SCREEN Semiconductor Solutions",
+   "url": "https://www.screen.co.jp/spe/en/products",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "關於弘塑",
+   "publisher": "弘塑科技",
+   "url": "https://www.gptc.com.tw/about/about-us/",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "認識我們",
+   "publisher": "辛耘企業",
+   "url": "https://www.scientech.com.tw/zh-hant/AboutUs/Overview/Profile",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "Company",
+   "publisher": "KLA",
+   "url": "https://www.kla.com/company",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "TWSE Company Profile: 2404 United Integrated Services",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2404_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "公司簡介",
+   "publisher": "帆宣系統科技",
+   "url": "https://www.micb2b.com/about/introduction/",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "TWSE Company Profile: 6139 L&K Engineering",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/6139_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "盟立集團首頁（半導體智能工廠自動化解決方案）",
+   "publisher": "盟立自動化",
+   "url": "https://www.mirle.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "Group Profile",
+   "publisher": "環球晶圓",
+   "url": "https://www.sas-globalwafers.com/en/group-profile/",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "TWSE Company Profile: 3532 Formosa Sumco Technology",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/3532_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "以客為本的半導體材料供應商",
+   "publisher": "合晶科技",
+   "url": "https://www.waferworks.com/tw/",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "Silicon Wafers",
+   "publisher": "Shin-Etsu Chemical",
+   "url": "https://www.shinetsu.co.jp/en/products/electronics-materials/silicon-wafers/",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "TWSE Company Profile: 2338 Taiwan Mask Corp.",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2338_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "家登精密首頁（產品範疇）",
+   "publisher": "家登精密",
+   "url": "https://www.gudeng.com/",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "Information Technology",
+   "publisher": "HOYA",
+   "url": "https://www.hoya.com/en/business/informationtechnology/",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "台特化在紅什麼？超前卡位特殊氣體",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/82206/tsc-gas-stock",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "產品及服務",
+   "publisher": "勝一化工",
+   "url": "https://www.shinychem.com.tw/zh-tw/html/product",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "公司簡介",
+   "publisher": "新應材",
+   "url": "https://www.aemc.com.tw/about/14/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "Semiconductor Manufacturing Field",
+   "publisher": "東京應化工業 TOK",
+   "url": "https://www.tok.co.jp/eng/products/semiconductor-pre",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "崇越概述",
+   "publisher": "崇越科技",
+   "url": "https://www.topco-global.com/about/overview",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "中砂鑽石碟 迎高階封裝商機",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20261222700188-430501",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "Dedicated IC Foundry",
+   "publisher": "台積公司 TSMC",
+   "url": "https://www.tsmc.com/english/dedicatedFoundry",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "Business Areas",
+   "publisher": "Samsung Semiconductor",
+   "url": "https://semiconductor.samsung.com/about-us/business-area/",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "Intel Foundry",
+   "publisher": "Intel",
+   "url": "https://www.intel.com/content/www/us/en/foundry/overview.html",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "TWSE Company Profile: 2303 United Microelectronics",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2303_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "About VIS",
+   "publisher": "世界先進 VIS",
+   "url": "https://www.vis.com.tw/en/about",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "公司簡介",
+   "publisher": "力積電 PSMC",
+   "url": "https://www.powerchip.com/zh-tw/staticpage/company-profile",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "WIN Semiconductors Corp.（公司官網首頁：砷化鎵晶圓代工）",
+   "publisher": "穩懋半導體 WIN Semiconductors",
+   "url": "https://www.winfoundry.com/",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "公司簡介",
+   "publisher": "宏捷科技",
+   "url": "https://www.awsc.com.tw/profile.aspx?Lang=Chinese",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "漢磊科技首頁",
+   "publisher": "漢磊科技",
+   "url": "https://www.episil.com/",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "SK hynix Completes Development and Begins Mass Production of HBM4E",
+   "publisher": "SK hynix Newsroom",
+   "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "Company",
+   "publisher": "Micron",
+   "url": "https://www.micron.com/about/company",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "Our Company",
+   "publisher": "南亞科技",
+   "url": "https://www.nanya.com/en/About",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "Winbond Product Brochure (2022)",
+   "publisher": "華邦電子",
+   "url": "https://www.winbond.com/export/sites/winbond/product-selection-guide/file/2022-Winbond-Product-Brochure-CHT.pdf",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "TWSE Company Profile: 2337 Macronix International",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/2337_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "About",
+   "publisher": "群聯電子 Phison",
+   "url": "https://www.phison.com/about/",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "ADATA Industrial",
+   "publisher": "威剛科技",
+   "url": "https://industrial.adata.com/en",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "日月光投控永續報告：營運模式",
+   "publisher": "日月光投控",
+   "url": "https://www.aseglobal.com/ch/pdf/2025-aseh-csr-operating-model-ch.pdf",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Powertech Technology",
+   "publisher": "力成科技",
+   "url": "https://www.pti.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "頎邦科技首頁",
+   "publisher": "頎邦科技",
+   "url": "https://www.chipbond.com.tw/zh-tw",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "Semiconductor Packaging & Test Services",
+   "publisher": "Amkor Technology",
+   "url": "https://amkor.com/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Advanced Packaging Services",
+   "publisher": "台積公司 TSMC",
+   "url": "https://www.tsmc.com/english/dedicatedFoundry/services/advanced-packaging",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "公司簡介",
+   "publisher": "萬潤科技",
+   "url": "https://www.allring-tech.com.tw/about1.htm",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "京元電子首頁",
+   "publisher": "京元電子",
+   "url": "https://www.kyec.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "TWSE Company Profile: 6515 WinWay Technology",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/6515_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "MPI Corporation",
+   "publisher": "旺矽科技",
+   "url": "https://www.mpi.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "Corporate Overview",
+   "publisher": "Advantest",
+   "url": "https://www.advantest.com/en/about/overview/",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "TWSE Company Profile: 3037 Unimicron Technology",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/3037_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "南電首頁",
+   "publisher": "南亞電路板",
+   "url": "https://www.nanyapcb.com.tw/nypcb/Chinese/index",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "TWSE Company Profile: 3189 Kinsus Interconnect Technology",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/3189_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "控股簡介",
+   "publisher": "大聯大控股",
+   "url": "https://www.wpgholdings.com/about/info/zhtw/about-group",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "TWSE Company Profile: 3036 WT Microelectronics",
+   "publisher": "臺灣證券交易所 TWSE",
+   "url": "https://www.twse.com.tw/pdf/en/3036_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "About Hon Hai",
+   "publisher": "鴻海科技集團",
+   "url": "https://www.foxconn.com/en-us/about/group-profile",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "About Quanta",
+   "publisher": "廣達電腦",
+   "url": "https://www.quantatw.com/Quanta/english/about/company.aspx",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "Apple debuts iPhone 16e",
+   "publisher": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "TSMC November 2026 Revenue Report (Form 6-K)",
+   "publisher": "U.S. SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports",
+   "publisher": "SEMI 新聞稿（PRNewswire，TechNode Global 轉載）",
+   "url": "https://technode.global/prnasia/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports/",
+   "checked": "2026-12-27"
+  },
+  "a74": {
+   "title": "Worldwide Silicon Wafer Shipments Increase 13.4% Year-on-Year in Q3 2026, SEMI Reports",
+   "publisher": "SEMI 新聞稿（PRNewswire，TechNode Global 轉載）",
+   "url": "https://technode.global/prnasia/worldwide-silicon-wafer-shipments-increase-13-4-year-on-year-in-q3-2026-semi-reports/",
+   "checked": "2026-12-27"
+  },
+  "a75": {
+   "title": "Global Semiconductor Market More Than Doubles to $1.8T in 2026, Projected to Reach $2.6T in 2027",
+   "publisher": "WSTS 世界半導體貿易統計組織",
+   "url": "https://www.wsts.org/76/Global-Semiconductor-Market-More-Than-Doubles-to-18T-in-2026-Projected-to-Reach-26T-in-2027",
+   "checked": "2026-12-27"
+  },
+  "a76": {
+   "title": "11月外銷訂單1309億美元續創高 累計前11月破1兆美元大關",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612220183.aspx",
+   "checked": "2026-12-27"
+  },
+  "a77": {
+   "title": "Revision to License Review Policy for Advanced Computing Commodities (91 FR, 2026-00789)",
+   "publisher": "U.S. Federal Register (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm",
+   "checked": "2026-12-27"
+  },
+  "a78": {
+   "title": "BIS Issues Interim Final Rule Addressing Remote Access",
+   "publisher": "King & Spalding",
+   "url": "https://www.kslaw.com/insights/articles/bis-issues-interim-final-rule-addressing-remote-access-to-american-super-intelligence-technology",
+   "checked": "2026-12-27"
+  },
+  "b1": {
+   "title": "Light & lasers - Lithography principles",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "EUV lithography systems",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/products/euv-lithography-systems",
+   "checked": "2026-12-27"
+  },
+  "b3": {
+   "title": "TWINSCAN NXE:3800E",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/products/euv-lithography-systems/twinscan-nxe-3800e",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "TWINSCAN EXE:5000",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/products/euv-lithography-systems/twinscan-exe-5000",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "5 things you should know about High NA EUV lithography",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/stories/2024/5-things-high-na-euv",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "Lenses & mirrors - Lithography principles",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "Mechanics & mechatronics - Lithography principles",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/mechanics-and-mechatronics",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "Measuring accuracy - Lithography principles",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/measuring-accuracy",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "What have materials got to do with it? (ASML Fellow Antoine Kempen)",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/stories/2022/kempen-fellow",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "TRUMPF: Generation of EUV radiation",
+   "publisher": "TRUMPF",
+   "url": "https://www.trumpf.com/en_US/solutions/applications/euv-lithography/",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "EUV lithography: The light behind the digital age",
+   "publisher": "ZEISS SMT",
+   "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/euv-lithography.html",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "High-NA-EUV Lithography: the next EUV generation",
+   "publisher": "ZEISS SMT",
+   "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/high-na-euv-lithography.html",
+   "checked": "2026-12-27"
+  },
+  "b13": {
+   "title": "Light of the future: EUV lithography by ZEISS SMT",
+   "publisher": "ZEISS SMT",
+   "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/smt-magazine/so-does-euv-lithography-work.html",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "How are microchips made?",
+   "publisher": "imec",
+   "url": "https://www.imec-int.com/en/what-we-offer/semiconductor-education-and-workforce-development/microchips/how-are-microchips-made",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "Tokyo Electron Develops Memory Channel Hole Etch Technology (2023)",
+   "publisher": "Tokyo Electron",
+   "url": "https://www.tel.com/news/product/2023/20230609_001.html",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "Atomic Layer Deposition (ALD)",
+   "publisher": "ASM",
+   "url": "https://www.asm.com/our-technology-products/ald",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "Materials for Chemical Mechanical Planarization (CMP)",
+   "publisher": "Qnity Electronics（原杜邦電子事業）",
+   "url": "https://www.qnityelectronics.com/solutions/semiconductor-cmp",
+   "checked": "2026-12-27"
+  },
+  "b18": {
+   "title": "Techniques to Measure Size of CMP Slurries (application note)",
+   "publisher": "Entegris",
+   "url": "https://www.entegris.com/content/dam/product-assets/processmonitoringsystems/appnote-techniques-measure-size-cmp-slurries-10521.pdf",
+   "checked": "2026-12-27"
+  },
+  "b19": {
+   "title": "SCREEN SPE SU-3400 single wafer cleaning system (2022)",
+   "publisher": "SCREEN",
+   "url": "https://www.screen.co.jp/en/news/NR221207E",
+   "checked": "2026-12-27"
+  },
+  "b20": {
+   "title": "Intelligent Operations",
+   "publisher": "TSMC",
+   "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/intelligent_operations",
+   "checked": "2026-12-27"
+  },
+  "b21": {
+   "title": "Cleanroom Transport Systems",
+   "publisher": "Muratec (Murata Machinery)",
+   "url": "https://www.muratec-usa.com/product-lines/cleanroom-transport-systems/",
+   "checked": "2026-12-27"
+  },
+  "b22": {
+   "title": "A300 FOUPs datasheet",
+   "publisher": "Entegris",
+   "url": "https://www.entegris.com/content/dam/product-assets/a300foups/datasheet-a300foups.pdf",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "Why subfab systems are becoming critical in the AI-driven advanced packaging era",
+   "publisher": "Edwards",
+   "url": "https://www.edwardsvacuum.com/en-uk/semiconductor/knowledge/innovation-hub/why-subfab-systems-are-becoming-critical-in-the-ai-driven-advanced-packaging-era",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "TSMC Debuts A13 Technology at 2026 North America Technology Symposium",
+   "publisher": "TSMC",
+   "url": "https://pr.tsmc.com/english/news/3302",
+   "checked": "2026-12-27"
+  },
+  "b26": {
+   "title": "V93000 SoC Test Systems",
+   "publisher": "Advantest",
+   "url": "https://www.advantest.com/en/products/semiconductor-test-system/soc/v93000/",
+   "checked": "2026-12-27"
+  }
+ }
+}
