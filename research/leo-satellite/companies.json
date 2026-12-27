@@ -1,0 +1,684 @@
+[
+ {
+  "id": "3491",
+  "name": {
+   "zh": "昇達科",
+   "en": "Universal Microwave Technology"
+  },
+  "market": "TPEX",
+  "ticker": "3491",
+  "country": "TW",
+  "url": "https://www.umt-tw.com"
+ },
+ {
+  "id": "6285",
+  "name": {
+   "zh": "啟碁",
+   "en": "WNC"
+  },
+  "market": "TWSE",
+  "ticker": "6285",
+  "country": "TW",
+  "url": "https://www.wnc.com.tw"
+ },
+ {
+  "id": "2324",
+  "name": {
+   "zh": "仁寶",
+   "en": "Compal Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "2324",
+  "country": "TW",
+  "url": "https://www.compal.com"
+ },
+ {
+  "id": "2313",
+  "name": {
+   "zh": "華通",
+   "en": "Compeq Manufacturing"
+  },
+  "market": "TWSE",
+  "ticker": "2313",
+  "country": "TW",
+  "url": "https://www.compeq.com.tw"
+ },
+ {
+  "id": "2367",
+  "name": {
+   "zh": "燿華",
+   "en": "Unitech PCB"
+  },
+  "market": "TWSE",
+  "ticker": "2367",
+  "country": "TW",
+  "url": "https://www.pcbut.com.tw"
+ },
+ {
+  "id": "6213",
+  "name": {
+   "zh": "聯茂",
+   "en": "ITEQ"
+  },
+  "market": "TWSE",
+  "ticker": "6213",
+  "country": "TW",
+  "url": "https://www.iteqcorp.com"
+ },
+ {
+  "id": "2383",
+  "name": {
+   "zh": "台光電",
+   "en": "Elite Material"
+  },
+  "market": "TWSE",
+  "ticker": "2383",
+  "country": "TW",
+  "url": "https://www.emctw.com"
+ },
+ {
+  "id": "4958",
+  "name": {
+   "zh": "臻鼎-KY",
+   "en": "Zhen Ding Technology"
+  },
+  "market": "TWSE",
+  "ticker": "4958",
+  "country": "TW",
+  "url": "https://www.zdtco.com"
+ },
+ {
+  "id": "2368",
+  "name": {
+   "zh": "金像電",
+   "en": "Gold Circuit Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "2368",
+  "country": "TW",
+  "url": "https://www.gce.com.tw"
+ },
+ {
+  "id": "3105",
+  "name": {
+   "zh": "穩懋",
+   "en": "WIN Semiconductors"
+  },
+  "market": "TPEX",
+  "ticker": "3105",
+  "country": "TW",
+  "url": "https://www.winfoundry.com"
+ },
+ {
+  "id": "8086",
+  "name": {
+   "zh": "宏捷科",
+   "en": "Advanced Wireless Semiconductor"
+  },
+  "market": "TPEX",
+  "ticker": "8086",
+  "country": "TW",
+  "url": "https://www.awsc.com.tw"
+ },
+ {
+  "id": "4971",
+  "name": {
+   "zh": "IET-KY",
+   "en": "IntelliEPI"
+  },
+  "market": "TPEX",
+  "ticker": "4971",
+  "country": "TW",
+  "url": "https://www.intelliepi.com"
+ },
+ {
+  "id": "5222",
+  "name": {
+   "zh": "全訊",
+   "en": "Transcom"
+  },
+  "market": "TWSE",
+  "ticker": "5222",
+  "country": "TW",
+  "url": "https://www.transcominc.com.tw"
+ },
+ {
+  "id": "6257",
+  "name": {
+   "zh": "矽格",
+   "en": "Sigurd Microelectronics"
+  },
+  "market": "TWSE",
+  "ticker": "6257",
+  "country": "TW",
+  "url": "https://www.sigurd.com.tw"
+ },
+ {
+  "id": "3042",
+  "name": {
+   "zh": "晶技",
+   "en": "TXC"
+  },
+  "market": "TWSE",
+  "ticker": "3042",
+  "country": "TW",
+  "url": "https://www.txccorp.com"
+ },
+ {
+  "id": "4916",
+  "name": {
+   "zh": "事欣科",
+   "en": "Parpro"
+  },
+  "market": "TWSE",
+  "ticker": "4916",
+  "country": "TW",
+  "url": "https://www.parpro.com"
+ },
+ {
+  "id": "6443",
+  "name": {
+   "zh": "元晶",
+   "en": "TSEC"
+  },
+  "market": "TWSE",
+  "ticker": "6443",
+  "country": "TW",
+  "url": "https://www.tsecpv.com"
+ },
+ {
+  "id": "6980",
+  "name": {
+   "zh": "鐳洋科技",
+   "en": "Rapidtek Technologies"
+  },
+  "market": "ESB",
+  "ticker": "6980",
+  "country": "TW",
+  "url": "https://www.rapidtek.net"
+ },
+ {
+  "id": "2634",
+  "name": {
+   "zh": "漢翔",
+   "en": "AIDC"
+  },
+  "market": "TWSE",
+  "ticker": "2634",
+  "country": "TW",
+  "url": "https://www.aidc.com.tw"
+ },
+ {
+  "id": "3178",
+  "name": {
+   "zh": "公準",
+   "en": "Gongin Precision"
+  },
+  "market": "TPEX",
+  "ticker": "3178",
+  "country": "TW",
+  "url": "https://www.gongin.com.tw"
+ },
+ {
+  "id": "2317",
+  "name": {
+   "zh": "鴻海",
+   "en": "Foxconn (Hon Hai)"
+  },
+  "market": "TWSE",
+  "ticker": "2317",
+  "country": "TW",
+  "url": "https://www.foxconn.com"
+ },
+ {
+  "id": "2454",
+  "name": {
+   "zh": "聯發科",
+   "en": "MediaTek"
+  },
+  "market": "TWSE",
+  "ticker": "2454",
+  "country": "TW",
+  "url": "https://www.mediatek.com"
+ },
+ {
+  "id": "6928",
+  "name": {
+   "zh": "攸泰科技",
+   "en": "Ubiqconn Technology"
+  },
+  "market": "TWSE",
+  "ticker": "6928",
+  "country": "TW",
+  "url": "https://www.ubiqconn.com"
+ },
+ {
+  "id": "4906",
+  "name": {
+   "zh": "正文",
+   "en": "Gemtek"
+  },
+  "market": "TWSE",
+  "ticker": "4906",
+  "country": "TW",
+  "url": "https://www.gemteks.com"
+ },
+ {
+  "id": "3138",
+  "name": {
+   "zh": "耀登",
+   "en": "Auden Techno"
+  },
+  "market": "TWSE",
+  "ticker": "3138",
+  "country": "TW",
+  "url": "https://www.auden.com.tw"
+ },
+ {
+  "id": "7812",
+  "name": {
+   "zh": "稜研科技*-創",
+   "en": "TMYTEK"
+  },
+  "market": "TWSE",
+  "ticker": "7812",
+  "country": "TW",
+  "url": "https://www.tmytek.com"
+ },
+ {
+  "id": "4909",
+  "name": {
+   "zh": "新復興",
+   "en": "New Era Electronics"
+  },
+  "market": "TPEX",
+  "ticker": "4909",
+  "country": "TW",
+  "url": "https://www.nee.com.tw"
+ },
+ {
+  "id": "6442",
+  "name": {
+   "zh": "光聖",
+   "en": "EZconn"
+  },
+  "market": "TWSE",
+  "ticker": "6442",
+  "country": "TW",
+  "url": "https://www.ezconn.com"
+ },
+ {
+  "id": "2485",
+  "name": {
+   "zh": "兆赫",
+   "en": "Zinwell"
+  },
+  "market": "TWSE",
+  "ticker": "2485",
+  "country": "TW",
+  "url": "https://www.zinwell.com.tw"
+ },
+ {
+  "id": "2412",
+  "name": {
+   "zh": "中華電",
+   "en": "Chunghwa Telecom"
+  },
+  "market": "TWSE",
+  "ticker": "2412",
+  "country": "TW",
+  "url": "https://www.cht.com.tw"
+ },
+ {
+  "id": "3045",
+  "name": {
+   "zh": "台灣大",
+   "en": "Taiwan Mobile"
+  },
+  "market": "TWSE",
+  "ticker": "3045",
+  "country": "TW",
+  "url": "https://www.taiwanmobile.com"
+ },
+ {
+  "id": "4904",
+  "name": {
+   "zh": "遠傳",
+   "en": "Far EasTone"
+  },
+  "market": "TWSE",
+  "ticker": "4904",
+  "country": "TW",
+  "url": "https://www.fetnet.net"
+ },
+ {
+  "id": "litron",
+  "name": {
+   "zh": "立創光電",
+   "en": "LiveStrong Optoelectronics"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://litron.com.tw"
+ },
+ {
+  "id": "etspace",
+  "name": {
+   "zh": "鋐泰光電",
+   "en": "ET Space Power"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://etspacepower.com"
+ },
+ {
+  "id": "liscotech",
+  "name": {
+   "zh": "Liscotech",
+   "en": "Liscotech System"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.liscotech.com"
+ },
+ {
+  "id": "tispace",
+  "name": {
+   "zh": "晉陞太空",
+   "en": "TiSPACE"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.tispace.com"
+ },
+ {
+  "id": "tasa",
+  "name": {
+   "zh": "國家太空中心",
+   "en": "Taiwan Space Agency"
+  },
+  "market": "OTHER",
+  "ticker": "",
+  "country": "TW",
+  "url": "https://www.tasa.org.tw"
+ },
+ {
+  "id": "SPCX",
+  "name": {
+   "zh": "SpaceX",
+   "en": "SpaceX"
+  },
+  "market": "US",
+  "ticker": "SPCX",
+  "country": "US",
+  "url": "https://www.spacex.com"
+ },
+ {
+  "id": "AMZN",
+  "name": {
+   "zh": "亞馬遜",
+   "en": "Amazon (AWS)"
+  },
+  "market": "US",
+  "ticker": "AMZN",
+  "country": "US",
+  "url": "https://www.aboutamazon.com"
+ },
+ {
+  "id": "RKLB",
+  "name": {
+   "zh": "Rocket Lab",
+   "en": "Rocket Lab"
+  },
+  "market": "US",
+  "ticker": "RKLB",
+  "country": "US",
+  "url": "https://rocketlabcorp.com"
+ },
+ {
+  "id": "ASTS",
+  "name": {
+   "zh": "AST SpaceMobile",
+   "en": "AST SpaceMobile"
+  },
+  "market": "US",
+  "ticker": "ASTS",
+  "country": "US",
+  "url": "https://ast-science.com"
+ },
+ {
+  "id": "IRDM",
+  "name": {
+   "zh": "銥衛星通訊",
+   "en": "Iridium"
+  },
+  "market": "US",
+  "ticker": "IRDM",
+  "country": "US",
+  "url": "https://www.iridium.com"
+ },
+ {
+  "id": "GSAT",
+  "name": {
+   "zh": "Globalstar",
+   "en": "Globalstar"
+  },
+  "market": "US",
+  "ticker": "GSAT",
+  "country": "US",
+  "url": "https://www.globalstar.com"
+ },
+ {
+  "id": "TSAT",
+  "name": {
+   "zh": "Telesat",
+   "en": "Telesat"
+  },
+  "market": "US",
+  "ticker": "TSAT",
+  "country": "CA",
+  "url": "https://www.telesat.com"
+ },
+ {
+  "id": "MDA",
+  "name": {
+   "zh": "MDA Space",
+   "en": "MDA Space"
+  },
+  "market": "OTHER",
+  "ticker": "MDA",
+  "country": "CA",
+  "url": "https://www.mda.space"
+ },
+ {
+  "id": "MOG.A",
+  "name": {
+   "zh": "穆格",
+   "en": "Moog"
+  },
+  "market": "US",
+  "ticker": "MOG.A",
+  "country": "US",
+  "url": "https://www.moog.com"
+ },
+ {
+  "id": "STM",
+  "name": {
+   "zh": "意法半導體",
+   "en": "STMicroelectronics"
+  },
+  "market": "US",
+  "ticker": "STM",
+  "country": "CH",
+  "url": "https://www.st.com"
+ },
+ {
+  "id": "ETL.PA",
+  "name": {
+   "zh": "Eutelsat",
+   "en": "Eutelsat"
+  },
+  "market": "EU",
+  "ticker": "ETL.PA",
+  "country": "FR",
+  "url": "https://www.eutelsat.com"
+ },
+ {
+  "id": "AIR.PA",
+  "name": {
+   "zh": "空中巴士",
+   "en": "Airbus"
+  },
+  "market": "EU",
+  "ticker": "AIR.PA",
+  "country": "FR",
+  "url": "https://www.airbus.com"
+ },
+ {
+  "id": "189300.KQ",
+  "name": {
+   "zh": "Intellian",
+   "en": "Intellian Technologies"
+  },
+  "market": "KR",
+  "ticker": "189300.KQ",
+  "country": "KR",
+  "url": "https://intelliantech.com"
+ },
+ {
+  "id": "blueorigin",
+  "name": {
+   "zh": "藍色起源",
+   "en": "Blue Origin"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://www.blueorigin.com"
+ },
+ {
+  "id": "ula",
+  "name": {
+   "zh": "聯合發射聯盟",
+   "en": "United Launch Alliance"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://www.ulalaunch.com"
+ },
+ {
+  "id": "relativity",
+  "name": {
+   "zh": "Relativity Space",
+   "en": "Relativity Space"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://www.relativityspace.com"
+ },
+ {
+  "id": "arianespace",
+  "name": {
+   "zh": "亞利安太空公司",
+   "en": "Arianespace"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "FR",
+  "url": "https://www.arianespace.com"
+ },
+ {
+  "id": "exolaunch",
+  "name": {
+   "zh": "Exolaunch",
+   "en": "Exolaunch"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://exolaunch.com"
+ },
+ {
+  "id": "tesat",
+  "name": {
+   "zh": "Tesat-Spacecom",
+   "en": "Tesat-Spacecom"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://www.tesat.de"
+ },
+ {
+  "id": "azurspace",
+  "name": {
+   "zh": "AZUR SPACE",
+   "en": "AZUR SPACE Solar Power"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "DE",
+  "url": "https://www.azurspace.com"
+ },
+ {
+  "id": "spectrolab",
+  "name": {
+   "zh": "Spectrolab",
+   "en": "Spectrolab"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://www.spectrolab.com"
+ },
+ {
+  "id": "cesiumastro",
+  "name": {
+   "zh": "CesiumAstro",
+   "en": "CesiumAstro"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://www.cesiumastro.com"
+ },
+ {
+  "id": "kymeta",
+  "name": {
+   "zh": "Kymeta",
+   "en": "Kymeta"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://www.kymetacorp.com"
+ },
+ {
+  "id": "busek",
+  "name": {
+   "zh": "Busek",
+   "en": "Busek"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "US",
+  "url": "https://www.busek.com"
+ },
+ {
+  "id": "enpulsion",
+  "name": {
+   "zh": "Enpulsion",
+   "en": "Enpulsion"
+  },
+  "market": "PRIVATE",
+  "ticker": "",
+  "country": "AT",
+  "url": "https://www.enpulsion.com"
+ }
+]

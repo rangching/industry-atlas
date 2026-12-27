@@ -1,0 +1,1557 @@
+{
+ "title": {
+  "zh": "無人機",
+  "en": "Drones"
+ },
+ "tagline": {
+  "zh": "從飛控晶片到田間與橋梁巡檢，拆開一架無人機的分工",
+  "en": "From flight-control chips to fields and bridges: who makes what in a drone"
+ },
+ "intro": {
+  "zh": "無人機是由飛控、動力、感測、通訊與機體組成的飛行機器人，常見民用任務包括農噴、設施巡檢、測繪、配送與救災支援。本館沿著晶片到應用服務七層看產業分工，列出的台灣上市櫃與興櫃公司以官方公開資料或公司公開發表內容為依據，列名不代表營收比重，也不構成任何投資建議。",
+  "en": "A drone is a flying robot built from flight control, propulsion, sensing, communication and an airframe, used for spraying, inspection, mapping, delivery and disaster support. This hall walks through seven layers from chips to services. Listing a company says nothing about revenue share and is not investment advice."
+ },
+ "layers": [
+  {
+   "id": "chip-control",
+   "name": {
+    "zh": "晶片與飛控",
+    "en": "Chips & Flight Control"
+   },
+   "summary": {
+    "zh": "飛控負責穩定姿態與執行航線，運算晶片則處理影像辨識、避障與任務資料。",
+    "en": "The flight controller keeps the aircraft stable and on route; compute chips handle vision, obstacle avoidance and mission data."
+   },
+   "segments": [
+    {
+     "id": "flight-controller",
+     "name": {
+      "zh": "飛行控制",
+      "en": "Flight control"
+     },
+     "note": {
+      "zh": "結合感測器與控制程式，讓機身維持姿態、定位並依航線飛行。",
+      "en": "Sensors plus control firmware hold attitude and position and follow the planned route."
+     },
+     "companies": [
+      {
+       "id": "auterion",
+       "role": {
+        "zh": "提供整合飛控與任務電腦的模組與開源飛行平台",
+        "en": "Autopilot and mission-computer module on an open-source flight stack."
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "cubepilot",
+       "role": {
+        "zh": "設計模組化的無人機自動駕駛儀飛控硬體",
+        "en": "Modular autopilot-on-module flight controller hardware."
+       },
+       "src": [
+        "a2",
+        "a3"
+       ]
+      },
+      {
+       "id": "STM",
+       "role": {
+        "zh": "供應飛控板與電調使用的微控制器與感測元件",
+        "en": "Microcontrollers and sensors for flight controllers and speed controllers."
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "3227",
+       "role": {
+        "zh": "供應光流感測晶片，可用於小型無人機定位",
+        "en": "Optical-flow sensor usable for position holding on small drones."
+       },
+       "src": [
+        "a5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "soc",
+     "name": {
+      "zh": "任務運算晶片與電腦",
+      "en": "Mission computing"
+     },
+     "note": {
+      "zh": "機上運算讓影像在空中就能分析，減少回傳資料量與反應時間。",
+      "en": "On-board computing analyses imagery in flight, cutting data sent back and response time."
+     },
+     "companies": [
+      {
+       "id": "2454",
+       "role": {
+        "zh": "提供巡檢與測繪無人機使用的邊緣 AI 運算平台",
+        "en": "Edge AI platforms for inspection and mapping drones."
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "QCOM",
+       "role": {
+        "zh": "推出結合 AI 運算與 5G 連線的無人機參考平台",
+        "en": "Drone reference platform combining AI compute and 5G."
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "NVDA",
+       "role": {
+        "zh": "邊緣運算模組用於配送無人機的機上 AI",
+        "en": "Edge compute modules used for on-board AI in delivery drones."
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "2395",
+       "role": {
+        "zh": "推出無人機用的 AI 任務運算伴飛電腦",
+        "en": "AI companion computer for drone missions."
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "4938",
+       "role": {
+        "zh": "展出採聯發科平台的無人機邊緣運算電腦",
+        "en": "Showed a MediaTek-based drone companion computer."
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "2458",
+       "role": {
+        "zh": "提供 AI 影像辨識模組，切入無人機市場",
+        "en": "AI vision modules, extended into the drone market."
+       },
+       "src": [
+        "a11",
+        "a12"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sensor-payload",
+   "name": {
+    "zh": "感測與酬載",
+    "en": "Sensors & Payloads"
+   },
+   "summary": {
+    "zh": "相機、雲台、熱像與光達是無人機完成任務時實際蒐集資料的部分。",
+    "en": "Cameras, gimbals, thermal imagers and lidar are what actually collect the mission data."
+   },
+   "segments": [
+    {
+     "id": "camera-gimbal",
+     "name": {
+      "zh": "相機與雲台",
+      "en": "Cameras & gimbals"
+     },
+     "note": {
+      "zh": "雲台抵消機身晃動與傾斜，讓相機畫面穩定、指向正確。",
+      "en": "Gimbals cancel airframe motion so the camera stays steady and on target."
+     },
+     "companies": [
+      {
+       "id": "gremsy",
+       "role": {
+        "zh": "專做無人機穩定雲台與多感測器酬載",
+        "en": "Stabilised gimbals and multi-sensor drone payloads."
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "3059",
+       "role": {
+        "zh": "提供無人機用立體視覺、測距與熱像影像方案",
+        "en": "Stereo vision, ToF and thermal imaging solutions for drones."
+       },
+       "src": [
+        "a14",
+        "a15"
+       ]
+      },
+      {
+       "id": "7402",
+       "role": {
+        "zh": "開發無人機用三光相機與穩定雲台",
+        "en": "Three-sensor drone cameras with stabilised gimbals."
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "3718",
+       "role": {
+        "zh": "子公司代工設計與製造無人機雲台相機",
+        "en": "Subsidiary designs and builds drone gimbal cameras as an ODM."
+       },
+       "src": [
+        "a17",
+        "a18"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "thermal-lidar",
+     "name": {
+      "zh": "熱像與光達",
+      "en": "Thermal & lidar"
+     },
+     "note": {
+      "zh": "熱像儀看溫度差異，光達量距離並建立立體點雲，常用於巡檢與測繪。",
+      "en": "Thermal imagers show temperature differences; lidar measures range and builds 3D point clouds."
+     },
+     "companies": [
+      {
+       "id": "TDY",
+       "role": {
+        "zh": "旗下 FLIR 供應可整合於無人機的熱像模組",
+        "en": "FLIR thermal camera modules for integration into drones."
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "OUST",
+       "role": {
+        "zh": "供應可用於無人機巡檢的數位光達感測器",
+        "en": "Digital lidar sensors usable for drone-based inspection."
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "riegl",
+       "role": {
+        "zh": "生產無人機載雷射掃描儀，用於測繪",
+        "en": "UAV-borne laser scanners for surveying."
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "4938",
+       "role": {
+        "zh": "開發半固態光達，可部署於無人機等載具",
+        "en": "Develops semi-solid-state lidar deployable on drones and robots."
+       },
+       "src": [
+        "a22"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "propulsion",
+   "name": {
+    "zh": "動力",
+    "en": "Propulsion"
+   },
+   "summary": {
+    "zh": "馬達、電調、電池與螺旋槳共同決定載重、續航時間與飛行穩定度。",
+    "en": "Motors, speed controllers, batteries and propellers set payload, endurance and stability."
+   },
+   "segments": [
+    {
+     "id": "motor-esc",
+     "name": {
+      "zh": "馬達與電調",
+      "en": "Motors & ESCs"
+     },
+     "note": {
+      "zh": "電子調速器依飛控指令控制每顆無刷馬達的轉速。",
+      "en": "Electronic speed controllers set each brushless motor's speed from flight-controller commands."
+     },
+     "companies": [
+      {
+       "id": "t-motor",
+       "role": {
+        "zh": "供應多旋翼與垂直起降機的馬達與電調",
+        "en": "Motors and speed controllers for multirotor and VTOL aircraft."
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "maxon",
+       "role": {
+        "zh": "提供無人機用無刷馬達、電調與螺旋槳",
+        "en": "Brushless motors, speed controllers and propellers for drones."
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "IFX.DE",
+       "role": {
+        "zh": "供應無人機馬達驅動所需的功率與控制晶片",
+        "en": "Power and control chips for drone motor drives."
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "1504",
+       "role": {
+        "zh": "發展無人機馬達與電子調速器動力系統",
+        "en": "Drone motor and speed-controller powertrain systems."
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "7642",
+       "role": {
+        "zh": "開發由馬達與電調組成的無人機動力模組",
+        "en": "Drone power modules built from its motors and speed controllers."
+       },
+       "src": [
+        "a27",
+        "a28"
+       ]
+      },
+      {
+       "id": "4590",
+       "role": {
+        "zh": "開發大功率商用無人機馬達",
+        "en": "Develops high-power motors for commercial drones."
+       },
+       "src": [
+        "a29"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "battery",
+     "name": {
+      "zh": "電池",
+      "en": "Batteries"
+     },
+     "note": {
+      "zh": "電池要兼顧能量密度、瞬間大電流與重量，直接影響續航。",
+      "en": "Batteries balance energy density, peak current and weight, which drives flight time."
+     },
+     "companies": [
+      {
+       "id": "1101",
+       "role": {
+        "zh": "旗下能元供應無人機用高功率鋰電池芯",
+        "en": "Group company Molicel supplies high-power lithium cells for drones."
+       },
+       "src": [
+        "a30",
+        "a31"
+       ]
+      },
+      {
+       "id": "6121",
+       "role": {
+        "zh": "生產鋰電池模組，產品應用包含無人機",
+        "en": "Lithium battery modules with drones among listed applications."
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "3323",
+       "role": {
+        "zh": "開發並出貨商用與農用無人機電池組",
+        "en": "Develops and ships battery packs for drones, including farm use."
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "AMPX",
+       "role": {
+        "zh": "供應無人機使用的高能量密度矽負極電芯",
+        "en": "High-energy silicon-anode cells used in drones."
+       },
+       "src": [
+        "a34"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "propeller",
+     "name": {
+      "zh": "螺旋槳",
+      "en": "Propellers"
+     },
+     "note": {
+      "zh": "槳的直徑、螺距與材料會影響推力、噪音與耗電。",
+      "en": "Diameter, pitch and material affect thrust, noise and power draw."
+     },
+     "companies": [
+      {
+       "id": "apc-propellers",
+       "role": {
+        "zh": "製造多旋翼與模型飛行用螺旋槳",
+        "en": "Propellers for multirotor drones and model aircraft."
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "t-motor",
+       "role": {
+        "zh": "供應可搭配自家馬達的無人機槳葉",
+        "en": "Drone propellers matched to its own motors."
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "7642",
+       "role": {
+        "zh": "展出自研無人機槳葉，碳纖槳列研發規劃",
+        "en": "Has shown own propellers; carbon-fibre blades are in its development plan."
+       },
+       "src": [
+        "a28",
+        "a27"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "airframe",
+   "name": {
+    "zh": "機體與材料",
+    "en": "Airframe & Materials"
+   },
+   "summary": {
+    "zh": "機臂與機身要輕、剛性高且耐振動，常用碳纖維複合材料與精密加工件。",
+    "en": "Arms and fuselage must be light, stiff and vibration-tolerant, often carbon composite with machined parts."
+   },
+   "segments": [
+    {
+     "id": "composite",
+     "name": {
+      "zh": "複合材料機體",
+      "en": "Composite structures"
+     },
+     "note": {
+      "zh": "以碳纖維等複合材料成型機身與機翼，在強度與重量間取得平衡。",
+      "en": "Carbon-fibre and other composites form fuselages and wings with high strength per weight."
+     },
+     "companies": [
+      {
+       "id": "2630",
+       "role": {
+        "zh": "取得中型無人機複材機體製造的技術授權",
+        "en": "Holds licensed technology to build composite airframes for mid-size drones."
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "7719",
+       "role": {
+        "zh": "以航太複合材料設計與製造無人載具機體",
+        "en": "Designs and builds uncrewed-vehicle airframes in aerospace composites."
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "2634",
+       "role": {
+        "zh": "以複合材料製造能量支援無人機機體生產",
+        "en": "Applies composite manufacturing to drone airframe production."
+       },
+       "src": [
+        "a38"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "precision-part",
+     "name": {
+      "zh": "精密零組件",
+      "en": "Precision parts"
+     },
+     "note": {
+      "zh": "結構接頭、連接器與線束把機身、動力和電子系統可靠地接在一起。",
+      "en": "Structural fittings, connectors and harnesses join airframe, propulsion and electronics."
+     },
+     "companies": [
+      {
+       "id": "4572",
+       "role": {
+        "zh": "投入無人機結構零組件開發與航太精密加工",
+        "en": "Develops drone structural parts using aerospace precision machining."
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "3023",
+       "role": {
+        "zh": "開發運輸無人機使用的連接器與線束組件",
+        "en": "Connector and cable assemblies for transport drones."
+       },
+       "src": [
+        "a40"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "communication",
+   "name": {
+    "zh": "通訊與導航",
+    "en": "Links & Navigation"
+   },
+   "summary": {
+    "zh": "資料鏈傳送操控指令與影像，衛星定位與地面站讓飛行可追蹤、可管理。",
+    "en": "Data links carry commands and video; satellite positioning and ground stations keep flights traceable."
+   },
+   "segments": [
+    {
+     "id": "datalink",
+     "name": {
+      "zh": "資料鏈與圖傳",
+      "en": "Data & video links"
+     },
+     "note": {
+      "zh": "無線鏈路回傳畫面與飛行狀態，需考慮距離、延遲與遮蔽。",
+      "en": "Radio links return video and telemetry; range, latency and obstruction matter."
+     },
+     "companies": [
+      {
+       "id": "5471",
+       "role": {
+        "zh": "供應無人機使用的無線圖傳晶片與模組",
+        "en": "Wireless video-link chips and modules for drones."
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "doodle-labs",
+       "role": {
+        "zh": "提供無人機與機器人用網狀網路無線電",
+        "en": "Mesh radios for drones and ground robots."
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "3138",
+       "role": {
+        "zh": "投入無人載具衛星通訊整合與天線量測服務",
+        "en": "Satellite-link integration for uncrewed vehicles and drone-based antenna testing."
+       },
+       "src": [
+        "a43"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ground-station",
+     "name": {
+      "zh": "地面控制站",
+      "en": "Ground control"
+     },
+     "note": {
+      "zh": "操作者在地面站規劃航線、監看狀態與接收影像。",
+      "en": "Operators plan routes, monitor status and view video from the ground station."
+     },
+     "companies": [
+      {
+       "id": "3005",
+       "role": {
+        "zh": "供應可作無人載具地面控制站的強固電腦",
+        "en": "Rugged ground control stations for uncrewed systems."
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "3718",
+       "role": {
+        "zh": "子公司提供無人機地面控制系統設計製造",
+        "en": "Subsidiary designs and builds drone ground control systems."
+       },
+       "src": [
+        "a45",
+        "a18"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gnss-antenna",
+     "name": {
+      "zh": "衛星定位與天線",
+      "en": "GNSS & antennas"
+     },
+     "note": {
+      "zh": "衛星定位配合即時動態校正（RTK），可把位置誤差縮小到公分等級。",
+      "en": "GNSS with real-time kinematic (RTK) correction can narrow position error to centimetres."
+     },
+     "companies": [
+      {
+       "id": "3499",
+       "role": {
+        "zh": "提供可接飛控的無人機用 RTK 衛星定位模組",
+        "en": "RTK GNSS module that connects to drone flight controllers."
+       },
+       "src": [
+        "a46",
+        "a47"
+       ]
+      },
+      {
+       "id": "u-blox",
+       "role": {
+        "zh": "供應無人機高精度衛星定位模組與校正服務",
+        "en": "High-precision GNSS modules and correction services for drones."
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "TRMB",
+       "role": {
+        "zh": "以 Applanix 提供無人機測繪定位定向方案",
+        "en": "Applanix positioning and orientation solutions for UAV mapping."
+       },
+       "src": [
+        "a49"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "system",
+   "name": {
+    "zh": "整機與系統整合",
+    "en": "Aircraft & Integration"
+   },
+   "summary": {
+    "zh": "整機廠把飛控、動力、感測與通訊組成可出貨的機型，整合商再配合任務調整。",
+    "en": "Makers assemble control, propulsion, sensing and links into products; integrators adapt them to missions."
+   },
+   "segments": [
+    {
+     "id": "uav-oem",
+     "name": {
+      "zh": "整機製造",
+      "en": "Drone makers"
+     },
+     "note": {
+      "zh": "設計並生產多旋翼、固定翼或垂直起降無人機。",
+      "en": "Design and build multirotor, fixed-wing and VTOL drones."
+     },
+     "companies": [
+      {
+       "id": "8033",
+       "role": {
+        "zh": "旗下 TTRobotix 開發製造多旋翼無人機",
+        "en": "Its TTRobotix unit develops and builds multirotor drones."
+       },
+       "src": [
+        "a50",
+        "a51"
+       ]
+      },
+      {
+       "id": "3718",
+       "role": {
+        "zh": "子公司設計製造巡檢與救災用無人機",
+        "en": "Subsidiary designs and builds drones for inspection and rescue."
+       },
+       "src": [
+        "a17",
+        "a18"
+       ]
+      },
+      {
+       "id": "2645",
+       "role": {
+        "zh": "完成多旋翼與單旋翼監偵無人機整機開發",
+        "en": "Has developed multirotor and single-rotor observation drones."
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "5309",
+       "role": {
+        "zh": "經營業務包含無人機成品與零組件",
+        "en": "Business scope includes finished drones and components."
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "6243",
+       "role": {
+        "zh": "推出自有品牌的無人機整機產品",
+        "en": "Launching own-brand drones."
+       },
+       "src": [
+        "a54"
+       ]
+      },
+      {
+       "id": "dji",
+       "role": {
+        "zh": "生產巡檢、測繪與應急救援用工業無人機",
+        "en": "Industrial drones for inspection, mapping and emergency response."
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "skydio",
+       "role": {
+        "zh": "製造具自主飛行功能的巡檢與公安無人機",
+        "en": "Autonomous drones for inspection and public safety."
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "autel-robotics",
+       "role": {
+        "zh": "生產多旋翼與垂直起降的行業無人機",
+        "en": "Enterprise multirotor and VTOL drones."
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "6232.T",
+       "role": {
+        "zh": "開發物流、基礎設施巡檢與防災無人機",
+        "en": "Drones for logistics, infrastructure inspection and disaster response."
+       },
+       "src": [
+        "a58"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "uav-integration",
+     "name": {
+      "zh": "系統整合與維修",
+      "en": "Integration & support"
+     },
+     "note": {
+      "zh": "依使用需求整合酬載與飛控，並負責組裝、測試與維修。",
+      "en": "Integrate payloads and flight control to requirements, then assemble, test and maintain."
+     },
+     "companies": [
+      {
+       "id": "2634",
+       "role": {
+        "zh": "整合飛控與航電，建置無人機量產基地",
+        "en": "Integrates flight control and avionics and runs a drone production base."
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "2630",
+       "role": {
+        "zh": "建立無人機組裝與維修能量",
+        "en": "Has built drone assembly and maintenance capability."
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "6243",
+       "role": {
+        "zh": "承接日本超輕型無人機的委託設計開發案",
+        "en": "Won a design contract for an ultralight drone from a Japanese client."
+       },
+       "src": [
+        "a59"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "application",
+   "name": {
+    "zh": "應用與服務",
+    "en": "Applications & Services"
+   },
+   "summary": {
+    "zh": "無人機的價值在任務成果：巡檢影像、測繪圖資、農事作業、配送與救災支援。",
+    "en": "The value is in mission results: inspection imagery, maps, farm work, delivery and disaster support."
+   },
+   "segments": [
+    {
+     "id": "agri-inspection",
+     "name": {
+      "zh": "農業、巡檢與測繪",
+      "en": "Farming, inspection & mapping"
+     },
+     "note": {
+      "zh": "以空中視角取代部分高空、狹小空間或大面積的人工作業。",
+      "en": "Aerial access replaces some work at height, in confined spaces or over large areas."
+     },
+     "companies": [
+      {
+       "id": "xag",
+       "role": {
+        "zh": "提供農業噴灑與播撒用無人機系統",
+        "en": "Drone systems for crop spraying and spreading."
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "7272.T",
+       "role": {
+        "zh": "供應農業用無人直升機與多旋翼機",
+        "en": "Unmanned helicopters and multirotors for farming."
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "geosat",
+       "role": {
+        "zh": "以無人機空拍與影像分析提供農業服務",
+        "en": "Farm services using drone imagery and analysis."
+       },
+       "src": [
+        "a62"
+       ]
+      },
+      {
+       "id": "flyability",
+       "role": {
+        "zh": "提供受限空間與室內檢查用無人機",
+        "en": "Drones for confined-space and indoor inspection."
+       },
+       "src": [
+        "a63"
+       ]
+      },
+      {
+       "id": "278A.T",
+       "role": {
+        "zh": "提供無人機測量、點檢與農業相關服務",
+        "en": "Drone surveying, inspection and agriculture services."
+       },
+       "src": [
+        "a64"
+       ]
+      },
+      {
+       "id": "wingtra",
+       "role": {
+        "zh": "提供測繪用垂直起降固定翼無人機",
+        "en": "Fixed-wing VTOL drones for survey mapping."
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "2412",
+       "role": {
+        "zh": "提供港區、建物與基礎設施無人機巡檢服務",
+        "en": "Drone inspection services for ports, buildings and infrastructure."
+       },
+       "src": [
+        "a66"
+       ]
+      },
+      {
+       "id": "4904",
+       "role": {
+        "zh": "企業解決方案包含無人機巡檢與搬運應用",
+        "en": "Enterprise solutions include drone inspection and carrying."
+       },
+       "src": [
+        "a67"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "public-service",
+     "name": {
+      "zh": "配送、公共安全與空域管理",
+      "en": "Delivery, public safety & airspace"
+     },
+     "note": {
+      "zh": "涵蓋物資配送、救災支援，以及讓飛行可識別、可管理的系統。",
+      "en": "Delivery, disaster support, and systems that make flights identifiable and manageable."
+     },
+     "companies": [
+      {
+       "id": "2412",
+       "role": {
+        "zh": "推出無人機遠端識別與飛航管理系統",
+        "en": "Remote ID and drone traffic management system."
+       },
+       "src": [
+        "a68",
+        "a66"
+       ]
+      },
+      {
+       "id": "zipline",
+       "role": {
+        "zh": "以無人機配送醫療用品與生活物資",
+        "en": "Delivers medical supplies and everyday goods by drone."
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "wing",
+       "role": {
+        "zh": "經營以無人機送貨到府的配送服務",
+        "en": "Runs a drone home-delivery service."
+       },
+       "src": [
+        "a70"
+       ]
+      },
+      {
+       "id": "skydio",
+       "role": {
+        "zh": "提供公安第一線應變用的無人機方案",
+        "en": "Drone-as-first-responder solutions for public safety."
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "6232.T",
+       "role": {
+        "zh": "無人機用於郵務配送與防災用途",
+        "en": "Drones used for postal delivery and disaster response."
+       },
+       "src": [
+        "a58"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "國內註冊架數與操作證",
+    "en": "Registrations and pilot certificates in Taiwan"
+   },
+   "text": {
+    "zh": "民航局統計月報顯示，2026 年 10 月遙控無人機註冊 42,582 架、操作證 39,216 張、具飛航活動申請資格的法人 943 家，當月審核通過活動 658 件。可按月比較變化。",
+    "en": "The CAA monthly report for October 2026 shows 42,582 registered drones, 39,216 operator certificates, 943 eligible organisations and 658 approved activities that month."
+   },
+   "src": [
+    "a71",
+    "a72"
+   ]
+  },
+  {
+   "title": {
+    "zh": "無人機整機出口金額",
+    "en": "Value of finished-drone exports"
+   },
+   "text": {
+    "zh": "工研院統計，2026 年 1 至 10 月台灣無人機整機累計出口 102.1 億元。可留意後續全年統計，以及出口市場是否仍集中在少數國家（資料日期 2026-12-08）。",
+    "en": "ITRI figures put Taiwan's finished-drone exports for January–October 2026 at NT$10.21 billion (published 2026-12-08). Watch the full-year figure and how concentrated the markets are."
+   },
+   "src": [
+    "a73"
+   ]
+  },
+  {
+   "title": {
+    "zh": "美國超視距飛行規則定案",
+    "en": "US rule for flights beyond visual line of sight"
+   },
+   "text": {
+    "zh": "美國聯邦航空總署 2025 年 8 月公告超視距（BVLOS）規則提案，2026 年初重開意見期。2026-12-27 依案號查聯邦公報，最新文件仍屬提案階段；可追蹤定案刊登與否。",
+    "en": "The FAA proposed a beyond-visual-line-of-sight rule in August 2025 and reopened comments in early 2026. As of 2026-12-27 the Federal Register docket still showed only proposal-stage documents."
+   },
+   "src": [
+    "a74",
+    "a75"
+   ]
+  },
+  {
+   "title": {
+    "zh": "美國 FCC 涵蓋清單與豁免",
+    "en": "US FCC Covered List and exemptions"
+   },
+   "text": {
+    "zh": "FCC 於 2025-12-22 把外國生產的無人機系統與關鍵零組件列入涵蓋清單，之後陸續公告豁免；2026-07-21 公告部分豁免延至 2028-01-01 前有效。清單更新會影響產品進入美國市場。",
+    "en": "The FCC added foreign-produced drones and critical components to its Covered List on 2025-12-22 and has since issued exemptions, some extended on 2026-07-21 to run until 2028-01-01."
+   },
+   "src": [
+    "a76"
+   ]
+  },
+  {
+   "title": {
+    "zh": "資安檢測規範與通過名單",
+    "en": "Cybersecurity testing rules and passed-product list"
+   },
+   "text": {
+    "zh": "《遙控無人機資安檢測規範》自 2024-12-26 生效，民航局遙控無人機系統首頁列有資安檢測通過名單入口。名單增減可反映通過檢測的機型變化。",
+    "en": "Taiwan's drone cybersecurity testing specification took effect on 2024-12-26, and the CAA drone portal links to the list of products that passed."
+   },
+   "src": [
+    "a77",
+    "a78"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "Skynode X",
+   "publisher": "Auterion",
+   "url": "https://auterion.com/product/skynode-x/",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "CubePilot Autopilot-on-Module",
+   "publisher": "CubePilot",
+   "url": "https://cubepilot.org/",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "CubePilot Cube Orange+ Flight Controller",
+   "publisher": "PX4 Autopilot 文件",
+   "url": "https://docs.px4.io/main/en/flight_controller/cubepilot_cube_orangeplus.html",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "Products and solutions for drones",
+   "publisher": "STMicroelectronics",
+   "url": "https://www.st.com/resource/en/brochure/products_and_solutions_for_drones.pdf",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "PMW3901MB-TXQT Optical Flow Sensor",
+   "publisher": "PixArt Imaging",
+   "url": "https://www.pixart.com/products-detail/44/PMW3901MB-TXQT",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "Drones（IoT 解決方案）",
+   "publisher": "MediaTek",
+   "url": "https://www.mediatek.com/products/iot/verticals/drones",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "Qualcomm Flight RB5 5G Platform",
+   "publisher": "Qualcomm",
+   "url": "https://www.qualcomm.com/internet-of-things/products/flight-rb5-platform",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "Jetson 與實體 AI（含 Zipline 配送無人機）",
+   "publisher": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/jetson-agentic-ai-physical-world/",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "ASR-D501 Grand Launch",
+   "publisher": "Advantech",
+   "url": "https://www.advantech.com/en/resources/news/asr-d501-grand-launch",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "和碩 COMPUTEX 2026 自主系統展出（產業商情）",
+   "publisher": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=13&id=757160",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "義隆 114 年度年報",
+   "publisher": "義隆（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=2458&filename=2025_2458_20260527F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "義隆電子一站式無人機方案（產業商情）",
+   "publisher": "DIGITIMES",
+   "url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=13&id=776283",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Camera Payloads for Unmanned Systems",
+   "publisher": "Gremsy",
+   "url": "https://gremsy.com/",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "華晶科技無人機 ToF 與立體視覺消息",
+   "publisher": "altek 華晶科技",
+   "url": "https://altek.com.tw/zh_TW/news-detail/node/1746773280001",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "華晶科 Computex 2026 無人機與機器人視覺方案",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260601701675-430502",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "邑錡 114 年度年報",
+   "publisher": "邑錡（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=7402&filename=2025_7402_20260612F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Unmanned Vehicle",
+   "publisher": "CIRC 中光電智能機器人",
+   "url": "https://www.coretronic-robotics.com/unmannedvehicle",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "中光電投控 2026Q3 法說會重點",
+   "publisher": "StockFeel 股感",
+   "url": "https://www.stockfeel.com.tw/中光電投控-3718-2026q3-法說會/",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "Teledyne FLIR OEM 熱像模組",
+   "publisher": "Teledyne FLIR OEM",
+   "url": "https://oem.flir.com/",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "Lidar Technology for Robotics",
+   "publisher": "Ouster",
+   "url": "https://ouster.com/industries/robotics",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Unmanned Laser Scanning",
+   "publisher": "RIEGL",
+   "url": "https://www.riegl.com/products/unmanned-scanning/",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "和碩 114 年度年報",
+   "publisher": "和碩（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=4938&filename=2025_4938_20260528F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "T-MOTOR Official Store",
+   "publisher": "T-MOTOR",
+   "url": "https://store.tmotor.com/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "UAV and drones",
+   "publisher": "maxon",
+   "url": "https://www.maxongroup.com/en/market-solutions/aerospace/uav-and-drones",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "Drones 應用方案",
+   "publisher": "Infineon",
+   "url": "https://www.infineon.com/application/drones",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "Electric UAV Powertrain",
+   "publisher": "TECO 東元",
+   "url": "https://www.teco.com.tw/en-us/products/powertrain/electric-uav-powertrain/",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "昶瑞機電 114 年度年報",
+   "publisher": "昶瑞機電（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=7642&filename=2025_7642_20260520F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "昶瑞日本無人機展展出馬達、電調與槳葉",
+   "publisher": "旺得富理財網",
+   "url": "https://wantrich.chinatimes.com/news/20260604900370-420101",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "富田-創 114 年度年報",
+   "publisher": "富田-創（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=4590&filename=2025_4590_20260626F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "Drones & eVTOLs",
+   "publisher": "Molicel",
+   "url": "https://www.molicel.com/product/application/drones-evtols/",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "About Molicel（台泥集團成員）",
+   "publisher": "Molicel",
+   "url": "https://www.molicel.com/about/",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "Products Applications",
+   "publisher": "SIMPLO 新普科技",
+   "url": "https://www.simplo.com.tw/article_d.php?lang=en&tb=2&cid=240&id=985",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "加百裕 114 年度年報",
+   "publisher": "加百裕（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=3323&filename=2025_3323_20260611F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "Amprius 矽負極電池",
+   "publisher": "Amprius Technologies",
+   "url": "https://amprius.com/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "APC Propellers 官網",
+   "publisher": "APC Propellers",
+   "url": "https://www.apcprop.com/",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "亞航 114 年度年報",
+   "publisher": "亞航（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=2630&filename=2025_2630_20260617F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "碳基 114 年度年報",
+   "publisher": "碳基（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=7719&filename=2025_7719_20260625F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "無人機",
+   "publisher": "漢翔航空工業",
+   "url": "https://www.aidc.com.tw/tw/military/drone",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "駐龍 114 年度年報",
+   "publisher": "駐龍（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=4572&filename=2025_4572_20260528F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "2025 Shareholders' Meeting Handbook",
+   "publisher": "SINBON 信邦電子",
+   "url": "https://www.sinbon.com/files/2025_shareholder_meeting_handbook.pdf",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "Sonix Annual Report 2024",
+   "publisher": "松翰科技",
+   "url": "https://www.sonix.com.tw/webapi/fl004246/2024-AnnualReport-EN.pdf",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "Mesh Rider Radios for Drones",
+   "publisher": "Doodle Labs",
+   "url": "https://doodlelabs.com/",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "耀登 114 年度年報",
+   "publisher": "耀登（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=3138&filename=2025_3138_20260625F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "Getac CommandCore Ground Control Station",
+   "publisher": "Getac 神基",
+   "url": "https://www.getac.com/en/getac-commandcore-ground-control-station",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "UAV Peripheral",
+   "publisher": "CIRC 中光電智能機器人",
+   "url": "https://www.coretronic-robotics.com/uavperipheral",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "GlobalSat BD-100K RTK GPS",
+   "publisher": "PX4 Autopilot 文件",
+   "url": "https://docs.px4.io/main/en/gps_compass/rtk_gps_globalsat_bd_100k.html",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "環天科 114 年度年報",
+   "publisher": "環天科（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=3499&filename=2025_3499_20260622F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "Drone and UAV navigation",
+   "publisher": "u-blox",
+   "url": "https://www.u-blox.com/en/drone-navigation",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "UAV Mapping",
+   "publisher": "Trimble Applanix",
+   "url": "https://applanix.trimble.com/en/industry/uav-mapping",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "多旋翼產品列表",
+   "publisher": "TTRobotix",
+   "url": "https://www.ttrobotix.com/zh-tw/products/list/262.html",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "Thunder Tiger 官網（TTRobotix 為無人機部門）",
+   "publisher": "雷虎科技",
+   "url": "https://www.thundertiger.com/",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "長榮航太 2025 ANNUAL REPORT 年報",
+   "publisher": "長榮航太",
+   "url": "https://www.egat.com.tw/documents/shareholders-meeting/EGAT_114YearPaper.pdf",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "系統電 114 年度年報",
+   "publisher": "系統電（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=5309&filename=2025_5309_20260428F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "迅杰 114 年度年報",
+   "publisher": "迅杰（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=6243&filename=2025_6243_20260616F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "DJI 行業應用",
+   "publisher": "DJI",
+   "url": "https://enterprise.dji.com/",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "Skydio autonomous drones",
+   "publisher": "Skydio",
+   "url": "https://www.skydio.com/",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "Autel Robotics Enterprise Drones",
+   "publisher": "Autel Robotics",
+   "url": "https://www.autelrobotics.com/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "ACSL 產業用無人機",
+   "publisher": "ACSL",
+   "url": "https://www.acsl.co.jp/",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "迅杰跨足無人機　奪日本委託設計開發案",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612240171.aspx",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "XAG 農業無人機",
+   "publisher": "XAG",
+   "url": "https://www.xa.com/en",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "產業用無人機與無人直升機",
+   "publisher": "Yamaha Motor",
+   "url": "https://www.yamaha-motor.co.jp/ums/",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "經緯航太科技股份有限公司（智慧農業科技服務機構）",
+   "publisher": "農業部",
+   "url": "https://www.intelligentagri.com.tw/smartagrilist/Producer/producer_more?id=4b908a0271ff4de18ad9cac05cad8c21",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "Flyability 受限空間檢查",
+   "publisher": "Flyability",
+   "url": "https://www.flyability.com/",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "Terra Drone 事業介紹",
+   "publisher": "Terra Drone",
+   "url": "https://terra-drone.net/",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "Wingtra 測繪無人機",
+   "publisher": "Wingtra",
+   "url": "https://wingtra.com/",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "智慧空中（無人機）巡檢成功案例",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/enterprise/news/success-case/2024/20240906_1",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "遠傳 114 年度年報",
+   "publisher": "遠傳（公開資訊觀測站電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=4904&filename=2025_4904_20260520F04.pdf",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "中華電信推出無人機識別與飛航管理解決方案",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2023/0907-1400",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "Zipline 無人機配送",
+   "publisher": "Zipline",
+   "url": "https://www.zipline.com/",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "Wing Drone Delivery",
+   "publisher": "Wing",
+   "url": "https://wing.com/",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "無人機專區（含遙控無人機統計月報）",
+   "publisher": "交通部民用航空局",
+   "url": "https://www.caa.gov.tw/article.aspx?a=188&lang=1",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "遙控無人機統計月報（115 年 10 月）",
+   "publisher": "交通部民用航空局",
+   "url": "https://www.caa.gov.tw/FileArtPic.ashx?name=image/11510%E7%B5%B1%E8%A8%88%E7%9C%8B%E6%9D%BF.jpg",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "台灣無人機出口首破百億、2027 年產業展望",
+   "publisher": "數位時代（引工研院統計）",
+   "url": "https://www.bnext.com.tw/article/93394/2026-itri-drone-non-red-supply-chain",
+   "checked": "2026-12-27"
+  },
+  "a74": {
+   "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations（提案）",
+   "publisher": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2025/08/07/2025-14992/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations",
+   "checked": "2026-12-27"
+  },
+  "a75": {
+   "title": "案號 FAA-2025-1908 聯邦公報文件查詢",
+   "publisher": "Federal Register API",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bdocket_id%5D=FAA-2025-1908&order=newest",
+   "checked": "2026-12-27"
+  },
+  "a76": {
+   "title": "DA 26-761 涵蓋清單豁免更新公告",
+   "publisher": "FCC",
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-761A1.pdf",
+   "checked": "2026-12-27"
+  },
+  "a77": {
+   "title": "無人機資安檢測服務",
+   "publisher": "電信技術中心 TTC",
+   "url": "https://www.ttc.org.tw/Service/info_1?id=990ca9aa29494d9fafe150a19c7afe10",
+   "checked": "2026-12-27"
+  },
+  "a78": {
+   "title": "遙控無人機管理資訊系統（含資安檢測通過名單入口）",
+   "publisher": "交通部民用航空局",
+   "url": "https://drone.caa.gov.tw/",
+   "checked": "2026-12-27"
+  }
+ }
+}

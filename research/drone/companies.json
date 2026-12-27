@@ -1,0 +1,651 @@
+[
+ {
+  "id": "2454",
+  "name": {
+   "zh": "聯發科",
+   "en": "MediaTek"
+  },
+  "market": "TWSE",
+  "ticker": "2454",
+  "country": "TW",
+  "url": "https://www.mediatek.com"
+ },
+ {
+  "id": "2395",
+  "name": {
+   "zh": "研華",
+   "en": "Advantech"
+  },
+  "market": "TWSE",
+  "ticker": "2395",
+  "country": "TW",
+  "url": "https://www.advantech.com"
+ },
+ {
+  "id": "4938",
+  "name": {
+   "zh": "和碩",
+   "en": "Pegatron"
+  },
+  "market": "TWSE",
+  "ticker": "4938",
+  "country": "TW",
+  "url": "https://www.pegatroncorp.com"
+ },
+ {
+  "id": "2458",
+  "name": {
+   "zh": "義隆",
+   "en": "ELAN Microelectronics"
+  },
+  "market": "TWSE",
+  "ticker": "2458",
+  "country": "TW",
+  "url": "https://www.emc.com.tw"
+ },
+ {
+  "id": "3227",
+  "name": {
+   "zh": "原相",
+   "en": "PixArt Imaging"
+  },
+  "market": "TPEX",
+  "ticker": "3227",
+  "country": "TW",
+  "url": "https://www.pixart.com"
+ },
+ {
+  "id": "3059",
+  "name": {
+   "zh": "華晶科",
+   "en": "Altek"
+  },
+  "market": "TWSE",
+  "ticker": "3059",
+  "country": "TW",
+  "url": "https://www.altek.com.tw"
+ },
+ {
+  "id": "5471",
+  "name": {
+   "zh": "松翰",
+   "en": "Sonix Technology"
+  },
+  "market": "TWSE",
+  "ticker": "5471",
+  "country": "TW",
+  "url": "https://www.sonix.com.tw"
+ },
+ {
+  "id": "7402",
+  "name": {
+   "zh": "邑錡",
+   "en": "Brinno"
+  },
+  "market": "TPEX",
+  "ticker": "7402",
+  "country": "TW",
+  "url": "https://www.brinno.com"
+ },
+ {
+  "id": "3005",
+  "name": {
+   "zh": "神基",
+   "en": "Getac"
+  },
+  "market": "TWSE",
+  "ticker": "3005",
+  "country": "TW",
+  "url": "https://www.getac.com"
+ },
+ {
+  "id": "1504",
+  "name": {
+   "zh": "東元",
+   "en": "TECO"
+  },
+  "market": "TWSE",
+  "ticker": "1504",
+  "country": "TW",
+  "url": "https://www.teco.com.tw"
+ },
+ {
+  "id": "7642",
+  "name": {
+   "zh": "昶瑞機電",
+   "en": "Champ Ray"
+  },
+  "market": "TPEX",
+  "ticker": "7642",
+  "country": "TW",
+  "url": "https://www.champ-ray.com"
+ },
+ {
+  "id": "4590",
+  "name": {
+   "zh": "富田-創",
+   "en": "Fukuta"
+  },
+  "market": "TWSE",
+  "ticker": "4590",
+  "country": "TW",
+  "url": "https://www.fukuta-motor.com.tw"
+ },
+ {
+  "id": "1101",
+  "name": {
+   "zh": "台泥",
+   "en": "Taiwan Cement"
+  },
+  "market": "TWSE",
+  "ticker": "1101",
+  "country": "TW",
+  "url": "https://www.tccgroupholdings.com"
+ },
+ {
+  "id": "6121",
+  "name": {
+   "zh": "新普",
+   "en": "Simplo Technology"
+  },
+  "market": "TPEX",
+  "ticker": "6121",
+  "country": "TW",
+  "url": "https://www.simplo.com.tw"
+ },
+ {
+  "id": "3323",
+  "name": {
+   "zh": "加百裕",
+   "en": "Celxpert Energy"
+  },
+  "market": "TPEX",
+  "ticker": "3323",
+  "country": "TW",
+  "url": "https://www.celxpert.com.tw"
+ },
+ {
+  "id": "2630",
+  "name": {
+   "zh": "亞航",
+   "en": "Air Asia"
+  },
+  "market": "TWSE",
+  "ticker": "2630",
+  "country": "TW",
+  "url": "https://www.airasia.com.tw"
+ },
+ {
+  "id": "7719",
+  "name": {
+   "zh": "碳基",
+   "en": "Carbon-Based Technology"
+  },
+  "market": "ESB",
+  "ticker": "7719",
+  "country": "TW",
+  "url": "https://www.uaver.com"
+ },
+ {
+  "id": "2634",
+  "name": {
+   "zh": "漢翔",
+   "en": "AIDC"
+  },
+  "market": "TWSE",
+  "ticker": "2634",
+  "country": "TW",
+  "url": "https://www.aidc.com.tw"
+ },
+ {
+  "id": "4572",
+  "name": {
+   "zh": "駐龍",
+   "en": "Drewloong Precision"
+  },
+  "market": "TWSE",
+  "ticker": "4572",
+  "country": "TW",
+  "url": "https://www.drewloong.com.tw"
+ },
+ {
+  "id": "3023",
+  "name": {
+   "zh": "信邦",
+   "en": "Sinbon"
+  },
+  "market": "TWSE",
+  "ticker": "3023",
+  "country": "TW",
+  "url": "https://www.sinbon.com"
+ },
+ {
+  "id": "3138",
+  "name": {
+   "zh": "耀登",
+   "en": "Auden Techno"
+  },
+  "market": "TWSE",
+  "ticker": "3138",
+  "country": "TW",
+  "url": "https://www.auden.com.tw"
+ },
+ {
+  "id": "3499",
+  "name": {
+   "zh": "環天科",
+   "en": "GlobalSat WorldCom"
+  },
+  "market": "TPEX",
+  "ticker": "3499",
+  "country": "TW",
+  "url": "https://www.globalsat.com.tw"
+ },
+ {
+  "id": "8033",
+  "name": {
+   "zh": "雷虎",
+   "en": "Thunder Tiger"
+  },
+  "market": "TWSE",
+  "ticker": "8033",
+  "country": "TW",
+  "url": "https://www.thundertiger.com"
+ },
+ {
+  "id": "3718",
+  "name": {
+   "zh": "中光電投控",
+   "en": "Coretronic Holding"
+  },
+  "market": "TPEX",
+  "ticker": "3718",
+  "country": "TW",
+  "url": "https://www.coreintelligence.com.tw"
+ },
+ {
+  "id": "2645",
+  "name": {
+   "zh": "長榮航太",
+   "en": "Evergreen Aviation Technologies"
+  },
+  "market": "TWSE",
+  "ticker": "2645",
+  "country": "TW",
+  "url": "https://www.egat.com.tw"
+ },
+ {
+  "id": "5309",
+  "name": {
+   "zh": "系統電",
+   "en": "Sysgration"
+  },
+  "market": "TPEX",
+  "ticker": "5309",
+  "country": "TW",
+  "url": "https://www.sysgration.com"
+ },
+ {
+  "id": "6243",
+  "name": {
+   "zh": "迅杰",
+   "en": "ENE Technology"
+  },
+  "market": "TWSE",
+  "ticker": "6243",
+  "country": "TW",
+  "url": "https://www.ene.com.tw"
+ },
+ {
+  "id": "2412",
+  "name": {
+   "zh": "中華電",
+   "en": "Chunghwa Telecom"
+  },
+  "market": "TWSE",
+  "ticker": "2412",
+  "country": "TW",
+  "url": "https://www.cht.com.tw"
+ },
+ {
+  "id": "4904",
+  "name": {
+   "zh": "遠傳",
+   "en": "Far EasTone"
+  },
+  "market": "TWSE",
+  "ticker": "4904",
+  "country": "TW",
+  "url": "https://www.fetnet.net"
+ },
+ {
+  "id": "auterion",
+  "name": {
+   "zh": "Auterion",
+   "en": "Auterion"
+  },
+  "market": "PRIVATE",
+  "ticker": "auterion",
+  "country": "US",
+  "url": "https://auterion.com"
+ },
+ {
+  "id": "cubepilot",
+  "name": {
+   "zh": "CubePilot",
+   "en": "CubePilot"
+  },
+  "market": "PRIVATE",
+  "ticker": "cubepilot",
+  "country": "AU",
+  "url": "https://cubepilot.org"
+ },
+ {
+  "id": "STM",
+  "name": {
+   "zh": "意法半導體",
+   "en": "STMicroelectronics"
+  },
+  "market": "US",
+  "ticker": "STM",
+  "country": "CH",
+  "url": "https://www.st.com"
+ },
+ {
+  "id": "QCOM",
+  "name": {
+   "zh": "高通",
+   "en": "Qualcomm"
+  },
+  "market": "US",
+  "ticker": "QCOM",
+  "country": "US",
+  "url": "https://www.qualcomm.com"
+ },
+ {
+  "id": "NVDA",
+  "name": {
+   "zh": "輝達",
+   "en": "NVIDIA"
+  },
+  "market": "US",
+  "ticker": "NVDA",
+  "country": "US",
+  "url": "https://www.nvidia.com"
+ },
+ {
+  "id": "gremsy",
+  "name": {
+   "zh": "Gremsy",
+   "en": "Gremsy"
+  },
+  "market": "PRIVATE",
+  "ticker": "gremsy",
+  "country": "VN",
+  "url": "https://gremsy.com"
+ },
+ {
+  "id": "TDY",
+  "name": {
+   "zh": "Teledyne FLIR",
+   "en": "Teledyne FLIR (Teledyne Technologies)"
+  },
+  "market": "US",
+  "ticker": "TDY",
+  "country": "US",
+  "url": "https://oem.flir.com"
+ },
+ {
+  "id": "OUST",
+  "name": {
+   "zh": "Ouster",
+   "en": "Ouster"
+  },
+  "market": "US",
+  "ticker": "OUST",
+  "country": "US",
+  "url": "https://ouster.com"
+ },
+ {
+  "id": "riegl",
+  "name": {
+   "zh": "RIEGL",
+   "en": "RIEGL"
+  },
+  "market": "PRIVATE",
+  "ticker": "riegl",
+  "country": "AT",
+  "url": "https://www.riegl.com"
+ },
+ {
+  "id": "t-motor",
+  "name": {
+   "zh": "T-MOTOR",
+   "en": "T-MOTOR"
+  },
+  "market": "PRIVATE",
+  "ticker": "t-motor",
+  "country": "CN",
+  "url": "https://store.tmotor.com"
+ },
+ {
+  "id": "maxon",
+  "name": {
+   "zh": "maxon",
+   "en": "maxon"
+  },
+  "market": "PRIVATE",
+  "ticker": "maxon",
+  "country": "CH",
+  "url": "https://www.maxongroup.com"
+ },
+ {
+  "id": "IFX.DE",
+  "name": {
+   "zh": "英飛凌",
+   "en": "Infineon"
+  },
+  "market": "EU",
+  "ticker": "IFX.DE",
+  "country": "DE",
+  "url": "https://www.infineon.com"
+ },
+ {
+  "id": "AMPX",
+  "name": {
+   "zh": "Amprius",
+   "en": "Amprius Technologies"
+  },
+  "market": "US",
+  "ticker": "AMPX",
+  "country": "US",
+  "url": "https://amprius.com"
+ },
+ {
+  "id": "apc-propellers",
+  "name": {
+   "zh": "APC Propellers",
+   "en": "APC Propellers"
+  },
+  "market": "PRIVATE",
+  "ticker": "apc-propellers",
+  "country": "US",
+  "url": "https://www.apcprop.com"
+ },
+ {
+  "id": "doodle-labs",
+  "name": {
+   "zh": "Doodle Labs",
+   "en": "Doodle Labs"
+  },
+  "market": "PRIVATE",
+  "ticker": "doodle-labs",
+  "country": "US",
+  "url": "https://doodlelabs.com"
+ },
+ {
+  "id": "u-blox",
+  "name": {
+   "zh": "u-blox",
+   "en": "u-blox"
+  },
+  "market": "PRIVATE",
+  "ticker": "u-blox",
+  "country": "CH",
+  "url": "https://www.u-blox.com"
+ },
+ {
+  "id": "TRMB",
+  "name": {
+   "zh": "天寶",
+   "en": "Trimble"
+  },
+  "market": "US",
+  "ticker": "TRMB",
+  "country": "US",
+  "url": "https://www.trimble.com"
+ },
+ {
+  "id": "dji",
+  "name": {
+   "zh": "大疆",
+   "en": "DJI"
+  },
+  "market": "PRIVATE",
+  "ticker": "dji",
+  "country": "CN",
+  "url": "https://enterprise.dji.com"
+ },
+ {
+  "id": "skydio",
+  "name": {
+   "zh": "Skydio",
+   "en": "Skydio"
+  },
+  "market": "PRIVATE",
+  "ticker": "skydio",
+  "country": "US",
+  "url": "https://www.skydio.com"
+ },
+ {
+  "id": "autel-robotics",
+  "name": {
+   "zh": "道通智能",
+   "en": "Autel Robotics"
+  },
+  "market": "PRIVATE",
+  "ticker": "autel-robotics",
+  "country": "CN",
+  "url": "https://www.autelrobotics.com"
+ },
+ {
+  "id": "6232.T",
+  "name": {
+   "zh": "ACSL",
+   "en": "ACSL"
+  },
+  "market": "JP",
+  "ticker": "6232.T",
+  "country": "JP",
+  "url": "https://www.acsl.co.jp"
+ },
+ {
+  "id": "wingtra",
+  "name": {
+   "zh": "Wingtra",
+   "en": "Wingtra"
+  },
+  "market": "PRIVATE",
+  "ticker": "wingtra",
+  "country": "CH",
+  "url": "https://wingtra.com"
+ },
+ {
+  "id": "xag",
+  "name": {
+   "zh": "極飛科技",
+   "en": "XAG"
+  },
+  "market": "PRIVATE",
+  "ticker": "xag",
+  "country": "CN",
+  "url": "https://www.xa.com/en"
+ },
+ {
+  "id": "7272.T",
+  "name": {
+   "zh": "山葉發動機",
+   "en": "Yamaha Motor"
+  },
+  "market": "JP",
+  "ticker": "7272.T",
+  "country": "JP",
+  "url": "https://www.yamaha-motor.co.jp"
+ },
+ {
+  "id": "flyability",
+  "name": {
+   "zh": "Flyability",
+   "en": "Flyability"
+  },
+  "market": "PRIVATE",
+  "ticker": "flyability",
+  "country": "CH",
+  "url": "https://www.flyability.com"
+ },
+ {
+  "id": "278A.T",
+  "name": {
+   "zh": "Terra Drone",
+   "en": "Terra Drone"
+  },
+  "market": "JP",
+  "ticker": "278A.T",
+  "country": "JP",
+  "url": "https://terra-drone.net"
+ },
+ {
+  "id": "geosat",
+  "name": {
+   "zh": "經緯航太",
+   "en": "GEOSAT Aerospace & Technology"
+  },
+  "market": "PRIVATE",
+  "ticker": "geosat",
+  "country": "TW",
+  "url": "https://www.intelligentagri.com.tw/smartagrilist/Producer/producer_more?id=4b908a0271ff4de18ad9cac05cad8c21"
+ },
+ {
+  "id": "zipline",
+  "name": {
+   "zh": "Zipline",
+   "en": "Zipline"
+  },
+  "market": "PRIVATE",
+  "ticker": "zipline",
+  "country": "US",
+  "url": "https://www.zipline.com"
+ },
+ {
+  "id": "wing",
+  "name": {
+   "zh": "Wing",
+   "en": "Wing"
+  },
+  "market": "PRIVATE",
+  "ticker": "wing",
+  "country": "US",
+  "url": "https://wing.com"
+ },
+ {
+  "id": "parrot",
+  "name": {
+   "zh": "Parrot",
+   "en": "Parrot"
+  },
+  "market": "PRIVATE",
+  "ticker": "parrot",
+  "country": "FR",
+  "url": "https://www.parrot.com"
+ }
+]

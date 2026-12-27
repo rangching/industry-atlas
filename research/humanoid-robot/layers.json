@@ -1,0 +1,1790 @@
+{
+ "title": {
+  "zh": "人形機器人",
+  "en": "Humanoid Robots"
+ },
+ "tagline": {
+  "zh": "從關節裡的減速機到組裝測試場，看一台人形機器人怎麼組起來",
+  "en": "From the reducers in its joints to the test floor: how a humanoid robot comes together"
+ },
+ "intro": {
+  "zh": "人形機器人把運算、感測、數十個致動關節、電池與結構塞進接近人的體型。本館沿著這條路徑整理各環節與公司，並標明每家公司目前做到哪一步：已供貨、送樣驗證、只有展示，或只是可用於此類機器的一般元件。內容為產業知識整理，不是投資建議。",
+  "en": "A humanoid packs computing, sensing, dozens of actuated joints, a battery and a frame into a roughly human-sized body. This pavilion follows that path, listing companies and saying how far each has got: shipping, sampling, demonstrating, or making general parts that could be used. It is an educational overview, not investment advice."
+ },
+ "layers": [
+  {
+   "id": "compute",
+   "name": {
+    "zh": "運算與控制",
+    "en": "Compute and control"
+   },
+   "summary": {
+    "zh": "機器人的「大腦」與「神經末梢」：主運算平台處理影像與動作規劃，馬達驅動晶片讓每個關節照指令出力。",
+    "en": "The robot’s brain and nerve endings: the main computer handles vision and motion planning, while motor-drive chips make each joint deliver the commanded force."
+   },
+   "segments": [
+    {
+     "id": "ai-computer",
+     "name": {
+      "zh": "機器人運算平台",
+      "en": "Robot computers"
+     },
+     "note": {
+      "zh": "裝在機身內的處理器、模組與控制器，負責即時跑感知與控制模型。",
+      "en": "Processors, modules and controllers inside the body that run perception and control models in real time."
+     },
+     "companies": [
+      {
+       "id": "NVDA",
+       "role": {
+        "zh": "推出 Jetson Thor 機器人運算模組，多家整機商採用",
+        "en": "Offers the Jetson Thor robot computer, adopted by several humanoid makers"
+       },
+       "src": [
+        "a1",
+        "a2"
+       ]
+      },
+      {
+       "id": "QCOM",
+       "role": {
+        "zh": "推出 IQ10 機器人處理器，目標含人形機器人",
+        "en": "Offers the Dragonwing IQ10 processor, with humanoids among its targets"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "2454",
+       "role": {
+        "zh": "推出 Genio Pro 邊緣 AI 平台，主打移動機器人",
+        "en": "Offers the Genio Pro edge AI platform aimed at autonomous mobile robots"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "2395",
+       "role": {
+        "zh": "推出採 Jetson Thor 的控制器，鎖定人形等機器人",
+        "en": "Offers Jetson Thor based controllers aimed at humanoids and other robots"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "6166",
+       "role": {
+        "zh": "推出人形機器人用邊緣 AI 控制器",
+        "en": "Offers edge AI controllers for humanoid robots"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "8234",
+       "role": {
+        "zh": "旗下 NexCOBOT 提供人形機器人控制與安全方案",
+        "en": "Its NexCOBOT unit offers control and safety solutions for humanoids"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "2417",
+       "role": {
+        "zh": "供應 Jetson Thor 邊緣系統（輝達列名）",
+        "en": "Supplies Jetson Thor edge AI systems, as listed in an NVIDIA release"
+       },
+       "src": [
+        "a2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "motor-driver",
+     "name": {
+      "zh": "馬達控制與驅動晶片",
+      "en": "Motor control and drive chips"
+     },
+     "note": {
+      "zh": "微控制器、閘極驅動器與功率元件，決定關節馬達的電流與反應速度。",
+      "en": "Microcontrollers, gate drivers and power devices that set joint motor current and response."
+     },
+     "companies": [
+      {
+       "id": "IFX.DE",
+       "role": {
+        "zh": "提供人形關節馬達控制用功率元件、MCU 與參考設計",
+        "en": "Offers power devices, MCUs and reference designs for humanoid joint motor control"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "TXN",
+       "role": {
+        "zh": "提供人形機器人用氮化鎵驅動器與感測元件",
+        "en": "Offers GaN drivers and sensing devices for humanoid robots"
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "4919",
+       "role": {
+        "zh": "簡報列出 MCU 用於機器人關節與靈巧手控制",
+        "en": "Presents MCUs for robot joint and dexterous hand control"
+       },
+       "src": [
+        "a10"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sensing",
+   "name": {
+    "zh": "感測",
+    "en": "Sensing"
+   },
+   "summary": {
+    "zh": "讓機器人看得到、摸得到、知道自己姿勢：視覺、力覺、慣性與角度感測缺一不可。",
+    "en": "How the robot sees, feels and knows its own posture: vision, force, inertial and angle sensing are all needed."
+   },
+   "segments": [
+    {
+     "id": "vision",
+     "name": {
+      "zh": "視覺與深度感測",
+      "en": "Vision and depth sensing"
+     },
+     "note": {
+      "zh": "相機、深度感測器、光達與視覺運算晶片，建立周遭的立體資訊。",
+      "en": "Cameras, depth sensors, LiDAR and vision chips that build a 3D picture of the surroundings."
+     },
+     "companies": [
+      {
+       "id": "2359",
+       "role": {
+        "zh": "展示搭載視覺 AI 的人形機器人方案",
+        "en": "Has demonstrated a humanoid solution built on its vision AI"
+       },
+       "src": [
+        "a11"
+       ]
+      },
+      {
+       "id": "3019",
+       "role": {
+        "zh": "供應小型光達模組（可用於機器人系統）",
+        "en": "Supplies a compact LiDAR module usable in robotic systems"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "3059",
+       "role": {
+        "zh": "發表機器人與無人機用 ToF、RGB-D 視覺方案",
+        "en": "Has shown ToF and RGB-D vision solutions for robots and drones"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "688322",
+       "role": {
+        "zh": "發表 Physis 系列機器人視覺相機",
+        "en": "Has launched the Physis series of robot vision cameras"
+       },
+       "src": [
+        "a14"
+       ]
+      },
+      {
+       "id": "2401",
+       "role": {
+        "zh": "供應 SP7350 AI 視覺晶片，官網列機器人應用",
+        "en": "Supplies the SP7350 AI vision chip and lists robots as an application"
+       },
+       "src": [
+        "a15"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "force-imu",
+     "name": {
+      "zh": "力覺與慣性感測",
+      "en": "Force and inertial sensing"
+     },
+     "note": {
+      "zh": "六軸力／力矩感測器量接觸力，慣性感測器幫助保持平衡。",
+      "en": "Six-axis force/torque sensors measure contact forces; inertial sensors help keep balance."
+     },
+     "companies": [
+      {
+       "id": "NOVT",
+       "role": {
+        "zh": "供應針對人形肢體的 Varo 六軸力／力矩感測器",
+        "en": "Supplies the Varo six-axis force/torque sensor built for humanoid limbs"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "STM",
+       "role": {
+        "zh": "供應慣性感測器，並提供機器人模擬用感測模型",
+        "en": "Supplies inertial sensors with sensor models for robot simulation"
+       },
+       "src": [
+        "a17"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "encoder",
+     "name": {
+      "zh": "位置編碼器",
+      "en": "Position encoders"
+     },
+     "note": {
+      "zh": "量測關節與馬達轉到哪個角度，是精準控制的基礎。",
+      "en": "Measure joint and motor angles, the basis of precise control."
+     },
+     "companies": [
+      {
+       "id": "RSW.L",
+       "role": {
+        "zh": "磁性編碼器用於 PAL Robotics 的人形機器人",
+        "en": "Its magnetic encoders are used in PAL Robotics humanoids"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "4576",
+       "role": {
+        "zh": "供應位置量測系統（一般自動化元件）",
+        "en": "Supplies position measurement systems for general automation"
+       },
+       "src": [
+        "a19"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "actuation",
+   "name": {
+    "zh": "致動與傳動",
+    "en": "Actuation and transmission"
+   },
+   "summary": {
+    "zh": "人形機器人全身數十個關節的「肌肉與肌腱」：馬達出力、減速機放大扭力、螺桿把旋轉變成直線推拉。",
+    "en": "The muscles and tendons behind dozens of joints: motors produce force, reducers multiply torque and screws turn rotation into linear push and pull."
+   },
+   "segments": [
+    {
+     "id": "reducer",
+     "name": {
+      "zh": "減速機",
+      "en": "Reducers"
+     },
+     "note": {
+      "zh": "把馬達的高轉速換成低轉速大扭力，常見諧波式、行星式等構造。",
+      "en": "Trade motor speed for torque; common types include strain wave and planetary."
+     },
+     "companies": [
+      {
+       "id": "6324.T",
+       "role": {
+        "zh": "諧波減速機廠，產品用於人形機器人關節",
+        "en": "Strain wave gear maker whose products are used in humanoid joints"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "6268.T",
+       "role": {
+        "zh": "提供機器人關節用齒輪減速機與致動器",
+        "en": "Offers gears and actuators for robot joints"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "688017",
+       "role": {
+        "zh": "供應諧波減速機，也展出人形用滾柱螺桿",
+        "en": "Supplies strain wave reducers and has shown roller screws for humanoids"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "4583",
+       "role": {
+        "zh": "供應行星減速機（官網列靈巧手與關節應用）",
+        "en": "Supplies planetary gearboxes, listing dexterous hand and joint uses"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "2233",
+       "role": {
+        "zh": "減速機與機電模組通過人形客戶樣品認證（媒體）",
+        "en": "Reducers and modules passed humanoid customers’ sample approval, per media"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "1536",
+       "role": {
+        "zh": "開發人形用行星減速機，並規劃擴產（法說）",
+        "en": "Develops planetary reducers for humanoids and plans more capacity"
+       },
+       "src": [
+        "a25",
+        "a26"
+       ]
+      },
+      {
+       "id": "main-drive",
+       "role": {
+        "zh": "供應諧波減速機，用於機器人關節",
+        "en": "Supplies strain wave reducers for robot joints"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "4571",
+       "role": {
+        "zh": "官網列諧波減速機，並布局人形關節（媒體）",
+        "en": "Lists strain wave reducers and targets humanoid joints, per media"
+       },
+       "src": [
+        "a28",
+        "a24"
+       ]
+      },
+      {
+       "id": "2049",
+       "role": {
+        "zh": "供應 DATORKER 諧波減速機，用於機器人關節",
+        "en": "Supplies DATORKER strain wave gears for robot joints"
+       },
+       "src": [
+        "a29"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "motor",
+     "name": {
+      "zh": "馬達",
+      "en": "Motors"
+     },
+     "note": {
+      "zh": "無框力矩馬達與伺服馬達是關節的動力來源。",
+      "en": "Frameless torque and servo motors power the joints."
+     },
+     "companies": [
+      {
+       "id": "4590",
+       "role": {
+        "zh": "生產機器人關節馬達，官網列協作與服務型機器人",
+        "en": "Makes robot joint motors, listing cobots and service robots"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "4576",
+       "role": {
+        "zh": "供應伺服、力矩與直驅馬達（一般自動化元件）",
+        "en": "Supplies servo, torque and direct-drive motors for general automation"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "1597",
+       "role": {
+        "zh": "供應無框與力矩馬達，官網列人形旋轉關節應用",
+        "en": "Supplies frameless and torque motors, listing humanoid rotary joints"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "6594.T",
+       "role": {
+        "zh": "公告設立人形方案專頁，匯整馬達等相關產品",
+        "en": "Announced a humanoid solutions page covering motors and related products"
+       },
+       "src": [
+        "a32"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "joint-module",
+     "name": {
+      "zh": "一體化關節模組",
+      "en": "Integrated joint modules"
+     },
+     "note": {
+      "zh": "把馬達、減速機、編碼器與驅動器組成一個模組，整機廠可直接裝配。",
+      "en": "Combine motor, reducer, encoder and drive into one unit that robot builders can mount."
+     },
+     "companies": [
+      {
+       "id": "1504",
+       "role": {
+        "zh": "關節模組已用於機器狗，人形關節持續開發",
+        "en": "Joint modules are used in robot dogs; humanoid joints are in development"
+       },
+       "src": [
+        "a33",
+        "a34"
+       ]
+      },
+      {
+       "id": "2308",
+       "role": {
+        "zh": "展示人形雙臂關節模組，並與 NSK 合作致動器",
+        "en": "Has shown humanoid dual-arm joint modules and co-developed actuators with NSK"
+       },
+       "src": [
+        "a35",
+        "a36"
+       ]
+      },
+      {
+       "id": "8374",
+       "role": {
+        "zh": "自行開發機器人關節模組（可用於機器手臂）",
+        "en": "Has developed a robot joint module usable in robot arms"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "main-drive",
+       "role": {
+        "zh": "整合諧波減速機、無框馬達與驅動器成關節模組",
+        "en": "Integrates reducer, frameless motor and drive into joint modules"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "1597",
+       "role": {
+        "zh": "法說簡報列出人形機器人關節模組",
+        "en": "Lists humanoid joint modules in its investor presentation"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "4590",
+       "role": {
+        "zh": "手臂關節模組進行人形客戶驗證（研調報導）",
+        "en": "Arm joint modules are in humanoid customer validation, per a research report"
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "4566",
+       "role": {
+        "zh": "提供機器人旋轉與直線執行器系統零組件",
+        "en": "Provides parts for rotary and linear robot actuators"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "SHA0.DE",
+       "role": {
+        "zh": "供應人形機器人致動器，並與多家整機商合作",
+        "en": "Supplies humanoid actuators and partners with robot makers"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "6471.T",
+       "role": {
+        "zh": "與台達合作開發人形機器人旋轉與直線致動器",
+        "en": "Co-developed rotary and linear humanoid actuators with Delta"
+       },
+       "src": [
+        "a36"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "screw-bearing",
+     "name": {
+      "zh": "螺桿與軸承",
+      "en": "Screws and bearings"
+     },
+     "note": {
+      "zh": "滾珠或行星滾柱螺桿做直線傳動，軸承支撐每個轉動部位。",
+      "en": "Ball or planetary roller screws drive linear motion; bearings support every rotating part."
+     },
+     "companies": [
+      {
+       "id": "2049",
+       "role": {
+        "zh": "線性滑軌獲美系人形機器人廠小量訂單（法說）",
+        "en": "Received a small linear guide order from a US humanoid maker, it told investors"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "4540",
+       "role": {
+        "zh": "開發微型研磨螺桿、關節致動模組與驗證平台",
+        "en": "Develops micro ground screws, joint actuator modules and test platforms"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "SHA0.DE",
+       "role": {
+        "zh": "產品組合含人形用行星滾柱螺桿與軸承",
+        "en": "Portfolio includes planetary roller screws and bearings for humanoids"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "6479.T",
+       "role": {
+        "zh": "供應人形機器人用軸承、馬達與感測器",
+        "en": "Supplies bearings, motors and sensors for humanoid robots"
+       },
+       "src": [
+        "a43"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power-structure",
+   "name": {
+    "zh": "電池、結構與材料",
+    "en": "Battery, structure and materials"
+   },
+   "summary": {
+    "zh": "供電、骨架與連線：電池決定續航，輕量化材料減輕關節負擔，線束與連接器要禁得起反覆彎折。",
+    "en": "Power, frame and wiring: batteries set run time, light materials ease the load on joints and cables must survive repeated bending."
+   },
+   "segments": [
+    {
+     "id": "battery",
+     "name": {
+      "zh": "電池",
+      "en": "Batteries"
+     },
+     "note": {
+      "zh": "機身內空間有限，電池需要兼顧能量密度、功率與安全。",
+      "en": "Space in the body is tight, so batteries must balance energy, power and safety."
+     },
+     "companies": [
+      {
+       "id": "373220.KS",
+       "role": {
+        "zh": "供應機器人用 2170 圓柱電池，含人形應用",
+        "en": "Offers 2170 cylindrical cells for robots, including humanoids"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "006400.KS",
+       "role": {
+        "zh": "與現代汽車、起亞合作開發機器人用電池",
+        "en": "Agreed with Hyundai Motor and Kia to develop robot batteries"
+       },
+       "src": [
+        "a45"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "structure",
+     "name": {
+      "zh": "結構與輕量化材料",
+      "en": "Structure and lightweight materials"
+     },
+     "note": {
+      "zh": "用工程塑膠、複合材料等取代部分金屬件，需逐項驗證強度與壽命。",
+      "en": "Engineering plastics and composites replace some metal parts, subject to strength and life testing."
+     },
+     "companies": [
+      {
+       "id": "8935",
+       "role": {
+        "zh": "提供人形機器人齒輪與結構件用 PEEK 複材",
+        "en": "Offers PEEK composites for humanoid gears and structural parts"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "1536",
+       "role": {
+        "zh": "法說簡報列出人形機器人用複合材料零件",
+        "en": "Lists composite humanoid parts in its investor presentation"
+       },
+       "src": [
+        "a25"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cable-connector",
+     "name": {
+      "zh": "線束與連接器",
+      "en": "Cables and connectors"
+     },
+     "note": {
+      "zh": "把電力與高速資料送到各關節與感測器。",
+      "en": "Carry power and high-speed data to joints and sensors."
+     },
+     "companies": [
+      {
+       "id": "3023",
+       "role": {
+        "zh": "供應機器人線束，已有人形客戶小量出貨（媒體）",
+        "en": "Supplies robot cable sets, with low-volume shipments to humanoid customers"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "3665",
+       "role": {
+        "zh": "提供 AI 人形機器人連接線束方案",
+        "en": "Offers interconnect solutions for AI humanoids"
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "TEL",
+       "role": {
+        "zh": "提供人形機器人用連接器與天線方案",
+        "en": "Offers connectors and antennas for humanoid robots"
+       },
+       "src": [
+        "a49"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "integration",
+   "name": {
+    "zh": "整機與系統整合",
+    "en": "Robot makers and system integration"
+   },
+   "summary": {
+    "zh": "把運算、感測、關節與電池組成能走能做事的機器；也包括既有機器手臂廠與組裝夥伴。各家進度差異很大，從展演到量產都有。",
+    "en": "Where compute, sensors, joints and batteries become a working machine, along with robot arm makers and assembly partners. Maturity ranges from stage demos to production."
+   },
+   "segments": [
+    {
+     "id": "humanoid-oem",
+     "name": {
+      "zh": "人形機器人整機",
+      "en": "Humanoid makers"
+     },
+     "note": {
+      "zh": "設計並推出人形機器人的公司；型態有雙足，也有輪型底盤加雙臂。",
+      "en": "Companies that design humanoids, either bipedal or wheeled with two arms."
+     },
+     "companies": [
+      {
+       "id": "TSLA",
+       "role": {
+        "zh": "在加州 Fremont 工廠開始生產 Optimus",
+        "en": "Has started producing Optimus at its Fremont, California factory"
+       },
+       "src": [
+        "a50"
+       ]
+      },
+      {
+       "id": "figure-ai",
+       "role": {
+        "zh": "開發 Figure 系列人形機器人",
+        "en": "Develops the Figure series of humanoid robots"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "agility-robotics",
+       "role": {
+        "zh": "開發 Digit 人形機器人，用於物流與製造",
+        "en": "Develops the Digit humanoid for logistics and manufacturing"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "boston-dynamics",
+       "role": {
+        "zh": "推出產品版 Atlas，公告 2026 年交付合作夥伴",
+        "en": "Unveiled the product version of Atlas with 2026 partner deployments"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "9880.HK",
+       "role": {
+        "zh": "量產交付 Walker S2 等全尺寸人形機器人",
+        "en": "Mass-produces and delivers full-size humanoids such as Walker S2"
+       },
+       "src": [
+        "a54",
+        "a55"
+       ]
+      },
+      {
+       "id": "688836",
+       "role": {
+        "zh": "生產人形機器人，招股資料列 2025 年出貨量",
+        "en": "Makes humanoids; its prospectus reports 2025 shipments"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "neura-robotics",
+       "role": {
+        "zh": "發表 4NE1 第四代人形機器人，籌備量產",
+        "en": "Unveiled the Gen 4 4NE1 humanoid and is preparing series production"
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "apptronik",
+       "role": {
+        "zh": "開發 Apollo 人形機器人，與賓士合作測試",
+        "en": "Develops the Apollo humanoid, tested with Mercedes-Benz"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "2317",
+       "role": {
+        "zh": "與輝達開發工業用人形機器人並公開展示",
+        "en": "Developed an industrial humanoid with NVIDIA and has shown it"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "2357",
+       "role": {
+        "zh": "發表 Gallop 人形機器人，在集團工廠學習作業",
+        "en": "Unveiled the Gallop humanoid, learning tasks in a group factory"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "4585",
+       "role": {
+        "zh": "發表輪型底盤人形機器人 TM Xplore I",
+        "en": "Unveiled TM Xplore I, a humanoid upper body on a wheeled base"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "3708",
+       "role": {
+        "zh": "子公司推出 TaiiBot 人形機器人（目前以展演為主）",
+        "en": "A unit launched the TaiiBot humanoid, so far shown in stage demos"
+       },
+       "src": [
+        "a62"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "robot-arm",
+     "name": {
+      "zh": "機器手臂",
+      "en": "Robot arms"
+     },
+     "note": {
+      "zh": "固定式手臂技術成熟，手臂關節與控制經驗和人形上半身相通。",
+      "en": "Fixed arms are mature; their joint and control know-how carries over to humanoid upper bodies."
+     },
+     "companies": [
+      {
+       "id": "6954.T",
+       "role": {
+        "zh": "工業機器手臂廠，導入輝達模擬與運算平台",
+        "en": "Industrial robot maker integrating NVIDIA simulation and compute"
+       },
+       "src": [
+        "a63"
+       ]
+      },
+      {
+       "id": "6506.T",
+       "role": {
+        "zh": "工業機器手臂廠，導入輝達模擬與運算平台",
+        "en": "Industrial robot maker integrating NVIDIA simulation and compute"
+       },
+       "src": [
+        "a63"
+       ]
+      },
+      {
+       "id": "4585",
+       "role": {
+        "zh": "協作型機器手臂廠，結合 AI 視覺系統",
+        "en": "Makes collaborative robot arms with built-in AI vision"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "2049",
+       "role": {
+        "zh": "供應多軸工業機器手臂（非人形）",
+        "en": "Supplies multi-axis industrial robot arms, not humanoids"
+       },
+       "src": [
+        "a64"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oem-assembly",
+     "name": {
+      "zh": "組裝與系統整合",
+      "en": "Assembly and integration"
+     },
+     "note": {
+      "zh": "替品牌代工組裝，或把零組件整合成可交付的機器。",
+      "en": "Assemble for brands or integrate parts into deliverable machines."
+     },
+     "companies": [
+      {
+       "id": "2317",
+       "role": {
+        "zh": "表示參與組裝人形機器人並提供軟體平台",
+        "en": "Said it would assemble humanoids and provide a software platform"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "2464",
+       "role": {
+        "zh": "開發半導體廠用輪型雙臂人形機器人，規劃小量生產",
+        "en": "Develops a wheeled dual-arm humanoid for chip fabs, planning small batches"
+       },
+       "src": [
+        "a66",
+        "a67"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "automation",
+   "name": {
+    "zh": "製造設備與自動化",
+    "en": "Manufacturing equipment and automation"
+   },
+   "summary": {
+    "zh": "零件要能大量又穩定地做出來，機器人也要能接上工廠既有系統。",
+    "en": "Parts must be made in volume with consistency, and robots must plug into existing factory systems."
+   },
+   "segments": [
+    {
+     "id": "machine-tool",
+     "name": {
+      "zh": "加工與檢測設備",
+      "en": "Machining and inspection equipment"
+     },
+     "note": {
+      "zh": "製造減速機齒輪、螺桿等精密零件所需的工具機與量測設備。",
+      "en": "Machine tools and measuring equipment for gears, screws and other precision parts."
+     },
+     "companies": [
+      {
+       "id": "gleason",
+       "role": {
+        "zh": "供應人形致動器齒輪的加工與檢測設備",
+        "en": "Supplies gear production and inspection equipment for humanoid actuators"
+       },
+       "src": [
+        "a68"
+       ]
+      },
+      {
+       "id": "4526",
+       "role": {
+        "zh": "布局人形機器人諧波減速機用車削中心機",
+        "en": "Targets turning centres for humanoid strain wave reducers"
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "6609",
+       "role": {
+        "zh": "與 Nidec 集團合作開發人形機器人加工設備",
+        "en": "Co-develops humanoid robot machining equipment with the Nidec group"
+       },
+       "src": [
+        "a70"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "factory-automation",
+     "name": {
+      "zh": "工廠自動化與導入",
+      "en": "Factory automation and deployment"
+     },
+     "note": {
+      "zh": "控制系統、整合平台與導入服務，讓機器人與機台、產線溝通。",
+      "en": "Control systems, integration platforms and deployment services that connect robots to machines and lines."
+     },
+     "companies": [
+      {
+       "id": "SIE.DE",
+       "role": {
+        "zh": "提供工廠整合平台，支援人形機器人導入",
+        "en": "Provides a factory integration platform that supports humanoid deployment"
+       },
+       "src": [
+        "a71"
+       ]
+      },
+      {
+       "id": "7750",
+       "role": {
+        "zh": "把 CNC 運動控制延伸到機器人與產線整合",
+        "en": "Extends CNC motion control to robots and line integration"
+       },
+       "src": [
+        "a72"
+       ]
+      },
+      {
+       "id": "6215",
+       "role": {
+        "zh": "機器人方案整合商，協助工廠導入機器人",
+        "en": "Robot solution integrator that helps factories deploy robots"
+       },
+       "src": [
+        "a73"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "application",
+   "name": {
+    "zh": "應用與場域",
+    "en": "Applications and sites"
+   },
+   "summary": {
+    "zh": "目前看得到的使用場景多在工廠與倉庫，且不少仍屬試行；另有專門收集訓練資料的場地。",
+    "en": "Most visible uses are in factories and warehouses, many still pilots, alongside sites built to collect training data."
+   },
+   "segments": [
+    {
+     "id": "manufacturing-use",
+     "name": {
+      "zh": "製造現場",
+      "en": "Manufacturing"
+     },
+     "note": {
+      "zh": "在汽車、電子工廠做搬料、上下料與組裝輔助。",
+      "en": "Material handling, machine tending and assembly support in car and electronics plants."
+     },
+     "companies": [
+      {
+       "id": "BMW.DE",
+       "role": {
+        "zh": "在萊比錫廠試行人形機器人組裝電池與零件",
+        "en": "Pilots humanoids for battery and component work at its Leipzig plant"
+       },
+       "src": [
+        "a74"
+       ]
+      },
+      {
+       "id": "MBG.DE",
+       "role": {
+        "zh": "在柏林廠測試 Apollo 人形機器人做廠內物流",
+        "en": "Tests Apollo humanoids for in-plant logistics in Berlin"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "7203.T",
+       "role": {
+        "zh": "加拿大廠試行後與 Agility 簽商業協議",
+        "en": "Its Canadian plant signed a commercial agreement with Agility after a pilot"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "SIE.DE",
+       "role": {
+        "zh": "在 Erlangen 電子廠測試輪型人形機器人搬箱",
+        "en": "Tested a wheeled humanoid moving totes at its Erlangen electronics plant"
+       },
+       "src": [
+        "a71"
+       ]
+      },
+      {
+       "id": "2317",
+       "role": {
+        "zh": "在 AI 智慧工廠部署多款人形機器人（媒體）",
+        "en": "Deploys several humanoid types in AI smart factories, per media"
+       },
+       "src": [
+        "a24"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "logistics-use",
+     "name": {
+      "zh": "物流搬運",
+      "en": "Logistics"
+     },
+     "note": {
+      "zh": "倉儲與廠內的料箱搬運、排序。",
+      "en": "Moving and sequencing totes and parts in warehouses and plants."
+     },
+     "companies": [
+      {
+       "id": "GXO",
+       "role": {
+        "zh": "倉儲場域使用 Digit，公告 2027 年擴至兩處",
+        "en": "Uses Digit in warehousing and announced two more sites for 2027"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "figure-ai",
+       "role": {
+        "zh": "Figure 03 在 BMW 工廠執行物流排序作業",
+        "en": "Figure 03 performs logistics sequencing at a BMW plant"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "agility-robotics",
+       "role": {
+        "zh": "Digit 在客戶倉庫與工廠執行料箱搬運",
+        "en": "Digit handles material movement at customer warehouses and plants"
+       },
+       "src": [
+        "a52"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "data-training",
+     "name": {
+      "zh": "資料採集與訓練場",
+      "en": "Data collection and training sites"
+     },
+     "note": {
+      "zh": "機器人先在模擬場域收集資料、學會任務，再進入實際產線。",
+      "en": "Robots gather data and learn tasks in staged settings before going onto real lines."
+     },
+     "companies": [
+      {
+       "id": "6215",
+       "role": {
+        "zh": "建置 250 坪機器人數據採集中心",
+        "en": "Built an 825 m² robot data collection centre"
+       },
+       "src": [
+        "a73"
+       ]
+      },
+      {
+       "id": "neura-robotics",
+       "role": {
+        "zh": "與慕尼黑工業大學啟用機器人訓練場",
+        "en": "Opened a robot training gym with the Technical University of Munich"
+       },
+       "src": [
+        "a57"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "工業機器人基期數字",
+    "en": "Industrial robot baseline"
+   },
+   "text": {
+    "zh": "國際機器人聯合會（IFR）2026 年 9 月 24 日發布：2025 年全球工廠新裝超過 60 萬台工業機器人，在役量約 500 萬台。這是工業機器人整體統計，不是人形機器人數量，可作為比較規模的基準。",
+    "en": "The International Federation of Robotics reported on 24 September 2026 that factories installed more than 600,000 industrial robots in 2025, with about 5 million in operation. These are not humanoid counts, but serve as a scale reference."
+   },
+   "src": [
+    "a75"
+   ]
+  },
+  {
+   "title": {
+    "zh": "整機公司揭露的出貨與營收",
+    "en": "Shipments and revenue disclosed by makers"
+   },
+   "text": {
+    "zh": "上市公司的公開文件是可查核的指標：宇樹招股資料稱 2025 年人形機器人出貨逾 5,500 台（不含輪型雙臂機型）；優必選 2026 年上半年全尺寸人形機器人產品與服務營收為人民幣 5.903 億元。各家定義不同，比較前要看清楚口徑。",
+    "en": "Listed-company filings can be checked: Unitree’s prospectus reported more than 5,500 humanoids shipped in 2025, excluding wheeled dual-arm models; UBTECH reported RMB590.3 million of full-size humanoid product and service revenue for the first half of 2026. Definitions differ between firms."
+   },
+   "src": [
+    "a56",
+    "a55"
+   ]
+  },
+  {
+   "title": {
+    "zh": "公告的導入時程是否兌現",
+    "en": "Whether announced deployments happen"
+   },
+   "text": {
+    "zh": "可對照後續公告：Agility 與 GXO 表示 2027 年初起在兩處美國設施部署 Digit（2026 年 10 月 26 日公告）；波士頓動力表示 2027 年初增加 Atlas 客戶；BMW 在萊比錫廠規劃 2026 年夏季進入試行階段（2026 年 2 月公告）。",
+    "en": "Later announcements can be checked against these: Agility and GXO said Digit deployments at two US sites would begin in early 2027 (26 October 2026); Boston Dynamics said it plans more Atlas customers in early 2027; BMW planned a Leipzig pilot phase from summer 2026 (announced February 2026)."
+   },
+   "src": [
+    "a52",
+    "a53",
+    "a74"
+   ]
+  },
+  {
+   "title": {
+    "zh": "整機量產線的進度",
+    "en": "Progress of production lines"
+   },
+   "text": {
+    "zh": "特斯拉 2026 年 10 月表示已在加州 Fremont 工廠開始生產 Optimus，執行長同時稱仍屬早期生產、爬坡會很慢。可追蹤之後的財報揭露實際產量與用途。",
+    "en": "In October 2026 Tesla said it had started Optimus production at Fremont, with its chief executive calling it early production with a slow ramp. Later earnings reports can show actual output and use."
+   },
+   "src": [
+    "a50"
+   ]
+  },
+  {
+   "title": {
+    "zh": "安全標準制定狀態",
+    "en": "Status of safety standards"
+   },
+   "text": {
+    "zh": "ISO 25785-1 針對需要主動控制平衡的工業移動機器人（含足式與輪型）訂定安全要求。截至本館查核日仍在制定中；正式發布與否會影響人形機器人在人員周邊作業的依據。",
+    "en": "ISO 25785-1 covers safety for industrial mobile robots that need active control to stay balanced, including legged and wheeled types. It was still under development when checked; its publication matters for how humanoids work near people."
+   },
+   "src": [
+    "a76",
+    "a77",
+    "a78"
+   ]
+  },
+  {
+   "title": {
+    "zh": "台灣零組件廠的量產進度",
+    "en": "Volume progress at Taiwanese suppliers"
+   },
+   "text": {
+    "zh": "法人說明會與研調揭露的時程可逐季核對：例如研調稱和大行星減速機到 2026 年底每週出貨約 600 套；全球傳動 2026 年 12 月表示正配合美系微小型機器人客戶驗證。送樣、認證與量產是不同階段。",
+    "en": "Timelines in investor briefings and research notes can be checked each quarter: a research note said Hota would ship about 600 planetary reducer sets a week by the end of 2026, while TBI Motion said in December 2026 that it was supporting a US micro-robot customer’s validation. Sampling, approval and mass production are different stages."
+   },
+   "src": [
+    "a26",
+    "a42"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "NVIDIA Blackwell-Powered Jetson Thor Now Available, Accelerating the Age of General Robotics",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-powered-jetson-thor-now-available-accelerating-the-age-of-general-robotics",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "NVIDIA Releases New Physical AI Models as Global Partners Unveil Next-Generation Robots",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "Qualcomm Dragonwing IQ10 Series Platform Product Brief",
+   "publisher": "Qualcomm",
+   "url": "https://docs.qualcomm.com/doc/87-A2811-1/87-A2811-1_REV_A_Qualcomm_Dragonwing_IQ10_Series_Platform_Product_Brief.pdf",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "MediaTek Adds New Genio Platforms to Bring AI Processing to Robotics, Drones, and Industrial IoT",
+   "publisher": "MediaTek",
+   "url": "https://www.mediatek.com/press-room/mediatek-adds-new-genio-platforms-to-bring-ai-processing-to-robotics-drones-and-industrial-iot",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "研華推出採用 NVIDIA Jetson Thor 加速的邊緣 AI 解決方案 鎖定機器人、智慧醫療與資料 AI 應用",
+   "publisher": "研華",
+   "url": "https://www.advantech.com/zh-tw/resources/news/%E7%A0%94%E8%8F%AF%E6%8E%A8%E5%87%BA%E6%8E%A1%E7%94%A8-nvidia-jetson-thor-%E5%8A%A0%E9%80%9F%E7%9A%84%E9%82%8A%E7%B7%A3-ai-%E8%A7%A3%E6%B1%BA%E6%96%B9%E6%A1%88-%E9%8E%96%E5%AE%9A%E6%A9%9F%E5%99%A8%E4%BA%BA%E3%80%81%E6%99%BA%E6%85%A7%E9%86%AB%E7%99%82-%E8%88%87%E8%B3%87%E6%96%99%E6%99%BA%E8%83%BD%E6%87%89%E7%94%A8",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "Humanoid Robot",
+   "publisher": "ADLINK",
+   "url": "https://www.adlinktech.com/en/humanoid-robot",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "NexCOBOT | Open Robots & Machines",
+   "publisher": "NexCOBOT",
+   "url": "https://www.nexcobot.com",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "Humanoid robot motor control",
+   "publisher": "Infineon",
+   "url": "https://www.infineon.com/application/humanoid-robot-motor-control",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "Humanoid robot",
+   "publisher": "Texas Instruments",
+   "url": "https://www.ti.com/applications/industrial/robotics/humanoid-robot/overview.html",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "2026 Taiwan Roadshow presentation",
+   "publisher": "Nuvoton",
+   "url": "https://www.nuvoton.com/export/sites/nuvoton/files/product-related-information/Seminar/2026/2026-TW-roadshow.pdf",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "Solomon humanoid robot at iREX 2025",
+   "publisher": "Solomon",
+   "url": "https://www.solomon-3d.com/news-events/press-releases/solomon-humanoid-robot-irex-2025",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Compact LiDAR module product page",
+   "publisher": "亞洲光學",
+   "url": "https://www.asia-optical.com/product_detail_2.php?serial=749",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "赋能实体 AI！华晶科技于 Computex 2026 发表新世代无人机与机器人视觉解决方案",
+   "publisher": "華晶科技",
+   "url": "https://www.altek.com.tw/zh_CN/news-detail/node/1780989186001",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "Orbbec Unveils Two New Product Lines at WRC 2026",
+   "publisher": "Orbbec",
+   "url": "https://www.orbbec.com/news/orbbec-unveils-two-new-product-lines-at-wrc-2026-advancing-scalable-physical-ai-data-collection-and-human-like-robotics-vision/",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "Sunplus SP7350 product page",
+   "publisher": "凌陽科技",
+   "url": "https://w3.sunplus.com/products/plus1.asp",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "Varo - Robotics & Automation",
+   "publisher": "Novanta",
+   "url": "https://novanta.com/robotics-automation/products/varo/",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Update: Physical AI now with functional safety, ST sensors, a robotics platform, and innovations through collaboration",
+   "publisher": "STMicroelectronics",
+   "url": "https://blog.st.com/physical-ai/",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "PAL Robotics integrates magnetic encoder technology into robots to achieve balance",
+   "publisher": "Renishaw",
+   "url": "https://www.renishaw.com/en/pal-robotics-integrates-magnetic-encoder-technology-into-robots-to-achieve-balance--43036",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "大銀微系統官網產品目錄",
+   "publisher": "大銀微系統",
+   "url": "https://www.hiwinmikro.tw/zh/",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "Investor event script (2025-05-20)",
+   "publisher": "Harmonic Drive Systems",
+   "url": "https://www.hds.co.jp/Portals/0/files/english/ir/data/investor_event/pdf/E-script%2020250520%20v3.pdf",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Drive technology for humanoid robots: Nabtesco offers shaft gears and actuators for robot joints",
+   "publisher": "Industrial Production",
+   "url": "https://www.industrial-production.de/drive-technology/drive-technology-for-humanoid-robots--nabtesco-offers-shaft-gears-and-actuators-for-robot-joints.htm",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "Leaderdrive to Showcase Innovative Humanoid and Automotive Solutions at iREX 2025 in Tokyo",
+   "publisher": "Leaderdrive",
+   "url": "https://www.leaderdrive.com/news/30.html",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "Gearbox application guide",
+   "publisher": "APEX Dynamics",
+   "url": "https://www.apexdyna.com/application/gearbox-guide",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "人形機器人眼手協調　台廠供應鏈從頭到腳就定位",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202608080023.aspx",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "和大 2026 年 7 月法人說明會簡報",
+   "publisher": "和大工業",
+   "url": "https://www.hota.com.tw/upload/26/%E5%92%8C%E5%A4%A7%E6%B3%95%E8%AA%AA07.2026(%E5%85%AC%E5%91%8A).pdf",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "研調：電動車成長趨緩　東元、富田與和大跨足機器人關節",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612240090.aspx",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "盟英科技諧波減速機榮獲2025年台灣精品獎",
+   "publisher": "盟英科技",
+   "url": "https://www.maindrive.com.tw/news-detail/news_te25/",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "諧波減速器系列",
+   "publisher": "鈞興",
+   "url": "http://www.khgears.com/ft/pro.php?lm=14",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "Strain Wave Gearing Systems",
+   "publisher": "HIWIN",
+   "url": "https://www.hiwin.com/products/strain-wave-gearing-systems",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "機器人關節馬達產品頁",
+   "publisher": "富田電機",
+   "url": "https://www.fukuta-motor.com.tw/tw/product_i/P2025051611513801",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "Torque Motors",
+   "publisher": "直得科技",
+   "url": "https://chieftek.com/products/torque-motors/",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "Nidec Launches Dedicated Webpage for Humanoid Solutions",
+   "publisher": "Nidec",
+   "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0909-01/260909-01en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "Robot Joint Module System",
+   "publisher": "東元電機",
+   "url": "https://www.teco.com.tw/en-us/products/robot-joint-module-system/",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "東元關節模組切入四足機器狗　合作開發人形機器人",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202608060119.aspx",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "Delta at Automation Taipei 2026",
+   "publisher": "台達",
+   "url": "https://www.deltaww.com/en-US/press/41071",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "Actuators for Robotics Applications",
+   "publisher": "NSK",
+   "url": "https://www.nsk.com/tools-resources/research-and-development/technical-review/2026/actuators-for-robots/",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "羅昇將於自動化展首發機器人關節模組 布局機器人與精密傳動市場",
+   "publisher": "經濟日報",
+   "url": "https://money.udn.com/money/story/7307/9674530",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "Investor conference presentation (2026-03-05)",
+   "publisher": "直得科技",
+   "url": "https://chieftek.com/wp-content/uploads/2026/03/20260305-%E6%B3%95%E8%AA%AA_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "旋轉關節零組件",
+   "publisher": "時碩工業",
+   "url": "https://www.globaltekww.com/tw/rotary-joint-components",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "Humanoids at Schaeffler (September 2026)",
+   "publisher": "Schaeffler",
+   "url": "https://www.schaeffler.com/remotemedien/media/_shared_media_rwd/08_investor_relations/presentations/20260922_schaeffler_humanoid_robotics.pdf",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "上銀明年營運看佳產品交期拉長　獲人形機器人小批訂單",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202611100191.aspx",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "全球傳動明年業績看增　擴印度美國市場、攻機器人應用",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612220243.aspx",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "Precision Technology Powering the Evolution of Humanoid Robots",
+   "publisher": "MinebeaMitsumi",
+   "url": "https://product.minebeamitsumi.com/en/pickup/humanoidrobot/index.html",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "Humanoid Robots Are Changing Everyday Life: Why Do Batteries Matter?",
+   "publisher": "LG Energy Solution",
+   "url": "https://inside.lgensol.com/en/2026/06/humanoid-robots-are-changing-everyday-life-why-do-batteries-matter/",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "SAMSUNG SDI to Develop High-Performance Robot Batteries with Hyundai Motor, Kia",
+   "publisher": "Samsung SDI",
+   "url": "https://news.samsungsdi.com/global/articleView?seq=237",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "機器人材料｜PEEK 齒輪、人形機器人關節與減速機材料",
+   "publisher": "邦泰",
+   "url": "https://www.pontex.com/zh/solutions/robotics-materials/",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "人型機器人客戶邁向試量產，信邦擴產迎接 AI 商機",
+   "publisher": "科技新報",
+   "url": "https://technews.tw/2026/07/02/robot-is-going-to-commercial/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "AI Humanoid",
+   "publisher": "貿聯",
+   "url": "https://www.bizlinktech.com/industry/ai-humanoid",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "Connectivity Solutions for Humanoid Robots",
+   "publisher": "TE Connectivity",
+   "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-ddn-connectivity-humanoid-robots-solution-guide.pdf",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "Tesla starts Optimus robot production in California as profit falls 43%",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "F.03 at BMW",
+   "publisher": "Figure",
+   "url": "https://www.figure.ai/news/f-03-at-bmw",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "Agility Robotics Highlights Commercial Momentum and Growing Enterprise Demand for Digit Humanoid Robot",
+   "publisher": "Agility Robotics",
+   "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-commercial-momentum-and-growing-enterprise-demand-for-digit-humanoid-robot",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry",
+   "publisher": "Boston Dynamics",
+   "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "UBTECH Humanoid Robot Walker S2 Begins Mass Production and Delivery, with Orders Exceeding 800 Million Yuan",
+   "publisher": "PR Newswire（優必選新聞稿）",
+   "url": "https://www.prnewswire.com/news-releases/ubtech-humanoid-robot-walker-s2-begins-mass-production-and-delivery-with-orders-exceeding-800-million-yuan-302616924.html",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "UBTECH 2026 Interim Results Announcement",
+   "publisher": "UBTECH",
+   "url": "https://owebsite-cdn.ubtrobot.com/resources/file/2026/09/02/844614814105669.pdf",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "Unitree IPO draws spotlight to China’s fast-growing humanoid robot sector",
+   "publisher": "上海證券交易所（轉載 China Daily）",
+   "url": "https://english.sse.com.cn/news/newsrelease/voice/c/c_20260811_10828578.shtml",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "TUM RoboGym Opens in Munich with 4NE1 Gen 4",
+   "publisher": "NEURA Robotics",
+   "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Humanoid robots at MBDFC",
+   "publisher": "Mercedes-Benz Group",
+   "url": "https://group.mercedes-benz.com/company/production/production-network/mbdfc-humanoid-robots.html",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "Hon Hai Technology Group (Foxconn) Accelerates AI At NVIDIA GTC With Vera Rubin NVL72, Humanoids, Modular Data Center",
+   "publisher": "鴻海",
+   "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/1975",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "Factory-proven physical AI: ASUS Gallop humanoid robot",
+   "publisher": "華碩",
+   "url": "https://press.asus.com/blog/factory-proven-physical-ai-asus-gallop-humanoid-robot/",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "Techman Robot at GTC 2026: Unveils New AI Strategy and Humanoid Robot TM Xplore I",
+   "publisher": "達明機器人",
+   "url": "https://www.tm-robot.com/en/company/news/Techman-Robot-at-GTC-2026_Unveils-New-AI-Strategy-and-Humanoid-Robot-TM-Xplore-I",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "上緯人形機器人整合AI動作識別　舞台秀人機共舞",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202601190198.aspx",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "NVIDIA and Global Robotics Leaders Take Physical AI to the Real World",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-global-robotics-leaders-take-physical-ai-to-the-real-world",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "上銀科技官網產品介紹",
+   "publisher": "上銀科技",
+   "url": "https://www.hiwin.tw",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "鴻海拚組裝人形機器人　因應關稅在美擬擴產",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202503140255.aspx",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "AI人形機器人",
+   "publisher": "盟立",
+   "url": "https://www.mirle.com.tw/product_introduction-detail/209/",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "盟立設立「具身智能事業群」 以自主機器人開創下一代智慧製造",
+   "publisher": "盟立",
+   "url": "https://www.mirle.com.tw/news-detail/661/",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "Humanoid Robots",
+   "publisher": "Gleason",
+   "url": "https://www.gleason.com/en/products/trends/humanoid-robots",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "東台前進無人機和人形機器人　電子設備業績比衝2成",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202511260282.aspx",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "瀧澤科訂單看到明年第2季　AI伺服器和機器人應用吃補",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612030281.aspx",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "Siemens and Humanoid bring Physical AI to the factory floor",
+   "publisher": "Humanoid",
+   "url": "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "新代動態",
+   "publisher": "新代科技",
+   "url": "https://www.syntecclub.com/news.aspx",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "和椿科技建置 250 坪機器人數據採集中心",
+   "publisher": "和椿科技",
+   "url": "https://aurotek.com/news-261216/",
+   "checked": "2026-12-27"
+  },
+  "a74": {
+   "title": "BMW Group to deploy humanoid robots in production in Germany for the first time",
+   "publisher": "BMW Group",
+   "url": "https://www.press.bmwgroup.com/global/article/attachment/T0455864EN/644966",
+   "checked": "2026-12-27"
+  },
+  "a75": {
+   "title": "Five Million Robots now Operate in Factories Globally",
+   "publisher": "International Federation of Robotics",
+   "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+   "checked": "2026-12-27"
+  },
+  "a76": {
+   "title": "Safety by Design: How Humanoid Robots Must Evolve to Depart the Walled Garden",
+   "publisher": "A3（Association for Advancing Automation）",
+   "url": "https://www.automate.org/robotics/blogs/safety-by-design-how-humanoid-robots-must-evolve-to-depart-the-walled-garden",
+   "checked": "2026-12-27"
+  },
+  "a77": {
+   "title": "Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale",
+   "publisher": "Agility Robotics",
+   "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "checked": "2026-12-27"
+  },
+  "a78": {
+   "title": "Why the Wheeled Humanoid Robot Is Winning In Warehouses",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "checked": "2026-12-27"
+  }
+ }
+}

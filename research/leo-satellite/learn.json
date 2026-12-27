@@ -1,0 +1,1617 @@
+{
+ "parts": [
+  {
+   "id": "solar-array",
+   "view": "machine",
+   "name": {
+    "zh": "太陽能板",
+    "en": "Solar array"
+   },
+   "what": {
+    "zh": "衛星兩側或單側展開的大片板子，上面貼滿太陽電池，把陽光直接轉成電力，供通訊酬載與本體使用，多餘的電存進電池。",
+    "en": "Large panels that unfold from the satellite, covered in solar cells. They turn sunlight into electricity for the payload and the bus, and charge the battery with the surplus."
+   },
+   "why": {
+    "zh": "衛星在太空中沒有插座，太陽能是主要電源。可用電力決定通訊酬載能開多少、能傳多快；進入地球陰影時則靠電池接手。",
+    "en": "There is no wall socket in orbit, so sunlight is the main source. Available power limits how much of the payload can run; the battery takes over in Earth's shadow."
+   },
+   "layer": "bus",
+   "segments": [
+    "power-system",
+    "solar-cell"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "三五族多接面電池效率",
+      "en": "III-V multi-junction cell efficiency"
+     },
+     "value": {
+      "zh": "NASA 小型衛星技術回顧：標稱約 30%，最高約 34%",
+      "en": "NASA small spacecraft review: about 30% nominal, up to 34%"
+     },
+     "src": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "zh": "Starlink 的配置",
+      "en": "Starlink layout"
+     },
+     "value": {
+      "zh": "SpaceX 2024 進度報告：兩片太陽能板搭配高容量電池",
+      "en": "SpaceX 2024 report: two solar arrays with a high-capacity battery"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phased-array",
+   "view": "machine",
+   "name": {
+    "zh": "相位陣列天線",
+    "en": "Phased-array antenna"
+   },
+   "what": {
+    "zh": "一塊平板上排滿許多小天線單元。調整各單元訊號的相位，波束就能朝指定方向射出，天線本身不必轉動。",
+    "en": "A flat panel packed with small antenna elements. By shifting the phase of the signal at each element, the beam is steered in a chosen direction without the antenna moving."
+   },
+   "why": {
+    "zh": "低軌衛星相對地面快速移動，波束必須不停改指向。用電子方式掃描沒有機械慣性，可以很快換到下一個服務區域。",
+    "en": "A low-orbit satellite moves quickly over the ground, so its beams must keep re-aiming. Electronic steering has no mechanical inertia and can jump to the next area fast."
+   },
+   "layer": "payload",
+   "segments": [
+    "phased-array",
+    "rf-chip",
+    "pcb"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Starlink 衛星的陣列數",
+      "en": "Arrays on a Starlink satellite"
+     },
+     "value": {
+      "zh": "SpaceX 2024 進度報告：每顆有五面 Ku 頻段相位陣列天線",
+      "en": "SpaceX 2024 report: five Ku-band phased-array antennas per satellite"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "最低使用仰角",
+      "en": "Minimum elevation angle"
+     },
+     "value": {
+      "zh": "FCC 2021 年命令：SpaceX 使用者波束仰角可低至 25 度",
+      "en": "2021 FCC order: SpaceX user beams may go down to 25 degrees elevation"
+     },
+     "src": [
+      "b5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gateway-antenna",
+   "view": "machine",
+   "name": {
+    "zh": "饋線天線",
+    "en": "Feeder-link antenna"
+   },
+   "what": {
+    "zh": "衛星上負責和地面閘道站對傳的天線，常見為可轉動指向的小型拋物面天線，把大量使用者資料匯集後送回地面網路。",
+    "en": "The antenna that talks to ground gateways, often a small steerable dish. It carries the combined traffic of many users back to the terrestrial internet."
+   },
+   "why": {
+    "zh": "使用者資料最後大多要回到地面的網際網路。饋線頻寬不夠，使用者端波束再多也會塞住，所以常用更高的頻段爭取容量。",
+    "en": "Most user data must eventually reach the terrestrial internet. If the feeder link is too narrow, extra user beams only queue up, so higher bands are used for capacity."
+   },
+   "layer": "payload",
+   "segments": [
+    "transponder",
+    "rf-chip"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Starlink 衛星的配置",
+      "en": "Starlink layout"
+     },
+     "value": {
+      "zh": "SpaceX 2024 進度報告：每顆三支雙頻（Ka 與 E 頻段）天線",
+      "en": "SpaceX 2024 report: three dual-band (Ka and E) antennas per satellite"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "SpaceX 授權頻段舉例",
+      "en": "Some SpaceX licensed bands"
+     },
+     "value": {
+      "zh": "FCC 文件列出 17.8–18.6、27.5–29.1 GHz 等 Ka 頻段",
+      "en": "FCC document lists Ka bands such as 17.8–18.6 and 27.5–29.1 GHz"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "高頻段的代價",
+      "en": "Cost of higher bands"
+     },
+     "value": {
+      "zh": "頻率愈高，大氣與降雨衰減通常愈明顯",
+      "en": "Higher frequencies generally suffer more atmospheric and rain attenuation"
+     },
+     "src": [
+      "b12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "laser-terminal",
+   "view": "machine",
+   "name": {
+    "zh": "雷射鏈路",
+    "en": "Laser link terminal"
+   },
+   "what": {
+    "zh": "裝在衛星上的光通訊終端，含小型望遠鏡與指向機構，用紅外線雷射和另一顆衛星直接傳資料，不必先落地。",
+    "en": "An optical terminal with a small telescope and pointing mechanism. It sends data by infrared laser straight to another satellite, without first going down to the ground."
+   },
+   "why": {
+    "zh": "有了衛星間鏈路，海洋或偏遠地區上空的衛星即使看不到閘道站，資料也能經鄰近衛星接力送出。光束很窄，對準要求很高。",
+    "en": "With links between satellites, one flying over ocean or remote land can relay data through neighbours to a distant gateway. The narrow beam demands very precise pointing."
+   },
+   "layer": "payload",
+   "segments": [
+    "laser-link"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Starlink 的雷射鏈路",
+      "en": "Starlink laser links"
+     },
+     "value": {
+      "zh": "SpaceX 2024 進度報告：每顆三具，最高以 200 Gbps 運作",
+      "en": "SpaceX 2024 report: three per satellite, operating at up to 200 Gbps"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "自由空間光通訊常用波長",
+      "en": "Common free-space optical wavelengths"
+     },
+     "value": {
+      "zh": "近紅外光，例如 1064 或 1550 奈米",
+      "en": "Near-infrared, for example 1064 or 1550 nm"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "Starlink Mini Laser 飛行驗證",
+      "en": "Starlink Mini Laser flight test"
+     },
+     "value": {
+      "zh": "2025 年兩具示範件對既有網路傳輸超過 25 Gbps",
+      "en": "Two demonstration units passed more than 25 Gbps to the existing mesh in 2025"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "star-tracker",
+   "view": "machine",
+   "name": {
+    "zh": "星象儀",
+    "en": "Star tracker"
+   },
+   "what": {
+    "zh": "一台朝向太空的小相機，拍下星空後和內建星表比對，算出衛星目前在三個軸向上的姿態。前方裝有遮光罩。",
+    "en": "A small camera looking into space. It compares its picture of the stars with an onboard catalogue to work out the satellite's attitude on all three axes."
+   },
+   "why": {
+    "zh": "天線波束、雷射鏈路和太陽能板都要知道自己朝哪裡才能對準。星象儀提供精細的姿態基準，姿態控制系統依它修正。",
+    "en": "Beams, laser links and solar arrays all need to know which way they face. The star tracker gives a fine attitude reference that the control system corrects against."
+   },
+   "layer": "bus",
+   "segments": [
+    "attitude-propulsion"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "小型衛星星象儀精度舉例",
+      "en": "Example small-satellite accuracy"
+     },
+     "value": {
+      "zh": "NASA 技術回顧列出的姿態知識可達 8 角秒",
+      "en": "NASA review lists attitude knowledge of 8 arcseconds"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "Starlink 的做法",
+      "en": "Starlink approach"
+     },
+     "value": {
+      "zh": "SpaceX 自製導航相機觀測恆星，判定每顆衛星的姿態",
+      "en": "SpaceX's own navigation cameras survey the stars to set each satellite's attitude"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reaction-wheel",
+   "view": "machine",
+   "name": {
+    "zh": "反作用輪",
+    "en": "Reaction wheel"
+   },
+   "what": {
+    "zh": "馬達帶動的飛輪。輪子轉速加快或放慢時，衛星本體會往反方向轉動，不用噴燃料就能改變姿態。",
+    "en": "A motor-driven flywheel. When the wheel speeds up or slows down, the satellite body turns the opposite way, changing attitude without burning propellant."
+   },
+   "why": {
+    "zh": "天線、雷射與太陽能板需要持續精準指向。輪子轉速到上限會飽和，低軌衛星常用磁力矩器藉地磁場卸除累積的動量。",
+    "en": "Antennas, lasers and arrays need steady pointing. A wheel that reaches top speed saturates, and low-orbit satellites often use magnetorquers to shed the stored momentum."
+   },
+   "layer": "bus",
+   "segments": [
+    "attitude-propulsion"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Starlink 的配置",
+      "en": "Starlink layout"
+     },
+     "value": {
+      "zh": "SpaceX 2024 進度報告：每顆四個反作用輪，含熱備援",
+      "en": "SpaceX 2024 report: four reaction wheels per satellite, with a hot spare"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "小型衛星輪子的動量儲存",
+      "en": "Small-satellite wheel momentum storage"
+     },
+     "value": {
+      "zh": "NASA 回顧列出的範圍約 0.0005–8 N·m·s",
+      "en": "NASA review gives a range of about 0.0005–8 N·m·s"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "小型衛星磁力矩器磁矩",
+      "en": "Small-satellite magnetorquer dipole"
+     },
+     "value": {
+      "zh": "NASA 回顧列出的範圍約 0.15–15 A·m²",
+      "en": "NASA review gives a range of about 0.15–15 A·m²"
+     },
+     "src": [
+      "b8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "propulsion",
+   "view": "machine",
+   "name": {
+    "zh": "電力推進",
+    "en": "Electric propulsion"
+   },
+   "what": {
+    "zh": "用電力把氣體離子化後加速噴出的推進器，常見為霍爾推進器。推力很小，但很省推進劑，需要長時間慢慢作用。",
+    "en": "A thruster that ionises gas with electricity and accelerates it out, often a Hall-effect type. Thrust is tiny but propellant use is low, so it works slowly over long periods."
+   },
+   "why": {
+    "zh": "衛星入軌後要靠它爬升到工作高度、抵抗稀薄大氣的阻力、閃避其他物體，壽命結束時還要降低軌道以便重返大氣層。",
+    "en": "After launch it raises the satellite to its working altitude, counters thin-air drag and dodges other objects. At end of life it lowers the orbit for reentry."
+   },
+   "layer": "bus",
+   "segments": [
+    "attitude-propulsion"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Starlink V2 Mini 推進器",
+      "en": "Starlink V2 Mini thruster"
+     },
+     "value": {
+      "zh": "氬氣霍爾推進器，推力 170 mN",
+      "en": "Argon Hall-effect thruster with 170 mN of thrust"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "小型衛星霍爾推進器範圍",
+      "en": "Small-spacecraft Hall thruster range"
+     },
+     "value": {
+      "zh": "NASA 回顧表列：推力 0.25–55 mN，比衝 200–1,920 秒",
+      "en": "NASA review table: 0.25–55 mN thrust, 200–1,920 s specific impulse"
+     },
+     "src": [
+      "b13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avionics",
+   "view": "machine",
+   "name": {
+    "zh": "電腦與電源",
+    "en": "Avionics and power electronics"
+   },
+   "what": {
+    "zh": "衛星的控制電腦、資料處理板、電源調節電路與電池，負責執行飛行控制、管理酬載，並把電力分配給各系統。",
+    "en": "The satellite's flight computer, data boards, power-conditioning circuits and battery. They run flight control, manage the payload and distribute power to every system."
+   },
+   "why": {
+    "zh": "軌道上的輻射可能讓記憶體位元翻轉，甚至造成元件閂鎖而燒毀。電路要靠耐輻射元件、錯誤更正、監看重啟與備援來撐住。",
+    "en": "Radiation in orbit can flip memory bits or even latch up and destroy a part. Electronics rely on tolerant parts, error correction, watchdog resets and redundancy."
+   },
+   "layer": "bus",
+   "segments": [
+    "power-system",
+    "pcb"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "輻射效應分類",
+      "en": "Types of radiation effect"
+     },
+     "value": {
+      "zh": "分為長期累積的總游離劑量與瞬間的單一粒子效應",
+      "en": "Split into cumulative total ionizing dose and sudden single-event effects"
+     },
+     "src": [
+      "b11"
+     ]
+    },
+    {
+     "label": {
+      "zh": "商用鋰離子電芯能量密度",
+      "en": "Commercial Li-ion cell energy density"
+     },
+     "value": {
+      "zh": "NASA 回顧：一般能量型電芯約 150–270 Wh/kg",
+      "en": "NASA review: typical energy cells give about 150–270 Wh/kg"
+     },
+     "src": [
+      "b7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "view": "machine",
+   "name": {
+    "zh": "本體與散熱",
+    "en": "Structure and thermal control"
+   },
+   "what": {
+    "zh": "承載所有設備的骨架與面板，加上多層隔熱毯、表面塗層、熱管與散熱面，讓各元件維持在可工作的溫度。",
+    "en": "The frame and panels that carry every unit, plus insulation blankets, surface coatings, heat pipes and radiators that keep components within working temperatures."
+   },
+   "why": {
+    "zh": "發射時結構要扛住劇烈振動；入軌後沒有空氣可以對流散熱，只能靠傳導把熱帶到散熱面，再以紅外線輻射出去。",
+    "en": "The structure must survive violent launch vibration. In orbit there is no air for convection, so heat is conducted to radiating surfaces and leaves as infrared."
+   },
+   "layer": "bus",
+   "segments": [
+    "structure"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "多層隔熱毯構造",
+      "en": "Multi-layer insulation build"
+     },
+     "value": {
+      "zh": "通常由 10–20 層低放射率薄膜加耐用外層組成",
+      "en": "Usually 10 to 20 thin low-emissivity layers plus a durable outer cover"
+     },
+     "src": [
+      "b10"
+     ]
+    },
+    {
+     "label": {
+      "zh": "較大型小衛星主結構",
+      "en": "Primary structure of larger small satellites"
+     },
+     "value": {
+      "zh": "ESPA 級仍以鋁合金機加工組件為主",
+      "en": "ESPA-class craft still mainly use machined aluminium alloy assemblies"
+     },
+     "src": [
+      "b9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "Starlink V2 Mini 優化版質量",
+      "en": "Starlink V2 Mini Optimized mass"
+     },
+     "value": {
+      "zh": "發射時約 575 公斤",
+      "en": "About 575 kg at launch"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clean-assembly",
+   "view": "campus",
+   "name": {
+    "zh": "潔淨組裝廠",
+    "en": "Clean assembly hall"
+   },
+   "what": {
+    "zh": "控制微粒、溫度與濕度的廠房。工作人員穿潔淨服，把酬載、電子設備、太陽能板等裝上衛星本體並逐項檢查。",
+    "en": "A hall with controlled particles, temperature and humidity. Staff in clean garments fit payload, electronics and solar arrays to the bus and check each step."
+   },
+   "why": {
+    "zh": "灰塵與油污會影響光學元件、太陽電池與機構動作，上了軌道又無法清理。星系衛星數量多，組裝也要像生產線一樣安排。",
+    "en": "Dust and grease can harm optics, solar cells and mechanisms, and cannot be wiped off in orbit. Constellations need many satellites, so assembly is run like a line."
+   },
+   "layer": "bus",
+   "segments": [
+    "structure",
+    "power-system"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "ESA ESTEC 測試中心",
+      "en": "ESA ESTEC Test Centre"
+     },
+     "value": {
+      "zh": "約 3,000 平方公尺；2022 年另啟用 350 平方公尺潔淨室",
+      "en": "About 3,000 m², plus a new 350 m² cleanroom opened in 2022"
+     },
+     "src": [
+      "b18"
+     ]
+    },
+    {
+     "label": {
+      "zh": "Starlink 衛星的製造與發射量",
+      "en": "Starlink production and launch volume"
+     },
+     "value": {
+      "zh": "雷德蒙廠製造；2025 年發射逾 3,000 顆 V2 Mini 優化版",
+      "en": "Built in Redmond; over 3,000 V2 Mini Optimized launched in 2025"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vibration-test",
+   "view": "campus",
+   "name": {
+    "zh": "振動測試",
+    "en": "Vibration testing"
+   },
+   "what": {
+    "zh": "把衛星或零組件鎖在電動振動台上，依規定的頻率與加速度搖晃，模擬發射時火箭傳來的振動，再檢查有無鬆脫或損壞。",
+    "en": "A satellite or unit is bolted to an electrodynamic shaker and driven through set frequencies and accelerations to mimic launch, then checked for loosening or damage."
+   },
+   "why": {
+    "zh": "發射是衛星一生中機械環境最嚴苛的一段。地面上先驗證設計餘裕與製作品質，才能在問題還修得到的時候找出來。",
+    "en": "Launch is the harshest mechanical environment a satellite faces. Testing design margin and workmanship on the ground finds faults while they can still be fixed."
+   },
+   "layer": "bus",
+   "segments": [
+    "structure"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "GSFC GEVS 元件隨機振動",
+      "en": "GSFC GEVS component random vibration"
+     },
+     "value": {
+      "zh": "22.7 公斤以下：鑑定 14.1 Grms、驗收 10.0 Grms",
+      "en": "Up to 22.7 kg: 14.1 Grms qualification, 10.0 Grms acceptance"
+     },
+     "src": [
+      "b14"
+     ]
+    },
+    {
+     "label": {
+      "zh": "ESTEC 水平向多振動台",
+      "en": "ESTEC horizontal multishaker"
+     },
+     "value": {
+      "zh": "兩具 160 kN 振動器，可測 10,000 公斤太空船",
+      "en": "Two 160 kN shakers, able to test a 10,000 kg spacecraft"
+     },
+     "src": [
+      "b16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thermal-vacuum",
+   "view": "campus",
+   "name": {
+    "zh": "熱真空測試",
+    "en": "Thermal vacuum testing"
+   },
+   "what": {
+    "zh": "把衛星放進可抽真空的大型艙體，內壁以冷卻介質降溫，另用燈或加熱器升溫，反覆冷熱循環並讓設備通電運轉。",
+    "en": "The satellite goes into a large vacuum chamber with cooled walls and lamps or heaters. It is cycled hot and cold while its equipment is powered and running."
+   },
+   "why": {
+    "zh": "低軌衛星不斷進出日照與地球陰影，溫度起伏頻繁。熱真空測試確認散熱設計與熱分析相符，設備在高低溫下仍能正常工作。",
+    "en": "A low-orbit satellite keeps passing between sunlight and shadow. This test confirms the thermal design matches analysis and that equipment works hot and cold."
+   },
+   "layer": "bus",
+   "segments": [
+    "structure"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "ESA 大型太空模擬艙",
+      "en": "ESA Large Space Simulator"
+     },
+     "value": {
+      "zh": "圓柱艙高 15 公尺、寬 10 公尺",
+      "en": "A cylinder 15 m high and 10 m wide"
+     },
+     "src": [
+      "b15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "模擬艙真空度",
+      "en": "Chamber vacuum level"
+     },
+     "value": {
+      "zh": "可達海平面大氣壓的約十億分之一",
+      "en": "About a billionth of standard sea-level atmosphere"
+     },
+     "src": [
+      "b15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "GSFC GEVS 溫度餘裕",
+      "en": "GSFC GEVS temperature margin"
+     },
+     "value": {
+      "zh": "超出允許飛行溫度：原型飛行件 10°C、鑑定件 15°C",
+      "en": "Beyond allowable flight range: 10°C protoflight, 15°C qualification"
+     },
+     "src": [
+      "b14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antenna-range",
+   "view": "campus",
+   "name": {
+    "zh": "天線測試場",
+    "en": "Antenna test range"
+   },
+   "what": {
+    "zh": "四壁貼滿吸波材料的無回波室，用探頭掃描或大型反射面量測天線的輻射方向圖、增益與波束指向。",
+    "en": "An anechoic chamber lined with radio-absorbing material. Scanning probes or large reflectors measure an antenna's radiation pattern, gain and beam direction."
+   },
+   "why": {
+    "zh": "相位陣列由許多通道組成，各通道的振幅與相位需要量測校正。波束指向不準，衛星送出的功率就打不到預定的服務區。",
+    "en": "A phased array has many channels whose amplitude and phase need measuring and calibrating. If the beam points wrong, power misses the intended service area."
+   },
+   "layer": "payload",
+   "segments": [
+    "phased-array",
+    "antenna-rf"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "ESTEC HERTZ 測試室尺寸",
+      "en": "ESTEC HERTZ chamber size"
+     },
+     "value": {
+      "zh": "長 25、寬 16、高 11 公尺，屬 ISO 8 潔淨室",
+      "en": "25 m long, 16 m wide and 11 m high, rated as an ISO 8 cleanroom"
+     },
+     "src": [
+      "b17"
+     ]
+    },
+    {
+     "label": {
+      "zh": "ESTEC CATR 量測頻率",
+      "en": "ESTEC CATR frequency range"
+     },
+     "value": {
+      "zh": "4 至 250 GHz",
+      "en": "4 to 250 GHz"
+     },
+     "src": [
+      "b17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "launch-pad",
+   "view": "campus",
+   "name": {
+    "zh": "發射台",
+    "en": "Launch pad"
+   },
+   "what": {
+    "zh": "火箭豎立、加注推進劑並點火升空的設施。多顆衛星疊放在整流罩內，一次送上軌道後再依序分離。",
+    "en": "Where the rocket stands, is fuelled and lifts off. Several satellites are stacked inside the fairing, carried to orbit together and then released."
+   },
+   "why": {
+    "zh": "低軌星系需要大量衛星分布在多個軌道面，每次能載幾顆、多久能發射一次，直接影響星系部署與汰換的速度。",
+    "en": "A low-orbit constellation needs many satellites spread across orbital planes. How many fit per launch and how often rockets fly set the pace of deployment."
+   },
+   "layer": "launch",
+   "segments": [
+    "launch-vehicle",
+    "launch-service"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Falcon 9 一次搭載量",
+      "en": "Satellites per Falcon 9 flight"
+     },
+     "value": {
+      "zh": "V2 Mini 優化版每次最多 29 顆",
+      "en": "Up to 29 V2 Mini Optimized satellites per mission"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "2024 年 Falcon 發射次數",
+      "en": "Falcon launches in 2024"
+     },
+     "value": {
+      "zh": "共 134 次，其中 89 次用於部署 Starlink",
+      "en": "134 launches, 89 of them for Starlink"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gateway-station",
+   "view": "campus",
+   "name": {
+    "zh": "地面閘道站",
+    "en": "Ground gateway station"
+   },
+   "what": {
+    "zh": "設有多座追蹤天線的地面站，和通過上空的衛星以高頻寬互傳資料，再經光纖接到網際網路交換點。",
+    "en": "A ground site with several tracking antennas. They exchange high-rate data with passing satellites and connect by fibre to internet exchange points."
+   },
+   "why": {
+    "zh": "閘道站是衛星網路與地面網路的接口。站點分布與數量影響資料要繞多遠，進而影響延遲與可承載的流量。",
+    "en": "Gateways are where the satellite network meets the ground network. Their number and location decide how far data must detour, affecting latency and capacity."
+   },
+   "layer": "ground",
+   "segments": [
+    "gateway",
+    "antenna-rf"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Starlink 美國閘道規模",
+      "en": "Starlink gateways in the US"
+     },
+     "value": {
+      "zh": "2025 年報告：超過 100 處站點、合計逾 1,500 座天線",
+      "en": "2025 report: more than 100 sites with over 1,500 antennas"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "SpaceX 閘道波束最低仰角",
+      "en": "SpaceX gateway beam minimum elevation"
+     },
+     "value": {
+      "zh": "2021 年 FCC 命令：一般 25 度，極區閘道可低至 5 度",
+      "en": "2021 FCC order: generally 25 degrees, down to 5 degrees at polar gateways"
+     },
+     "src": [
+      "b5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "control-center",
+   "view": "campus",
+   "name": {
+    "zh": "控制中心",
+    "en": "Mission control centre"
+   },
+   "what": {
+    "zh": "監看整批衛星健康狀態、下達指令、規劃軌道調整與軟體更新的場所，多數例行工作由自動化系統執行。",
+    "en": "Where the fleet's health is watched, commands are sent and orbit changes and software updates are planned. Automation handles most routine work."
+   },
+   "why": {
+    "zh": "衛星數量一多，不可能全靠人工逐顆操作。軌道上還有其他衛星與碎片，需要持續做接近篩檢，必要時調整軌道閃避。",
+    "en": "A large fleet cannot be flown one satellite at a time by hand. Other craft and debris share the orbits, so close approaches are screened and avoided when needed."
+   },
+   "layer": "operator",
+   "segments": [
+    "constellation"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Starlink 在軌規模",
+      "en": "Starlink fleet size"
+     },
+     "value": {
+      "zh": "2025 年報告：逾 9,000 顆運作中，並自動判定閃避",
+      "en": "2025 report: over 9,000 active satellites, with automated avoidance decisions"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "軌道面配置舉例",
+      "en": "Example orbital layout"
+     },
+     "value": {
+      "zh": "FCC 文件所載：550 公里、傾角 53 度，72 面各 22 顆",
+      "en": "FCC document: 550 km, 53 degrees, 72 planes of 22 satellites"
+     },
+     "src": [
+      "b5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "user-site",
+   "view": "campus",
+   "name": {
+    "zh": "使用者端",
+    "en": "User terminal site"
+   },
+   "what": {
+    "zh": "屋頂、車輛或偏遠據點上的平板終端，內有相位陣列天線，自動追蹤上空衛星，再用路由器分享網路。",
+    "en": "A flat terminal on a roof, vehicle or remote site. Its phased array follows satellites overhead and a router shares the connection."
+   },
+   "why": {
+    "zh": "低軌衛星很快就飛出視野，終端必須在多顆衛星間換手。安裝位置要有開闊天空，樹木與建物會遮斷連線。",
+    "en": "Each low-orbit satellite soon leaves view, so the terminal hands over between several. It needs open sky, because trees and buildings can block the link."
+   },
+   "layer": "ground",
+   "segments": [
+    "user-terminal",
+    "telecom-service"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "Starlink Standard 4 X 天線",
+      "en": "Starlink Standard 4 X antenna"
+     },
+     "value": {
+      "zh": "電子相位陣列，視野 110 度，平均耗電 75–100 瓦",
+      "en": "Electronic phased array, 110° field of view, 75–100 W average power"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "Starlink 無線傳播時間",
+      "en": "Starlink radio propagation time"
+     },
+     "value": {
+      "zh": "使用者與衛星、衛星與地面之間，每段約 1.8–3.6 毫秒",
+      "en": "About 1.8–3.6 ms for each leg between user, satellite and ground"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "軌道高度對照",
+      "en": "Orbit altitude comparison"
+     },
+     "value": {
+      "zh": "低軌在 2,000 公里以下；地球靜止軌道為 35,786 公里",
+      "en": "LEO is below 2,000 km; geostationary orbit sits at 35,786 km"
+     },
+     "src": [
+      "b6"
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "solar-array",
+   "text": {
+    "zh": "旅程從電力開始。太陽能板展開後把陽光變成電，供應整顆衛星；飛進地球陰影時，改由電池接手。",
+    "en": "The tour starts with power. Once unfolded, the arrays turn sunlight into electricity for the whole satellite; in Earth's shadow the battery takes over."
+   }
+  },
+  {
+   "part": "phased-array",
+   "text": {
+    "zh": "面向地球的平板是相位陣列天線。它不用轉動，改變各單元的相位就能把波束掃向不同地區。",
+    "en": "The flat panel facing Earth is a phased array. Without moving, it sweeps its beams to different areas by changing the phase at each element."
+   }
+  },
+  {
+   "part": "laser-terminal",
+   "text": {
+    "zh": "衛星之間用雷射互傳。就算腳下是汪洋、看不到閘道站，資料也能一顆接一顆送到遠方。",
+    "en": "Satellites pass data to each other by laser. Even over open ocean with no gateway in sight, data hops from one to the next toward a distant station."
+   }
+  },
+  {
+   "part": "reaction-wheel",
+   "text": {
+    "zh": "要讓天線和雷射對得準，得先控制姿態。反作用輪加減速，衛星就反向轉動，不必噴燃料。",
+    "en": "Accurate antennas and lasers need attitude control. Speeding up or slowing a reaction wheel turns the satellite the other way, with no propellant spent."
+   }
+  },
+  {
+   "part": "propulsion",
+   "text": {
+    "zh": "姿態靠輪子，軌道高度靠推進器。電力推進力道很小，卻能省著推進劑，長時間推動衛星爬升、閃避與離軌。",
+    "en": "Wheels handle attitude; thrusters handle the orbit. Electric propulsion pushes gently but sparingly, raising, dodging and finally deorbiting the satellite."
+   }
+  },
+  {
+   "part": "vibration-test",
+   "text": {
+    "zh": "回到地面。出廠前衛星要上振動台，先挨過一次模擬的火箭發射，確認沒有螺絲鬆脫、結構受損。",
+    "en": "Back on the ground. Before shipping, the satellite rides a shaker through a simulated launch to confirm nothing loosens or breaks."
+   }
+  },
+  {
+   "part": "launch-pad",
+   "text": {
+    "zh": "通過測試後，一批衛星疊進整流罩，由火箭一次送上太空，再靠各自的推進器爬到工作軌道。",
+    "en": "After testing, a batch is stacked inside the fairing and launched together, then each satellite climbs to its working orbit on its own thruster."
+   }
+  },
+  {
+   "part": "gateway-station",
+   "text": {
+    "zh": "閘道站的天線追著衛星轉，把太空中的資料接回光纖網路。站點蓋在哪裡，影響資料要繞多遠。",
+    "en": "Gateway dishes follow satellites across the sky and bring data into fibre networks. Where the sites are built affects how far data must travel."
+   }
+  },
+  {
+   "part": "user-site",
+   "text": {
+    "zh": "最後是使用者端。平板天線自動追星，前一顆快飛走就換下一顆，使用者通常感覺不到切換。",
+    "en": "Finally, the user's end. The flat terminal tracks satellites and switches to the next before one leaves, usually without the user noticing."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "同樣垂直往返，550 公里低軌衛星的無線電傳播時間為什麼遠短於地球靜止軌道衛星？",
+    "en": "Why is radio travel time far shorter for a 550 km satellite than for a geostationary one?"
+   },
+   "options": [
+    {
+     "zh": "低軌衛星使用的無線電波跑得比較快",
+     "en": "Radio waves from low orbit travel faster"
+    },
+    {
+     "zh": "距離短很多，而電波速度大致相同",
+     "en": "The distance is far shorter at the same speed"
+    },
+    {
+     "zh": "低軌衛星的天線功率比較大",
+     "en": "Low-orbit antennas transmit more power"
+    },
+    {
+     "zh": "靜止軌道衛星必須先儲存再轉送",
+     "en": "Geostationary craft must store data first"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "電波都以接近光速前進。550 公里單程約 1.8 毫秒，35,786 公里約 119 毫秒；實際網路延遲還要加上處理與地面路由。",
+    "en": "Radio moves at about light speed. 550 km takes about 1.8 ms one way and 35,786 km about 119 ms; real latency adds processing and ground routing."
+   }
+  },
+  {
+   "q": {
+    "zh": "低軌衛星繞地球一圈大約要多久？",
+    "en": "Roughly how long does a low-Earth-orbit satellite take to circle Earth?"
+   },
+   "options": [
+    {
+     "zh": "大約十分鐘",
+     "en": "About ten minutes"
+    },
+    {
+     "zh": "大約一星期",
+     "en": "About one week"
+    },
+    {
+     "zh": "大約一整天",
+     "en": "About a full day"
+    },
+    {
+     "zh": "大約九十分鐘",
+     "en": "About ninety minutes"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "ESA 指出低軌衛星約以每秒 7.8 公里飛行，約 90 分鐘一圈；軌道愈高，週期愈長。靜止軌道則約一天一圈。",
+    "en": "ESA gives about 7.8 km/s and roughly 90 minutes per orbit in LEO. Higher orbits take longer, and geostationary orbit takes about a day."
+   }
+  },
+  {
+   "q": {
+    "zh": "相位陣列天線主要靠什麼改變波束方向？",
+    "en": "How does a phased array mainly change the direction of its beam?"
+   },
+   "options": [
+    {
+     "zh": "調整各天線單元訊號的相位",
+     "en": "Shifting the signal phase at each element"
+    },
+    {
+     "zh": "用馬達快速轉動整塊天線板",
+     "en": "Spinning the whole panel with motors"
+    },
+    {
+     "zh": "改變衛星與地面之間的高度",
+     "en": "Changing the satellite's altitude"
+    },
+    {
+     "zh": "更換不同形狀的金屬反射面",
+     "en": "Swapping in differently shaped reflectors"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "各單元的相位依序錯開，電波就在指定方向疊加增強，不需要機械轉動，切換速度快。",
+    "en": "Offsetting the phases makes the waves add up in the chosen direction, with no mechanical motion and very fast switching."
+   }
+  },
+  {
+   "q": {
+    "zh": "地面終端要求的最低仰角調高，單顆衛星的可服務範圍會怎樣？",
+    "en": "If terminals require a higher minimum elevation angle, what happens to one satellite's coverage?"
+   },
+   "options": [
+    {
+     "zh": "變大，因為訊號路徑比較短",
+     "en": "It grows because signal paths are shorter"
+    },
+    {
+     "zh": "不變，因為只和軌道高度有關",
+     "en": "It is unchanged, set by altitude alone"
+    },
+    {
+     "zh": "變小，衛星要在更高處才算可見",
+     "en": "It shrinks, as the satellite must be higher up"
+    },
+    {
+     "zh": "變大，因為遮蔽物影響比較少",
+     "en": "It grows because fewer obstacles interfere"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "仰角門檻高，只有衛星正下方附近的地點符合條件，覆蓋圓縮小；好處是斜距較短、較不易被遮擋。",
+    "en": "A higher threshold means only places nearer the point below the satellite qualify. The footprint shrinks, though paths are shorter and less obstructed."
+   }
+  },
+  {
+   "q": {
+    "zh": "衛星間雷射鏈路帶來的主要好處是什麼？",
+    "en": "What is the main benefit of laser links between satellites?"
+   },
+   "options": [
+    {
+     "zh": "替太陽能板補充額外的電力",
+     "en": "Feeding extra power to the solar arrays"
+    },
+    {
+     "zh": "不靠腳下的閘道站也能接力傳送",
+     "en": "Relaying data without a gateway directly below"
+    },
+    {
+     "zh": "讓衛星不需要任何姿態控制",
+     "en": "Removing the need for attitude control"
+    },
+    {
+     "zh": "讓地面終端可以穿過厚牆連線",
+     "en": "Letting terminals connect through thick walls"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "資料可在衛星之間轉送到有閘道站的地區，海洋與偏遠地區因此能服務；代價是雷射必須非常精準地對準。",
+    "en": "Data can hop between satellites to reach a gateway, serving oceans and remote areas. The price is that the lasers must be aimed very precisely."
+   }
+  },
+  {
+   "q": {
+    "zh": "反作用輪轉速到達上限後，低軌衛星常用什麼卸除累積的動量？",
+    "en": "When a reaction wheel saturates, what do low-orbit satellites often use to unload momentum?"
+   },
+   "options": [
+    {
+     "zh": "磁力矩器配合地球磁場",
+     "en": "Magnetorquers with Earth's field"
+    },
+    {
+     "zh": "星象儀鏡頭前的遮光罩",
+     "en": "The star tracker's sun shade"
+    },
+    {
+     "zh": "太陽能板上的玻璃蓋片",
+     "en": "Cover glass on the solar arrays"
+    },
+    {
+     "zh": "饋線天線的拋物反射面",
+     "en": "The dish of the feeder antenna"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "磁力矩器通電產生磁偶極，和地磁場作用形成力矩，不耗推進劑就能讓輪子減速。",
+    "en": "A powered magnetorquer creates a magnetic dipole that pushes against Earth's field, letting the wheel slow down without using propellant."
+   }
+  },
+  {
+   "q": {
+    "zh": "衛星內部設備的廢熱，在太空中最後主要怎麼排掉？",
+    "en": "In space, how does waste heat from a satellite's electronics finally leave?"
+   },
+   "options": [
+    {
+     "zh": "靠風扇把熱空氣吹到艙外",
+     "en": "Fans blow warm air outside"
+    },
+    {
+     "zh": "靠推進器噴氣時一起帶走",
+     "en": "Thruster exhaust carries it off"
+    },
+    {
+     "zh": "靠電池吸收後永久儲存",
+     "en": "The battery soaks it up for good"
+    },
+    {
+     "zh": "傳到散熱面再以紅外線輻射",
+     "en": "Radiators emit it as infrared"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "真空中沒有對流，熱只能先靠傳導或熱管送到散熱面，再以熱輻射向深空發散。",
+    "en": "A vacuum offers no convection. Heat is conducted, or moved by heat pipes, to radiating surfaces and then radiated to deep space."
+   }
+  },
+  {
+   "q": {
+    "zh": "熱真空測試主要在確認什麼？",
+    "en": "What does thermal vacuum testing mainly confirm?"
+   },
+   "options": [
+    {
+     "zh": "整流罩能否承受空氣阻力",
+     "en": "That the fairing withstands air drag"
+    },
+    {
+     "zh": "天線圖案在雨天是否改變",
+     "en": "That antenna patterns survive rain"
+    },
+    {
+     "zh": "設備在真空與冷熱下能運作",
+     "en": "That equipment works in vacuum and extremes"
+    },
+    {
+     "zh": "火箭引擎推力是否足夠",
+     "en": "That the rocket engines have enough thrust"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "艙內抽真空並反覆升降溫，同時讓設備通電，用來驗證熱設計與工作溫度餘裕。",
+    "en": "The chamber is evacuated and cycled hot and cold with equipment powered, verifying the thermal design and its temperature margin."
+   }
+  },
+  {
+   "q": {
+    "zh": "固定不動的使用者終端，為什麼仍需要在衛星之間換手？",
+    "en": "Why must even a fixed user terminal hand over between satellites?"
+   },
+   "options": [
+    {
+     "zh": "衛星相對地面移動，很快離開視野",
+     "en": "Satellites move and soon drop from view"
+    },
+    {
+     "zh": "終端的記憶體每分鐘會被清空",
+     "en": "The terminal's memory clears every minute"
+    },
+    {
+     "zh": "每顆衛星只能傳送一次資料",
+     "en": "Each satellite can send data only once"
+    },
+    {
+     "zh": "地球靜止不動使訊號逐漸減弱",
+     "en": "A motionless Earth gradually weakens signals"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "低軌衛星繞地球很快，從地面看只停留幾分鐘，所以系統要不斷切換到下一顆，星系也因此需要很多衛星。",
+    "en": "Low-orbit satellites pass quickly and stay visible only for minutes, so the system keeps switching, and a constellation needs many of them."
+   }
+  },
+  {
+   "q": {
+    "zh": "霍爾電力推進器和化學推進相比，典型特色是什麼？",
+    "en": "Compared with chemical rockets, what typifies a Hall-effect thruster?"
+   },
+   "options": [
+    {
+     "zh": "推力極大，幾分鐘就燒完",
+     "en": "Huge thrust that burns out in minutes"
+    },
+    {
+     "zh": "推力很小，但推進劑很省",
+     "en": "Gentle thrust but frugal with propellant"
+    },
+    {
+     "zh": "完全不需要任何推進劑",
+     "en": "It needs no propellant of any kind"
+    },
+    {
+     "zh": "只能在濃密大氣中運作",
+     "en": "It only works in dense atmosphere"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "它用電場把離子加速到很高的速度噴出，比衝高、省推進劑，但推力只有毫牛頓等級，軌道調整要花較長時間。",
+    "en": "Electric fields accelerate ions to high speed, giving high specific impulse. Thrust is only millinewtons, so orbit changes take much longer."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "低地球軌道（LEO）",
+    "en": "Low Earth orbit (LEO)"
+   },
+   "def": {
+    "zh": "高度在 2,000 公里以下的軌道，繞行快、距地面近。",
+    "en": "Orbits below 2,000 km, close to the ground and quick to circle."
+   }
+  },
+  {
+   "term": {
+    "zh": "地球靜止軌道（GEO）",
+    "en": "Geostationary orbit (GEO)"
+   },
+   "def": {
+    "zh": "赤道上空 35,786 公里的軌道，從地面看衛星固定不動。",
+    "en": "An orbit 35,786 km above the equator where a satellite appears fixed in the sky."
+   }
+  },
+  {
+   "term": {
+    "zh": "軌道週期",
+    "en": "Orbital period"
+   },
+   "def": {
+    "zh": "衛星繞地球一圈的時間，軌道愈高、時間愈長。",
+    "en": "The time for one orbit; the higher the orbit, the longer it takes."
+   }
+  },
+  {
+   "term": {
+    "zh": "衛星星系",
+    "en": "Satellite constellation"
+   },
+   "def": {
+    "zh": "多顆衛星分布在數個軌道面上，合力提供不中斷的服務。",
+    "en": "Many satellites spread over several orbital planes to give continuous service."
+   }
+  },
+  {
+   "term": {
+    "zh": "仰角",
+    "en": "Elevation angle"
+   },
+   "def": {
+    "zh": "從地面某點看衛星，視線和水平面之間的夾角。",
+    "en": "The angle between the horizon and the line of sight to a satellite."
+   }
+  },
+  {
+   "term": {
+    "zh": "覆蓋範圍",
+    "en": "Coverage footprint"
+   },
+   "def": {
+    "zh": "地面上能在最低仰角以上看到同一顆衛星的區域。",
+    "en": "The ground area that sees a satellite above the minimum elevation."
+   }
+  },
+  {
+   "term": {
+    "zh": "斜距",
+    "en": "Slant range"
+   },
+   "def": {
+    "zh": "地面終端到衛星的直線距離，衛星不在頭頂時比軌道高度長。",
+    "en": "The straight-line distance to a satellite, longer than its altitude unless overhead."
+   }
+  },
+  {
+   "term": {
+    "zh": "傳播延遲",
+    "en": "Propagation delay"
+   },
+   "def": {
+    "zh": "訊號以有限速度走完距離所需的時間，是延遲的物理下限。",
+    "en": "The time a signal needs to cross a distance, the physical floor of latency."
+   }
+  },
+  {
+   "term": {
+    "zh": "換手",
+    "en": "Handover"
+   },
+   "def": {
+    "zh": "連線從一顆衛星或波束轉到另一個，盡量不中斷服務。",
+    "en": "Moving a connection to another satellite or beam without breaking service."
+   }
+  },
+  {
+   "term": {
+    "zh": "相位陣列",
+    "en": "Phased array"
+   },
+   "def": {
+    "zh": "由許多單元組成、靠相位差控制波束方向的天線。",
+    "en": "An antenna of many elements that steers its beam through phase differences."
+   }
+  },
+  {
+   "term": {
+    "zh": "Ku／Ka 頻段",
+    "en": "Ku and Ka bands"
+   },
+   "def": {
+    "zh": "衛星寬頻常用的微波頻段，Ka 頻率較高，較受降雨影響。",
+    "en": "Microwave bands for satellite broadband; Ka is higher and more affected by rain."
+   }
+  },
+  {
+   "term": {
+    "zh": "饋線鏈路",
+    "en": "Feeder link"
+   },
+   "def": {
+    "zh": "衛星和地面閘道站之間承載大量匯流資料的無線鏈路。",
+    "en": "The high-capacity radio link between a satellite and a ground gateway."
+   }
+  },
+  {
+   "term": {
+    "zh": "閘道站",
+    "en": "Gateway"
+   },
+   "def": {
+    "zh": "把衛星網路接到地面網際網路的地面站。",
+    "en": "A ground station joining the satellite network to the internet."
+   }
+  },
+  {
+   "term": {
+    "zh": "衛星間鏈路",
+    "en": "Inter-satellite link"
+   },
+   "def": {
+    "zh": "衛星之間直接傳資料的鏈路，常以雷射實現。",
+    "en": "A direct data link between satellites, often made with lasers."
+   }
+  },
+  {
+   "term": {
+    "zh": "使用者終端",
+    "en": "User terminal"
+   },
+   "def": {
+    "zh": "使用者端收發衛星訊號的天線設備。",
+    "en": "The antenna equipment at the user's end that talks to satellites."
+   }
+  },
+  {
+   "term": {
+    "zh": "衛星本體",
+    "en": "Satellite bus"
+   },
+   "def": {
+    "zh": "提供電力、姿態、推進、熱控與結構的共用平台。",
+    "en": "The platform supplying power, attitude, propulsion, thermal control and structure."
+   }
+  },
+  {
+   "term": {
+    "zh": "通訊酬載",
+    "en": "Communications payload"
+   },
+   "def": {
+    "zh": "衛星上實際執行通訊任務的天線與訊號處理設備。",
+    "en": "The antennas and signal electronics that do the satellite's communication job."
+   }
+  },
+  {
+   "term": {
+    "zh": "反作用輪",
+    "en": "Reaction wheel"
+   },
+   "def": {
+    "zh": "靠飛輪加減速讓衛星反向轉動的姿態致動器。",
+    "en": "An actuator that turns a satellite by speeding or slowing a flywheel."
+   }
+  },
+  {
+   "term": {
+    "zh": "磁力矩器",
+    "en": "Magnetorquer"
+   },
+   "def": {
+    "zh": "通電線圈和地磁場作用，產生力矩的裝置。",
+    "en": "A powered coil that produces torque against Earth's magnetic field."
+   }
+  },
+  {
+   "term": {
+    "zh": "霍爾推進器",
+    "en": "Hall-effect thruster"
+   },
+   "def": {
+    "zh": "用電場與磁場把離子加速噴出的電力推進器。",
+    "en": "An electric thruster that accelerates ions using electric and magnetic fields."
+   }
+  },
+  {
+   "term": {
+    "zh": "比衝",
+    "en": "Specific impulse"
+   },
+   "def": {
+    "zh": "衡量推進劑使用效率的指標，數值愈高愈省。",
+    "en": "A measure of propellant efficiency; higher means less propellant used."
+   }
+  },
+  {
+   "term": {
+    "zh": "單一粒子效應",
+    "en": "Single-event effect"
+   },
+   "def": {
+    "zh": "單顆高能粒子打中元件造成的位元翻轉、閂鎖等現象。",
+    "en": "Bit flips, latch-up and similar faults caused by a single energetic particle."
+   }
+  },
+  {
+   "term": {
+    "zh": "熱真空測試",
+    "en": "Thermal vacuum test"
+   },
+   "def": {
+    "zh": "在真空艙內做冷熱循環，驗證硬體能否在太空環境工作。",
+    "en": "Hot and cold cycling in vacuum to verify hardware for space."
+   }
+  },
+  {
+   "term": {
+    "zh": "整流罩",
+    "en": "Payload fairing"
+   },
+   "def": {
+    "zh": "火箭頂端保護衛星穿越大氣的外殼。",
+    "en": "The shell atop a rocket that shields satellites through the atmosphere."
+   }
+  }
+ ],
+ "sources": {
+  "b1": {
+   "title": "Starlink Progress Report 2024",
+   "publisher": "SpaceX (Starlink)",
+   "url": "https://www.starlink.com/public-files/starlinkProgressReport_2024.pdf",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "Starlink Progress Report 2025",
+   "publisher": "SpaceX (Starlink)",
+   "url": "https://www.starlink.com/public-files/starlinkProgressReport_2025.pdf",
+   "checked": "2026-12-27"
+  },
+  "b3": {
+   "title": "Improving Starlink's Latency",
+   "publisher": "SpaceX (Starlink)",
+   "url": "https://www.starlink.com/public-files/StarlinkLatency.pdf",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "Standard 4 X Kit Specifications",
+   "publisher": "SpaceX (Starlink)",
+   "url": "https://www.starlink.com/public-files/specification_sheet_standard.pdf",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "Order and Authorization, Space Exploration Holdings (FCC 21-48)",
+   "publisher": "Federal Communications Commission",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-21-48A1.pdf",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "Types of orbits",
+   "publisher": "European Space Agency",
+   "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "State-of-the-Art of Small Spacecraft Technology: 3.0 Power",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/smallsat-institute/sst-soa/power-subsystems/",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "State-of-the-Art of Small Spacecraft Technology: 5.0 Guidance, Navigation, and Control",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "State-of-the-Art of Small Spacecraft Technology: 6.0 Structures, Materials, and Mechanisms",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/smallsat-institute/sst-soa/structures-materials-and-mechanisms/",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "State-of-the-Art of Small Spacecraft Technology: 7.0 Thermal Control",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "State-of-the-Art of Small Spacecraft Technology: 8.0 Small Spacecraft Avionics",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/smallsat-institute/sst-soa/small-spacecraft-avionics/",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "State-of-the-Art of Small Spacecraft Technology: 9.0 Communications",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/",
+   "checked": "2026-12-27"
+  },
+  "b13": {
+   "title": "State-of-the-Art of Small Spacecraft Technology: 4.0 In-Space Propulsion",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/smallsat-institute/sst-soa/in-space_propulsion/",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "GSFC-STD-7000B General Environmental Verification Standard (GEVS)",
+   "publisher": "NASA Goddard Space Flight Center",
+   "url": "https://standards.nasa.gov/sites/default/files/standards/GSFC/B/0/gsfc-std-7000b_signature_cycle_04_28_2021_fixed_links.pdf",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "Large Space Simulator (LSS)",
+   "publisher": "European Space Agency",
+   "url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Test_centre/Large_Space_Simulator_LSS",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "Electrodynamic shakers",
+   "publisher": "European Space Agency",
+   "url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Test_centre/Electrodynamic_shakers",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "How are the Antenna Test Facilities equipped?",
+   "publisher": "European Space Agency",
+   "url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/How_are_the_Antenna_Test_Facilities_equipped",
+   "checked": "2026-12-27"
+  },
+  "b18": {
+   "title": "ESA's Test Centre expands",
+   "publisher": "European Space Agency",
+   "url": "https://www.esa.int/ESA_Multimedia/Images/2022/09/ESA_s_Test_Centre_expands",
+   "checked": "2026-12-27"
+  }
+ }
+}

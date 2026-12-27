@@ -1,0 +1,1657 @@
+{
+  "title": {
+    "zh": "低軌衛星",
+    "en": "Low Earth Orbit Satellites"
+  },
+  "tagline": {
+    "zh": "從一顆晶片到天上的網路，看衛星通訊怎麼組成",
+    "en": "From a single chip to a network in the sky: how satellite internet is put together"
+  },
+  "intro": {
+    "zh": "低軌衛星在離地數百到約兩千公里的高度繞行。距離近，訊號延遲比高軌衛星短，但單顆衛星很快就飛過頭頂，必須由許多衛星接力涵蓋。這條產業鏈從元件、酬載與衛星本體，一路延伸到發射、地面設備和營運服務。",
+    "en": "LEO satellites orbit from a few hundred to about two thousand kilometres up. Being close cuts delay compared with geostationary satellites, but each one passes overhead quickly, so many must hand over to one another. The chain runs from components, payload and bus to launch, ground equipment and services."
+  },
+  "layers": [
+    {
+      "id": "material-component",
+      "name": {
+        "zh": "材料與元件",
+        "en": "Materials and components"
+      },
+      "summary": {
+        "zh": "衛星與地面設備共用的基礎零組件，包含射頻晶片、電路板、太陽能電池與頻率元件。各公司供應衛星端或地面端不盡相同，請看個別說明。",
+        "en": "Building blocks shared by spacecraft and ground hardware: RF chips, circuit boards, solar cells and timing parts. Whether a supplier serves the space or ground side differs by company."
+      },
+      "segments": [
+        {
+          "id": "rf-chip",
+          "name": {
+            "zh": "射頻晶片與化合物半導體",
+            "en": "RF chips and compound semiconductors"
+          },
+          "note": {
+            "zh": "把微波訊號放大、轉換的晶片與磊晶材料，衛星酬載、地面站與使用者終端都需要。",
+            "en": "Chips and epitaxial wafers that amplify and convert microwave signals, needed in payloads, gateways and user terminals."
+          },
+          "companies": [
+            {
+              "id": "3105",
+              "role": {
+                "zh": "化合物半導體代工廠，布局衛星通訊高頻元件製程",
+                "en": "Compound semiconductor foundry with processes aimed at high-frequency satellite communication devices"
+              },
+              "src": [
+                "a1"
+              ]
+            },
+            {
+              "id": "4971",
+              "role": {
+                "zh": "供應砷化鎵磊晶片，應用領域列有衛星通訊",
+                "en": "Supplies GaAs epiwafers and lists satellite communications among their applications"
+              },
+              "src": [
+                "a2"
+              ]
+            },
+            {
+              "id": "STM",
+              "role": {
+                "zh": "供應星鏈相控陣列天線晶片，並參與終端設計",
+                "en": "Supplies chips for Starlink phased-array antennas and co-designs user terminals"
+              },
+              "src": [
+                "a3"
+              ]
+            },
+            {
+              "id": "5222",
+              "role": {
+                "zh": "供應微波功率放大器，展出衛星用固態功放模組",
+                "en": "Makes microwave power amplifiers and has shown a solid-state amplifier module for satellite use"
+              },
+              "src": [
+                "a4",
+                "a5"
+              ]
+            },
+            {
+              "id": "6257",
+              "role": {
+                "zh": "提供晶片測試服務，投資用途含低軌衛星晶片",
+                "en": "Provides chip testing and lists LEO satellite chips among its test investments"
+              },
+              "src": [
+                "a6"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pcb",
+          "name": {
+            "zh": "電路板與基板材料",
+            "en": "Printed circuit boards and laminates"
+          },
+          "note": {
+            "zh": "高頻、低損耗且耐環境的電路板與銅箔基板；衛星本體與地面接收設備規格不同。",
+            "en": "High-frequency, low-loss and environmentally robust boards and laminates; space and ground specifications differ."
+          },
+          "companies": [
+            {
+              "id": "2313",
+              "role": {
+                "zh": "供應低軌衛星與地面接收設備用的多層電路板",
+                "en": "Supplies multilayer boards for LEO satellites and ground receiving equipment"
+              },
+              "src": [
+                "a7"
+              ]
+            },
+            {
+              "id": "2367",
+              "role": {
+                "zh": "生產地面接收與衛星通訊設備用的高頻電路板",
+                "en": "Makes high-frequency boards for ground receiving and satellite communication equipment"
+              },
+              "src": [
+                "a8"
+              ]
+            },
+            {
+              "id": "6213",
+              "role": {
+                "zh": "供應低軌衛星應用的高頻銅箔基板材料",
+                "en": "Supplies copper-clad laminates for low Earth orbit satellite applications"
+              },
+              "src": [
+                "a9"
+              ]
+            },
+            {
+              "id": "2383",
+              "role": {
+                "zh": "供應銅箔基板材料，應用列有低軌衛星裝置",
+                "en": "Supplies laminate materials and lists LEO satellite devices among applications"
+              },
+              "src": [
+                "a10"
+              ]
+            },
+            {
+              "id": "4958",
+              "role": {
+                "zh": "電路板產品版圖列有衛星與接收器應用",
+                "en": "Lists satellite and receiver applications in its circuit board portfolio"
+              },
+              "src": [
+                "a11"
+              ]
+            },
+            {
+              "id": "2368",
+              "role": {
+                "zh": "製程能力圖表將低軌衛星列為電路板應用",
+                "en": "Shows LEO satellites as an application on its board process capability chart"
+              },
+              "src": [
+                "a12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "solar-cell",
+          "name": {
+            "zh": "太空太陽能電池",
+            "en": "Space solar cells"
+          },
+          "note": {
+            "zh": "衛星在軌道上的電力主要來自太陽能電池，需要耐輻射與劇烈溫差。",
+            "en": "Satellites draw most of their power from solar cells that must survive radiation and large temperature swings."
+          },
+          "companies": [
+            {
+              "id": "8086",
+              "role": {
+                "zh": "開發衛星與高空無人機用太陽能電池，預計量產",
+                "en": "Developing solar cells for satellites and high-altitude drones, with mass production planned"
+              },
+              "src": [
+                "a13"
+              ]
+            },
+            {
+              "id": "6443",
+              "role": {
+                "zh": "太陽能廠，美國衛星客戶產品仍在測試開發",
+                "en": "Solar maker whose product for a US satellite customer is still in testing and development"
+              },
+              "src": [
+                "a14"
+              ]
+            },
+            {
+              "id": "etspace",
+              "role": {
+                "zh": "開發衛星用三接面太陽能電池與電池板",
+                "en": "Develops triple-junction solar cells and panels for satellites"
+              },
+              "src": [
+                "a15"
+              ]
+            },
+            {
+              "id": "azurspace",
+              "role": {
+                "zh": "供應太空用多接面太陽能電池",
+                "en": "Supplies multi-junction solar cells for space"
+              },
+              "src": [
+                "a16"
+              ]
+            },
+            {
+              "id": "RKLB",
+              "role": {
+                "zh": "生產太空用太陽能電池與衛星太陽能板",
+                "en": "Produces space solar cells and satellite solar panels"
+              },
+              "src": [
+                "a17"
+              ]
+            },
+            {
+              "id": "spectrolab",
+              "role": {
+                "zh": "供應太空用太陽能電池與電池陣列產品",
+                "en": "Supplies space solar cells and solar array products"
+              },
+              "src": [
+                "a18"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "timing",
+          "name": {
+            "zh": "頻率元件",
+            "en": "Timing components"
+          },
+          "note": {
+            "zh": "石英振盪器提供穩定時脈，是通訊收發與定位的基準。",
+            "en": "Crystal oscillators provide the stable clock that radio links and positioning rely on."
+          },
+          "companies": [
+            {
+              "id": "3042",
+              "role": {
+                "zh": "供應石英頻率元件，應用含衛星通訊與定位",
+                "en": "Supplies crystal frequency devices for satellite communications and positioning"
+              },
+              "src": [
+                "a19",
+                "a20"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "assembly",
+          "name": {
+            "zh": "電路組裝代工",
+            "en": "Electronics assembly"
+          },
+          "note": {
+            "zh": "依客戶設計組裝電路板與模組。公開資料未指明下列產品用在衛星端或地面端。",
+            "en": "Contract assembly of boards and modules. Public material does not say whether the work below is for space or ground hardware."
+          },
+          "companies": [
+            {
+              "id": "4916",
+              "role": {
+                "zh": "提供電路板組裝代工，產品列有低軌衛星應用",
+                "en": "Contract electronics assembler that lists LEO satellites among product uses"
+              },
+              "src": [
+                "a21",
+                "a22"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "payload",
+      "name": {
+        "zh": "通訊酬載",
+        "en": "Communication payload"
+      },
+      "summary": {
+        "zh": "酬載是衛星上真正負責通訊的部分：天線收發訊號、射頻模組放大轉頻，衛星之間再以鏈路互傳資料。",
+        "en": "The payload does the actual communicating: antennas receive and send, RF modules amplify and convert, and links pass data between satellites."
+      },
+      "segments": [
+        {
+          "id": "phased-array",
+          "name": {
+            "zh": "相控陣列天線",
+            "en": "Phased-array antennas"
+          },
+          "note": {
+            "zh": "以電子方式改變波束方向，衛星高速移動時不必轉動天線就能對準地面。",
+            "en": "Beams are steered electronically, so a fast-moving satellite can point at the ground without moving the antenna."
+          },
+          "companies": [
+            {
+              "id": "cesiumastro",
+              "role": {
+                "zh": "開發 Ka 頻段相控陣列酬載與星上處理器",
+                "en": "Develops Ka-band phased-array payloads and onboard processors"
+              },
+              "src": [
+                "a23"
+              ]
+            },
+            {
+              "id": "6980",
+              "role": {
+                "zh": "展出搭載自製陣列天線的 8U 物聯網立方衛星",
+                "en": "Has shown an 8U IoT CubeSat carrying its own array antennas"
+              },
+              "src": [
+                "a5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "laser-link",
+          "name": {
+            "zh": "衛星間雷射鏈路",
+            "en": "Laser inter-satellite links"
+          },
+          "note": {
+            "zh": "衛星彼此用光束傳資料，可讓訊號在太空中接力，減少對沿途地面站的依賴。",
+            "en": "Satellites exchange data by light, relaying traffic in space and relying less on ground stations along the way."
+          },
+          "companies": [
+            {
+              "id": "SPCX",
+              "role": {
+                "zh": "星鏈衛星以雷射鏈路在太空中轉傳網路流量",
+                "en": "Starlink satellites reroute traffic in space over laser links"
+              },
+              "src": [
+                "a24"
+              ]
+            },
+            {
+              "id": "tesat",
+              "role": {
+                "zh": "供應光學衛星間鏈路終端給低軌星系",
+                "en": "Supplies optical inter-satellite link terminals for a LEO constellation"
+              },
+              "src": [
+                "a25"
+              ]
+            },
+            {
+              "id": "RKLB",
+              "role": {
+                "zh": "併購 Mynaric 後供應衛星雷射通訊終端",
+                "en": "Supplies satellite laser communication terminals after acquiring Mynaric"
+              },
+              "src": [
+                "a26"
+              ]
+            },
+            {
+              "id": "3491",
+              "role": {
+                "zh": "將衛星間光學鏈路列為低軌衛星業務範圍",
+                "en": "Lists optical inter-satellite links within its LEO satellite business"
+              },
+              "src": [
+                "a27"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transponder",
+          "name": {
+            "zh": "轉發與射頻模組",
+            "en": "Transponders and RF modules"
+          },
+          "note": {
+            "zh": "把收到的訊號濾波、放大、轉換頻率後再送出，是酬載的射頻骨幹。",
+            "en": "Filters, amplifies and frequency-converts received signals before sending them on: the RF backbone of a payload."
+          },
+          "companies": [
+            {
+              "id": "3491",
+              "role": {
+                "zh": "供應衛星酬載關鍵射頻元件，含手機直連應用",
+                "en": "Supplies key RF components for satellite payloads, including direct-to-phone links"
+              },
+              "src": [
+                "a28",
+                "a27"
+              ]
+            },
+            {
+              "id": "2324",
+              "role": {
+                "zh": "參與太空中心衛星計畫的酬載射頻模組開發",
+                "en": "Takes part in developing a payload RF module for a Taiwan Space Agency satellite project"
+              },
+              "src": [
+                "a29"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bus",
+      "name": {
+        "zh": "衛星本體",
+        "en": "Satellite bus"
+      },
+      "summary": {
+        "zh": "衛星本體提供酬載運作所需的電力、姿態控制、推進、結構與熱控，再由整星廠完成整合與測試。",
+        "en": "The bus gives the payload power, attitude control, propulsion, structure and thermal control; a system integrator assembles and tests the whole spacecraft."
+      },
+      "segments": [
+        {
+          "id": "power-system",
+          "name": {
+            "zh": "電力系統",
+            "en": "Power system"
+          },
+          "note": {
+            "zh": "太陽能板發電、電池儲能，再由電源電路分配；進入地球陰影時靠電池供電。",
+            "en": "Panels generate, batteries store and electronics distribute power; batteries carry the satellite through Earth’s shadow."
+          },
+          "companies": [
+            {
+              "id": "litron",
+              "role": {
+                "zh": "參與開發衛星太陽能模組，已搭載福衛八號",
+                "en": "Co-developed a satellite solar module that has flown on FORMOSAT-8"
+              },
+              "src": [
+                "a30"
+              ]
+            },
+            {
+              "id": "liscotech",
+              "role": {
+                "zh": "開發立方衛星與微衛星用電力系統及機載電腦",
+                "en": "Develops electric power systems and onboard computers for CubeSats and microsatellites"
+              },
+              "src": [
+                "a31"
+              ]
+            },
+            {
+              "id": "MOG.A",
+              "role": {
+                "zh": "供應衛星電力系統、航電與衛星平台",
+                "en": "Supplies spacecraft power systems, avionics and satellite buses"
+              },
+              "src": [
+                "a32"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attitude-propulsion",
+          "name": {
+            "zh": "姿態控制與推進",
+            "en": "Attitude control and propulsion"
+          },
+          "note": {
+            "zh": "反應輪與星象儀讓衛星指向正確方向，推進器用來調整軌道與任務末期離軌。",
+            "en": "Reaction wheels and star trackers keep the satellite pointed; thrusters adjust the orbit and lower it at end of life."
+          },
+          "companies": [
+            {
+              "id": "RKLB",
+              "role": {
+                "zh": "生產星象儀與反應輪等衛星姿態控制元件",
+                "en": "Makes star trackers, reaction wheels and other attitude control parts"
+              },
+              "src": [
+                "a33"
+              ]
+            },
+            {
+              "id": "MDA",
+              "role": {
+                "zh": "旗下 Blue Canyon 供應小衛星平台與姿控元件",
+                "en": "Its Blue Canyon unit supplies small satellite buses and attitude control parts"
+              },
+              "src": [
+                "a34"
+              ]
+            },
+            {
+              "id": "busek",
+              "role": {
+                "zh": "開發衛星用的電力推進器系統",
+                "en": "Develops electric thrusters for satellites"
+              },
+              "src": [
+                "a35"
+              ]
+            },
+            {
+              "id": "enpulsion",
+              "role": {
+                "zh": "量產供小型衛星使用的電推進模組",
+                "en": "Builds serial-production electric propulsion modules for small satellites"
+              },
+              "src": [
+                "a36"
+              ]
+            },
+            {
+              "id": "MOG.A",
+              "role": {
+                "zh": "供應太空船推進系統與流體控制元件",
+                "en": "Supplies spacecraft propulsion and fluid control components"
+              },
+              "src": [
+                "a32"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "structure",
+          "name": {
+            "zh": "結構與熱控",
+            "en": "Structure and thermal control"
+          },
+          "note": {
+            "zh": "承受發射時的震動，並在日照與陰影的溫差中維持設備溫度。",
+            "en": "Survives launch vibration and keeps equipment within temperature limits through sunlight and shadow."
+          },
+          "companies": [
+            {
+              "id": "2634",
+              "role": {
+                "zh": "參與福衛主結構與低軌通訊衛星結構生產",
+                "en": "Works on FORMOSAT main structures and structure production for a LEO communications satellite"
+              },
+              "src": [
+                "a37"
+              ]
+            },
+            {
+              "id": "3178",
+              "role": {
+                "zh": "以航太規格開發衛星系統的關鍵零組件",
+                "en": "Develops aerospace-grade key components for satellite systems"
+              },
+              "src": [
+                "a38"
+              ]
+            },
+            {
+              "id": "MOG.A",
+              "role": {
+                "zh": "供應太空船結構件與隔震產品",
+                "en": "Supplies spacecraft structures and vibration isolation products"
+              },
+              "src": [
+                "a32"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "integration",
+          "name": {
+            "zh": "整星系統整合",
+            "en": "Spacecraft integration"
+          },
+          "note": {
+            "zh": "把酬載與本體組成完整衛星並做環境測試；大型星系需要連續量產能力。",
+            "en": "Joins payload and bus into a complete satellite and runs environmental tests; large constellations need series production."
+          },
+          "companies": [
+            {
+              "id": "AIR.PA",
+              "role": {
+                "zh": "在土魯斯製造 OneWeb 後續批次低軌衛星",
+                "en": "Builds further OneWeb LEO satellites in Toulouse"
+              },
+              "src": [
+                "a39"
+              ]
+            },
+            {
+              "id": "MDA",
+              "role": {
+                "zh": "擔任 Telesat Lightspeed 衛星的主承包商",
+                "en": "Prime contractor for the Telesat Lightspeed satellites"
+              },
+              "src": [
+                "a40"
+              ]
+            },
+            {
+              "id": "SPCX",
+              "role": {
+                "zh": "自行設計製造星鏈衛星，採垂直整合",
+                "en": "Designs and builds Starlink satellites in a vertically integrated operation"
+              },
+              "src": [
+                "a24"
+              ]
+            },
+            {
+              "id": "AMZN",
+              "role": {
+                "zh": "自建衛星工廠量產 Amazon Leo 衛星",
+                "en": "Mass-produces Amazon Leo satellites in its own factory"
+              },
+              "src": [
+                "a41"
+              ]
+            },
+            {
+              "id": "tasa",
+              "role": {
+                "zh": "推動 B5G 低軌通訊衛星計畫與自主研製",
+                "en": "Runs Taiwan’s B5G LEO communications satellite program"
+              },
+              "src": [
+                "a42"
+              ]
+            },
+            {
+              "id": "2317",
+              "role": {
+                "zh": "發射二代珍珠號雙衛星，做星間通訊實驗",
+                "en": "Launched twin second-generation PEARL satellites for inter-satellite link experiments"
+              },
+              "src": [
+                "a43"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "name": {
+        "zh": "發射",
+        "en": "Launch"
+      },
+      "summary": {
+        "zh": "火箭把衛星送進軌道。低軌星系需要大量衛星分批上去，發射頻率與每次載運量直接影響部署速度。",
+        "en": "Rockets put satellites into orbit. A LEO constellation needs many of them in batches, so launch cadence and capacity shape deployment speed."
+      },
+      "segments": [
+        {
+          "id": "launch-vehicle",
+          "name": {
+            "zh": "運載火箭",
+            "en": "Launch vehicles"
+          },
+          "note": {
+            "zh": "火箭的設計與製造。下列包含已在服役、開發中與次軌道試射等不同階段。",
+            "en": "Rocket design and manufacture. The entries range from vehicles in service to ones in development or suborbital testing."
+          },
+          "companies": [
+            {
+              "id": "SPCX",
+              "role": {
+                "zh": "製造獵鷹 9 號，用來密集部署星鏈衛星",
+                "en": "Builds Falcon 9 and flies it frequently to deploy Starlink"
+              },
+              "src": [
+                "a24"
+              ]
+            },
+            {
+              "id": "RKLB",
+              "role": {
+                "zh": "製造 Electron 小型運載火箭",
+                "en": "Builds the Electron small launch vehicle"
+              },
+              "src": [
+                "a44"
+              ]
+            },
+            {
+              "id": "blueorigin",
+              "role": {
+                "zh": "製造 New Glenn 火箭，承接星系發射合約",
+                "en": "Builds New Glenn and holds constellation launch contracts"
+              },
+              "src": [
+                "a45"
+              ]
+            },
+            {
+              "id": "ula",
+              "role": {
+                "zh": "以 Vulcan 火箭承接 Amazon Leo 發射任務",
+                "en": "Launches Amazon Leo satellites on its Vulcan rocket"
+              },
+              "src": [
+                "a46"
+              ]
+            },
+            {
+              "id": "relativity",
+              "role": {
+                "zh": "開發可重複使用的 Terran R 運載火箭",
+                "en": "Developing the reusable Terran R launch vehicle"
+              },
+              "src": [
+                "a47"
+              ]
+            },
+            {
+              "id": "2634",
+              "role": {
+                "zh": "參與火箭複合材料件的手工積層製作",
+                "en": "Does hand lay-up work on composite parts for rockets"
+              },
+              "src": [
+                "a37"
+              ]
+            },
+            {
+              "id": "tispace",
+              "role": {
+                "zh": "澳洲子公司試射次軌道混合火箭，尚未入軌",
+                "en": "Its Australian unit test-flew a suborbital hybrid rocket; no orbital flight yet"
+              },
+              "src": [
+                "a48"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "launch-service",
+          "name": {
+            "zh": "發射服務與衛星部署",
+            "en": "Launch services and deployment"
+          },
+          "note": {
+            "zh": "代客安排搭載、整合分離機構並把衛星送到指定軌道。",
+            "en": "Arranging rides, integrating separation hardware and delivering satellites to their intended orbits."
+          },
+          "companies": [
+            {
+              "id": "SPCX",
+              "role": {
+                "zh": "以獵鷹 9 號提供發射服務，曾載運臺灣衛星",
+                "en": "Sells Falcon 9 launches and has carried satellites from Taiwan"
+              },
+              "src": [
+                "a43"
+              ]
+            },
+            {
+              "id": "arianespace",
+              "role": {
+                "zh": "提供 Ariane 6 發射服務，承接低軌星系合約",
+                "en": "Provides Ariane 6 launch services, including for a LEO constellation"
+              },
+              "src": [
+                "a49"
+              ]
+            },
+            {
+              "id": "exolaunch",
+              "role": {
+                "zh": "提供衛星發射服務、整合與分離部署作業",
+                "en": "Provides satellite launch, integration and deployment services"
+              },
+              "src": [
+                "a50"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ground",
+      "name": {
+        "zh": "地面設備",
+        "en": "Ground equipment"
+      },
+      "summary": {
+        "zh": "地面端分成使用者終端與連接網際網路的地面站（閘道），兩者都要能追蹤快速移動的衛星。",
+        "en": "The ground side splits into user terminals and gateway stations linked to the internet; both have to track fast-moving satellites."
+      },
+      "segments": [
+        {
+          "id": "user-terminal",
+          "name": {
+            "zh": "使用者終端與晶片",
+            "en": "User terminals and chips"
+          },
+          "note": {
+            "zh": "使用者手上的收發設備，以及讓手機、物聯網裝置直接連衛星的晶片。",
+            "en": "Equipment on the customer side, plus chips that let phones and IoT devices connect to satellites directly."
+          },
+          "companies": [
+            {
+              "id": "6285",
+              "role": {
+                "zh": "開發低軌衛星寬頻使用者終端與終端天線",
+                "en": "Develops LEO broadband user terminals and their antennas"
+              },
+              "src": [
+                "a51",
+                "a52"
+              ]
+            },
+            {
+              "id": "2324",
+              "role": {
+                "zh": "投入衛星地面終端技術並進行系統測試",
+                "en": "Works on satellite ground terminal technology and system testing"
+              },
+              "src": [
+                "a53"
+              ]
+            },
+            {
+              "id": "6928",
+              "role": {
+                "zh": "供應行動衛星通訊等衛星地面使用者終端",
+                "en": "Supplies ground user terminals including mobile satellite communication units"
+              },
+              "src": [
+                "a54",
+                "a55"
+              ]
+            },
+            {
+              "id": "4906",
+              "role": {
+                "zh": "開發相位陣列天線模組與衛星使用者終端",
+                "en": "Develops phased-array antenna modules and satellite user terminals"
+              },
+              "src": [
+                "a56"
+              ]
+            },
+            {
+              "id": "3138",
+              "role": {
+                "zh": "開發低軌與多軌衛星使用者終端及陣列天線",
+                "en": "Develops LEO and multi-orbit user terminals and array antennas"
+              },
+              "src": [
+                "a57"
+              ]
+            },
+            {
+              "id": "2454",
+              "role": {
+                "zh": "開發衛星直連晶片技術，完成低軌連線展示",
+                "en": "Develops direct-to-satellite chip technology and has demonstrated a LEO link"
+              },
+              "src": [
+                "a58"
+              ]
+            },
+            {
+              "id": "2485",
+              "role": {
+                "zh": "供應 5G NTN 衛星物聯網閘道器等地面設備",
+                "en": "Supplies ground equipment such as a 5G NTN satellite IoT gateway"
+              },
+              "src": [
+                "a59"
+              ]
+            },
+            {
+              "id": "189300.KQ",
+              "role": {
+                "zh": "供應低軌衛星用平板、碟型與背負式終端",
+                "en": "Supplies flat-panel, parabolic and manpack terminals for LEO service"
+              },
+              "src": [
+                "a60"
+              ]
+            },
+            {
+              "id": "kymeta",
+              "role": {
+                "zh": "供應可在低軌與高軌網路間切換的平板終端",
+                "en": "Supplies flat-panel terminals that switch between LEO and GEO networks"
+              },
+              "src": [
+                "a61"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gateway",
+          "name": {
+            "zh": "地面站（閘道）",
+            "en": "Gateway stations"
+          },
+          "note": {
+            "zh": "大型天線與射頻設備組成的地面站，把衛星流量接到地面網路。",
+            "en": "Stations with large antennas and RF equipment that connect satellite traffic to terrestrial networks."
+          },
+          "companies": [
+            {
+              "id": "3491",
+              "role": {
+                "zh": "供應衛星地面站使用的毫米波通訊元件",
+                "en": "Supplies millimeter-wave communication components for satellite ground stations"
+              },
+              "src": [
+                "a28",
+                "a27"
+              ]
+            },
+            {
+              "id": "6442",
+              "role": {
+                "zh": "供應地面站用射頻連接器與射頻光纖傳輸元件",
+                "en": "Supplies RF connectors and RF-over-fiber parts for ground stations"
+              },
+              "src": [
+                "a62"
+              ]
+            },
+            {
+              "id": "4909",
+              "role": {
+                "zh": "供應低軌衛星地面站使用的天線產品",
+                "en": "Supplies antenna products for LEO satellite ground stations"
+              },
+              "src": [
+                "a63"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "antenna-rf",
+          "name": {
+            "zh": "天線與射頻前端",
+            "en": "Antennas and RF front ends"
+          },
+          "note": {
+            "zh": "地面端的陣列天線、升降頻器與收發模組。",
+            "en": "Array antennas, up/down converters and transmit-receive modules on the ground side."
+          },
+          "companies": [
+            {
+              "id": "3138",
+              "role": {
+                "zh": "設計衛星陣列天線與 Ku 頻段升降頻電路",
+                "en": "Designs satellite array antennas and Ku-band up/down conversion circuits"
+              },
+              "src": [
+                "a64"
+              ]
+            },
+            {
+              "id": "7812",
+              "role": {
+                "zh": "以相控陣列模組組成 Ku 頻段衛星通訊終端",
+                "en": "Builds Ku-band satellite terminals from its phased-array modules"
+              },
+              "src": [
+                "a65"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operator",
+      "name": {
+        "zh": "營運與服務",
+        "en": "Operators and services"
+      },
+      "summary": {
+        "zh": "星系業者擁有並操作衛星，電信業者把衛星服務帶給使用者。衛星數量與開通時程變動快，請以資料日期為準。",
+        "en": "Constellation owners run the satellites and telecom firms bring the service to users. Counts and launch dates change quickly, so note the source dates."
+      },
+      "segments": [
+        {
+          "id": "constellation",
+          "name": {
+            "zh": "衛星星系業者",
+            "en": "Constellation operators"
+          },
+          "note": {
+            "zh": "自行擁有衛星群的公司；有些提供寬頻，有些做手機直連或窄頻通訊。",
+            "en": "Companies that own satellite fleets, offering broadband, direct-to-phone or narrowband services."
+          },
+          "companies": [
+            {
+              "id": "SPCX",
+              "role": {
+                "zh": "營運星鏈低軌星系，提供寬頻與手機直連",
+                "en": "Runs the Starlink constellation for broadband and direct-to-cell service"
+              },
+              "src": [
+                "a24"
+              ]
+            },
+            {
+              "id": "AMZN",
+              "role": {
+                "zh": "部署 Amazon Leo 低軌寬頻衛星星系",
+                "en": "Deploying the Amazon Leo broadband constellation"
+              },
+              "src": [
+                "a66"
+              ]
+            },
+            {
+              "id": "ETL.PA",
+              "role": {
+                "zh": "營運 OneWeb 低軌星系並訂購後續衛星",
+                "en": "Operates the OneWeb constellation and has ordered follow-on satellites"
+              },
+              "src": [
+                "a39"
+              ]
+            },
+            {
+              "id": "TSAT",
+              "role": {
+                "zh": "建置 Lightspeed 低軌星系，規劃 198 顆衛星",
+                "en": "Building the Lightspeed LEO constellation, planned at 198 satellites"
+              },
+              "src": [
+                "a67"
+              ]
+            },
+            {
+              "id": "ASTS",
+              "role": {
+                "zh": "建置讓一般手機直連的衛星寬頻網路",
+                "en": "Building a satellite broadband network for ordinary mobile phones"
+              },
+              "src": [
+                "a68"
+              ]
+            },
+            {
+              "id": "IRDM",
+              "role": {
+                "zh": "營運衛星間互連、涵蓋兩極的低軌通訊網",
+                "en": "Operates a cross-linked LEO network with pole-to-pole coverage"
+              },
+              "src": [
+                "a69"
+              ]
+            },
+            {
+              "id": "GSAT",
+              "role": {
+                "zh": "營運低軌衛星網路，提供衛星物聯網與追蹤服務",
+                "en": "Operates a LEO satellite network with satellite IoT and tracking services"
+              },
+              "src": [
+                "a70"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "telecom-service",
+          "name": {
+            "zh": "電信與代理服務",
+            "en": "Telecom and resale services"
+          },
+          "note": {
+            "zh": "臺灣電信業者與國際星系合作，提供備援、海事、偏鄉與手機直連等服務。",
+            "en": "Taiwanese telecoms partner with international constellations for backup, maritime, remote-area and direct-to-phone services."
+          },
+          "companies": [
+            {
+              "id": "2412",
+              "role": {
+                "zh": "代理多軌衛星服務，含 OneWeb 低軌衛星",
+                "en": "Offers multi-orbit satellite services, including OneWeb LEO"
+              },
+              "src": [
+                "a71",
+                "a72"
+              ]
+            },
+            {
+              "id": "3045",
+              "role": {
+                "zh": "與 AST SpaceMobile 簽備忘錄推手機直連",
+                "en": "Signed an MOU with AST SpaceMobile on direct-to-phone service"
+              },
+              "src": [
+                "a71"
+              ]
+            },
+            {
+              "id": "4904",
+              "role": {
+                "zh": "授權經銷 Amazon Leo，並布局手機直連",
+                "en": "Authorized Amazon Leo reseller that is also pursuing direct-to-phone service"
+              },
+              "src": [
+                "a73",
+                "a71"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "observe": [
+    {
+      "title": {
+        "zh": "Amazon Leo 在軌衛星數",
+        "en": "Amazon Leo satellites in orbit"
+      },
+      "text": {
+        "zh": "Amazon 的任務更新頁於 2026-12-19 標示在軌衛星超過 450 顆。可定期回看數字與新增的發射批次。",
+        "en": "Amazon’s mission update page showed more than 450 satellites in orbit on 2026-12-19. Revisit it for the count and new launches."
+      },
+      "src": [
+        "a66"
+      ]
+    },
+    {
+      "title": {
+        "zh": "亞馬遜併購 Globalstar 的進度",
+        "en": "Amazon’s acquisition of Globalstar"
+      },
+      "text": {
+        "zh": "雙方於 2026-04-14 公布併購協議，公告稱預計 2027 年完成，仍須主管機關核准等條件。",
+        "en": "The agreement announced on 2026-04-14 was expected to close in 2027, subject to conditions including regulatory approval."
+      },
+      "src": [
+        "a74"
+      ]
+    },
+    {
+      "title": {
+        "zh": "臺灣 B5G 低軌通訊衛星時程",
+        "en": "Timeline of Taiwan’s B5G LEO satellites"
+      },
+      "text": {
+        "zh": "中央社 2026-11-05 報導，太空中心第一顆 1A 衛星預計 2028 年發射。可追蹤時程是否調整。",
+        "en": "As reported on 2026-11-05, the first satellite, 1A, was planned for launch in 2028. Watch for schedule changes."
+      },
+      "src": [
+        "a42"
+      ]
+    },
+    {
+      "title": {
+        "zh": "中華電信專屬衛星與衛星簽約額",
+        "en": "Chunghwa Telecom’s satellite and contracts"
+      },
+      "text": {
+        "zh": "公司稱規劃中的專屬衛星預計 2027 年下半年營運（2026-11-10 報導）；法說簡報列 2026 年前三季衛星相關簽約逾新臺幣 2.5 億元。該衛星並非低軌衛星。",
+        "en": "The company expects its dedicated satellite in service in 2027 H2 (reported 2026-11-10) and reported over NT$250 million in satellite-related contracts for Q1–Q3 2026. That satellite is not in LEO."
+      },
+      "src": [
+        "a71",
+        "a72"
+      ]
+    },
+    {
+      "title": {
+        "zh": "台廠揭露的低軌衛星營收占比",
+        "en": "LEO revenue shares disclosed by Taiwanese firms"
+      },
+      "text": {
+        "zh": "燿華法說簡報（2026-12-23）列低軌衛星占產品銷售比重：2025 上半年 17%、2026 上半年 20%。各公司分類方式不同，不宜直接相比。",
+        "en": "Unitech’s presentation of 2026-12-23 put LEO at 17% of product sales in 2025 H1 and 20% in 2026 H1. Categories differ between firms."
+      },
+      "src": [
+        "a8"
+      ]
+    },
+    {
+      "title": {
+        "zh": "星鏈年度進展報告",
+        "en": "Starlink’s annual progress report"
+      },
+      "text": {
+        "zh": "2025 年版報告記載當年新增超過 460 萬名使用者，累計超過 900 萬。可逐年比較使用者與服務地區。",
+        "en": "The 2025 edition reports more than 4.6 million new customers that year and over 9 million in total. Compare it year by year."
+      },
+      "src": [
+        "a24"
+      ]
+    }
+  ],
+  "sources": {
+    "a1": {
+      "title": "穩懋（3105）法人說明會簡報（2026-11-02）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/310520261102M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a2": {
+      "title": "IET-KY（4971）法人說明會簡報（2026-11-12）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/497120261112M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a3": {
+      "title": "STMicroelectronics and SpaceX celebrate a decade-long partnership",
+      "publisher": "STMicroelectronics",
+      "url": "https://newsroom.st.com/media-center/press-item.html/t4741.html",
+      "checked": "2026-12-27"
+    },
+    "a4": {
+      "title": "Company Profile: 5222 Transcom",
+      "publisher": "臺灣證券交易所",
+      "url": "https://www.twse.com.tw/pdf/en/5222_en.pdf",
+      "checked": "2026-12-27"
+    },
+    "a5": {
+      "title": "台廠低軌衛星地面設備與衛星端產品赴美參展",
+      "publisher": "聯合新聞網（經濟日報）",
+      "url": "https://udn.com/news/story/7240/9404456",
+      "checked": "2026-12-27"
+    },
+    "a6": {
+      "title": "矽格（6257）法人說明會簡報（2026-10-06）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/625720261006M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a7": {
+      "title": "華通（2313）法人說明會簡報（2026-11-27）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/231320261127M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a8": {
+      "title": "燿華（2367）法人說明會簡報（2026-12-23）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/236720261223M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a9": {
+      "title": "聯茂（6213）法人說明會簡報（2026-11-17）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/621320261117M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a10": {
+      "title": "Applications: Infrastructure",
+      "publisher": "Elite Material Co. (EMC)",
+      "url": "https://www.emctw.com/en-global/applications/index/infrastructure",
+      "checked": "2026-12-27"
+    },
+    "a11": {
+      "title": "臻鼎-KY（4958）法人說明會簡報（2026-12-08）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/495820261208M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a12": {
+      "title": "金像電（2368）法人說明會簡報（2026-11-12）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/236820261112M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a13": {
+      "title": "宏捷科（8086）法人說明會簡報（2026-11-30）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/808620261130M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a14": {
+      "title": "元晶（6443）法人說明會簡報（2026-12-23）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/644320261223M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a15": {
+      "title": "電子産業の強みを宇宙へ 台湾が進めるスペーステック支援（2026-12-01）",
+      "publisher": "EE Times Japan",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/01/news069.html",
+      "checked": "2026-12-27"
+    },
+    "a16": {
+      "title": "AZUR SPACE: space solar cells",
+      "publisher": "AZUR SPACE Solar Power",
+      "url": "https://www.azurspace.com/",
+      "checked": "2026-12-27"
+    },
+    "a17": {
+      "title": "Space Solar",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/space-systems/solar/",
+      "checked": "2026-12-27"
+    },
+    "a18": {
+      "title": "Spectrolab Photovoltaics",
+      "publisher": "Spectrolab",
+      "url": "https://www.spectrolab.com/",
+      "checked": "2026-12-27"
+    },
+    "a19": {
+      "title": "TCXO 溫度補償晶體振盪器",
+      "publisher": "台灣晶技",
+      "url": "https://www.txccorp.com/product/crystal-oscillators/tcxo/",
+      "checked": "2026-12-27"
+    },
+    "a20": {
+      "title": "晶技（3042）法人說明會簡報（2026-11-23）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/304220261123M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a21": {
+      "title": "Company Profile: 4916 Parpro",
+      "publisher": "臺灣證券交易所",
+      "url": "https://www.twse.com.tw/pdf/en/4916_en.pdf",
+      "checked": "2026-12-27"
+    },
+    "a22": {
+      "title": "事欣科（4916）法人說明會簡報（2026-04-15）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/491620260415M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a23": {
+      "title": "CesiumAstro: space communications systems",
+      "publisher": "CesiumAstro",
+      "url": "https://www.cesiumastro.com/",
+      "checked": "2026-12-27"
+    },
+    "a24": {
+      "title": "Starlink Progress Report 2025",
+      "publisher": "SpaceX",
+      "url": "https://starlink.com/public-files/starlinkProgressReport_2025.pdf",
+      "checked": "2026-12-27"
+    },
+    "a25": {
+      "title": "Tesat selected by MDA Space for optical inter-satellite links（2024-06-11）",
+      "publisher": "SatNews",
+      "url": "https://satnews.com/2024/06/11/tesat-selected-by-mda-space-for-optical-inter-satellite-links/",
+      "checked": "2026-12-27"
+    },
+    "a26": {
+      "title": "Rocket Lab Completes Mynaric Acquisition",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-completes-mynaric-acquisition-adding-laser-optical-communications-to-growing-space-systems-portfolio/",
+      "checked": "2026-12-27"
+    },
+    "a27": {
+      "title": "昇達科（3491）法人說明會簡報（2026-12-03）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/349120261203M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a28": {
+      "title": "關於昇達科技",
+      "publisher": "昇達科技",
+      "url": "https://www.umt-tw.com/tw/about.php",
+      "checked": "2026-12-27"
+    },
+    "a29": {
+      "title": "仁寶參與太空中心計畫 打造衛星通訊酬載關鍵模組（2026-03-20）",
+      "publisher": "MoneyDJ（Yahoo 股市轉載）",
+      "url": "https://tw.stock.yahoo.com/news/%E4%BB%81%E5%AF%B6%E5%8F%83%E8%88%87%E5%A4%AA%E7%A9%BA%E4%B8%AD%E5%BF%83%E8%A8%88%E7%95%AB-%E6%89%93%E9%80%A0%E8%A1%9B%E6%98%9F%E9%80%9A%E8%A8%8A%E9%85%AC%E8%BC%89%E9%97%9C%E9%8D%B5%E6%A8%A1%E7%B5%84-075300796.html",
+      "checked": "2026-12-27"
+    },
+    "a30": {
+      "title": "衛星太陽能模組成功搭載福衛八號（2026-07-28）",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/5639/9654043",
+      "checked": "2026-12-27"
+    },
+    "a31": {
+      "title": "Liscotech: aerospace products",
+      "publisher": "Liscotech System",
+      "url": "https://www.liscotech.com/",
+      "checked": "2026-12-27"
+    },
+    "a32": {
+      "title": "Space",
+      "publisher": "Moog",
+      "url": "https://www.moog.com/markets/space.html",
+      "checked": "2026-12-27"
+    },
+    "a33": {
+      "title": "Star Trackers and Reaction Wheels",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/space-systems/satellite-components/",
+      "checked": "2026-12-27"
+    },
+    "a34": {
+      "title": "MDA Space USA completes acquisition of Blue Canyon Technologies",
+      "publisher": "Blue Canyon Technologies",
+      "url": "https://bluecanyontech.com/",
+      "checked": "2026-12-27"
+    },
+    "a35": {
+      "title": "Busek: space propulsion systems",
+      "publisher": "Busek",
+      "url": "https://www.busek.com/",
+      "checked": "2026-12-27"
+    },
+    "a36": {
+      "title": "Enpulsion: propulsion systems",
+      "publisher": "Enpulsion",
+      "url": "https://www.enpulsion.com/",
+      "checked": "2026-12-27"
+    },
+    "a37": {
+      "title": "太空領域業務",
+      "publisher": "漢翔航空工業",
+      "url": "https://www.aidc.com.tw/tw/service/technology/space",
+      "checked": "2026-12-27"
+    },
+    "a38": {
+      "title": "公準（3178）法人說明會簡報（2026-12-10）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/317820261210M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a39": {
+      "title": "Eutelsat orders further 340 OneWeb satellites from Airbus（2026-01-12）",
+      "publisher": "Airbus",
+      "url": "https://mediaassets.airbus.com/pm_38_778_778422-xatkchgxc7.pdf",
+      "checked": "2026-12-27"
+    },
+    "a40": {
+      "title": "Satellite Systems",
+      "publisher": "MDA Space",
+      "url": "https://www.mda.space/en/satellite-systems",
+      "checked": "2026-12-27"
+    },
+    "a41": {
+      "title": "Amazon Leo satellite factory expansion（2026-12-02）",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue",
+      "checked": "2026-12-27"
+    },
+    "a42": {
+      "title": "衛星通訊攸關國安 業者盼太空中心升格太空署（2026-11-05）",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202611050226.aspx",
+      "checked": "2026-12-27"
+    },
+    "a43": {
+      "title": "鴻海：二代低軌衛星珍珠號升空 啟動衛星間通訊實驗（2026-05-03）",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202605030188.aspx",
+      "checked": "2026-12-27"
+    },
+    "a44": {
+      "title": "Electron launch vehicle",
+      "publisher": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/launch/electron/",
+      "checked": "2026-12-27"
+    },
+    "a45": {
+      "title": "Amazon Leo signs launch deal with Blue Origin（2026-12-03）",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+      "checked": "2026-12-27"
+    },
+    "a46": {
+      "title": "Amazon Leo satellites launch on Vulcan（2026-11-09）",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-vulcan-satellites-launch",
+      "checked": "2026-12-27"
+    },
+    "a47": {
+      "title": "Amazon Leo and Relativity Space sign Terran R launch deal",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches",
+      "checked": "2026-12-27"
+    },
+    "a48": {
+      "title": "Rocket produced by Taiwanese company reaches about 80 km（2025-11-27）",
+      "publisher": "Focus Taiwan（中央社）",
+      "url": "https://focustaiwan.tw/photos/20251127ENP0001m",
+      "checked": "2026-12-27"
+    },
+    "a49": {
+      "title": "Amazon Leo adds 6 new Arianespace launches（2026-09-10）",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-arianespace-new-launches",
+      "checked": "2026-12-27"
+    },
+    "a50": {
+      "title": "Exolaunch: launch and deployment services",
+      "publisher": "Exolaunch",
+      "url": "https://exolaunch.com/",
+      "checked": "2026-12-27"
+    },
+    "a51": {
+      "title": "WNC 2024 Annual Report",
+      "publisher": "Wistron NeWeb Corporation",
+      "url": "https://www.wnc.com.tw/uploads/files/shares/annual-reports/2024_WNC_Annual_Report_EN.pdf",
+      "checked": "2026-12-27"
+    },
+    "a52": {
+      "title": "啟碁（6285）法人說明會簡報（2026-11-04）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/628520261104M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a53": {
+      "title": "攻全球衛星舞台 仁寶西研發（衛星地面終端系統測試）",
+      "publisher": "仁寶電腦",
+      "url": "https://www.compal.com/en-us/media/311/qiang-gong-quan-qiu-wei-xing-wu-tai-ren-bao-xi-yan",
+      "checked": "2026-12-27"
+    },
+    "a54": {
+      "title": "Satellite Communication",
+      "publisher": "Ubiqconn Technology",
+      "url": "https://www.ubiqconn.com/en/applications/satellite-communication",
+      "checked": "2026-12-27"
+    },
+    "a55": {
+      "title": "攸泰科技（6928）法人說明會簡報（2026-12-10）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/692820261210M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a56": {
+      "title": "正文（4906）法人說明會簡報（2026-12-10）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/490620261210M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a57": {
+      "title": "耀登（3138）法人說明會簡報（2026-04-08）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/313820260408M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a58": {
+      "title": "MediaTek demonstrates live NR-NTN LEO satellite connection（2026-05-29）",
+      "publisher": "MediaTek",
+      "url": "https://www.mediatek.com/tek-talk-blogs/mediatek-demonstrates-live-nr-ntn-leo-satellite-connection-at-wireless-japan-2026",
+      "checked": "2026-12-27"
+    },
+    "a59": {
+      "title": "Satellite / Terrestrial products",
+      "publisher": "兆赫電子",
+      "url": "https://www.zinwell.com.tw/products/satellite-terrestrial",
+      "checked": "2026-12-27"
+    },
+    "a60": {
+      "title": "Intellian: satellite user terminals",
+      "publisher": "Intellian Technologies",
+      "url": "https://intelliantech.com/en/",
+      "checked": "2026-12-27"
+    },
+    "a61": {
+      "title": "Kymeta flat-panel satellite terminals",
+      "publisher": "Kymeta",
+      "url": "https://www.kymetacorp.com/",
+      "checked": "2026-12-27"
+    },
+    "a62": {
+      "title": "Satellite Communication",
+      "publisher": "光聖（EZconn）",
+      "url": "https://www.ezconn.com/en/application/Satellite_Communication",
+      "checked": "2026-12-27"
+    },
+    "a63": {
+      "title": "新復興（4909）法人說明會簡報（2026-12-17）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/490920261217M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a64": {
+      "title": "低軌道衛星地面站",
+      "publisher": "耀登科技",
+      "url": "https://www.auden.com.tw/products-and-services/mmwave/product-description/mmwave/low-earth-orbit-satellites/",
+      "checked": "2026-12-27"
+    },
+    "a65": {
+      "title": "稜研科技（7812）法人說明會簡報（2026-12-21）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/781220261221M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a66": {
+      "title": "Amazon Leo mission updates（2026-12-19 更新）",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+      "checked": "2026-12-27"
+    },
+    "a67": {
+      "title": "Telesat Lightspeed LEO satellites",
+      "publisher": "Telesat",
+      "url": "https://www.telesat.com/leo-satellites/",
+      "checked": "2026-12-27"
+    },
+    "a68": {
+      "title": "SpaceMobile Network",
+      "publisher": "AST SpaceMobile",
+      "url": "https://ast-science.com/spacemobile-network/",
+      "checked": "2026-12-27"
+    },
+    "a69": {
+      "title": "Network",
+      "publisher": "Iridium",
+      "url": "https://www.iridium.com/network/",
+      "checked": "2026-12-27"
+    },
+    "a70": {
+      "title": "About Globalstar",
+      "publisher": "Globalstar",
+      "url": "https://www.globalstar.com/en-us/about",
+      "checked": "2026-12-27"
+    },
+    "a71": {
+      "title": "電信三雄搶攻太空商機 多軌衛星手機直連布局升溫（2026-11-10）",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202611100239.aspx",
+      "checked": "2026-12-27"
+    },
+    "a72": {
+      "title": "中華電（2412）法人說明會簡報（2026-11-12）",
+      "publisher": "公開資訊觀測站",
+      "url": "https://mopsov.twse.com.tw/nas/STR/241220261112M001.pdf",
+      "checked": "2026-12-27"
+    },
+    "a73": {
+      "title": "遠傳成為 Amazon Leo 授權經銷商（2026-05-20）",
+      "publisher": "iThome",
+      "url": "https://www.ithome.com.tw/news/175966",
+      "checked": "2026-12-27"
+    },
+    "a74": {
+      "title": "Amazon to acquire Globalstar and expand Amazon Leo satellite network（2026-04-14）",
+      "publisher": "Amazon",
+      "url": "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network",
+      "checked": "2026-12-27"
+    }
+  }
+}

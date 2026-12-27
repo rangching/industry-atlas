@@ -10,4 +10,7 @@ export const VISUALS: Record<string, PavilionVisual> = {
   quantum: { machine: () => import('./quantum/Machine'), campus: () => import('./quantum/Campus'), lab: () => import('./quantum/Lab') },
   defense: { machine: () => import('./defense/Machine'), campus: () => import('./defense/Campus'), lab: () => import('./defense/Lab') },
   biomedical: { machine: () => import('./biomedical/Machine'), campus: () => import('./biomedical/Campus'), lab: () => import('./biomedical/Lab') },
+  'drone': { machine: () => import('./drone/Machine'), campus: () => import('./drone/Campus'), lab: () => import('./drone/Lab') },
+  'humanoid-robot': { machine: () => import('./humanoid-robot/Machine'), campus: () => import('./humanoid-robot/Campus'), lab: () => import('./humanoid-robot/Lab') },
+  'leo-satellite': { machine: () => import('./leo-satellite/Machine'), campus: () => import('./leo-satellite/Campus'), lab: () => import('./leo-satellite/Lab') },
 }
