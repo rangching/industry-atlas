@@ -13,9 +13,11 @@ import { Screen, Sign, Swarm, range, rnd, text, trend } from './shared'
 const H = 3.1, D = 7.2, HALF = Math.PI / 2
 const grid = (nx: number, nz: number, dx: number, dz: number, y: number, x0 = 0, z0 = 0): V3[] => range(nx * nz).map(i => [x0 + (i % nx - (nx - 1) / 2) * dx, y, z0 + (Math.floor(i / nx) - (nz - 1) / 2) * dz])
 
+/** 各場景的零件；進入一個場景後，別棟的招牌先收起來，免得前排招牌擋住畫面 */
+const OWN: Record<number, string[]> = { 1: ['screening-lab', 'clinical-ward'], 2: ['bioreactor-hall', 'chromatography', 'fill-line'], 3: ['mri-room', 'implant-machining'], 4: ['cell-cleanroom', 'cryo-storage'], 5: ['or-room', 'data-center'] }
 /** 掀開屋頂的建築：地板、後牆與左牆，剖開的邊緣漆紅；點招牌會進入第一個零件 */
 function Building({ p, w, n, zh, en, go, splits, children }: { p: V3; w: number; n: number; zh: string; en: string; go: string; splits: number[]; children: ReactNode }) {
-  const e = .012
+  const e = .012, sign = useStage(s => s.part == null || OWN[n].includes(s.part))
   return <group position={p}><group raycast={() => null}>
     <Slab a={[w, .24, D]} p={[0, .12, 0]} grid={.6} /><Box a={[w, .24, e]} p={[0, .12, D / 2 + e / 2]} m="cut" /><Box a={[e, .24, D]} p={[w / 2 + e / 2, .12, 0]} m="cut" />
     <Box a={[w, H, .16]} p={[0, .24 + H / 2, -D / 2 + .08]} m="shell" /><Box a={[.16, H, D]} p={[-w / 2 + .08, .24 + H / 2, 0]} m="shell" />
@@ -25,7 +27,7 @@ function Building({ p, w, n, zh, en, go, splits, children }: { p: V3; w: number;
     {splits.map(x => <group key={x} position={[x, .24, -.5]}><Box a={[.04, 2.1, D - 1.4]} p={[0, 1.1, 0]} m="glass" shadow={false} />{[.04, 2.17].map(y => <Box key={y} a={[.09, .08, D - 1.4]} p={[0, y, 0]} m="alu" />)}<Many a={[.09, 2.1, .07]} at={range(4).map(i => [0, 1.1, -(D - 1.47) / 2 + i * (D - 1.47) / 3] as V3)} m="alu" /></group>)}
   </group>
     <group position={[0, .24, 0]}>{children}</group>
-    <group position={[-w / 2 + 3.25, .24 + H, -D / 2 + .08]} onClick={ev => { if (ev.delta < 6) { ev.stopPropagation(); useStage.getState().select(go) } }}><Box a={[6.1, .92, .1]} p={[0, .62, 0]} m="enamelDark" bevel={.03} /><Sign n={n} zh={zh} en={en} a={[5.96, .8]} p={[0, .62, .054]} /><Many a={[.08, .2, .08]} at={[[-2.6, .1, 0], [2.6, .1, 0]]} m="graphite" /></group>
+    <group visible={sign} position={[-w / 2 + 3.25, .24 + H, -D / 2 + .08]} onClick={ev => { if (sign && ev.delta < 6) { ev.stopPropagation(); useStage.getState().select(go) } }}><Box a={[6.1, .92, .1]} p={[0, .62, 0]} m="enamelDark" bevel={.03} /><Sign n={n} zh={zh} en={en} a={[5.96, .8]} p={[0, .62, .054]} /><Many a={[.08, .2, .08]} at={[[-2.6, .1, 0], [2.6, .1, 0]]} m="graphite" /></group>
   </group>
 }
 /** 床上的人：毯子蓋住身體，只露出頭 */

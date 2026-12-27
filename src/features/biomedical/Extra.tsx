@@ -13,7 +13,11 @@ export type ExtraData = {
   sources: Record<string, Source>
 }
 const X = raw as unknown as ExtraData
-const Cite = ({ ids }: { ids: string[] }) => { const { t } = useT(); return <p className="small">{t('來源：', 'Source: ')}{ids.map(i => X.sources[i] && <a key={i} href={X.sources[i].url} target="_blank" rel="noreferrer" title={X.sources[i].title}>{X.sources[i].publisher}</a>)}{t(`（查證 ${X.sources[ids[0]]?.checked}）`, ` (checked ${X.sources[ids[0]]?.checked})`)}</p> }
+/** 同一出處連續出現時改顯示文件名稱，免得兩個連結看起來一樣 */
+const Cite = ({ ids }: { ids: string[] }) => {
+  const { t } = useT(), src = ids.map(i => X.sources[i]).filter(Boolean), same = new Set(src.map(s => s.publisher)).size < src.length
+  return <p className="small bx-cite">{t('來源：', 'Source: ')}{src.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title}>{same ? s.title : s.publisher}</a>)}{t(`（查證 ${src[0]?.checked}）`, ` (checked ${src[0]?.checked})`)}</p>
+}
 
 export default function Extra() {
   const { t } = useT()
@@ -31,7 +35,7 @@ function Pipeline() {
       <ul>{s.facts.map((f, k) => <li key={k}><span>{KIND[f.kind] ?? f.kind}</span><div><p><b>{b(f.value)}</b></p><p>{b(f.label)}{t(`（${f.year}）`, ` (${f.year})`)}</p><p className="bx-note">{b(f.note)}</p><Cite ids={f.src} /></div></li>)}</ul></div>
     <h4>{t('每 100 個進入臨床試驗的候選藥，有幾個能走到下一關？', 'Out of 100 drugs entering clinical trials, how many reach the next stage?')}</h4>
     <p className="lead">{t('每份研究的年代、樣本和算法不同，所以分開列，不能互相平均。', 'Each study covers different years, samples and methods, so they are listed separately and should not be averaged.')}</p>
-    <div className="scroll"><table className="tbl bx-rates"><thead><tr><th>{t('研究', 'Study')}</th>{COL.map(([k, n]) => <th key={k} data-all={k === 'overall' || undefined}>{n}</th>)}</tr></thead><tbody>{P.studies.map(y => <tr key={y.id}><th><b>{b(y.name)}</b><span>{t(`${y.year} 年發表，涵蓋 ${y.period}`, `Published ${y.year}, covers ${y.period}`)}</span></th>{COL.map(([k]) => { const v = y.rates[k], merged = k === 'phase3' && y.rates.nda == null; return v == null ? null : <td key={k} colSpan={merged ? 2 : undefined} data-all={k === 'overall' || undefined}><b>{v}%</b>{merged && <span>{t('第三期直接算到核准', 'Phase 3 through approval')}</span>}<i><i style={{ width: `${v}%` }} /></i></td> })}</tr>)}</tbody></table></div>
+    <div className="scroll"><table className="tbl bx-rates"><thead><tr><th>{t('研究', 'Study')}</th>{COL.map(([k, n]) => <th key={k} data-all={k === 'overall' || undefined}>{n}</th>)}</tr></thead><tbody>{P.studies.map(y => <tr key={y.id}><th><b>{b(y.name)}</b><span>{t(`${y.year} 年發表，涵蓋 ${y.period}`, `Published ${y.year}, covers ${y.period}`)}</span></th>{COL.map(([k, n]) => { const v = y.rates[k], merged = k === 'phase3' && y.rates.nda == null; return v == null ? null : <td key={k} data-n={merged ? t('第三期→核准', 'Phase 3 → approval') : n} colSpan={merged ? 2 : undefined} data-all={k === 'overall' || undefined}><b>{v}%</b>{merged && <span>{t('第三期直接算到核准', 'Phase 3 through approval')}</span>}<i><i style={{ width: `${v}%` }} /></i></td> })}</tr>)}</tbody></table></div>
     <ul className="bx-scope">{P.studies.map(y => <li key={y.id}><b>{b(y.name)}</b><p>{b(y.scope)}</p><Cite ids={y.src} /></li>)}</ul>
   </article>
 }
