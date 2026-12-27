@@ -8,7 +8,11 @@
 - **第 3 批**（人形機器人、低軌衛星、無人機）：規格 `research/BATCH-3.md`，獨立工作階段與分支。
 - **第 4 批**（量子、軍工）：2026-12-27 完成並上線，紀錄見 `research/quantum/verify.md`、`research/defense/verify.md`。待留意：華通、昇達科的量子金鑰定位只有政府網站研析佐證；龍德造船官網回 404，暫用鉅亨公司頁；精剛（1584）官方地址被截斷，沒有縣市；116 年度國防預算是送審數字，三讀後要更新。
 - 四批同時進行（使用者 2026-12-27 指定），上線順序不限，規則見 `research/PARALLEL.md`；截圖與檢查用 `scripts/remote.sh` 分到 M5、M4。
-- **第 5 批**（生技醫療加深版，原階段 3）：規格 `research/BATCH-5.md`，獨立工作階段與分支（使用者 2026-12-27 指定同時開工）。
+- **第 5 批**（生技醫療加深版，原階段 3）：2026-12-27 完成並上線，紀錄見 `research/biomedical/verify-companies.md`、`verify-regulation.md`。
+  - 結構：主機、五場景園區、血中濃度實驗在 `src/three/pavilions/biomedical/`；加深內容（開發路徑、法規路線、產值口徑）在 `src/features/biomedical/`，資料在 `src/data/biomedical/extra.json`（不可搬到 `src/data/pavilions/`，會被當成一個館）。`research/biomedical/a.json`、`b.json`、`c.json` 是定稿分檔，改完跑 `python3 research/biomedical/merge.py && node scripts/build_index.mjs`；`extra.json` 直接改。
+  - 共用改動：`src/data/pavilions/registry.ts` 與 `PavilionPage.tsx` 多了選填的 `notice`（首屏提醒）和 `extra`（產業鏈之後的延伸段落），沒填的館不受影響。
+  - `npm run check:data -- --links` 不含 `extra.json` 的 41 個來源，更新時要另外檢查。
+  - 待留意：再生醫療法施行細則找不到公告，標「未查證」；藥事法第 27-2、27-3、96-1 條待行政院定施行日；製藥 1,223 億、醫材 1,568 億、醫材 1,256 家是公會網站轉引《2026 生技產業白皮書》，找到原書後要換來源；向榮、長聖、仲恩、台寶、宣捷等研發中產品寫有資料日期，會過期；台康官網對反應器座數說法不一，不要引用「12 座」。
 - 階段 4：獨立審查者挑錯、修正、複查。
 
 ## 品質基準
