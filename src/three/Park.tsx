@@ -1,13 +1,13 @@
-import { useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import * as THREE from 'three'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { Track } from './Overlay'
 import { Studio } from './Stage'
 import { Post } from './Post'
-import { Ball, Beam, Box, Cyl, Many, Mover, Ring, Spin, reduced, type V3 } from './kit'
+import { Ball, Beam, Box, Cyl, Many, Mover, Ring, Spin, reduced, setStill, type V3 } from './kit'
 import { PAVILIONS } from '../data/pavilions/registry'
 import { go } from '../router'
-import { useT } from '../store'
+import { usePrefs, useT } from '../store'
 
 /* 首頁園區：十座縮小模型，一館一座台基 */
 const MINI: Record<string, ReactNode> = {
@@ -44,6 +44,7 @@ function World({ tags }: { tags: React.RefObject<HTMLDivElement | null> }) {
     {PAVILIONS.map((p, i) => <Plot key={p.slug} i={i} narrow={narrow} />)}</>
 }
 export default function Park() {
+  const still = usePrefs(x => x.still); useEffect(() => setStill(still), [still])
   const tags = useRef<HTMLDivElement>(null), { b, t } = useT()
   return <div className="canvas"><Canvas shadows dpr={[1, 1.75]} camera={{ fov: 30, near: 4, far: 160, position: [0, 13, 19] }} onCreated={({ gl }) => { gl.toneMapping = THREE.NeutralToneMapping }}><World tags={tags} /></Canvas>
     <div className="pins" ref={tags} aria-hidden="true">{PAVILIONS.map((e, i) => <span key={e.slug} data-k={i} className="plot" data-ready={e.ready || undefined}>{b(e.name)}{!e.ready && <small>{t('製作中', 'Soon')}</small>}</span>)}</div></div>

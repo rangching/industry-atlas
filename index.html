@@ -18,5 +18,8 @@
     </script>
 <script>try{var s=JSON.parse(localStorage.getItem('atlas')||'{}').state||{};document.documentElement.dataset.theme=s.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
 </head>
-<body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+<body><div id="root"></div><script>
+      // 主程式載不到時（網路中斷、改版時的舊快取）顯示說明，不留空白頁
+      addEventListener('error', e => { const r = document.getElementById('root'), n = e.target && e.target.nodeName; if (n === 'SCRIPT' && r && !r.firstChild) r.innerHTML = '<div class="broken" role="alert"><p><b>頁面沒有載入成功。</b> 請檢查網路，再試一次。<br><span lang="en">This page did not load. Check your connection and try again.</span></p><button type="button" class="btn" onclick="location.reload()">重新載入 Reload</button></div>' }, true)
+    </script><script type="module" src="/src/main.tsx"></script></body>
 </html>

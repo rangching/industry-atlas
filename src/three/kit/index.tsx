@@ -13,7 +13,11 @@ type Base = { p?: V3; r?: V3; s?: number | V3; m?: MatName; shadow?: boolean }
 export const Ctx = createContext<PartState>('normal')
 export const SecCtx = createContext<{ key: string; s: Section } | null>(null)
 export const useMat = (name: MatName) => mat(name, useContext(Ctx), useContext(SecCtx))
-export const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+/** 系統設定要求減少動態 */
+export const calm = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+/** 零件動畫是否停住：系統要求，或讀者按了「暫停動畫」。匯入端在 useFrame 裡讀到的是即時值 */
+export let reduced = calm
+export const setStill = (on: boolean) => { reduced = on || calm }
 
 /* ---------- 幾何快取：相同尺寸共用一份 ---------- */
 const geos = new Map<string, THREE.BufferGeometry>()

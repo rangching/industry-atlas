@@ -1,3 +1,4 @@
+import { arrows } from '../../router'
 import { useState } from 'react'
 import type { Bi, Source } from '../../data/schema'
 import { useT } from '../../store'
@@ -30,7 +31,7 @@ function Pipeline() {
   const KIND: Record<string, string> = { scale: t('規模', 'Scale'), time: t('時間', 'Time'), success: t('成功率', 'Success'), rule: t('規定', 'Rule') }
   const COL: [Rate, string][] = [['phase1', t('第一期→第二期', 'Phase 1 → 2')], ['phase2', t('第二期→第三期', 'Phase 2 → 3')], ['phase3', t('第三期→送審', 'Phase 3 → filing')], ['nda', t('送審→核准', 'Filing → approval')], ['overall', t('第一期→核准', 'Phase 1 → approval')]]
   return <article><h3>{t('新藥從實驗室到上市', 'A drug’s path from lab to market')}</h3><p className="lead">{b(P.intro)}</p>
-    <div className="bx-path" role="tablist" aria-label={t('新藥開發階段', 'Development stages')}>{P.stages.map((x, k) => <button key={x.id} type="button" role="tab" aria-selected={x.id === id} data-done={k < i || undefined} onClick={() => setId(x.id)}><i>{k + 1}</i><b>{b(x.name)}</b></button>)}</div>
+    <div className="bx-path" role="tablist" onKeyDown={arrows} aria-label={t('新藥開發階段', 'Development stages')}>{P.stages.map((x, k) => <button key={x.id} type="button" role="tab" tabIndex={x.id === id ? 0 : -1} aria-selected={x.id === id} data-done={k < i || undefined} onClick={() => setId(x.id)}><i>{k + 1}</i><b>{b(x.name)}</b></button>)}</div>
     <div role="tabpanel" className="bx-stage"><div><h4>{b(s.name)}</h4><p>{b(s.purpose)}</p></div>
       <ul>{s.facts.map((f, k) => <li key={k}><span>{KIND[f.kind] ?? f.kind}</span><div><p><b>{b(f.value)}</b></p><p>{b(f.label)}{t(`（${f.year}）`, ` (${f.year})`)}</p><p className="bx-note">{b(f.note)}</p><Cite ids={f.src} /></div></li>)}</ul></div>
     <h4>{t('每 100 個進入臨床試驗的候選藥，有幾個能走到下一關？', 'Out of 100 drugs entering clinical trials, how many reach the next stage?')}</h4>
@@ -43,7 +44,7 @@ function Regulation() {
   const { t, b } = useT(), R = X.regulation, [id, setId] = useState(R.routes[0].id), r = R.routes.find(x => x.id === id)!
   const ST: Record<Status, string> = { 'in-force': t('已施行', 'In force'), partial: t('部分施行', 'Partly in force'), 'not-yet': t('尚未施行', 'Not yet in force'), unverified: t('未查證', 'Unverified') }
   return <article><h3>{t('台灣的三條法規路線', 'Three regulatory routes in Taiwan')}</h3><p className="lead">{b(R.intro)}</p>
-    <div className="seg-ctl bx-seg" role="radiogroup" aria-label={t('法規路線', 'Route')}>{R.routes.map(x => <button key={x.id} type="button" role="radio" aria-checked={x.id === id} onClick={() => setId(x.id)}>{b(x.name)}</button>)}</div>
+    <div className="seg-ctl bx-seg" role="radiogroup" onKeyDown={arrows} aria-label={t('法規路線', 'Route')}>{R.routes.map(x => <button key={x.id} type="button" role="radio" tabIndex={x.id === id ? 0 : -1} aria-checked={x.id === id} onClick={() => setId(x.id)}>{b(x.name)}</button>)}</div>
     <p className="lead">{b(r.summary)}</p>
     <ol className="bx-steps">{r.steps.map((s, i) => <li key={i}><i>{i + 1}</i><h4>{b(s.name)}</h4><p>{b(s.text)}</p><p className="bx-note">{b(s.law)}</p><Cite ids={s.src} /></li>)}</ol>
     <h4>{t(`相關法規與狀態（${R.checked} 查證）`, `Laws and status (checked ${R.checked})`)}</h4>

@@ -10,7 +10,10 @@ export function Track({ overlay, where }: { overlay: RefObject<HTMLDivElement | 
     for (const e of box.children as unknown as HTMLElement[]) {
       const ok = where(e.dataset.k!, v.current) && v.current.project(camera).z < 1
       e.style.visibility = ok ? 'visible' : 'hidden'
-      if (ok) e.style.transform = `translate(-50%,-50%) translate(${((v.current.x + 1) / 2 * size.width).toFixed(1)}px,${((1 - v.current.y) / 2 * size.height).toFixed(1)}px)`
+      if (!ok) continue
+      let x = (v.current.x + 1) / 2 * size.width
+      if ('on' in e.dataset && Math.min(x, size.width - x) < 190) { const w = e.offsetWidth / 2 + 6; if (w * 2 < size.width) x = Math.min(Math.max(x, w), size.width - w) } // 選取中的名稱靠邊時往內推，不被裁掉
+      e.style.transform = `translate(-50%,-50%) translate(${x.toFixed(1)}px,${((1 - v.current.y) / 2 * size.height).toFixed(1)}px)`
     }
   })
   return null

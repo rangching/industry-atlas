@@ -4,7 +4,7 @@ import { useFrame } from '@react-three/fiber'
 import { Ball, Box, Cyl, Many, Part, Pipe, Ring, reduced, type MatName, type V3 } from '../../kit'
 import { Bellows, Bolts, Cabinet, Cut, Flange, Plate, Turbo, Turn, disc, tube } from '../../kit/solid'
 import type { SceneDef } from '../../Stage'
-import { Aux, Helix, Joined, Slide, range } from './extra'
+import { Aux, Flow, Helix, Joined, Slide, range } from './extra'
 
 /* 稀釋冷凍機分層（概念示意，非原廠圖）。1 單位約 0.3 公尺，由上到下愈來愈冷。
    簡化：混合室、量子晶片與封裝放大；配線只畫 10 條，實機可達數百條。 */
@@ -12,6 +12,19 @@ const TOP = 8.6, P50 = 7.45, P4 = 6.3, ST = 5.15, CP = 4, MX = 2.65
 const PT: [number, number] = [-.86, .3]          // 脈衝管冷凍機的 x、z
 const CX: [number, number][] = [[-1.0, .48], [-.68, .86]]   // 兩組循環器的 x、z
 const LINES: [number, number][] = range(10).map(i => [.42 + (i % 5) * .17, i < 5 ? .5 : .82])
+
+/* 氦三封閉循環。抽出（橘珠）：混合室稀相 → 熱交換器 → 蒸餾室 → 室溫泵浦 → 氦氣處理櫃。
+   回送（青珠）：處理櫃 → 頂板 → 50 K 與 4 K 預冷 → 螺旋與階段熱交換器 → 混合室濃相。 */
+const GHS: V3 = [-3.7, 0, -3.1]                  // 氦氣處理櫃
+const HX = (ST + CP) / 2                          // 螺旋熱交換器中心高度（與 HeatExchanger 一致）
+const OUT_PIPE: V3[] = [[1.57, TOP + .42, -1.1], [2.1, TOP + .42, -1.1], [2.1, TOP + .42, -3.3], [-3.95, TOP + .42, -3.3], [-3.95, 2.7, -3.3]]
+const BACK_PIPE: V3[] = [[-3.4, 2.7, -2.95], [-3.4, TOP + .66, -2.95], [-.55, TOP + .66, -2.95], [-.55, TOP + .66, -.62], [-.55, TOP + .1, -.62]]
+const DOWN: V3[] = [[-.55, TOP + .1, -.62], [-.55, ST - .06, -.62], [0, ST - .06, -.1]]
+const INTO_HX: V3[] = [[0, ST - .06, -.1], [.27, ST - .06, .1], ...range(73).map(i => { const u = 1 - i / 72, a = u * 9 * Math.PI * 2; return [-.15 + Math.cos(a) * .42, HX + (u - .5) * .78, .1 + Math.sin(a) * .42] as V3 }), [.27, CP + .02, .1], [-.7, CP - .1, .1]]
+const FEED: V3[] = [[-.7, CP - .1, .1], [-.72, CP - .4, .02], [-.5, CP - .4, .02], [-.2, CP - .4, .02], [-.2, MX + .55, .02]]
+const DILUTE: V3[] = [[-.35, MX + .21, .12], [-.52, MX + .21, .12], [-.72, MX + .27, .12], [-.72, CP - .14, .12]]
+const TO_STILL: V3[] = [[-.72, CP - .14, .12], [-.72, CP + .1, -.12], [-.66, ST - .25, -.32], [-.66, ST + .25, -.32], [-.44, ST + .25, -.32]]
+const PUMP_UP: V3[] = [[-.44, ST + .25, -.32], [0, ST + .25, -.32], [0, TOP + .88, -.32], [1.35, TOP + .88, -1.1], [1.35, TOP + .8, -1.1]]
 
 /** 冷盤：鍍金銅板，邊緣螺栓圈、內部安裝孔 */
 function Stage({ y, r, m, h = .09 }: { y: number; r: number; m: MatName; h?: number }) {
@@ -80,9 +93,9 @@ function Still() {
   return <Part id="still-plate" explode={[0, 1.15, 0]} label={[.05, ST + .72, -.1]} view={[-.3, .22, 1]} dist={7.6}>
     <Posts from={P4 - .04} to={ST + .04} r={1.2} n={4} off={.75} /><Stage y={ST} r={1.5} m="gold" />
     {/* 蒸餾室：液態混合物在此加熱，蒸發出來的幾乎都是氦三，經粗管抽走 */}
-    <Cut at={[0, 0, -.32]}><Turn pts={[[0, 0], [.46, 0], [.46, .58], [.42, .63], [.2, .63], [.2, .58], [.4, .56], [.4, .06], [0, .06]]} p={[0, ST + .05, -.32]} m="steel" /><Turn pts={tube(.52, .45, .06)} p={[0, ST + .6, -.32]} m="copper" /><Bolts n={14} R={.485} size={.018} p={[0, ST + .63, -.32]} m="steel" /></Cut>
+    <Cut at={[0, 0, -.32]}><Turn pts={[[0, 0], [.46, 0], [.46, .58], [.42, .63], [.2, .63], [.2, .58], [.4, .56], [.4, .06], [0, .06]]} p={[0, ST + .05, -.32]} m="steel" /><Turn pts={tube(.52, .45, .06)} p={[0, ST + .6, -.32]} m="copper" /><Bolts n={14} R={.485} size={.018} p={[0, ST + .63, -.32]} m="steel" />
+      <Turn pts={tube(.2, .165, TOP - ST - .8)} p={[0, (TOP + ST) / 2 + .3, -.32]} m="steel" />{[P4 + .45, P50 + .45].map(y => <Bellows key={y} r={.26} len={.4} p={[0, y, -.32]} n={6} />)}</Cut>
     <Cyl a={[.385, .385, .26]} p={[0, ST + .25, -.32]} m="lens" shadow={false} /><Ring a={[.42, .02]} r={[Math.PI / 2, 0, 0]} p={[0, ST + .1, -.32]} m="copper" />
-    <Turn pts={tube(.2, .165, TOP - ST - .8)} p={[0, (TOP + ST) / 2 + .3, -.32]} m="steel" />{[P4 + .45, P50 + .45].map(y => <Bellows key={y} r={.26} len={.4} p={[0, y, -.32]} n={6} />)}
     <Flange r={.36} h={.1} n={10} p={[0, TOP + .13, -.32]} /><Turn pts={tube(.22, .17, .5)} p={[0, TOP + .4, -.32]} m="steel" />
     <Pipe pts={[[.36, ST + .1, -.05], [.62, ST + .1, .2], [.62, ST + .1, .3]]} d={.018} m="orange" />
     <Plate lines={['STILL  0.8 K']} a={[.46, .075]} p={[-.5, ST, 1.42]} r={[0, -.34, 0]} />
@@ -144,6 +157,8 @@ function Amplifier() {
       <group position={[CX[i][0] - .04, MX - .1, CX[i][1]]}><Pipe pts={[[.04, 0, 0], [.04, -.12, 0]]} d={.019} m="copper" />{[0, 1].map(k => <group key={k} position={[0, -.26 - k * .36, 0]}><Box a={[.27, .27, .15]} m="anod" bevel={.02} /><Turn pts={disc(.095, .03)} axis="z" p={[0, 0, .085]} m="chrome" seg={32} /><Sma p={[.04, .16, 0]} /><Sma p={[.04, -.16, 0]} /><Sma axis="x" p={[-.17, 0, 0]} /></group>)}
         <Pipe pts={[[.04, -.8, 0], [.04, -.9, 0], [-CX[i][0] * .32, -.9, -CX[i][1] * .3]]} d={.019} bend={.06} m="copper" /></group>
       <Box a={[.1, .8, .04]} p={[CX[i][0], MX - .44, CX[i][1] - .1]} m="gold" bevel={.01} /></group>)}
+    {/* 混合室：近量子極限的參數放大器（TWPA），接在循環器和上行線之間 */}
+    <group position={[CX[0][0], MX + .34, CX[0][1]]}><Box a={[.34, .24, .14]} m="gold" bevel={.02} /><Box a={[.1, .18, .05]} p={[0, -.2, -.04]} m="copper" bevel={.01} /><Sma p={[0, .16, 0]} /><Sma p={[0, -.16, 0]} /><Plate lines={['TWPA', '參數放大器']} a={[.3, .18]} p={[0, 0, .072]} /></group>
   </Part>
 }
 function Qpu() {
@@ -195,10 +210,41 @@ function Outside() {
     <Joined>
       <Aux id="pulse-tube"><Pipe pts={[[3.7, 2.68, -.9], [3.7, TOP + 1.05, -.9], [.3, TOP + 1.05, -.9], [.3, TOP + .82, .18], [-.4, TOP + .82, .18]]} d={.06} bend={.28} m="steel" /><Pipe pts={[[4.4, 2.68, -.9], [4.4, TOP + 1.25, -.9], [.5, TOP + 1.25, -.9], [.5, TOP + .82, .42], [-.4, TOP + .82, .42]]} d={.06} bend={.28} m="steel" /></Aux>
       <Aux id="wiring">{LINES.map(([x, z], i) => <Pipe key={i} pts={[[x, TOP + .36, z], [x, TOP + .62 + (i % 5) * .05, z], [5.6 + i * .11, TOP + .62 + (i % 5) * .05, z - .5], [5.6 + i * .11, 6.1, -.2]]} d={.024} bend={.22} m={i % 2 ? 'blue' : 'graphite'} />)}</Aux>
-      <Aux id="still-plate"><Pipe pts={[[0, TOP + .64, -.32], [0, TOP + .9, -.32], [0, TOP + .9, -2.6], [2.2, TOP + .9, -2.6], [2.2, .4, -2.6]]} d={.16} bend={.35} m="steel" /></Aux>
     </Joined>
   </group>
 }
-const Scene = () => <group><VacuumCan /><PulseTube /><Stage50 /><Still /><HeatExchanger /><MixingChamber /><Coax /><Amplifier /><Qpu /><Outside /></group>
+/** 氦氣處理櫃：室溫泵浦與淨化冷阱 */
+function GasHandling() {
+  const [x, , z] = GHS
+  return <Aux id="still-plate"><Cabinet a={[1.5, 2.4, 1.1]} p={GHS} doors={2} m="enamel" />
+    {/* 櫃頂：抽氣泵浦（左）、淨化冷阱（右） */}
+    <Turn pts={disc(.26, .3)} p={[x - .25, 2.55, z - .2]} m="alu" />{range(4).map(i => <Turn key={i} pts={disc(.3, .025)} p={[x - .25, 2.47 + i * .06, z - .2]} m="alu" seg={40} />)}<Turn pts={disc(.14, .2)} p={[x - .25, 2.8, z - .2]} m="blue" seg={36} />
+    <Turn pts={[[0, 0], [.16, 0], [.16, .5], [.11, .57], [0, .57]]} p={[x + .3, 2.4, z + .15]} m="steel" seg={40} /><Turn pts={tube(.175, .158, .06)} p={[x + .3, 2.7, z + .15]} m="brass" seg={40} />
+    {[-.35, -.05].map(k => <group key={k} position={[x + k, 1.95, z + .59]}><Turn pts={disc(.11, .05)} axis="z" m="chrome" seg={32} /><Cyl a={[.085, .085, .012]} axis="z" p={[0, 0, .03]} m="white" /><Box a={[.012, .075, .008]} p={[.018, .022, .04]} r={[0, 0, -.7]} m="red" /></group>)}
+    <Plate lines={['氦氣處理櫃', 'He GAS HANDLING']} a={[1.2, .36]} p={[x, 1.45, z + .582]} /></Aux>
+}
+/** 氦三循環管路與流向珠（收合時顯示） */
+function Helium() {
+  return <Joined>
+    <Aux id="still-plate">
+      {/* 蒸餾室 → 頂板上方 → 渦輪分子泵 → 處理櫃（粗抽氣管） */}
+      <Pipe pts={[[0, TOP + .64, -.32], [0, TOP + .88, -.32], [1.35, TOP + .88, -1.1], [1.35, TOP + .78, -1.1]]} d={.08} bend={.12} m="steel" /><Pipe pts={OUT_PIPE} d={.08} bend={.3} m="steel" />
+      <Flow pts={PUMP_UP} n={24} r={.085} m="orange" /><Flow pts={OUT_PIPE} n={28} r={.13} m="orange" speed={.7} />
+      <Pipe pts={BACK_PIPE} d={.04} bend={.22} m="chrome" /><Flow pts={BACK_PIPE} n={30} r={.09} m="cyan" speed={.7} />
+      <Turn pts={disc(.18, .09)} p={[-.55, TOP + .12, -.62]} m="steel" />
+    </Aux>
+    <Aux id="stage-50k-4k">
+      <Pipe pts={DOWN} d={.028} bend={.08} m="chrome" /><Flow pts={DOWN} n={18} r={.06} m="cyan" />
+      {[P50 - .35, P4 - .35].map(y => <Helix key={y} r={.11} h={.34} n={5} d={.022} p={[-.55, y, -.62]} m="chrome" />)}
+    </Aux>
+    <Aux id="heat-exchanger">
+      <Flow pts={INTO_HX} n={90} r={.045} m="cyan" /><Pipe pts={TO_STILL} d={.028} bend={.08} m="steel" /><Flow pts={TO_STILL} n={9} r={.06} m="orange" />
+    </Aux>
+    <Aux id="mixing-chamber">
+      <Pipe pts={FEED.slice(2)} d={.028} bend={.08} m="chrome" /><Flow pts={FEED} n={9} r={.055} m="cyan" /><Flow pts={DILUTE} n={8} r={.055} m="orange" />
+    </Aux>
+  </Joined>
+}
+const Scene = () => <group><VacuumCan /><PulseTube /><Stage50 /><Still /><HeatExchanger /><MixingChamber /><Coax /><Amplifier /><Qpu /><Outside /><GasHandling /><Helium /></group>
 const def: SceneDef = { Scene, pos: [-5.2, 7.6, 20.2], target: [2.05, 5.25, 0], aspect: 1.16, radius: 11, ground: 0 }
 export default def

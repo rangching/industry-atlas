@@ -4,19 +4,38 @@ export type Company = { id: string; name: Bi; market: Market; ticker: string; co
 export type Placement = { id: string; role: Bi; src: string[] }
 export type Segment = { id: string; name: Bi; note: Bi; companies: Placement[] }
 export type Layer = { id: string; name: Bi; summary: Bi; segments: Segment[] }
-export type Fact = { label: Bi; value: Bi; src: string[] }
+/** like：換成生活中的大小感，由本站換算，選填 */
+export type Fact = { label: Bi; value: Bi; src: string[]; like?: Bi }
 export type View = 'machine' | 'campus'
 export type PartInfo = { id: string; view: View; name: Bi; what: Bi; why: Bi; layer: string; segments: string[]; facts: Fact[] }
 export type Source = { title: string; publisher: string; url: string; checked: string }
+/** alias：內文裡的其他寫法，就地解釋時一併比對（中英文放一起） */
+export type Term = { term: Bi; def: Bi; alias?: string[] }
 export type Pavilion = {
   slug: string; title: Bi; tagline: Bi; intro: Bi
   layers: Layer[]; parts: PartInfo[]
   tour: { part: string; text: Bi }[]
   quiz: { q: Bi; options: Bi[]; answer: number; why: Bi }[]
-  glossary: { term: Bi; def: Bi }[]
+  glossary: Term[]
   observe: { title: Bi; text: Bi; src: string[] }[]
   sources: Record<string, Source>
 }
+/** 教學包 src/data/learn/<slug>.json：入門說明、先猜再驗證、測驗回看、討論題（格式見 research/LEARN.md） */
+export type Predict = { q: Bi; options: Bi[]; answer: number; from: Record<string, unknown>; to: Record<string, unknown>; change: Bi; watch: number; expect: [number, number]; why: Bi }
+export type LearnPack = {
+  slug: string
+  /** life：這是什麼、跟我有什麼關係（兩句）；goals：看完能回答的三個問題；recap：導覽結束的三句重點 */
+  life: Bi; goals: Bi[]; recap: Bi[]
+  plain: Record<string, Bi>
+  /** 入門時顯示哪幾個實驗參數（controls 的順序，從 0 起算） */
+  basic: number[]
+  predict: Predict[]
+  review: string[]
+  myths: { say: Bi; fact: Bi; src: string[] }[]
+  discuss: { q: Bi; hint: Bi; src: string[] }[]
+}
+export type Path = { id: string; title: Bi; question: Bi; minutes: number; stops: { slug: string; view: View; part: string; text: Bi }[] }
+
 export type Quote = {
   date: string; close: number | null; change: number | null; pct: number | null
   pe: number | null; yield: number | null; pb: number | null

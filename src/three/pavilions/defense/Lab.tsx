@@ -1,46 +1,57 @@
-import { useMemo, useState } from 'react'
 import { useT } from '../../../store'
-import { Choice, LabFrame, Readout, Slider } from '../../../features/LabFrame'
+import { Choice, LabFrame, useLab, useNarrow, Readout, Slider } from '../../../features/LabFrame'
 import { db, dbm, range, roundTrip } from './radar'
 
 const BANDS = [['s', 'S', .1], ['c', 'C', .055], ['x', 'X', .032]] as const
+const KMAX = 240 // 圓圖固定比例尺的最外圈（km）
 const km = (m: number) => m >= 1e5 ? (m / 1e3).toFixed(0) : (m / 1e3).toFixed(1)
 export default function Lab() {
   const { t } = useT()
-  const [k, setK] = useState(4), [pt, setPt] = useState(20), [g, setG] = useState(32), [band, setBand] = useState('s'), [sg, setSg] = useState(1), [pm, setPm] = useState(-105)
+  const [k, setK] = useLab('k', 1), [pt, setPt] = useLab('pt', 20), [g, setG] = useLab('g', 32), [band, setBand] = useLab('band', 's'), [sg, setSg] = useLab('sg', 1), [pm, setPm] = useLab('pm', -105)
   const wl = BANDS.find(b => b[0] === band)![2], R = (m: number) => range(pt * 1e3 * m, db(g), wl, 10 ** sg, dbm(pm)), r0 = R(1), r = R(k)
-  const W = 720, x0 = 40, w = 330, H = 220, X = (m: number) => x0 + (m - 1) / 15 * w, Y = (q: number) => H - (q - 1) * 170
-  const curve = useMemo(() => Array.from({ length: 76 }, (_, i) => { const m = 1 + i / 5; return `${X(m).toFixed(1)},${Y(m ** .25).toFixed(1)}` }).join(' '), [])
-  const cx = 570, cy = 158, big = 142, rad = (q: number) => q / 2 * big, sigma = 10 ** sg
-  const verdict = k === 1 ? t('先記住這個距離，再把功率倍數往上推，看距離多了多少。', 'Note this range, then push the power multiplier up and see how much range you gain.')
-    : t(`功率變成 ${k} 倍，距離只變成 ${(k ** .25).toFixed(2)} 倍。電波去程與回程各會攤開一次，所以回波按距離的四次方變弱。`, `Power is ${k}× but range is only ${(k ** .25).toFixed(2)}×. The wave spreads out on the way there and again on the way back, so the echo fades with the fourth power of range.`)
-  return <LabFrame title={t('功率加 16 倍，看得多遠？', 'With 16× the power, how far can radar see?')}
-    intro={t('雷達送出電波，再聽微弱的回波。調整發射功率、天線與目標大小，看最遠能偵測到多遠。', 'Radar sends out a radio wave and listens for a faint echo. Change the power, antenna and target size to see the maximum detection range.')}
+  const narrow = useNarrow()
+  const L = narrow
+    ? { W: 320, H: 340, x0: 34, w: 274, base: 106, top: 26, cx: 160, cy: 234, R: 80, cap: 334 }
+    : { W: 720, H: 344, x0: 46, w: 300, base: 250, top: 40, cx: 546, cy: 168, R: 138, cap: 334 }
+  const X = (m: number) => L.x0 + (m - 1) / 15 * L.w, Y = (q: number) => L.base - (q - 1) / 3 * (L.base - L.top)
+  // 曲線只畫到目前的倍數：往上推才看得到走向
+  const curve = Array.from({ length: (k - 1) * 5 + 1 }, (_, i) => { const m = 1 + i / 5; return `${X(m).toFixed(1)},${Y(m ** .25).toFixed(1)}` }).join(' ')
+  const rad = (m: number) => Math.min(1, m / 1e3 / KMAX) * L.R, sigma = 10 ** sg, out = r / 1e3 > KMAX
+  const verdict = k === 1 ? t('現在是原本的聲量。先猜猜看：把功率倍數往上推，看得到的距離會變幾倍？', 'This is the starting loudness. Guess first: if you push the power up, how many times farther can the radar see?')
+    : t(`功率變成 ${k} 倍，距離只變成 ${(k ** .25).toFixed(2)} 倍。電波去的路上越散越開，回來的路上又散一次，所以回波弱得非常快。`, `Power is ${k}× but range is only ${(k ** .25).toFixed(2)}×. The wave spreads out on the way there and again on the way back, so the echo gets weak very quickly.`)
+  return <LabFrame title={t('功率變成 16 倍，雷達能看多遠？', 'With 16× the power, how far can radar see?')}
+    intro={t('機鼻裡的雷達天線做的事，很像在山谷喊話聽回音：送出電波，再聽很微弱的回波。改改看喊多大聲、天線和目標，看最遠能發現多遠的東西。', 'The radar antenna in the nose works much like shouting in a valley and listening for the echo: it sends a radio wave and waits for a faint return. Change how loud it shouts, the antenna and the target to see how far it can detect things.')}
     controls={<>
-      <Slider label={t('功率放大倍數', 'Power multiplier')} min={1} max={16} step={1} value={k} onChange={setK} show={`× ${k}`} />
-      <Slider label={t('原始發射功率 Pt', 'Starting transmit power Pt')} min={1} max={100} step={1} value={pt} onChange={setPt} show={`${pt} kW`} />
-      <Slider label={t('天線增益 G', 'Antenna gain G')} min={20} max={45} step={.5} value={g} onChange={setG} show={`${g.toFixed(1)} dBi`} />
-      <Choice label={t('頻段（波長）', 'Band (wavelength)')} value={band} onChange={setBand} options={BANDS.map(([id, n, l]) => [id, t(`${n} 頻段（約 ${(l * 100).toFixed(1)} cm）`, `${n} band (about ${(l * 100).toFixed(1)} cm)`)])} />
-      <Slider label={t('目標反射截面積 σ', 'Target cross-section σ')} min={-1} max={2} step={.05} value={sg} onChange={setSg} show={`${sigma >= 10 ? sigma.toFixed(0) : sigma.toFixed(2)} m²`} />
-      <Slider label={t('接收機最小可偵測功率', 'Smallest detectable echo Pmin')} min={-120} max={-90} step={1} value={pm} onChange={setPm} show={`${pm} dBm`} />
+      <Slider label={t('聲量放大幾倍（功率倍數）', 'Times louder (power multiplier)')} min={1} max={16} step={1} value={k} onChange={setK} show={`× ${k}`} />
+      <Slider label={t('雷達原本喊多大聲（發射功率 Pt）', 'How loud the radar shouts (transmit power Pt)')} min={1} max={100} step={1} value={pt} onChange={setPt} show={`${pt} kW`} />
+      <Slider label={t('天線聚光能力（增益 G）', 'How tightly the antenna focuses (gain G)')} min={20} max={45} step={.5} value={g} onChange={setG} show={`${g.toFixed(1)} dBi`} />
+      <Choice label={t('用哪種電波（頻段與波長）', 'Which radio wave (band and wavelength)')} value={band} onChange={setBand} options={BANDS.map(([id, n, l]) => [id, t(`${n} 頻段（約 ${(l * 100).toFixed(1)} cm）`, `${n} band (about ${(l * 100).toFixed(1)} cm)`)])} />
+      <Slider label={t('目標在雷達眼中多大（反射截面積 σ）', 'How big the target looks to radar (cross-section σ)')} min={-1} max={2} step={.05} value={sg} onChange={setSg} show={`${sigma >= 10 ? sigma.toFixed(0) : sigma.toFixed(2)} m²`} />
+      <Slider label={t('耳朵多靈：聽得到的最弱回波（Pmin）', 'How sharp the ears are: faintest echo heard (Pmin)')} min={-120} max={-90} step={1} value={pm} onChange={setPm} show={`${pm} dBm`} />
     </>}
     readouts={<>
-      <Readout label={t('最大偵測距離', 'Maximum range')} value={km(r)} unit="km" />
-      <Readout label={t('原始功率的距離', 'Range at starting power')} value={km(r0)} unit="km" />
-      <Readout label={t('距離放大倍數', 'Range multiplier')} value={(r / r0).toFixed(2)} unit="×" />
-      <Readout label={t('電波往返時間', 'Round-trip time')} value={(roundTrip(r) * 1e3).toFixed(2)} unit="ms" />
+      <Readout label={t('最遠能發現多遠', 'Farthest it can detect')} value={km(r)} unit="km" />
+      <Readout label={t('原本聲量能發現多遠', 'Range at starting power')} value={km(r0)} unit="km" />
+      <Readout label={t('距離變成幾倍', 'Range multiplier')} value={(r / r0).toFixed(2)} unit="×" />
+      <Readout label={t('電波一去一回要多久', 'Round-trip time')} value={(roundTrip(r) * 1e3).toFixed(2)} unit="ms" />
     </>}
     verdict={verdict}
-    note={t('計算式：R = [Pt·G²·λ²·σ ÷ ((4π)³·Pmin)]^(1/4)。這是教科書的簡化版本，假設自由空間與單一脈衝，沒有計入大氣衰減、雜波、地球曲率與系統損耗，所以實際距離會短得多。所有數值都是通用示範值，不對應任何現役裝備。', 'Formula: R = [Pt·G²·λ²·σ ÷ ((4π)³·Pmin)]^(1/4). This simplified textbook form assumes free space and a single pulse. It ignores atmospheric loss, clutter, Earth curvature and system losses, so real ranges are much shorter. All values are generic examples and do not describe any equipment in service.')}>
-    <svg viewBox={`0 0 ${W} 330`} role="img" aria-label={t(`功率 ${k} 倍，距離 ${(r / r0).toFixed(2)} 倍`, `Power ${k}×, range ${(r / r0).toFixed(2)}×`)}>
-      <text x={x0} y="16" className="svg-t">{t('距離倍數', 'Range multiplier')}</text>
-      <polygon points={`${X(1)},${H} ${curve} ${X(16)},${H}`} className="svg-fill" /><polyline points={curve} className="svg-line" /><line x1={x0} x2={x0 + w} y1={H} y2={H} className="svg-axis" />
-      {[1, 1.5, 2].map(q => <g key={q}><line x1={x0} x2={x0 + w} y1={Y(q)} y2={Y(q)} className="svg-axis" strokeDasharray="4 5" opacity=".5" /><text x={x0 - 8} y={Y(q) + 5} textAnchor="end" className="svg-t">{q}×</text></g>)}
-      {[1, 4, 8, 12, 16].map(m => <text key={m} x={X(m)} y={H + 20} textAnchor="middle" className="svg-t">{m}</text>)}<text x={x0 + w / 2} y={H + 42} textAnchor="middle" className="svg-t">{t('功率倍數', 'Power multiplier')}</text>
-      <circle cx={X(k)} cy={Y(k ** .25)} r="8" className="svg-resist" />
-      <circle cx={cx} cy={cy} r={rad(r / r0)} className="svg-fill" /><circle cx={cx} cy={cy} r={rad(r / r0)} className="svg-line" /><circle cx={cx} cy={cy} r={rad(1)} className="svg-axis" fill="none" strokeDasharray="5 5" /><circle cx={cx} cy={cy} r="6" className="svg-resist" />
-      <line x1={cx} x2={cx + rad(r / r0)} y1={cy} y2={cy} className="svg-line" /><text x={cx} y={cy - 14} textAnchor="middle" className="svg-t">{km(r)} km</text>
-      <text x={cx} y="322" textAnchor="middle" className="svg-t">{t(`虛線：原始功率 ${km(r0)} km`, `Dashed: starting power ${km(r0)} km`)}</text>
+    note={t('計算式：R = [Pt·G²·λ²·σ ÷ ((4π)³·Pmin)]^(1/4)。這是教科書的簡化版本，假設自由空間與單一脈衝，沒有計入大氣衰減、雜波、地球曲率與系統損耗，所以實際距離會短得多。所有數值都是通用示範值，不對應任何現役裝備。圓圖用固定的公里比例尺，最外圈 240 km。分貝單位（dBi、dBm）是把很大或很小的倍數縮寫成好讀的數字。', 'Formula: R = [Pt·G²·λ²·σ ÷ ((4π)³·Pmin)]^(1/4). This simplified textbook form assumes free space and a single pulse. It ignores atmospheric loss, clutter, Earth curvature and system losses, so real ranges are much shorter. All values are generic examples and do not describe any equipment in service. The circle chart uses a fixed kilometer scale with an outer ring of 240 km. Decibel units (dBi, dBm) are a short way to write very large or very small ratios.')}>
+    <svg className="df-radar" viewBox={`0 0 ${L.W} ${L.H}`} role="img" aria-label={t(`功率 ${k} 倍，最遠 ${km(r)} km，是原本 ${km(r0)} km 的 ${(r / r0).toFixed(2)} 倍`, `Power ${k}×: range ${km(r)} km, ${(r / r0).toFixed(2)}× the starting ${km(r0)} km`)}>
+      <style>{narrow ? '.df-radar .svg-t{font-size:14px}' : '.df-radar .svg-t{font-size:17px}'}</style>
+      {/* 功率倍數 → 距離倍數 */}
+      <text x="0" y="16" className="svg-t">{narrow ? t('距離幾倍（橫軸是功率倍數）', 'Range multiplier vs. power') : t('距離變成幾倍', 'Range multiplier')}</text>
+      <line x1={L.x0} x2={L.x0 + L.w} y1={L.base} y2={L.base} className="svg-axis" />
+      {[1, 2, 3, 4].map(q => <g key={q}><line x1={L.x0} x2={L.x0 + L.w} y1={Y(q)} y2={Y(q)} className="svg-axis" strokeDasharray="4 5" opacity=".5" /><text x={L.x0 - 6} y={Y(q) + 5} textAnchor="end" className="svg-t">{q}×</text></g>)}
+      {[1, 4, 8, 12, 16].map(m => <text key={m} x={X(m)} y={L.base + 19} textAnchor="middle" className="svg-t">{m}</text>)}{!narrow && <text x={L.x0 + L.w / 2} y={L.base + 39} textAnchor="middle" className="svg-t">{t('功率倍數', 'Power multiplier')}</text>}
+      {k > 1 && <polyline points={curve} className="svg-line" />}<circle cx={X(k)} cy={Y(k ** .25)} r="7" className="svg-resist" />
+      {/* 偵測範圍：固定公里比例尺，虛線是功率 1 倍 */}
+      <circle cx={L.cx} cy={L.cy} r={rad(r)} className="svg-fill" /><circle cx={L.cx} cy={L.cy} r={rad(r)} className="svg-line" />
+      {[80, 160, 240].map(v => <circle key={v} cx={L.cx} cy={L.cy} r={v / KMAX * L.R} fill="none" className="svg-axis" opacity=".7" />)}
+      <circle cx={L.cx} cy={L.cy} r={rad(r0)} fill="none" style={{ stroke: 'var(--ink)' }} strokeWidth="2" strokeDasharray="6 5" /><circle cx={L.cx} cy={L.cy} r="5" className="svg-resist" />
+      {[80, 160, 240].map(v => <text key={v} x={L.cx} y={L.cy - v / KMAX * L.R + 4} textAnchor="middle" className="svg-t" style={{ stroke: 'var(--sheet)', strokeWidth: 5, paintOrder: 'stroke' }}>{v === KMAX ? `${KMAX} km` : v}</text>)}
+      {out && <text x={L.cx} y={L.cy + 26} textAnchor="middle" className="svg-t" style={{ fill: 'var(--ink)', fontWeight: 700 }}>{t('超出圖外', 'Off the chart')}</text>}
+      <text x={L.cx} y={L.cap} textAnchor="middle" className="svg-t">{t(`實線 ${km(r)} km　虛線（原本）${km(r0)} km`, `Solid ${km(r)} km · Dashed (start) ${km(r0)} km`)}</text>
     </svg>
   </LabFrame>
 }

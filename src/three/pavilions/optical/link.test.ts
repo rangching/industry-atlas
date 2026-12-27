@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest'
-import { BANDS, loss, mW, maxKm, profile, rxPower, splices } from './link'
+import { BANDS, loss, mW, maxKm, modalLimited, profile, rxPower, splices } from './link'
 
 it('熔接點數：每 4 km 一個，終點不算', () => {
   expect([0, 1, 4, 4.1, 8, 10, 120].map(splices)).toEqual([0, 0, 0, 1, 1, 2, 29])
@@ -28,4 +28,9 @@ it('功率曲線：起點為發射功率、終點等於接收功率、單調不�
     for (let i = 1; i < p.length; i++) { expect(p[i][0]).toBeGreaterThanOrEqual(p[i - 1][0] - 1e-9); expect(p[i][1]).toBeLessThanOrEqual(p[i - 1][1] + 1e-9) }
     expect(p.flat().every(Number.isFinite)).toBe(true)
   }
+})
+it('多模超過 100 m 才提示模態頻寬限制；單模不受影響', () => {
+  expect([0, .05, .1, .11, .5].map(k => modalLimited('850', k))).toEqual([false, false, false, true, true])
+  expect(modalLimited('1310', 80)).toBe(false)
+  expect(rxPower(0, 2.3, .5, 2) - -14).toBeCloseTo(12.25, 9) // 功率上仍有 12 dB 餘裕，所以要另外提醒
 })

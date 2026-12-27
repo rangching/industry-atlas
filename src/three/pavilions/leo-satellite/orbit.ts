@@ -2,7 +2,7 @@
 export const MU = 398600.4418        // 地球重力常數 km³/s²
 export const RE = 6378.137           // 地球赤道半徑 km
 export const C = 299792.458          // 光速 km/s
-export const GEO_H = 35786           // 地球同步軌道高度 km
+export const GEO_H = 35786           // 地球靜止軌道（GEO）高度 km
 const rad = (deg: number) => (deg * Math.PI) / 180
 /** 開普勒週期 T＝2π√(a³/μ)，秒 */
 export const period = (h: number) => 2 * Math.PI * Math.sqrt((RE + h) ** 3 / MU)

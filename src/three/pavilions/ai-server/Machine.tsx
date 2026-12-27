@@ -5,13 +5,15 @@ import type { SceneDef } from '../../Stage'
 import { Blink, Drawer, Fans, Flow, Follow, Hinge, Lift, M, bx, cy, range, tor, tube } from './bits'
 
 /* 液冷 AI 機櫃（概念示意，場景 1 單位＝實物 1/3 公尺）。左：機櫃；右：放大的運算托盤展示台。
-   +z 為機櫃正面（冷空氣側），後方是水路、銅纜與匯流排。層數與線數為示意。 */
+   +z 為機櫃正面（冷空氣側），後方是水路、銅纜與匯流排。層數比照 GB200 NVL72（運算 18、交換 9、電源 8），線數為示意。 */
 const RX = -1.35                                  // 機櫃中心
-const CL = range(8).map(i => .98 + i * .19)       // 下段運算托盤（各層底面高度）
-const SW = range(9).map(i => 2.57 + i * .16)      // 交換托盤
-const CH = range(8).map(i => 4.08 + i * .19)      // 上段運算托盤
-const PL = [.3, .5, .7], PH = [5.68, 5.88, 6.08]  // 電源層
-const PULL = 2, OUT = 1.32                        // 上段第 3 層抽出一截
+const CL = range(8).map(i => 1 + i * .18)         // 下段運算托盤 8 層（各層底面高度）
+const SW = range(9).map(i => 2.46 + i * .15)      // 交換托盤 9 層
+const CH = range(10).map(i => 3.83 + i * .18)     // 上段運算托盤 10 層
+const PL = range(4).map(i => .235 + i * .18), PH = range(4).map(i => 5.65 + i * .1825) // 電源層上下各 4
+const PULL = 2, OUT = 1.5                         // 上段第 3 層抽出一截
+/** 托盤內冷板位置：左右兩組，各 1 顆 CPU＋2 顆 GPU */
+const GPU_X = [-.46, -.16, .16, .46], GZ = .36, CPU_X = [-.31, .31], CZ = .82
 const CUP = CH.filter((_, i) => i !== PULL)
 const yc = { c: [...CL, ...CH].map(y => y + .093), s: SW.map(y => y + .08), p: [...PL, ...PH].map(y => y + .096) }
 const LEVELS = [...yc.c, ...yc.s], PY = CH[PULL] + .093
@@ -26,7 +28,7 @@ function Faces({ k, ys, body = true }: { k: string; ys: number[]; body?: boolean
   const each = (f: (y: number) => ReturnType<typeof bx>[]) => () => ys.flatMap(y => f(y + .093))
   return <>
     {body && <Corner><M k={k + 'b'} m="steel" make={each(y => hb(1.38, .155, 2.35, 0, y, .325))} />
-      <M k={k + 'in'} m="pcb" shadow={false} make={each(y => [bx([1.3, .014, 2.25], [0, y - .055, .325])])} /><M k={k + 'cp'} m="copper" shadow={false} make={each(y => [-.34, .34].flatMap(x => [bx([.42, .05, .42], [x, y - .022, 1.0]), bx([.42, .05, .42], [x, y - .022, .1])]))} />
+      <M k={k + 'in'} m="pcb" shadow={false} make={each(y => [bx([1.3, .014, 2.25], [0, y - .055, .325])])} /><M k={k + 'cp'} m="copper" shadow={false} make={each(y => [...GPU_X.map(x => bx([.26, .05, .34], [x, y - .022, GZ])), ...CPU_X.map(x => bx([.3, .05, .28], [x, y - .022, CZ])), ...CPU_X.map(x => bx([.02, .02, .9], [x, y - .032, -.3]))])} />
       <M k={k + 'sl'} m="graphite" shadow={false} make={each(y => [...range(9).flatMap(i => [-.038, .046].map(d => bx([.004, .03, .025], [.692, y + d, .55 + i * .065]))), bx([.004, .004, 2.33], [.692, y - .076, .325])])} />
       <M k={k + 'sm'} m="alu" make={each(y => [-.65, .1].map(z => bx([.008, .1, .34], [.694, y + .012, z], .003)))} /></Corner>}
     <M k={k + 'f'} m="alu" make={each(y => [bx([1.5, .174, .045], [0, y, 1.522], .008)])} />
@@ -41,52 +43,67 @@ function Faces({ k, ys, body = true }: { k: string; ys: number[]; body?: boolean
     <Blink rate={1.7} phase={.4}><M k={k + 'a2'} m="cyan" shadow={false} make={each(y => [bx([.02, .02, .01], [.53, y + .03, 1.548])])} /></Blink>
   </>
 }
-/** 抽出的那一片：掀開上蓋，看得到板子、三塊冷板與水管 */
+/** 抽出的那一片：掀開上蓋，看得到 4 顆 GPU 與 2 顆 CPU 的冷板、網卡、儲存槽與水管 */
 function OpenTray() {
-  const y = CH[PULL], G = [-.34, .34]
+  const y = CH[PULL]
+  const tag = (text: string, a: [number, number], x: number, h: number, z: number) => <Plate key={text + x} lines={[text]} a={a} p={[x, y + h, z]} r={[-Math.PI / 2, 0, 0]} />
   return <Drawer out={OUT}>
     <M k="ot-case" m="steel" make={() => [bx([1.38, .014, 2.35], [0, y + .022, .325]), ...S.map(s => bx([.022, .13, 2.35], [s * .679, y + .094, .325])), bx([1.36, .13, .022], [0, y + .094, -.838])]} />
     <M k="ot-in" m="chrome" make={() => S.map(s => bx([.018, .036, 2.3], [s * .7, y + .09, .33]))} />
     <M k="ot-pcb" m="pcb" make={() => [bx([1.3, .012, 2.25], [0, y + .036, .32])]} />
-    <M k="ot-sub" m="graphite" make={() => [...G.map(x => bx([.5, .022, .5], [x, y + .053, 1.08], .004)), bx([.42, .022, .34], [0, y + .053, .5], .004),
-      ...S.flatMap(s => range(7).map(i => bx([.016, .075, .36], [s * (.29 + i * .05), y + .08, .5]))), ...G.flatMap(x => range(8).map(i => bx([.035, .024, .035], [x - .2 + i * .057, y + .054, 1.39])))]} />
-    <M k="ot-cu" m="copper" make={() => [...G.map(x => bx([.42, .04, .42], [x, y + .084, 1.08], .008)), bx([.3, .04, .28], [0, y + .084, .5], .008)]} />
-    <M k="ot-cap" m="turned" make={() => [...G.map(x => bx([.36, .026, .36], [x, y + .117, 1.08], .01)), bx([.25, .026, .23], [0, y + .117, .5], .01)]} />
-    <M k="ot-fit" m="brass" make={() => [...G.flatMap(x => S.map(s => cy(.032, .04, [x + s * .09, y + .148, 1.0], 'y', 6))), ...S.map(s => cy(.028, .035, [s * .06, y + .146, .5], 'y', 6))]} />
-    <M k="ot-ind" m="darksteel" make={() => [...S.flatMap(s => range(11).map(i => bx([.05, .04, .06], [s * .635, y + .062, .35 + i * .1], .006))), ...range(5).map(i => bx([.035, .03, .05], [0, y + .056, .85 + i * .1], .004))]} />
-    <M k="ot-hose" m="rubber" make={() => [...G.flatMap(x => S.map(s => tube([[x + s * .09, y + .15, 1.0], [x + s * .09, y + .175, 1.0], [x + s * .09, y + .175, .74], [s * .12 + x * .5, y + .165, .7], [s * .12 + x * .5, y + .13, -.3], [s * .5, y + .09, -.55], [s * .58, y + .09, -.84]], .018, .07))),
-      ...S.map(s => tube([[s * .06, y + .15, .5], [s * .06, y + .175, .5], [s * .06, y + .175, .2], [s * .17, y + .13, -.1], [s * .5, y + .09, -.4]], .015, .05))]} />
-    <M k="ot-qd" m="brass" make={() => S.map(s => cy(.032, .07, [s * .58, y + .093, -.875], 'z', 12))} />
+    <M k="ot-sub" m="graphite" make={() => [...GPU_X.map(x => bx([.285, .022, .38], [x, y + .053, GZ], .004)), ...CPU_X.map(x => bx([.32, .022, .31], [x, y + .053, CZ], .004)),
+      ...CPU_X.flatMap(x => S.flatMap(s => [-.07, .07].map(d => bx([.05, .03, .09], [x + s * .2, y + .057, CZ + d], .004)))), /* CPU 旁的記憶體顆粒 */
+      ...range(4).map(i => bx([.1, .014, .28], [.13 + i * .13, y + .049, 1.26]))]} />
+    <M k="ot-cu" m="copper" make={() => [...GPU_X.map(x => bx([.26, .04, .34], [x, y + .084, GZ], .008)), ...CPU_X.map(x => bx([.3, .04, .28], [x, y + .084, CZ], .008))]} />
+    <M k="ot-cap" m="turned" make={() => [...GPU_X.map(x => bx([.23, .026, .31], [x, y + .117, GZ], .01)), ...CPU_X.map(x => bx([.27, .026, .25], [x, y + .117, CZ], .01)),
+      ...range(4).map(i => bx([.085, .054, .16], [.13 + i * .13, y + .083, 1.22], .006))] /* 網卡散熱片 */} />
+    <M k="ot-fit" m="brass" make={() => [...GPU_X.flatMap(x => S.map(s => cy(.025, .04, [x + s * .06, y + .148, GZ - .09], 'y', 6))), ...CPU_X.flatMap(x => S.map(s => cy(.025, .04, [x + s * .07, y + .148, CZ - .07], 'y', 6))),
+      ...range(4).map(i => bx([.07, .01, .025], [.13 + i * .13, y + .06, 1.41]))]} />
+    <M k="ot-ssd" m="darksteel" make={() => range(6).map(i => bx([.056, .052, .3], [-.52 + i * .075, y + .068, 1.26], .006))} />
+    <M k="ot-ssdh" m="enamel" shadow={false} make={() => range(6).map(i => bx([.04, .04, .03], [-.52 + i * .075, y + .068, 1.42], .006))} />
+    <M k="ot-ind" m="darksteel" make={() => [...S.flatMap(s => range(11).map(i => bx([.05, .04, .06], [s * .635, y + .062, .35 + i * .1], .006))), ...range(12).map(i => bx([.045, .03, .05], [-.55 + i * .1, y + .057, .61], .004)),
+      bx([.47, .012, .08], [-.332, y + .099, 1.2]), bx([.5, .012, .085], [.325, y + .116, 1.22])] /* 供電元件與銘牌壓條 */} />
+    <M k="ot-hose" m="rubber" make={() => S.flatMap(s => ([
+      [[s * .58, .09, -.84], [s * .58, .16, -.6], [s * .52, .17, -.2], [s * .52, .175, .27], [s * .52, .15, .27]],
+      [[s * .4, .15, .27], [s * .4, .175, .27], [s * .22, .175, .27], [s * .22, .15, .27]],
+      [[s * .1, .15, .27], [s * .1, .175, .27], [s * .1, .175, .55], [s * .38, .175, .62], [s * .38, .175, .75], [s * .38, .15, .75]],
+      [[s * .24, .15, .75], [s * .24, .175, .75], [s * .24, .175, .69], [s * .032, .175, .66], [s * .032, .17, -.3], [s * .14, .09, -.66], [s * .14, .09, -.84]],
+    ] as V3[][]).map(path => tube(path.map(([x, h, z]) => [x, y + h, z] as V3), .015, .045)))} />
+    <M k="ot-qd" m="brass" make={() => S.flatMap(s => [.58, .14].map(x => cy(.03, .07, [s * x, y + .093, -.875], 'z', 12)))} />
+    {GPU_X.map(x => tag('GPU', [.17, .085], x, .1315, GZ + .07))}
+    {CPU_X.map(x => tag('CPU', [.17, .08], x, .1315, CZ + .055))}
+    {tag('SSD', [.18, .075], -.33, .1065, 1.2)}
+    {tag('NIC', [.18, .08], .325, .1235, 1.22)}
     <Faces k="open" ys={[y]} body={false} />
   </Drawer>
 }
 
 /* ---------- 交換托盤 ---------- */
-const portX = (i: number) => -.53 + i * .062 + (i > 6 ? .05 : 0)
-const FIB = [[1, 1], [3, 3], [5, 2], [7, 4]]     // [層, 埠]
 function Switches() {
   const each = (f: (y: number) => ReturnType<typeof bx>[]) => () => SW.flatMap(y => f(y + .08))
-  const ports = <T,>(f: (x: number, y: number) => T) => (y: number) => range(14).flatMap(i => [-.029, .029].map(dy => f(portX(i), y + dy)))
   return <>
     <Corner><M k="sw-b" m="steel" make={each(y => hb(1.38, .135, 2.35, 0, y, .325))} /><M k="sw-in" m="pcb" shadow={false} make={each(y => [bx([1.3, .014, 2.25], [0, y - .045, .325])])} />
     <M k="sw-sl" m="graphite" shadow={false} make={each(y => range(9).map(i => bx([.004, .06, .025], [.692, y, .55 + i * .065])))} /></Corner>
+    {/* 前面板只有散熱孔、管理埠與把手：GPU 之間的互連走後方銅纜 */}
     <M k="sw-f" m="anod" make={each(y => [bx([1.5, .148, .045], [0, y, 1.522], .006)])} />
-    <M k="sw-c" m="chrome" make={each(ports((x, y) => bx([.053, .046, .016], [x, y, 1.548])))} />
-    <M k="sw-o" m="ink" shadow={false} make={each(ports((x, y) => bx([.04, .032, .006], [x, y, 1.557])))} />
+    <M k="sw-v" m="ink" shadow={false} make={each(y => range(18).flatMap(i => range(3).map(j => bx([.022, .024, .008], [-.54 + i * .042, y - .036 + j * .036, 1.546]))))} />
+    <M k="sw-c" m="chrome" make={each(y => [.27, .34].map(x => bx([.053, .046, .016], [x, y - .012, 1.548])))} />
+    <M k="sw-o" m="ink" shadow={false} make={each(y => [.27, .34].map(x => bx([.04, .032, .006], [x, y - .012, 1.557])))} />
     <M k="sw-h" m="enamel" make={each(y => S.flatMap(s => [bx([.032, .12, .024], [s * .645, y, 1.63], .009), ...S.map(q => bx([.022, .022, .085], [s * .645, y + q * .048, 1.582]))]))} />
     <M k="sw-k" m="chrome" make={each(y => S.map(s => bx([.04, .1, .025], [s * .723, y, 1.554], .007)))} />
     <M k="sw-mg" m="graphite" make={each(y => [bx([.055, .045, .012], [.45, y - .025, 1.548]), bx([.055, .045, .012], [.54, y - .025, 1.548])])} />
     <M k="sw-w" m="white" shadow={false} make={each(y => [bx([.13, .022, .006], [.48, y + .04, 1.546])])} />
-    <Blink rate={2.3}><M k="sw-l1" m="lime" shadow={false} make={each(y => range(7).map(i => bx([.012, .007, .008], [portX(i * 2), y, 1.55])))} /></Blink>
-    <Blink rate={1.9} phase={.5}><M k="sw-l2" m="amber" shadow={false} make={each(y => range(7).map(i => bx([.012, .007, .008], [portX(i * 2 + 1), y, 1.55])))} /></Blink>
+    <Blink rate={2.3}><M k="sw-l1" m="lime" shadow={false} make={each(y => [bx([.012, .012, .008], [.27, y + .032, 1.55])])} /></Blink>
+    <Blink rate={1.9} phase={.5}><M k="sw-l2" m="amber" shadow={false} make={each(y => [bx([.012, .012, .008], [.34, y + .032, 1.55])])} /></Blink>
   </>
 }
 
+/* 跨櫃光纖：從上段幾片運算托盤前面板的 4 個網卡埠出去，沿左側理線環上到頂部線槽 */
+const nicRuns = () => [4, 6, 8].flatMap((l, j) => range(4).map(p => ({ x: p * .08, y: CH[l] + .071, z: 1.655 + p * .012, side: -.79 - j * .013 - p * .003, n: j * 4 + p })))
 function Fibers() {
   return <>
-    {/* 對外光纖：接在前面板，沿左側理線環上到頂部線槽 */}
-    <M k="sw-fib" m="yellow" make={() => FIB.map(([l, p], k) => { const y = SW[l] + .109, x = portX(p); return tube([[x, y, 1.55], [x, y, 1.67 + k * .012], [-.78, y, 1.67 + k * .012], [-.8 - k * .012, y + .12, 1.67], [-.8 - k * .012, 6.66, 1.66], [-.72 + k * .04, 6.71, 1.3], [-.72 + k * .04, 6.71, -1.2]], .008, .07, 5) })} />
-    <M k="sw-plug" m="blue" make={() => FIB.map(([l, p]) => bx([.03, .022, .07], [portX(p), SW[l] + .109, 1.59], .004))} />
+    <M k="nic-fib" m="yellow" make={() => nicRuns().map(({ x, y, z, side, n }) => tube([[x, y, 1.55], [x, y, z], [side, y, z], [side, y + .12, z], [side, 6.66, 1.66], [-.74 + n * .013, 6.71, 1.3], [-.74 + n * .013, 6.71, -1.2]], .0055, .05, 5))} />
+    <M k="nic-plug" m="blue" make={() => nicRuns().map(({ x, y }) => bx([.03, .022, .07], [x, y, 1.59], .004))} />
     <M k="sw-ring" m="steel" make={() => range(9).map(i => tor(.04, .006, [-.81, 1.5 + i * .57, 1.67], 'y', 16))} />
     <M k="sw-ringa" m="steel" make={() => range(9).map(i => bx([.05, .012, .012], [-.775, 1.5 + i * .57, 1.645]))} />
   </>
@@ -122,7 +139,7 @@ function BusBar() {
     <M k="bus-bolt" m="chrome" make={() => S.flatMap(s => [.4, 2.55, 4.04, 6.25].map(y => cy(.022, .024, [s * .058, y, -1.132], 'z', 6)))} />
     <M k="bus-clip" m="graphite" make={() => all.map(y => bx([.37, .072, .055], [0, y, -1.045], .01))} />
     <M k="bus-scr" m="chrome" make={() => all.flatMap(y => S.map(s => cy(.017, .02, [s * .165, y, -1.078], 'z', 6)))} />
-    <M k="bus-fin" m="brass" make={() => all.flatMap(y => S.map(s => bx([.026, .056, y < .9 || y > 5.6 ? .42 : .2], [s * .058, y, y < .9 || y > 5.6 ? -.83 : -.94])))} />
+    <M k="bus-fin" m="brass" make={() => all.flatMap(y => S.map(s => bx([.026, .056, y < .97 || y > 5.65 ? .42 : .2], [s * .058, y, y < .97 || y > 5.65 ? -.83 : -.94])))} />
     <Cut at={[0, 4.75, -1.1]} a={[0, 0, -1]} b={[0, -1, 0]} reach={5}>
       <M k="bus-cov" m="grey" make={() => [bx([.27, 5.86, .016], [0, 3.33, -1.182]), ...S.map(s => bx([.016, 5.86, .09], [s * .127, 3.33, -1.13])), ...range(9).map(i => bx([.29, .045, .022], [0, .75 + i * .65, -1.19], .006))]} />
     </Cut>
@@ -160,7 +177,7 @@ const CX = .3 // 兩匣銅纜的中心
 function cableRuns() {
   return S.flatMap(s => yc.c.flatMap((y, j) => range(8).map(i => {
     const odd = i % 2, x = s * CX + (i - 3.5) * .028, z = -.985 - (j % 8) * .022 - odd * .011
-    return { x, y: y + (i % 4 - 1.5) * .009, z, to: yc.s[Math.floor(j * 9 / 16)] + (i - 3.5) * .007, odd }
+    return { x, y: y + (i % 4 - 1.5) * .009, z, to: yc.s[Math.floor(j * SW.length / yc.c.length)] + (i - 3.5) * .007, odd }
   })))
 }
 const cables = (odd: number) => cableRuns().filter(c => c.odd === odd).map(c => tube([[c.x, c.y, -.9], [c.x, c.y, c.z], [c.x, c.to, c.z], [c.x, c.to, -.9]], .0082, .065, 4))
@@ -217,7 +234,7 @@ function RackBody() {
     <Door z={1} /><Door z={-1} />
     {/* 頂部線槽與進線 */}
     <M k="rk-tray" m="steel" make={() => [...S.flatMap(s => [bx([.025, .13, 2.95], [s * .8, 6.72, -.15], .006), ...[-1.4, 1.1].map(z => bx([.04, .1, .04], [s * .8, 6.6, z]))]), ...range(10).map(i => bx([1.6, .016, .045], [0, 6.664, -1.55 + i * .31]))]} />
-    <M k="rk-pwr" m="rubber" make={() => S.flatMap(s => range(3).map(i => tube([[s * (.25 + i * .09), 6.18, -.66], [s * (.25 + i * .09), 6.18, -.84 - i * .04], [s * (.25 + i * .09), 6.71, -.84 - i * .04], [s * (.25 + i * .09), 6.72, -1.55]], .028, .1, 8)))} />
+    <M k="rk-pwr" m="rubber" make={() => S.flatMap(s => range(3).map(i => tube([[s * (.25 + i * .09), 6.28, -.66], [s * (.25 + i * .09), 6.28, -.84 - i * .04], [s * (.25 + i * .09), 6.71, -.84 - i * .04], [s * (.25 + i * .09), 6.72, -1.55]], .028, .1, 8)))} />
     <M k="rk-jbox" m="grey" make={() => [...S.map(s => bx([.34, .14, .2], [s * .34, 6.74, -1.6], .02)), bx([.24, .09, .12], [-.66, 6.72, -1.24], .012)]} />
     <Plate lines={['AI COMPUTE RACK']} a={[.66, .082]} p={[0, 6.5, 1.767]} />
   </>
@@ -234,7 +251,7 @@ function Stand() {
       <M k="st-col" m="white" make={() => [bx([.62, 1.22, .62], [0, .68, 0], .05)]} />
       <M k="st-trim" m="enamel" make={() => [bx([.66, .07, .66], [0, .14, 0], .012), bx([.66, .07, .66], [0, 1.2, 0], .012)]} />
       <M k="st-bolt" m="chrome" make={() => S.flatMap(x => S.map(z => cy(.035, .025, [x * .72, .09, z * .66], 'y', 6)))} />
-      <Plate lines={['COMPUTE TRAY', 'ENLARGED VIEW']} a={[.54, .2]} p={[0, .75, .312]} />
+      <Plate lines={['ENLARGED VIEW', '2 OF 4 GPUs SHOWN', 'CPUs NOT SHOWN']} a={[.56, .28]} p={[0, .75, .312]} />
     </group>
     <Bench>
       <M k="st-top" m="enamel" make={() => [bx([2.7, .09, 3.14], [0, -.075, 0], .03), bx([.7, .2, .7], [0, -.2, 0], .04)]} />
@@ -330,8 +347,8 @@ function Scene() {
       </Part>
       <Follow of="compute-tray" explode={[0, 0, 1.7]}><Faces k="lo" ys={CL} /></Follow>
       <Part id="switch-tray" explode={[0, 0, .9]} label={[-.3, SW[4] + .08, 1.65]} view={[.3, .12, 1]} dist={4.6}><Switches /></Part>
-      <Follow of="switch-tray" explode={[0, 0, .9]}><Fibers /></Follow>
-      <Part id="power-shelf" explode={[0, .35, 2.5]} label={[.2, 6.02, 1.6]} view={[.3, .2, 1]} dist={3.6}><Shelves k="ph" ys={PH} /></Part>
+      <Follow of="compute-tray" explode={[0, 0, 1.7]}><Fibers /></Follow>
+      <Part id="power-shelf" explode={[0, .35, 2.5]} label={[.2, 6.12, 1.6]} view={[.3, .2, 1]} dist={3.6}><Shelves k="ph" ys={PH} /></Part>
       <Follow of="power-shelf" explode={[0, 0, 2.5]}><Shelves k="pl" ys={PL} /></Follow>
       <Part id="busbar" explode={[0, 0, -2.6]} label={[.05, 5.35, -1.1]} view={[.62, .2, -1]} dist={8}><BusBar /></Part>
       <Part id="cable-spine" explode={[0, 0, -1.2]} label={[.34, 3.75, -1.0]} view={[-.5, .16, -1]} dist={8}><Spine /></Part>

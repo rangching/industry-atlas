@@ -4,14 +4,17 @@
 export type Band = { id: string; wl: number; name: { zh: string; en: string }; loss: number; maxKm: number; step: number }
 export const BANDS: Band[] = [
   // loss：每公里衰減 dB/km；maxKm：距離滑桿上限；step：滑桿刻度
-  { id: '850', wl: 850, name: { zh: '850 nm 多模 OM4', en: '850 nm multimode OM4' }, loss: 2.3, maxKm: .5, step: .01 },
-  { id: '1310', wl: 1310, name: { zh: '1310 nm 單模 G.652D', en: '1310 nm single-mode G.652D' }, loss: .32, maxKm: 120, step: 1 },
-  { id: '1550', wl: 1550, name: { zh: '1550 nm 單模 G.652D', en: '1550 nm single-mode G.652D' }, loss: .18, maxKm: 120, step: 1 },
+  { id: '850', wl: 850, name: { zh: '850 nm・多模光纖（短距離）', en: '850 nm, multimode fiber (short reach)' }, loss: 2.3, maxKm: .5, step: .01 },
+  { id: '1310', wl: 1310, name: { zh: '1310 nm・單模光纖', en: '1310 nm, single-mode fiber' }, loss: .32, maxKm: 120, step: 1 },
+  { id: '1550', wl: 1550, name: { zh: '1550 nm・單模光纖', en: '1550 nm, single-mode fiber' }, loss: .18, maxKm: 120, step: 1 },
 ]
 export const CONN_DB = .3       // 每個接頭 dB
 export const SPLICE_DB = .15    // 每個熔接點 dB
 export const SPLICE_KM = 4      // 每盤光纜長度：每 4 km 一個熔接點
 export const TIGHT_DB = 3       // 餘裕低於此值視為吃緊
+export const MM_LIMIT_KM = .1   // 高速模組在 OM4 多模上約超過 100 m 就受模態頻寬限制（只算功率看不出來）
+/** 多模距離超過模態頻寬的常見範圍 */
+export const modalLimited = (bandId: string, km: number) => bandId === '850' && km > MM_LIMIT_KM + 1e-9
 
 /** 熔接點數：位於 4、8、12… km 且不含終點 */
 export const splices = (km: number) => km > 0 ? Math.max(0, Math.ceil(km / SPLICE_KM - 1e-9) - 1) : 0

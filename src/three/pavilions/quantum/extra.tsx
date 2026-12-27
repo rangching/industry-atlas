@@ -1,8 +1,8 @@
-/* 第 4 批共用的小元件：跟著拆解位移、只在收合時顯示、螺旋管 */
-import { useRef, type ReactNode } from 'react'
+/* 第 4 批共用的小元件：跟著拆解位移、只在收合時顯示、螺旋管、流向珠 */
+import { useMemo, useRef, type ReactNode } from 'react'
 import * as THREE from 'three'
 import { useFrame } from '@react-three/fiber'
-import { Ctx, Mesh, geo, reduced, type MatName, type V3 } from '../../kit'
+import { Ctx, Mesh, geo, reduced, useMat, type MatName, type V3 } from '../../kit'
 import { useStage } from '../../../store'
 
 export const range = (n: number) => Array.from({ length: n }, (_, i) => i)
@@ -25,4 +25,15 @@ export function Helix({ r, h, n, d, p, m = 'steel' }: { r: number; h: number; n:
 export function Aux({ id, children }: { id: string; children: ReactNode }) {
   const state = useStage(s => s.part === id || s.lit.includes(id) ? 'on' : s.part != null || s.lit.length ? 'dim' : 'normal') as 'on' | 'dim' | 'normal'
   return <Ctx.Provider value={state}><group onClick={e => { if (e.delta < 6) { e.stopPropagation(); useStage.getState().select(id) } }}>{children}</group></Ctx.Provider>
+}
+/** 流向珠：沿折線 pts 依序移動，一條路徑只用一次繪製 */
+export function Flow({ pts, n, r, m, speed = .45 }: { pts: V3[]; n: number; r: number; m: MatName; speed?: number }) {
+  const ref = useRef<THREE.InstancedMesh>(null), k = useRef(0), o = useMemo(() => new THREE.Object3D(), [])
+  const path = useMemo(() => { const c = new THREE.CurvePath<THREE.Vector3>(); pts.slice(1).forEach((q, i) => c.add(new THREE.LineCurve3(new THREE.Vector3(...pts[i]), new THREE.Vector3(...q)))); return c }, [pts])
+  useFrame((_, dt) => {
+    if (!reduced) k.current = (k.current + dt * speed / path.getLength()) % 1
+    for (let i = 0; i < n; i++) { path.getPoint((i / n + k.current) % 1, o.position); o.updateMatrix(); ref.current!.setMatrixAt(i, o.matrix) }
+    ref.current!.instanceMatrix.needsUpdate = true
+  })
+  return <instancedMesh ref={ref} args={[geo(`s${r}`, () => new THREE.SphereGeometry(r, 16, 12)), undefined, n]} material={useMat(m)} frustumCulled={false} />
 }

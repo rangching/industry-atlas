@@ -59,7 +59,7 @@ function Housing() {
       }
       b.box('alu', [.1, .125, 1.8], [2.9, .8, 0], .01)
     }} />
-    <Plate lines={['8×100G PAM4 · 1310 nm', 'CLASS 1 LASER PRODUCT']} a={[1.15, .2]} p={[1.0, .775, 1.003]} />
+    <Plate lines={['4×100G PAM4 · 1310 nm', 'CLASS 1 LASER PRODUCT']} a={[1.15, .2]} p={[1.0, .775, 1.003]} />
 
     {/* 拉環：淺綠膠柄，沿兩側接到滑軌 */}
     <Baked make={b => {
@@ -99,7 +99,7 @@ function Housing() {
           b.box('steel', [.26, .02, 1.85], [2.3, 1.69, 0], .005)
         }} />
       </Cut>
-      <Plate lines={['800G  MODULE', 'S/N 000-CONCEPT']} a={[.72, .3]} p={[1.6, 1.692, -.53]} r={[-Math.PI / 2, 0, 0]} />
+      <Plate lines={['400G DR4 MODULE', 'S/N 000-CONCEPT']} a={[.72, .3]} p={[1.6, 1.692, -.53]} r={[-Math.PI / 2, 0, 0]} />
     </Lift>
   </Part>
 }
@@ -371,26 +371,31 @@ function GoldFinger() {
   </Part>
 }
 
-/* ---------- 共同封裝光引擎（對照模型）：交換晶片四周排十二顆光引擎 ---------- */
+/* ---------- 共同封裝光引擎（對照模型）：交換晶片四周排十六顆光引擎 ---------- */
 const CPO: V3 = [1.0, 0, -4.3]
 const CH = .95 // 對照模型展示座加高，才不會被前面的模組擋住
-const EP: [number, number, number][] = [ // [x, z, 朝外角度]
-  ...[-.42, 0, .42].map(x => [x, -1.0, Math.PI] as [number, number, number]),
-  ...[-.42, 0, .42].map(z => [-1.0, z, -Math.PI / 2] as [number, number, number]),
-  ...[-.42, 0, .42].map(x => [x, 1.0, 0] as [number, number, number]),
-  ...[.42, 0, -.42].map(z => [1.0, z, Math.PI / 2] as [number, number, number]),
+const SIDE = [-.57, -.19, .19, .57]
+const EP: [number, number, number][] = [ // [x, z, 朝外角度]，四邊各 4 顆，共 16 顆
+  ...SIDE.map(x => [x, -1.0, Math.PI] as [number, number, number]),
+  ...SIDE.map(z => [-1.0, z, -Math.PI / 2] as [number, number, number]),
+  ...SIDE.map(x => [x, 1.0, 0] as [number, number, number]),
+  ...[...SIDE].reverse().map(z => [1.0, z, Math.PI / 2] as [number, number, number]),
 ]
-const PX = range(12).map(i => -1.65 + i * .3)
+const PX = range(16).map(i => -1.6875 + i * .225)
 const PZ = 1.78
 /** 每顆光引擎到面板接頭的光纖帶走線：後排、左排繞左側，前排直走，右排繞右側，互不交叉 */
 const ROUTE: V3[][] = EP.map(([x, z], i) => {
-  const y = .898 + (i % 3) * .012, to = i < 3 ? PX[2 - i] : PX[i], end: V3[] = [[to, y + .03, PZ - .2], [to, 1.0, PZ - .06]]
-  if (i < 3) return [[x, .9, z - .18], [x, y, -1.36 - i * .1], [-1.64 - i * .09, y, -1.36 - i * .1], [-1.64 - i * .09, y, 1.25], ...end]
-  if (i < 6) return [[x - .18, .9, z], [-1.5 + (i - 3) * .08, y, z], [-1.5 + (i - 3) * .08, y, 1.25], ...end]
-  if (i < 9) return [[x, .9, z + .18], [x, y, z + .36], ...end]
-  return [[x + .18, .9, z], [1.34 + (i - 9) * .08, y, z], [1.34 + (i - 9) * .08, y, 1.25], ...end]
+  const y = .898 + (i % 3) * .012, to = i < 4 ? PX[3 - i] : PX[i], end: V3[] = [[to, y + .03, PZ - .2], [to, 1.0, PZ - .06]]
+  if (i < 4) return [[x, .9, z - .18], [x, y, -1.3 - i * .09], [-1.68 - i * .07, y, -1.3 - i * .09], [-1.68 - i * .07, y, 1.25], ...end]
+  if (i < 8) return [[x - .18, .9, z], [-1.55 + (i - 4) * .07, y, z], [-1.55 + (i - 4) * .07, y, 1.25], ...end]
+  if (i < 12) return [[x, .9, z + .18], [x, y, z + .36], ...end]
+  return [[x + .18, .9, z], [1.34 + (i - 12) * .06, y, z], [1.34 + (i - 12) * .06, y, 1.25], ...end]
 })
-const LASERFIB: V3[] = [[2.28, .97, .62], [2.28, .97, .1], [1.75, .94, -.2], [1.32, .9, -.62], [.7, .9, -.7]]
+/** 外置雷射：一條幹線送到晶片外圍的環，再分支進每顆光引擎 */
+const R = .76 // 環的半寬，在晶片上蓋與光引擎之間
+const LASERFIB: V3[] = [[2.28, .97, .62], [2.28, .98, -.2], [1.8, .97, -.95], [1.05, .95, -.98], [R, .9, -R]]
+const LASERRING: V3[] = [[R, .9, -R], [-R, .9, -R], [-R, .9, R], [R, .9, R], [R, .9, -R]]
+const STUBS: V3[][] = EP.map(([x, z, a]) => Math.abs(Math.sin(a)) < .5 ? [[x, .9, Math.sign(z) * R], [x, .9, z * .86]] : [[Math.sign(x) * R, .9, z], [x * .86, .9, z]])
 function Engine({ x, z, a }: { x: number; z: number; a: number }) {
   return <group position={[x, .852, z]} rotation={[0, a, 0]}>
     <Baked make={b => {
@@ -422,7 +427,7 @@ function CpoEngine() {
       <Baked shadow={false} make={b => {
         for (const [x, z, a] of EP) for (const i of range(5)) { const o = -.1 + i * .05; if (Math.abs(Math.sin(a)) < .5) b.box('copper', [.012, .005, .2], [x + o, .855, z * .72]); else b.box('copper', [.2, .005, .012], [x * .72, .855, z + o]) }
         for (const i of range(22)) for (const s of [1, -1]) { b.box('wood', [.04, .03, .06], [-.6 + i * .057, .868, s * .63], .003) }
-        for (const i of range(9)) for (const x of [-1.6, 1.6]) if (i < 3 || i > 5) b.box('graphite', [.14, .1, .14], [x * .99, .85, -1.0 + i * .12], .02)
+        for (const [x, z] of [[-1, 1], [1, 1], [-1, -1]]) for (const d of [0, .17]) b.box('graphite', [.13, .1, .13], [x * (.93 + d), .85, z * 1.1], .02) // 角落電容（右後角留給雷射光纖）
         for (const i of range(20)) b.cyl('chrome', [.025, .025, .06], [-1.45 + i * .15, .83, -1.66], 'y', 8)
       }} />
       {EP.map(([x, z, a], i) => <Lift key={i} by={[Math.sin(a) * .12, .3, Math.cos(a) * .12]}><Engine x={x} z={z} a={a} /></Lift>)}
@@ -442,13 +447,14 @@ function CpoEngine() {
       {/* 光纖帶 */}
       <Baked make={b => {
         for (const r of ROUTE) b.path('yellow', r, .021, .11, 6)
-        b.path('blue', LASERFIB, .022, .14, 8)
+        b.path('blue', LASERFIB, .022, .14, 8).path('blue', LASERRING, .017, .08, 8)
+        for (const q of STUBS) b.tube('blue', q, .012, 8)
       }} />
       {/* 前面板接頭 */}
       <Baked make={b => {
         b.box('alu', [3.7, .06, .12], [0, .81, PZ + .04], .015).box('alu', [3.7, .09, .1], [0, 1.135, PZ + .04], .02)
-        for (const i of range(13)) b.box('alu', [.05, .3, .08], [-1.8 + i * .3, .97, PZ + .04], .01)
-        for (const x of PX) b.box('teal', [.21, .15, .17], [x, 1.0, PZ + .06], .015).box('graphite', [.14, .07, .02], [x, 1.0, PZ + .148]).box('chrome', [.025, .04, .02], [x - .085, 1.0, PZ + .15]).box('chrome', [.025, .04, .02], [x + .085, 1.0, PZ + .15])
+        for (const i of range(17)) b.box('alu', [.04, .3, .08], [-1.8 + i * .225, .97, PZ + .04], .01)
+        for (const x of PX) b.box('teal', [.17, .15, .17], [x, 1.0, PZ + .06], .015).box('graphite', [.11, .07, .02], [x, 1.0, PZ + .148]).box('chrome', [.022, .04, .02], [x - .068, 1.0, PZ + .15]).box('chrome', [.022, .04, .02], [x + .068, 1.0, PZ + .15])
       }} />
       {/* 外置雷射模組：可從面板抽換 */}
       <Baked make={b => {
@@ -489,7 +495,8 @@ function Pulses() {
     {PULSES.map(run)}
     {run({ path: OUTER, m: 'cyan', n: 3, speed: .6, a: [.14, .045, .06] }, 20)}
     {run({ path: OUTER_IN, m: 'euv', n: 2, speed: .6, a: [.14, .045, .06] }, 21)}
-    <group position={[CPO[0], CH, CPO[2]]}>{[0, 2, 4, 6, 7, 9, 11].map(i => run({ path: ROUTE[i].map(v => up(v, .022)), m: i % 2 ? 'euv' : 'cyan', n: 2, speed: .8, a: [.11, .02, .035] }, 30 + i))}</group>
+    {/* 青＝送出（光引擎→面板），紫＝接收（面板→光引擎） */}
+    <group position={[CPO[0], CH, CPO[2]]}>{[0, 2, 4, 6, 9, 11, 13, 15].map((i, k) => { const path = ROUTE[i].map(v => up(v, .022)); return run({ path: k % 2 ? path.reverse() : path, m: k % 2 ? 'euv' : 'cyan', n: 2, speed: .8, a: [.11, .02, .035] }, 30 + i) })}</group>
   </group>
 }
 

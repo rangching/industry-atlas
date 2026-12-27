@@ -14,6 +14,13 @@ describe('輸電線損耗', () => {
     const base = { mw: 50, km: 20, mm2: 240, metal: 'al' as const }
     expect(solve({ ...base, kv: 22.8 }).loss / solve({ ...base, kv: 11.4 }).loss).toBeCloseTo(.25, 10)
   })
+  it('電流密度手算值：69 kV、300 MW、800 mm² 鋁 → 2642 A、3.30 A/mm²，導線承受不住', () => {
+    const s = solve({ mw: 300, kv: 69, km: 1, mm2: 800, metal: 'al' }) // 3e8 ÷ (1.73205 × 69000 × 0.95)＝2642.3
+    expect(s.i).toBeCloseTo(2642.3, 0); expect(s.j).toBeCloseTo(3.303, 2); expect(s.over).toBe(true); expect(s.ratio).toBeLessThan(.03)
+    expect(solve({ mw: 100, kv: 161, km: 50, mm2: 400, metal: 'al' }).over).toBe(false) // 0.94 A/mm²
+    const b = { mw: 36, kv: 22.8, km: 1, mm2: 400 } // 959.6 A → 2.40 A/mm²：鋁超過 2、銅未超過 2.5
+    expect(solve({ ...b, metal: 'al' }).over).toBe(true); expect(solve({ ...b, metal: 'cu' }).over).toBe(false)
+  })
   it('極端值：送不到時夾住比例，且沒有 NaN／Infinity', () => {
     const bad = solve({ mw: 300, kv: 11.4, km: 200, mm2: 50, metal: 'al' })
     expect(bad.reach).toBe(false); expect(bad.share).toBe(1); expect(pct(bad.ratio)).toBe('>100')

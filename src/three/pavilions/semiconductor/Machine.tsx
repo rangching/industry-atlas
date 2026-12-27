@@ -36,20 +36,20 @@ function Mirror({ p, w, dir, back = -.68 }: { p: V3; w: number; dir: V3; back?: 
 }
 
 function DriveLaser() {
-  const X = range(4).map(i => -4.7 + i * 1.5)
+  const X = range(5).map(i => -4.96 + i * 1.2) // 五級放大
   return <Part id="drive-laser" explode={[-.6, 0, 2.8]} label={[-3.95, SUB + 1.95, .3]} view={[-.22, .13, 1]} dist={6.8}>
     <Box a={[6.25, .14, 1.5]} p={[-2.45, SUB + .07, 0]} m="enamelDark" bevel={.03} />
     {X.map((x, i) => <group key={i} position={[x, SUB + .14, 0]}>
-      <Cut at={[0, .82, .08]} b={[0, 1, 0]}><Vessel a={[1.42, 1.5, 1.3]} th={.055} p={[0, .75, 0]} m="white" bevel={.04} /></Cut>
-      <Box a={[1.28, .5, .025]} p={[0, .4, .655]} m="white" bevel={.01} /><Many a={[.8, .016, .012]} at={range(6).map(k => [-.1, .26 + k * .045, .672] as V3)} m="graphite" />
-      <Box a={[.16, .022, .03]} p={[.45, .56, .68]} m="chrome" bevel={.008} /><Box a={[1.28, .05, .02]} p={[0, .73, .655]} m="enamel" />
+      <Cut at={[0, .82, .08]} b={[0, 1, 0]}><Vessel a={[1.14, 1.5, 1.3]} th={.055} p={[0, .75, 0]} m="white" bevel={.04} /></Cut>
+      <Box a={[1.02, .5, .025]} p={[0, .4, .655]} m="white" bevel={.01} /><Many a={[.6, .016, .012]} at={range(6).map(k => [-.1, .26 + k * .045, .672] as V3)} m="graphite" />
+      <Box a={[.16, .022, .03]} p={[.35, .56, .68]} m="chrome" bevel={.008} /><Box a={[1.02, .05, .02]} p={[0, .73, .655]} m="enamel" />
       {/* 放大器：折疊的方形放電管、電極與散熱鰭 */}
-      <Box a={[1.24, .08, 1.06]} p={[0, .74, -.02]} m="alu" bevel={.01} />
-      {[.92, 1.2].map((y, n) => <group key={y} position={[0, y, -.14 - n * .12]}><Cyl a={[.075, .075, 1.2]} axis="x" m="glass" /><Cyl a={[.032, .032, 1.36]} axis="x" m="laser" shadow={false} />
-        {[-.42, -.14, .14, .42].map(q => <Turn key={q} pts={tube(.115, .078, .09)} p={[q, 0, 0]} axis="x" m={n ? 'copper' : 'brass'} seg={28} />)}<Many a={[.012, .2, .26]} at={range(18).map(k => [-.51 + k * .06, -.0, -.14] as V3)} m="alu" /></group>)}
-      <Cyl a={[.13, .13, .34]} axis="x" p={[.35, 1.2, -.44]} m="blue" />
-      <Plate lines={[`AMP ${i + 1}`, 'CO₂  10.6 µm']} a={[.36, .15]} p={[-.42, .6, .671]} />
-      {i < 3 && <Cyl a={[.1, .1, .12]} axis="x" p={[.75, 1.06, -.2]} m="steel" />}
+      <Box a={[.98, .08, 1.06]} p={[0, .74, -.02]} m="alu" bevel={.01} />
+      {[.92, 1.2].map((y, n) => <group key={y} position={[0, y, -.14 - n * .12]}><Cyl a={[.075, .075, .94]} axis="x" m="glass" /><Cyl a={[.032, .032, 1.06]} axis="x" m="laser" shadow={false} />
+        {[-.33, -.11, .11, .33].map(q => <Turn key={q} pts={tube(.115, .078, .09)} p={[q, 0, 0]} axis="x" m={n ? 'copper' : 'brass'} seg={28} />)}<Many a={[.012, .2, .26]} at={range(14).map(k => [-.39 + k * .06, -.0, -.14] as V3)} m="alu" /></group>)}
+      <Cyl a={[.13, .13, .34]} axis="x" p={[.26, 1.2, -.44]} m="blue" />
+      <Plate lines={[`AMP ${i + 1}`, 'CO₂  10.6 µm']} a={[.36, .15]} p={[-.3, .6, .671]} />
+      {i < 4 && <Cyl a={[.1, .1, .12]} axis="x" p={[.6, 1.06, -.2]} m="steel" />}
     </group>)}
     <Pipe pts={[[-5.3, SUB + 1.78, -.35], [.45, SUB + 1.78, -.35]]} d={.04} m="blue" /><Pipe pts={[[-5.3, SUB + 1.78, -.5], [.45, SUB + 1.78, -.5]]} d={.04} m="orange" />
     {X.map(x => <group key={x}><Cyl a={[.02, .02, .16]} p={[x - .3, SUB + 1.7, -.35]} m="steel" /><Cyl a={[.02, .02, .16]} p={[x + .3, SUB + 1.7, -.5]} m="steel" /></group>)}

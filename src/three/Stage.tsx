@@ -7,7 +7,7 @@ import type CC from 'camera-controls'
 import { Post } from './Post'
 import { studioEnv, untonemap } from './kit/studio'
 import { useStage, usePrefs, useT } from '../store'
-import { disposeGeometries, reduced, registry, type V3 } from './kit'
+import { calm, disposeGeometries, registry, setStill, type V3 } from './kit'
 import { disposeMaterials } from './kit/materials'
 import type { PartInfo } from '../data/schema'
 
@@ -43,18 +43,20 @@ export function Studio({ radius, ground, intensity = 1 }: { radius: number; grou
 const spread = (e: number) => 1 + e * .28
 const tmp = new THREE.Box3(), sph = new THREE.Sphere(), v = new THREE.Vector3()
 function Rig({ def }: { def: SceneDef }) {
-  const ref = useRef<CC>(null), size = useThree(s => s.size)
+  const ref = useRef<CC>(null), size = useThree(s => s.size), camera = useThree(s => s.camera)
   const part = useStage(s => s.part), explode = useStage(s => s.explode)
-  const fit = Math.min(2, Math.max(1, (def.aspect ?? 1.65) / (size.width / size.height))) // aspect：預設鏡位剛好放得下的長寬比
+  const low = size.height < 480 // 手機的矮畫面：上方檢視按鈕佔的比例變大，拉遠一點並往下移，頂端才不會被蓋住
+  const fit = Math.min(2, Math.max(low ? 1.12 : 1, (def.aspect ?? 1.65) / (size.width / size.height))) // aspect：預設鏡位剛好放得下的長寬比
   const home = (anim: boolean) => {
     const t = new THREE.Vector3(...def.target), q = new THREE.Vector3(...def.pos).sub(t).multiplyScalar(fit * spread(useStage.getState().explode)).add(t)
-    ref.current?.setLookAt(q.x, q.y, q.z, t.x, t.y, t.z, anim && !reduced)
+    if (low) { const up = 26 / size.height * 2 * q.distanceTo(t) * Math.tan((camera as THREE.PerspectiveCamera).fov * Math.PI / 360); q.y += up; t.y += up }
+    ref.current?.setLookAt(q.x, q.y, q.z, t.x, t.y, t.z, anim && !calm)
   }
   const last = useRef(0)
   useEffect(() => { home(false) }, [def])
   useEffect(() => { if (!part) home(true) }, [part, fit])
   useEffect(() => { // 拆解時只拉遠，不重設使用者轉好的角度
-    const c = ref.current; if (c && !part) c.dollyTo(c.distance * spread(explode) / spread(last.current), !reduced); last.current = explode
+    const c = ref.current; if (c && !part) c.dollyTo(c.distance * spread(explode) / spread(last.current), !calm); last.current = explode
   }, [explode])
   useEffect(() => {
     if (!part) return
@@ -63,7 +65,7 @@ function Rig({ def }: { def: SceneDef }) {
       tmp.setFromObject(r.obj).getBoundingSphere(sph)
       const d = (r.dist ?? Math.max(sph.radius * 2.5, 1.6)) * Math.min(fit, 1.45), dir = v.set(...r.dir).normalize()
       const c = sph.center
-      ref.current?.setLookAt(c.x + dir.x * d, c.y + dir.y * d, c.z + dir.z * d, c.x, c.y, c.z, !reduced)
+      ref.current?.setLookAt(c.x + dir.x * d, c.y + dir.y * d, c.z + dir.z * d, c.x, c.y, c.z, !calm)
     }, explode > 0 ? 500 : 30)
     return () => clearTimeout(timer)
   }, [part, explode, fit])
@@ -82,11 +84,12 @@ function Rig({ def }: { def: SceneDef }) {
 /** 零件標號：編號對應右側零件清單，滑過或選取時顯示名稱 */
 function Pin({ info, n }: { info: PartInfo; n: number }) {
   const { b } = useT()
+  const stop = useStage(s => s.tour != null && s.part === info.id ? s.tour + 1 : 0) // 導覽中顯示站號，和右側「第幾站」一致
   const active = useStage(s => s.part === info.id || s.hover === info.id || s.lit.includes(info.id)), other = useStage(s => s.part != null && s.part !== info.id)
   return <button type="button" className="pin" data-k={info.id} data-on={active || undefined} data-off={(other && !active) || undefined} aria-label={b(info.name)} tabIndex={-1}
     onClick={() => useStage.getState().select(info.id)}
     onPointerEnter={() => useStage.setState({ hover: info.id })} onPointerLeave={() => useStage.setState({ hover: null })}>
-    <i>{n}</i>{active && <span>{b(info.name)}</span>}</button>
+    <i>{stop || n}</i>{active && <span>{b(info.name)}</span>}</button>
 }
 const pinAt = (k: string, out: THREE.Vector3) => { const r = registry.get(k); if (!r) return false; out.copy(r.anchor).applyMatrix4(r.obj.matrixWorld); return true }
 function Ready() {
@@ -96,6 +99,7 @@ function Ready() {
   return null
 }
 export default function Stage({ def, parts }: { def: SceneDef; parts: PartInfo[] }) {
+  const still = usePrefs(s => s.still); useEffect(() => setStill(still), [still])
   const [awake, setAwake] = useState(true), box = useRef<HTMLDivElement>(null), pins = useRef<HTMLDivElement>(null)
   useEffect(() => { // 捲出畫面或分頁隱藏時停止算圖
     const io = new IntersectionObserver(([e]) => setAwake(e.isIntersecting), { threshold: .02 }); io.observe(box.current!)

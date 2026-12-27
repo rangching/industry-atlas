@@ -271,12 +271,12 @@ function Robot() {
 
 /* 三座放大教具：諧波減速機、行星滾柱螺桿致動器、靈巧手。各自放在展示台上，拆解時沿組裝方向分層 */
 /** 展示台：底座、立柱、托架頂板與銘牌 */
-function Stand({ h, r, lines }: { h: number; r: number; lines: string[] }) {
+function Stand({ h, r, lines, plate = [r * 1.15, .27] }: { h: number; r: number; lines: string[]; plate?: [number, number] }) {
   return <group>
     <Turn pts={disc(r, .16)} p={[0, .08, 0]} m="enamelDark" /><Turn pts={tube(r * .96, r * .9, .03)} p={[0, .17, 0]} m="chrome" />
     <Turn pts={disc(r * .55, h - .28)} p={[0, .14 + (h - .28) / 2, 0]} m="enamel" /><Turn pts={disc(r * .8, .12)} p={[0, h - .06, 0]} m="alu" />
     <Bolts n={10} R={r * .72} size={.035} h={.03} p={[0, .16, 0]} />
-    <Box a={[r * 1.25, .34, .1]} p={[0, .34, r * .9]} r={[-.25, 0, 0]} m="graphite" bevel={.02} /><Plate lines={lines} a={[r * 1.15, .27]} p={[0, .353, r * .9 + .052]} r={[-.25, 0, 0]} />
+    <Box a={[plate[0] + r * .1, plate[1] + .07, .1]} p={[0, .34, r * .9]} r={[-.25, 0, 0]} m="graphite" bevel={.02} /><Plate lines={lines} a={plate} p={[0, .353, r * .9 + .052]} r={[-.25, 0, 0]} />
   </group>
 }
 
@@ -349,7 +349,7 @@ function CoverPlate() {
 function StrainWave() {
   return <Part id="strain-wave" explode={[-.45, 0, .2]} label={[-4.45, 4.12, .3]} view={[.62, .3, .75]} dist={7.4}>
     <group position={[-4.15, 0, 0]} rotation={[0, .45, 0]}>
-      <group position={[0, 0, -.7]}><Stand h={1.45} r={.95} lines={['STRAIN WAVE', 'Zf 30 · Zc 32']} />
+      <group position={[0, 0, -.7]}><Stand h={1.45} r={.95} lines={['柔輪固定、剛輪輸出（示範齒數）', 'STRAIN WAVE · Zf 30 · Zc 32']} plate={[1.5, .4]} />
         {[-.55, .55].map(x => <Box key={x} a={[.2, .46, .7]} p={[x, 1.6, 0]} r={[0, 0, -x * .9]} m="enamelDark" bevel={.04} />)}</group>
       <group position={[0, 2.66, 0]}><Gearbox /></group>
     </group>

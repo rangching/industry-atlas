@@ -1,7 +1,7 @@
 import { useMemo, useRef } from 'react'
 import * as THREE from 'three'
 import { useFrame } from '@react-three/fiber'
-import { Ball, Beam, Box, Cyl, Many, Part, Pipe, Ring, Spin, reduced, type V3 } from '../../kit'
+import { Ball, Beam, Box, Cyl, Many, Part, Pipe, Prism, Ring, Spin, reduced, type V3 } from '../../kit'
 import { Aim, Bolts, Cut, Flange, Plate, Strut, Turn, disc, tube } from '../../kit/solid'
 import type { SceneDef } from '../../Stage'
 import { useStage } from '../../../store'
@@ -9,12 +9,14 @@ import { Blanket, Cone, Dish, Honeycomb, ManyG, Slide, SmallNoShadow, range } fr
 
 /* 低軌通訊衛星（通用外形的教學模型，非任何實際產品）。
    本體座標：+z＝對地面（天線）、−z＝天頂、±x＝兩翼太陽能板。整星以分離環坐在展示支架上，對地面微微前傾。
+   太陽電池面繞翼軸轉到幾乎和對地面垂直（追日，示意太陽在側上方），支架旁的兩支箭頭標出地球與太陽方向。
    剖開：拿掉右前上角（x＞0、z＞0），露出電腦與電池（上層）、反作用輪與推進劑瓶（下層）。 */
 const W = 3.9, H = 2.5, D = 1.3, T = .08          // 本體寬、高、深、板厚
 const TILT = .1                                     // 對地面前傾角（rad）
 const FLOOR = -2.75
 const CX = -.05, CZ = .05                           // 本體剖切面位置
 const RING_X = -.45                                 // 分離環中心
+const SUN = -1.5                                    // 兩翼繞翼軸的轉角：電池面由 +z（對地）轉向上方追日
 
 /** 對地面右半的外觀：檢修蓋（門縫、螺絲、把手）、百葉散熱窗、遙測天線、銘牌（剖開時一併移除） */
 function Hatches() {
@@ -107,7 +109,7 @@ function Panel({ peel = false }: { peel?: boolean }) {
     <Box a={[.014, PH - .1, .01]} p={[-PW / 2 + .03, 0, .036]} m="copper" />
   </>
   return <group>
-    {peel ? <Cut at={[.02, .12, 0]} a={[1, 0, 0]} b={[0, 1, 0]}>{face}</Cut> : face}
+    {peel ? <Cut at={[.02, -.12, 0]} a={[1, 0, 0]} b={[0, -1, 0]}>{face}</Cut> : face}
     {peel ? <Honeycomb w={PW - .05} h={PH - .05} d={.028} r={.05} /> : <Box a={[PW - .03, PH - .03, .026]} m="grey" />}
     {/* 背面蒙皮、邊框與加強肋 */}
     <Box a={[PW, PH, .012]} p={[0, 0, -.02]} m="graphite" />
@@ -134,9 +136,9 @@ function Wing({ s }: { s: 1 | -1 }) {
   </group>
 }
 function SolarArray() {
-  return <Part id="solar-array" explode={[-.9, 0, -.2]} label={[-3.15, 1.2, -.2]} view={[.75, .22, 1]} dist={12}>
-    <group position={[-W / 2, 0, -.3]}><group rotation={[-.22, 0, 0]}><Wing s={-1} /></group></group>
-    <Slide by={[1.8, 0, 0]}><group position={[W / 2, 0, -.3]}><group rotation={[-.22, 0, 0]}><Wing s={1} /></group></group></Slide>
+  return <Part id="solar-array" explode={[-.9, 0, -.2]} label={[-3.15, .2, .5]} view={[.35, .8, .7]} dist={11}>
+    <group position={[-W / 2, 0, -.3]}><group rotation={[SUN, 0, 0]}><Wing s={-1} /></group></group>
+    <Slide by={[1.8, 0, 0]}><group position={[W / 2, 0, -.3]}><group rotation={[SUN, 0, 0]}><Wing s={1} /></group></group></Slide>
   </Part>
 }
 
@@ -472,6 +474,20 @@ function Stand() {
     {[-.35, .35].map(x => <Box key={x} a={[.05, .16, .05]} p={[x, FLOOR + .19, 1.16]} m="darksteel" />)}
   </group>
 }
+/** 方向指示柱（不可點）：藍箭頭指向地球（天線面），黃箭頭指向太陽（電池面） */
+const ARROW: [number, number][] = [[-.07, 0], [.07, 0], [.07, .6], [.19, .6], [0, .96], [-.19, .6], [-.07, .6]]
+function Compass() {
+  return <group position={[-2.75, FLOOR, .9]} raycast={() => null}>
+    <Turn pts={disc(.4, .1)} p={[0, .05, 0]} m="enamelDark" seg={40} />
+    <Cyl a={[.05, .05, .76]} p={[0, .46, 0]} m="alu" seg={16} /><Ball a={.11} p={[0, .86, 0]} m="chrome" />
+    <Prism pts={ARROW} depth={.07} p={[0, .86, 0]} r={[Math.PI / 2, 0, 0]} m="blue" />
+    <Prism pts={ARROW} depth={.07} p={[0, .86, 0]} m="yellow" />
+    <Box a={[1.3, .14, .34]} p={[0, .07, .52]} m="enamelDark" bevel={.02} />
+    <group position={[0, .27, .52]} rotation={[-.6, 0, 0]}>
+      <Box a={[1.3, .44, .04]} m="alu" bevel={.012} /><Plate lines={['藍箭頭：地球 EARTH', '黃箭頭：太陽 SUN']} a={[1.24, .39]} p={[0, 0, .022]} />
+    </group>
+  </group>
+}
 /** 支架頂端的轉接錐（跟著衛星一起傾斜，頂面貼合分離環） */
 const Adapter = () => <group position={[RING_X, -H / 2 - .14, 0]} raycast={() => null}>
   <Turn pts={[[0, 0], [.58, 0], [.58, -.05], [.27, -.28], [0, -.28]]} m="alu" seg={64} />
@@ -481,7 +497,7 @@ const Adapter = () => <group position={[RING_X, -H / 2 - .14, 0]} raycast={() =>
 
 function Scene() {
   return <SmallNoShadow min={.3}>
-    <Stand />
+    <Stand /><Compass />
     <group rotation={[TILT, 0, 0]}>
       <Adapter /><Structure /><SolarArray /><PhasedArray /><GatewayAntenna /><LaserTerminal /><StarTracker /><ReactionWheels /><Propulsion /><Avionics />
     </group>
