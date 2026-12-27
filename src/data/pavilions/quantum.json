@@ -9,7 +9,7 @@
   "en": "From chips near absolute zero to cryptography built for the quantum era"
  },
  "intro": {
-  "zh": "量子電腦用量子位元的疊加與糾纏處理特定問題，目前仍在研發與早期使用階段。要讓它運作，需要量子晶片、低溫設備、控制電子、雷射、軟體與雲端，另有量子通訊與後量子密碼這兩條資安路線。本館依此分成七層，台灣公司多出現在周邊硬體、合作開發與後量子密碼；列入本館不代表相關業務已有顯著營收。內容僅供認識產業，不構成任何投資建議。",
+  "zh": "量子電腦用量子位元的疊加與糾纏處理特定問題，目前仍在研發與早期使用階段。要讓它運作，需要量子晶片、低溫設備、控制電子、雷射、軟體與雲端，另有量子通訊與後量子密碼這兩條資安路線。本館依此分成七層，臺灣公司多出現在周邊硬體、合作開發與後量子密碼；列入本館不代表相關業務已有顯著營收。內容僅供認識產業，不構成任何投資建議。",
   "en": "Quantum computers use superposition and entanglement in qubits to tackle certain problems, and remain at the research and early-use stage. Running one takes quantum chips, cryogenics, control electronics, lasers, software and cloud access; quantum communication and post-quantum cryptography form two related security tracks. This pavilion follows seven layers. Taiwanese companies appear mostly in peripheral hardware, joint development and post-quantum cryptography, and being listed here does not mean the related business already earns significant revenue. It is educational and not investment advice."
  },
  "layers": [
@@ -1058,8 +1058,8 @@
     "en": "Still"
    },
    "what": {
-    "zh": "稀釋單元上方的腔室與冷盤。泵浦在這裡把氦三從液體中蒸發抽走，室內另有小型加熱器，讓蒸氣壓足夠高、循環得以進行。",
-    "en": "The chamber and plate at the top of the dilution unit. Pumps draw helium-3 out of the liquid here, while a small heater keeps the vapor pressure high enough for circulation."
+    "zh": "稀釋單元上方的腔室與冷盤。泵浦在這裡把氦三從液體中蒸發抽走，室內另有小型加熱器，讓蒸氣壓足夠高、循環得以進行。模型裡橘色珠子是抽出的氦三，青色珠子是淨化、預冷後送回的氦三。",
+    "en": "The chamber and plate at the top of the dilution unit. Pumps draw helium-3 out of the liquid here, while a small heater keeps the vapor pressure high enough for circulation. In the model, orange beads are helium-3 being pumped out, and cyan beads are helium-3 returning after cleaning and precooling."
    },
    "why": {
     "zh": "氦三比氦四容易蒸發，蒸餾室因此能把氦三分離出來送回循環。抽得動多少氦三，直接影響混合室能帶走多少熱。抽出的氦三經室溫的泵浦與淨化後再送回，沿途預冷，重新進入混合室。",
@@ -2668,7 +2668,7 @@
   },
   {
    "title": {
-    "zh": "台灣金融業遷移時程",
+    "zh": "臺灣金融業遷移時程",
     "en": "Taiwan financial-sector migration"
    },
    "text": {
@@ -2681,7 +2681,7 @@
   },
   {
    "title": {
-    "zh": "台灣量子平台建置",
+    "zh": "臺灣量子平台建置",
     "en": "Taiwan's quantum platforms"
    },
    "text": {

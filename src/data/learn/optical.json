@@ -36,8 +36,8 @@
    "en": "It gathers light into the fiber, like a funnel pouring water into a very thin bottle neck. Slightly off center and much of it spills."
   },
   "fiber-port": {
-   "zh": "模組前端插光纖的插座，像耳機孔一樣對準插好就接上。插之前要看端面乾不乾淨，髒了光會變弱。",
-   "en": "The socket at the front for the fiber, like a headphone jack. Check the end is clean before plugging in, because dirt weakens the light."
+   "zh": "模組前端插光纖的插座，像耳機孔一樣對準插好就接上。插之前要看端面乾不乾淨，髒了光會變弱。光主要走在正中央的纖芯，那裡刮傷或沾灰影響最大。光走得越遠越弱，1550 nm 的光減弱得比 1310 nm 慢。",
+   "en": "The socket at the front for the fiber, like a headphone jack. Check the end is clean before plugging in, because dirt weakens the light. Light travels mainly in the central core, so scratches or dust there matter most. Light fades with distance, and 1550 nm fades more slowly than 1310 nm."
   },
   "dsp": {
    "zh": "模組裡的小電腦（DSP）。高速訊號跑久了會走樣，它負責修回清楚的樣子，像把模糊的照片修清晰。",
@@ -140,6 +140,10 @@
    "why": {
     "zh": "光纖和熔接點的損耗跟著距離增加，兩端接頭的損耗卻固定不變，所以總損耗從 4.1 dB 變成 7.6 dB，不到兩倍。",
     "en": "Fiber and splice losses grow with distance, but the connector loss stays the same. Total loss goes from 4.1 to 7.6 dB, short of double."
+   },
+   "seen": {
+    "zh": "路上總共變弱多少（總損耗）：4.1 dB → 7.6 dB",
+    "en": "Total fading on the way (loss): 4.1 dB → 7.6 dB"
    }
   },
   {
@@ -188,6 +192,10 @@
    "why": {
     "zh": "1550 nm 每公里只弱 0.18 dB，1310 nm 是 0.32 dB。同樣的光功率預算可以走得更遠，這就是長距離線路常用 1550 nm 的原因。",
     "en": "At 1550 nm the fiber loses 0.18 dB per km instead of 0.32. The same power budget goes much farther, which is why long links use it."
+   },
+   "seen": {
+    "zh": "照這樣最遠可到：37.7 km → 61.9 km",
+    "en": "Farthest reach with these settings: 37.7 km → 61.9 km"
    }
   },
   {
@@ -236,6 +244,10 @@
    "why": {
     "zh": "光是按比例一路變弱的。多一倍亮度只多出 3 dB，在每公里 0.32 dB 的光纖上約多走 8 公里，原本就能走近 38 公里。",
     "en": "Light fades by a ratio along the way. Twice the power buys only 3 dB, about 8 km more at 0.32 dB/km, on top of nearly 38 km."
+   },
+   "seen": {
+    "zh": "照這樣最遠可到：37.7 km → 46.1 km",
+    "en": "Farthest reach with these settings: 37.7 km → 46.1 km"
    }
   }
  ],
@@ -249,7 +261,7 @@
   "cpo-engine",
   "burn-in",
   "photodetector",
-  "shipping"
+  "fiber-port"
  ],
  "myths": [
   {
@@ -337,5 +349,16 @@
    "zh": "光纖纖芯很細，把光準確對進去是量產難關。",
    "en": "The fiber core is tiny; aligning light into it is a production hurdle."
   }
+ ],
+ "after": {
+  "zh": "走完後打開「一層一層看產業鏈」，每組找一層，說明這類公司做什麼。",
+  "en": "Then open “The chain, layer by layer”. Each group picks one layer and explains what its companies do."
+ },
+ "words": [
+  "DSP（數位訊號處理晶片）",
+  "調變器",
+  "光偵測器",
+  "纖芯",
+  "波長（nm，奈米）"
  ]
 }

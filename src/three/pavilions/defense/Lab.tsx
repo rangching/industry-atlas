@@ -3,12 +3,13 @@ import { Choice, LabFrame, useLab, useNarrow, Readout, Slider } from '../../../f
 import { db, dbm, range, roundTrip } from './radar'
 
 const BANDS = [['s', 'S', .1], ['c', 'C', .055], ['x', 'X', .032]] as const
+const REF = range(20e3, db(32), .1, 1, dbm(-105)) // 原本設定：20 kW、32 dBi、S 頻段、1 m²、−105 dBm，比較的基準固定不變
 const KMAX = 240 // 圓圖固定比例尺的最外圈（km）
 const km = (m: number) => m >= 1e5 ? (m / 1e3).toFixed(0) : (m / 1e3).toFixed(1)
 export default function Lab() {
   const { t } = useT()
-  const [k, setK] = useLab('k', 1), [pt, setPt] = useLab('pt', 20), [g, setG] = useLab('g', 32), [band, setBand] = useLab('band', 's'), [sg, setSg] = useLab('sg', 1), [pm, setPm] = useLab('pm', -105)
-  const wl = BANDS.find(b => b[0] === band)![2], R = (m: number) => range(pt * 1e3 * m, db(g), wl, 10 ** sg, dbm(pm)), r0 = R(1), r = R(k)
+  const [k, setK] = useLab('k', 1), [pt, setPt] = useLab('pt', 20), [g, setG] = useLab('g', 32), [band, setBand] = useLab('band', 's'), [sg, setSg] = useLab('sg', 0), [pm, setPm] = useLab('pm', -105)
+  const wl = BANDS.find(b => b[0] === band)![2], R = (m: number) => range(pt * 1e3 * m, db(g), wl, 10 ** sg, dbm(pm)), r0 = REF, r = R(k), same = Math.abs(r / r0 - 1) < 1e-9
   const narrow = useNarrow()
   const L = narrow
     ? { W: 320, H: 340, x0: 34, w: 274, base: 106, top: 26, cx: 160, cy: 234, R: 80, cap: 334 }
@@ -17,8 +18,9 @@ export default function Lab() {
   // 曲線只畫到目前的倍數：往上推才看得到走向
   const curve = Array.from({ length: (k - 1) * 5 + 1 }, (_, i) => { const m = 1 + i / 5; return `${X(m).toFixed(1)},${Y(m ** .25).toFixed(1)}` }).join(' ')
   const rad = (m: number) => Math.min(1, m / 1e3 / KMAX) * L.R, sigma = 10 ** sg, out = r / 1e3 > KMAX
-  const verdict = k === 1 ? t('現在是原本的聲量。先猜猜看：把功率倍數往上推，看得到的距離會變幾倍？', 'This is the starting loudness. Guess first: if you push the power up, how many times farther can the radar see?')
-    : t(`功率變成 ${k} 倍，距離只變成 ${(k ** .25).toFixed(2)} 倍。電波去的路上越散越開，回來的路上又散一次，所以回波弱得非常快。`, `Power is ${k}× but range is only ${(k ** .25).toFixed(2)}×. The wave spreads out on the way there and again on the way back, so the echo gets weak very quickly.`)
+  const verdict = k === 1 && !same ? t(`和原本設定相比，距離變成 ${(r / r0).toFixed(2)} 倍。這些因素在公式裡都被開了根號，所以改很多，距離只多一些。`, `Compared with the starting settings, range is now ${(r / r0).toFixed(2)}×. Each factor sits under a root in the formula, so a large change gives a much smaller gain in range.`)
+    : k === 1 ? t('現在是原本的聲量。先猜猜看：把功率倍數往上推，看得到的距離會變幾倍？', 'This is the starting loudness. Guess first: if you push the power up, how many times farther can the radar see?')
+    : t(`只把功率變成 ${k} 倍，距離只變成 ${(k ** .25).toFixed(2)} 倍。電波去的路上越散越開，回來的路上又散一次，所以回波弱得非常快。`, `Raising only the power ${k}× makes range just ${(k ** .25).toFixed(2)}×. The wave spreads out on the way there and again on the way back, so the echo gets weak very quickly.`) + (Math.abs(r / r0 - k ** .25) > .005 ? t(`加上其他改動，和原本設定相比是 ${(r / r0).toFixed(2)} 倍。`, ` With your other changes, range is ${(r / r0).toFixed(2)}× the starting settings.`) : '')
   return <LabFrame title={t('功率變成 16 倍，雷達能看多遠？', 'With 16× the power, how far can radar see?')}
     intro={t('機鼻裡的雷達天線做的事，很像在山谷喊話聽回音：送出電波，再聽很微弱的回波。改改看喊多大聲、天線和目標，看最遠能發現多遠的東西。', 'The radar antenna in the nose works much like shouting in a valley and listening for the echo: it sends a radio wave and waits for a faint return. Change how loud it shouts, the antenna and the target to see how far it can detect things.')}
     controls={<>
@@ -31,7 +33,7 @@ export default function Lab() {
     </>}
     readouts={<>
       <Readout label={t('最遠能發現多遠', 'Farthest it can detect')} value={km(r)} unit="km" />
-      <Readout label={t('原本聲量能發現多遠', 'Range at starting power')} value={km(r0)} unit="km" />
+      <Readout label={t('原本設定能發現多遠', 'Range with starting settings')} value={km(r0)} unit="km" />
       <Readout label={t('距離變成幾倍', 'Range multiplier')} value={(r / r0).toFixed(2)} unit="×" />
       <Readout label={t('電波一去一回要多久', 'Round-trip time')} value={(roundTrip(r) * 1e3).toFixed(2)} unit="ms" />
     </>}

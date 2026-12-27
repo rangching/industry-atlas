@@ -1,11 +1,11 @@
-import { Children, useEffect, useId, useRef, useState, type ReactElement, type ReactNode } from 'react'
+import { Children, useEffect, useId, useLayoutEffect, useRef, useState, type ReactElement, type ReactNode } from 'react'
 import { usePrefs, useT } from '../store'
 import { usePack } from './pack'
 import { Predict } from './Predict'
 /** 實驗參數：和 useState 一樣用，另外接受「先猜再驗證」送來的設定（lab-set 事件；沒有內容＝回到預設值） */
 export function useLab<T>(k: string, init: T) {
   const [v, set] = useState<T>(init)
-  useEffect(() => { const f = (e: Event) => { const d = (e as CustomEvent<Record<string, unknown> | null>).detail; if (!d) set(init); else if (k in d) set(d[k] as T) }; addEventListener('lab-set', f); return () => removeEventListener('lab-set', f) }, [k])
+  useLayoutEffect(() => { const f = (e: Event) => { const d = (e as CustomEvent<Record<string, unknown> | null>).detail; if (!d) set(init); else if (k in d) set(d[k] as T) }; addEventListener('lab-set', f); return () => removeEventListener('lab-set', f) }, [k]) // 用 layout effect：要比第一題的起始設定更早開始聽
   return [v, set] as const
 }
 /** 手機寬度：實驗圖要改用窄版 viewBox 或上下排，不可靠橫向捲動 */
@@ -19,7 +19,7 @@ type FP = { title: string; intro: string; controls: ReactElement<{ children: Rea
 export function LabFrame({ title, intro, controls, readouts, verdict, note, children }: FP) {
   const { t } = useT(), out = useRef<HTMLDListElement>(null), pack = usePack()?.pack, [hold, setHold] = useState(true), [all, setAll] = useState(false), easy = usePrefs(s => s.depth) === 'easy'
   const list = Children.toArray(controls.props.children), few = easy && !all && pack?.basic?.length ? pack.basic : null
-  return <div className="lab"><div className="lab-in">
+  return <div className="lab" data-hold={hold || undefined}><div className="lab-in">
     <header><h2>{title}</h2><p>{intro}</p></header>
     <Predict out={out} onHold={setHold} />
     <div className="lab-fig">{children}</div>
@@ -39,6 +39,7 @@ export function Choice({ label, value, options, onChange }: { label: string; val
   const id = useId()
   return <div className="slider"><label htmlFor={id}>{label}</label><select id={id} value={value} onChange={e => onChange(e.target.value)}>{options.map(([k, n]) => <option key={k} value={k}>{n}</option>)}</select></div>
 }
-export function Readout({ label, value, unit, alert }: { label: string; value: string; unit?: string; alert?: boolean }) {
-  return <div data-alert={alert || undefined}><dt>{label}</dt><dd>{value}{unit && <small> {unit}</small>}</dd></div>
+/** after：會洩漏預測題答案的讀數，作答後才出現 */
+export function Readout({ label, value, unit, alert, after }: { label: string; value: string; unit?: string; alert?: boolean; after?: boolean }) {
+  return <div data-alert={alert || undefined} className={after ? 'after' : undefined}><dt>{label}</dt><dd>{value}{unit && <small> {unit}</small>}</dd></div>
 }

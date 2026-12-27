@@ -1,19 +1,36 @@
 # 交接（2026-12-27）
 
-狀態：階段 1（共用引擎＋半導體館）與第 2 批（AI 伺服器、光通訊、重電電網）已上線，風格第 2 版（明亮博物館教具，2026-12-27）。
+狀態：十館全部上線（半導體、AI 伺服器、光通訊、重電電網、人形機器人、低軌衛星、無人機、量子計算、軍工國防、生技醫療），並完成一輪多視角審查、修正、複查與五項教育功能。紀錄：`research/REVIEW-1.md`。
 線上：https://rangching.github.io/industry-atlas/　repo：rangching/industry-atlas（commit 用 noreply 信箱）
 
 ## 接下來
-- **第 2 批**（AI 伺服器、光通訊、重電電網）：2026-12-27 完成並上線，紀錄見 `research/<slug>/verify.md`。
-- **第 3 批**（人形機器人、低軌衛星、無人機）：完成並上線（2026-12-27）。查證紀錄在各館 `research/<slug>/verify.md`；內容以 `src/data/pavilions/<slug>.json` 為準，`layers.json`、`learn.json` 是研究原稿，不可重新合併。待追蹤：美國超視距飛行規則（Part 108）刊登後要改無人機館 observe；和大簡報（a25）網站憑證鏈不完整，自動檢查會報連不上；新復興（4909）登記官網 www.nee.com.tw 目前 DNS 查無，下次更新再查。
-- **第 4 批**（量子、軍工）：2026-12-27 完成並上線，紀錄見 `research/quantum/verify.md`、`research/defense/verify.md`。待留意：華通、昇達科的量子金鑰定位只有政府網站研析佐證；龍德造船官網回 404，暫用鉅亨公司頁；精剛（1584）官方地址被截斷，沒有縣市；116 年度國防預算是送審數字，三讀後要更新。
-- 四批同時進行（使用者 2026-12-27 指定），上線順序不限，規則見 `research/PARALLEL.md`；截圖與檢查用 `scripts/remote.sh` 分到 M5、M4。
-- **第 5 批**（生技醫療加深版，原階段 3）：2026-12-27 完成並上線，紀錄見 `research/biomedical/verify-companies.md`、`verify-regulation.md`。
-  - 結構：主機、五場景園區、血中濃度實驗在 `src/three/pavilions/biomedical/`；加深內容（開發路徑、法規路線、產值口徑）在 `src/features/biomedical/`，資料在 `src/data/biomedical/extra.json`（不可搬到 `src/data/pavilions/`，會被當成一個館）。`research/biomedical/a.json`、`b.json`、`c.json` 是定稿分檔，改完跑 `python3 research/biomedical/merge.py && node scripts/build_index.mjs`；`extra.json` 直接改。
-  - 共用改動：`src/data/pavilions/registry.ts` 與 `PavilionPage.tsx` 多了選填的 `notice`（首屏提醒）和 `extra`（產業鏈之後的延伸段落），沒填的館不受影響。
-  - `npm run check:data -- --links` 不含 `extra.json` 的 41 個來源，更新時要另外檢查。
-  - 待留意：再生醫療法施行細則找不到公告，標「未查證」；藥事法第 27-2、27-3、96-1 條待行政院定施行日；製藥 1,223 億、醫材 1,568 億、醫材 1,256 家是公會網站轉引《2026 生技產業白皮書》，找到原書後要換來源；向榮、長聖、仲恩、台寶、宣捷等研發中產品寫有資料日期，會過期；台康官網對反應器座數說法不一，不要引用「12 座」。
-- 階段 4：獨立審查者挑錯、修正、複查。
+- **下一批新館**：評比見 `research/NEXT-PAVILIONS.md`（另一個工作階段撰寫，尚未開工，由使用者決定）。
+- **還沒做的教育功能**（審查者提出、這輪未排入）：沿路徑的流程動畫、設計挑戰、故障情境、大事時間線、來源性質標籤、中英並列術語表。
+- 會過期、要定期看的內容見下方「更新清單」。
+
+## 內容放在哪裡
+- 館內容：`src/data/pavilions/<slug>.json`（唯一定稿）。`research/<slug>/` 裡的 `layers.json`、`learn.json`、`a.json`、`b.json`、`c.json` 都是研究原稿，**不可再合併回去**；生技館的 `merge.py` 也不要再跑。
+- 公司名稱、市場別、網址：`research/<slug>/companies.json`，改完跑 `node scripts/build_index.mjs`，會重新產生 `companies.json`、`index.json`（公司索引）、`publishers.json`（來源單位英文名）、`parts.json`（零件搜尋）。這四個檔不要手改。縣市由公開資料推得，抓不到的寫在腳本的 `FIX`。
+- 教學包：`src/data/learn/<slug>.json`，格式與寫法見 `research/LEARN.md`；跨館基本詞在 `src/data/learn/common.ts`；跨館路徑在 `src/data/paths.json`。
+- 靜態圖：`public/figures/`，改了 3D、零件或鏡位後要重跑 `node scripts/figures.mjs <slug>`（學習單與無 3D 裝置會用到）。
+- 生技館加深內容：`src/data/biomedical/extra.json`（不可搬進 `src/data/pavilions/`，會被當成一個館）與 `src/features/biomedical/`。
+
+## 教育功能怎麼運作
+- **入門／進階**（`src/features/Rich.tsx`、store 的 `depth`）：入門讀教學包的 `plain`；術語表的 `term`、`alias` 會在內文自動加虛底線。
+- **先猜再驗證**（`Predict.tsx`、`LabFrame.tsx`）：實驗參數用 `useLab(鍵, 預設值)`，教學包的 `from`、`to` 用同樣的鍵；`node scripts/predict.mjs <slug>` 會實際執行並比對 `expect`。**改了 Lab 的公式、鍵名、讀數名稱或格式，就用 `--write` 重跑**，教案解答的前後讀數（`seen`）才會同步；自動檢查會核對。會洩漏答案的讀數或圖加 `after`，作答後才出現。
+- **測驗**（`Learn.tsx`）：選項每次重排；教學包 `review` 是每題導回的零件 id。
+- **進度**：只存在瀏覽器的 localStorage（`atlas`），不收集任何資料。
+- **學習單與教案**（`Worksheet.tsx`）：內容由教學包與館資料組成，不另外寫稿；學習單列印要維持 A4 兩頁（教案 4–5 頁）。列印時 `.ws` 必須是 block 排版，改成 grid 會讓第 2 頁文字重疊。
+- **焦點**：按鈕按完會消失或換頁面區塊時，用 `router.tsx` 的 `focusAt(選擇器)` 把鍵盤焦點移到新內容（實驗、測驗、回看零件都靠它）。
+- 任何程式區塊載入失敗時由 `Catch.tsx` 顯示說明；新增 `lazy()` 時外面要包 `Catch`。
+
+## 更新清單
+- 2027 年 1 月起：經緯航太併入翔譽科技（合併基準日 2026-12-31），確認後改公司名稱（無人機館）。
+- 116 年度國防預算是送審數字，三讀後更新（軍工館）；美國超視距飛行規則 Part 108 刊登後更新（無人機館）。
+- 邁威爾併購 Lumentum 預計 2028 年上半年完成；西門子能源改名 Omterra 進行中。
+- 再生醫療法施行細則、藥事法第 27-2、27-3、96-1 條施行日待公告；生技產值是公會網站轉引《2026 生技產業白皮書》；研發中產品寫有資料日期。
+- 台積電月營收、SEMI、WSTS、出口管制、GB200 NVL72 與 OCP／JEDEC 標準版本。
+- 只有媒體、搜尋摘要或政府研析佐證的公司定位，列在各館 `verify.md` 的「仍存疑」。
 
 ## 品質基準
 - 3D 以 `src/three/pavilions/semiconductor/` 為範本；零件 id 先定好再同時給研究者與建模者。
@@ -26,13 +43,18 @@
 - 顏色：台股紅漲綠跌。不使用公司商標。
 - 每館完成後跑 README 的檢查；開發截圖用 `scripts/near.mjs`（零件近看）與 `scripts/shot.mjs`（整頁）。
 
+## 檢查與上線
+- 全套檢查：`bash scripts/remote.sh check <slug…>`，十館分成 3＋3＋2＋2 同時送，約一分鐘（zsh 不會拆開變數，館名要直接寫，不要用 `$g`）。要看每組耗時加 `TRACE=1`。規則見 `research/PARALLEL.md`。
+- 來源連結：`npm run check:data -- --links --part=1/3`（三份同時跑）。只有 404／410 算失效；403 是網站擋自動讀取、逾時會重試三次，兩者只列出供人工確認。
+- 公式與實驗結論各有手算測試；新功能的檢查在 `scripts/check_site.mjs`。
+- 上線：fetch → rebase `origin/main` → 重跑 `build_index` → 全套檢查 → 推 main（不可 force push）→ 部署後 `node scripts/check_site.mjs --base=https://rangching.github.io/industry-atlas`。
+
 ## 已知事項
 - **待確認（12/28 週一 18:30 後）**：行情排程第一次自動執行。手動觸發成功，但當時行情沒有變動，所以「自動提交＋重新部署」這段還沒實際跑過。查 `gh run list -w quotes.yml` 與 github-actions[bot] 的 commit。
-- **待重查連結**：2026-12-27 對外網路不穩，全站 395 條來源沒有 404／410，但有 32 條多次逾時、episil.com 回 500。網路正常後重跑 `npm run check:data -- --links`。
-- 第 2 批：`research/<slug>/layers.json`、`learn.json` 是查證前的草稿，不可再拿來合併；定稿只有 `src/data/pavilions/<slug>.json`。光通訊實驗常數的來源在 `research/optical/learn.json` 的 `lab`。
-- 第 2 批會過期的內容：GB200 NVL72 規格、OCP／JEDEC 標準版本、西門子能源改名 Omterra（進行中）、Marvell 併購 Lumentum（未完成）。伊頓、嘉吉、邁威爾官網擋自動讀取，只由搜尋摘要確認，下次更新時人工開一次。
+- **來源連結**：2026-12-27 分四批查完 1,042 條，失效（404／410）0 條；114 條自動讀取失敗，待人工確認：約 74 條是當天對外網路不穩造成的逾時，33 條是網站擋自動讀取（403），其餘是憑證或連線協定問題（如 `eirgenix.com`、`unimicron.com`）。同一天 15:18 網路正常時全部重查，只剩 56 條待確認，再用瀏覽器開其中 21 條都正常。這輪新增的 23 個來源另外逐條確認，19 條正常，SEC 兩條、Intel 一條、Nature 一條擋自動讀取。
+- 光通訊實驗常數的來源在 `research/optical/learn.json` 的 `lab`。
+- 伊頓、嘉吉、邁威爾官網擋自動讀取，只由搜尋摘要確認，下次更新時人工開一次。
 - 3D 作法補充：機櫃用 `Corner`（右後角剖開）加薄板盒 `hb`，外殼才會是細紅邊；新館公司要先跑 `build_index`，否則頁面讀不到公司會整頁出錯。
-- 台積電月營收、SEMI、WSTS、出口管制等觀察數字會過期，見 `research/semiconductor/verify.md`。
 - 走勢圖從 2026-12-24 開始累積，滿 20 個交易日才顯示。
 - 開發伺服器首次載入可能因 Vite 重新整理而短暫停在載入畫面，正式建置沒有這個情況。
 - `all_status.py gate` 算的是影片集數與渲染主機，網站工作不佔主機，不受它限制；週額度關卡照舊。

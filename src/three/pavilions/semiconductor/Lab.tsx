@@ -10,6 +10,7 @@ export default function Lab() {
   const pick = (id: string) => { const s = SOURCES.find(x => x.id === id)!; setSid(id); setNa(s.na) }
   const k = k1(hp, src.wl, na), c = mtf(hp, src.wl, na), lim = limit(src.wl, na), depth = dof(src.wl, na)
   const g = grade(k), verdict = g === 'no' ? t('這樣一次曝光印不出來：亮和暗混在一起，線條糊成一片。', 'This cannot be printed in one exposure: light and dark mix, and the lines blur into one.')
+    : c < .05 ? t('用這個模型裡最普通的打光幾乎分不出亮暗；工廠要靠特殊打光和光罩技巧才印得出來。', 'With the plain lighting in this model there is almost no contrast. Fabs need special illumination and mask tricks to print it.')
     : g === 'hard' ? t('做得出來，但很勉強，工廠得用額外的技巧補救。', 'Possible but tough: the fab needs extra tricks.')
       : t('亮和暗分得很清楚，曝光一次就能印出來。', 'Light and dark are clearly separated. One exposure prints it.')
   const narrow = useNarrow()
@@ -33,10 +34,10 @@ export default function Lab() {
       <Readout label={t('理論極限（k₁＝0.25）', 'Theoretical limit (k₁ = 0.25)')} value={lim.toFixed(1)} unit="nm" />
       <Readout label={t('印製難度係數（k₁，越小越難）', 'Difficulty factor (k₁, lower is harder)')} value={k.toFixed(2)} alert={g === 'no'} />
       <Readout label={t('亮暗分得多清楚（成像對比）', 'How distinct light and dark are (image contrast)')} value={(c * 100).toFixed(0)} unit="%" alert={c < .05} />
-      <Readout label={t('對焦容許的高低差（景深，約）', 'Height error focus can take (depth of focus, approx.)')} value={depth.toFixed(0)} unit="nm" />
+      <Readout label={t('對焦容許的高低差（景深，約）', 'Focus error it can tolerate (depth of focus, approx.)')} value={depth.toFixed(0)} unit="nm" />
     </>}
     verdict={verdict}
-    note={t('計算式：理論極限 = 0.25 × λ ÷ NA（λ 是光的波長）；k₁ = 線寬 × NA ÷ λ；景深 ≈ λ ÷（2 × NA²）。量產機型標示的 13 奈米、8 奈米約相當於 k₁＝0.32 左右，要留餘裕給光阻與製程變動。簡化假設：對比採非同調照明的理想鏡頭模型，光阻形狀為示意，難易分段（0.25、0.5）是本頁的粗略分法。量產常用多重曝光突破單次曝光極限。', 'Formulas: theoretical limit = 0.25 × λ ÷ NA (λ is the wavelength of the light); k₁ = half pitch × NA ÷ λ; depth of focus ≈ λ ÷ (2 × NA²). The 13 nm and 8 nm quoted for production scanners correspond to k₁ of about 0.32, leaving margin for resist and process variation. Simplifications: contrast uses an ideal lens with incoherent light, the resist shape is illustrative, and the difficulty steps (0.25 and 0.5) are rough bands used on this page. Volume production often uses multiple patterning to go beyond the single-exposure limit.')}>
+    note={t('計算式：理論極限 = 0.25 × λ ÷ NA（λ 是光的波長）；k₁ = 半週距 × NA ÷ λ；景深 ≈ λ ÷（2 × NA²）。量產機型標示的 13 奈米、8 奈米約相當於 k₁＝0.32 左右，要留餘裕給光阻與製程變動。簡化假設：對比採非同調照明的理想鏡頭模型，光阻形狀為示意，難易分段（0.25、0.5）是本頁的粗略分法。量產常用多重曝光突破單次曝光極限。', 'Formulas: theoretical limit = 0.25 × λ ÷ NA (λ is the wavelength of the light); k₁ = half pitch × NA ÷ λ; depth of focus ≈ λ ÷ (2 × NA²). The 13 nm and 8 nm quoted for production scanners correspond to k₁ of about 0.32, leaving margin for resist and process variation. Simplifications: contrast uses an ideal lens with incoherent light, the resist shape is illustrative, and the difficulty steps (0.25 and 0.5) are rough bands used on this page. Volume production often uses multiple patterning to go beyond the single-exposure limit.')}>
     <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={t(`晶圓表面的光強度與光阻：線寬 ${hp} 奈米，畫面內 ${n} 條線，成像對比 ${(c * 100).toFixed(0)}%`, `Light intensity and resist on the wafer: ${hp} nm lines, ${n} lines shown, image contrast ${(c * 100).toFixed(0)}%`)}>
       <text x="0" y="16" className="svg-t">{t('光打到晶圓上的強弱', 'Light intensity on the wafer')}</text>
       <line x1="0" x2={W} y1="130" y2="130" className="svg-axis" /><polygon points={`0,130 ${curve} ${W},130`} className="svg-fill" /><polyline points={curve} className="svg-line" />

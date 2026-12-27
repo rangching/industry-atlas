@@ -1,7 +1,6 @@
-import { glide } from '../router'
 import type { LearnPack, Pavilion } from '../data/schema'
-import { doneOf, usePrefs, useStage, useT } from '../store'
-import { openPart } from './pack'
+import { doneOf, usePrefs, useT } from '../store'
+import { openPart, toLab, toQuiz } from './pack'
 
 /** 一館學完的四個步驟；門檻：看過 12 個零件、預測題全做、測驗 8 分 */
 export const PASS = { parts: 12, quiz: 8, guess: 3 }
@@ -15,8 +14,8 @@ function useList({ d, pack, tour }: P) {
   return [
     { ok: ok[0], n: t('跟著導覽走一圈', 'Take the guided tour'), s: t(`${d.tour.length} 站，約 ${Math.ceil(d.tour.length / 2)} 分鐘`, `${d.tour.length} stops, about ${Math.ceil(d.tour.length / 2)} minutes`), go: tour, cta: t(`開始導覽（${d.tour.length} 站）`, `Start the tour (${d.tour.length} stops)`) },
     { ok: ok[1], n: t('自己點零件看說明', 'Explore the parts'), s: t(`看過 ${x.parts.length}／${d.parts.length} 個，看滿 ${PASS.parts} 個就完成`, `${x.parts.length} of ${d.parts.length} seen; ${PASS.parts} completes this step`), go: () => openPart(d, left.id), cta: t('接著看零件', 'Next: explore the parts') },
-    { ok: ok[2], n: t('先猜，再做實驗', 'Guess, then run the experiment'), s: t(`完成 ${x.guess.length}／${pack.predict.length} 題`, `${x.guess.length} of ${pack.predict.length} done`), go: () => { useStage.getState().setMode('lab'); scrollTo({ top: 0, behavior: glide() }) }, cta: t('接著做實驗', 'Next: run the experiment') },
-    { ok: ok[3], n: t('用測驗確認看懂了', 'Check yourself with the quiz'), s: best[d.slug] != null ? t(`最佳 ${best[d.slug]}／10，${PASS.quiz} 分完成`, `Best ${best[d.slug]}/10; ${PASS.quiz} completes this step`) : t(`10 題，答對 ${PASS.quiz} 題完成`, `10 questions; ${PASS.quiz} correct completes this step`), go: () => document.getElementById('quiz')?.scrollIntoView({ behavior: glide() }), cta: t('接著做測驗', 'Next: take the quiz') },
+    { ok: ok[2], n: t('先猜，再做實驗', 'Guess, then run the experiment'), s: t(`完成 ${x.guess.length}／${pack.predict.length} 題`, `${x.guess.length} of ${pack.predict.length} done`), go: toLab, cta: t('接著做實驗', 'Next: run the experiment') },
+    { ok: ok[3], n: t('用測驗確認看懂了', 'Check yourself with the quiz'), s: best[d.slug] != null ? t(`最佳 ${best[d.slug]}／10，${PASS.quiz} 分完成`, `Best ${best[d.slug]}/10; ${PASS.quiz} completes this step`) : t(`10 題，答對 ${PASS.quiz} 題完成`, `10 questions; ${PASS.quiz} correct completes this step`), go: toQuiz, cta: t('接著做測驗', 'Next: take the quiz') },
   ]
 }
 export function Next(p: P) {

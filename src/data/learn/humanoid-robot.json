@@ -91,6 +91,7 @@
  "basic": [
   0,
   2,
+  4,
   5
  ],
  "predict": [
@@ -144,6 +145,10 @@
    "why": {
     "zh": "輸出扭力＝馬達扭力×減速比×效率，減速比加倍，扭力就加倍。代價是關節轉速只剩一半。",
     "en": "Output torque is motor torque × ratio × efficiency, so doubling the ratio doubles torque. The price is half the joint speed."
+   },
+   "seen": {
+    "zh": "關節使得出的力氣（輸出扭力）：45 N·m → 90 N·m",
+    "en": "Turning force at the joint (output torque): 45 N·m → 90 N·m"
    }
   },
   {
@@ -196,6 +201,10 @@
    "why": {
     "zh": "手臂自己也有重量（這裡是 2.5 kg），重物減半時，手臂重量沒有跟著減，所以需要的扭力只降到約 56%。",
     "en": "The arm has its own weight (2.5 kg here), which does not halve with the load, so the torque needed only falls to about 56%."
+   },
+   "seen": {
+    "zh": "撐住需要的力氣（所需扭力）：61 N·m → 34 N·m",
+    "en": "Turning force needed to hold: 61 N·m → 34 N·m"
    }
   },
   {
@@ -248,6 +257,10 @@
    "why": {
     "zh": "這個實驗裡，扭力只由馬達扭力、減速比和效率決定，轉速加倍只讓關節轉快一倍。真實馬達在高轉速時，扭力常會下降。",
     "en": "Here torque depends only on motor torque, ratio and efficiency; more speed just turns the joint faster. Real motors often lose torque at high speed."
+   },
+   "seen": {
+    "zh": "關節使得出的力氣（輸出扭力）：45 N·m → 45 N·m",
+    "en": "Turning force at the joint (output torque): 45 N·m → 45 N·m"
    }
   }
  ],
@@ -346,5 +359,12 @@
    "zh": "會展示不代表能量產，耐久和訓練資料都是關卡。",
    "en": "A demo is not mass production; durability and training data remain hurdles."
   }
+ ],
+ "words": [
+  "減速機",
+  "關節模組",
+  "自由度",
+  "扭力",
+  "光達"
  ]
 }

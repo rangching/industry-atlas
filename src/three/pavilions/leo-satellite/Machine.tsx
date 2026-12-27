@@ -289,7 +289,7 @@ function StarTracker() {
     <Box a={[.74, .05, .3]} p={[0, .03, 0]} m="enamel" bevel={.012} /><Bolts n={4} R={.34} size={.018} h={.015} p={[0, .055, 0]} s={[1, 1, .35]} />
     {[1, -1].map(s => <group key={s}>
       <Box a={[.2, .12, .22]} p={[s * .19, .1, 0]} m="enamelDark" bevel={.015} />
-      <group position={[s * .2, .36, 0]} rotation={[-.12, 0, -s * .34]}><Tracker cut={s < 0} /></group>
+      <group position={[s * .2, .36, 0]} rotation={[-1.25, 0, -s * .34]}><Tracker cut={s < 0} /></group>
     </group>)}
     <Pipe pts={[[0, .08, -.05], [0, .12, -.17], [0, .0, -.17]]} d={.018} bend={.05} m="graphite" />
   </Part>

@@ -215,7 +215,7 @@
     "view": "campus",
     "part": "gateway-station",
     "text": {
-     "zh": "要上太空，訊息先經光纖到地面閘道站。站裡多座天線追著通過上空的衛星，它是地面網路和衛星網路的接口。",
+     "zh": "要上太空，訊息先經光纖到地面閘道站。站裡多座天線追著通過上空的衛星，它是地面網路和衛星網路的銜接點。",
      "en": "To head into space, the message travels by fiber to a ground gateway station. Several antennas there follow the satellites passing overhead and exchange data with them at high capacity. This is the doorway between the ground network and the satellite network."
     }
    },

@@ -8,7 +8,7 @@ const WIDE = { W: 440, H: 300, L: 40 }, SLIM = { W: 310, H: 220, L: 32 } // 手�
 const PX = 66 // 俯視圖比例尺：每公尺 66 px（8 槳、槳徑 1 m 剛好放得下）
 
 export default function Lab() {
-  const { t } = useT(), slim = useNarrow(), { W, H, L } = slim ? SLIM : WIDE
+  const { t, lang } = useT(), slim = useNarrow(), { W, H, L } = slim ? SLIM : WIDE
   const sx = (wh: number) => L + (W - L - R) * wh / WMAX
   const [base, setBase] = useLab('base', 6), [d, setD] = useLab('d', .7), [n, setN] = useLab('n', 4), [wh, setWh] = useLab('wh', 500)
   const mb = batteryMass(wh), m = totalMass(base, wh), time = endurance(base, wh, n, d), power = hoverPower(m, n, d) + AVIONICS
@@ -50,7 +50,7 @@ export default function Lab() {
       <Readout label={t('起飛總重（含電池）', 'Take-off weight (with battery)')} value={m.toFixed(1)} unit="kg" />
       <Readout label={t('電池占總重', 'Battery share of weight')} value={(frac * 100).toFixed(0)} unit="%" alert={frac > .5} />
       <Readout label={t('螺旋槳圓面每平方公尺扛多重（槳盤負載）', 'Weight per m² of spinning propeller area (disk loading)')} value={load.toFixed(1)} unit="kg/m²" alert={load > 25} />
-      <Readout label={t('再多裝 100 Wh 可多飛', 'Extra time from 100 Wh more')} value={(gain >= 0 ? '+' : '') + gain.toFixed(1)} unit={t('分鐘', 'min')} alert={gain <= 0} />
+      <Readout label={t('再多裝 100 Wh 可多飛', 'Extra time from 100 Wh more')} value={(gain >= 0 ? '+' : '') + gain.toFixed(1)} unit={t('分鐘', 'min')} alert={gain <= 0} after />
     </>}
     verdict={verdict}
     note={t(`計算式（動量理論）：懸停功率 P＝(mg)^1.5／√(2ρA)／FM，A 為全部槳盤總面積，ρ＝1.225 kg/m³；滯空時間＝可用電池能量／（P＋航電）。假設：FM＝${FM}（含槳、馬達與電變效率）、能量密度 ${DENSITY} Wh/kg、可用容量 ${USABLE * 100}%、航電耗電 ${AVIONICS} W。忽略風、爬升、低溫與放電壓降，實際時間通常更短。本模型沒有檢查馬達與槳的最大拉力，也沒有把換大槳、加槳數所增加的重量算進去，FM 固定不變；槳盤負載很高或電池遠重於機體時，實際上可能根本飛不起來。`, `Momentum theory: hover power P = (mg)^1.5 / √(2ρA) / FM, where A is the total disk area and ρ = 1.225 kg/m³; endurance = usable battery energy / (P + avionics). Assumptions: FM = ${FM} (propeller, motor and controller combined), ${DENSITY} Wh/kg, ${USABLE * 100}% usable capacity, ${AVIONICS} W avionics. Wind, climbing, cold and voltage sag are ignored, so real flights are usually shorter. The model does not check maximum motor and propeller thrust, ignores the extra weight of larger or additional rotors, and keeps FM fixed; with very high disk loading or a battery far heavier than the airframe, the aircraft may not be able to take off at all.`)}>
@@ -62,13 +62,13 @@ export default function Lab() {
         <text x={(L + W) / 2} y={H - 4} textAnchor="middle" className="svg-t">{t('電池容量（Wh）', 'Battery capacity (Wh)')}</text>
         <polyline points={ref} fill="none" stroke="var(--mute)" strokeWidth="1.5" strokeDasharray="6 5" />
         <polygon points={`${sx(100)},${H - B} ${curve} ${sx(WMAX)},${H - B}`} className="svg-fill" /><polyline points={curve} className="svg-line" />
-        {best <= WMAX && <g><line x1={sx(best)} x2={sx(best)} y1={sy(endurance(base, best, n, d))} y2={H - B} stroke="var(--enamel)" strokeWidth="1.5" strokeDasharray="3 3" />
-          <text x={Math.min(sx(best), W - 62)} y={H - B - 8} textAnchor="middle" className="svg-t" style={{ fill: 'var(--enamel)' }}>{t('紙上最佳', 'Paper best')} {Math.round(best)}</text></g>}
+        {best <= WMAX && <g className="after"><line x1={sx(best)} x2={sx(best)} y1={sy(endurance(base, best, n, d))} y2={H - B} stroke="var(--enamel)" strokeWidth="1.5" strokeDasharray="3 3" />
+          <text x={Math.min(sx(best), W - (lang === 'zh' ? 62 : 90))} y={H - B - 8} textAnchor="middle" className="svg-t" style={{ fill: 'var(--enamel)' }}>{t(`紙上最佳 ${Math.round(best)}`, `Best on paper: ${Math.round(best)} Wh`)}</text></g>}
         <line x1={sx(wh)} x2={sx(wh)} y1={sy(time)} y2={H - B} stroke="var(--cut)" strokeWidth="1.5" />
         <circle cx={sx(wh)} cy={sy(time)} r="6" fill="var(--cut)" stroke="var(--sheet)" strokeWidth="2" />
         <text x={Math.min(Math.max(sx(wh), L + (unsure ? 82 : 46)), W - (unsure ? 82 : 56))} y={Math.max(30, sy(time) - 12)} textAnchor="middle" className="svg-t" style={{ fill: unsure ? 'var(--cut)' : 'var(--ink)', fontWeight: 700, paintOrder: 'stroke', stroke: 'var(--sheet)', strokeWidth: 4 }}>{t(`${time.toFixed(0)} 分鐘`, `${time.toFixed(0)} min`)}{unsure && t('（可能飛不起來）', ' (may not fly)')}</text>
         <line x1={W - 172} x2={W - 146} y1="9" y2="9" stroke="var(--mute)" strokeWidth="1.5" strokeDasharray="6 5" />
-        <text x={W - 140} y="14" className="svg-t">{t('假如電池沒重量', 'If weightless')}</text>
+        <text x={W - 140} y="14" className="svg-t">{t('假如電池沒重量', 'Weightless battery')}</text>
       </svg>
       {/* 俯視圖：左圖右字，圖整組縮一半 */}
       <svg style={{ width: '100%', maxWidth: '24rem' }} viewBox="0 0 310 134" role="img" aria-label={t(`${n} 個螺旋槳的無人機俯視圖，槳徑 ${d.toFixed(2)} 公尺`, `Top view: ${n} propellers, each ${d.toFixed(2)} m across`)}>

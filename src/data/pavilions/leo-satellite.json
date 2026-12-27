@@ -1393,8 +1393,8 @@
     "en": "Star tracker"
    },
    "what": {
-    "zh": "一台朝向太空的小相機，拍下星空後和內建星表比對，算出衛星目前在三個軸向上的姿態。前方裝有遮光罩。",
-    "en": "A small camera looking into space. It compares its picture of the stars with an onboard catalog to work out the satellite's attitude on all three axes."
+    "zh": "一台朝向太空的小相機，拍下星空後和內建星表比對，算出衛星目前在三個軸向上的姿態。前方裝有遮光罩擋雜光。鏡筒要朝向太空深處，避開太陽和地球，否則強光會蓋掉星星。",
+    "en": "A small camera looking into space. It compares its picture of the stars with an onboard catalog to work out the satellite's attitude on all three axes. A baffle in front blocks stray light. The cameras look into deep space, away from the Sun and Earth, because their glare would drown out the stars."
    },
    "why": {
     "zh": "天線波束、雷射鏈路和太陽能板都要知道自己朝哪裡才能對準。星象儀提供精細的姿態基準，姿態控制系統依它修正。",
@@ -1942,7 +1942,7 @@
     "en": "A ground site with several tracking antennas. They exchange high-rate data with passing satellites and connect by fiber to internet exchange points."
    },
    "why": {
-    "zh": "閘道站是衛星網路與地面網路的接口。站點分布與數量影響資料要繞多遠，進而影響延遲與可承載的流量。",
+    "zh": "閘道站是衛星網路與地面網路的銜接點。站點分布與數量影響資料要繞多遠，進而影響延遲與可承載的流量。",
     "en": "Gateways are where the satellite network meets the ground network. Their number and location decide how far data must detour, affecting latency and capacity."
    },
    "layer": "ground",
@@ -3110,7 +3110,7 @@
    },
    "text": {
     "zh": "亞馬遜併購 Globalstar 案，FCC 已於 2026-10-27 核准頻譜移轉，公司稱 2027 年完成；Rocket Lab 併購 Iridium 案，股東已通過，預計 2027 年中前完成。",
-    "en": "Amazon’s purchase of Globalstar won FCC approval on 2026-10-27 and is expected to close in 2027. Rocket Lab’s purchase of Iridium has shareholder approval and is expected by mid-2027."
+    "en": "The FCC approved the spectrum license transfer for Amazon’s purchase of Globalstar on 2026-10-27; the deal is expected to close in 2027. Rocket Lab’s purchase of Iridium has shareholder approval and is expected by mid-2027."
    },
    "src": [
     "a74",

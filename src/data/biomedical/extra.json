@@ -159,7 +159,7 @@
      {
       "kind": "rule",
       "label": {
-       "zh": "台灣人體試驗核准",
+       "zh": "臺灣人體試驗核准",
        "en": "Taiwan trial approval"
       },
       "value": {
@@ -515,7 +515,7 @@
      {
       "kind": "rule",
       "label": {
-       "zh": "台灣上市前要求",
+       "zh": "臺灣上市前要求",
        "en": "Taiwan requirement"
       },
       "value": {
@@ -566,7 +566,7 @@
      {
       "kind": "rule",
       "label": {
-       "zh": "台灣新藥定期安全報告",
+       "zh": "臺灣新藥定期安全報告",
        "en": "Taiwan periodic safety reports"
       },
       "value": {
@@ -642,17 +642,18 @@
     "year": "2014",
     "period": "2003–2011",
     "scope": {
-     "zh": "所有適應症、逐階段算法；835 家公司、4,451 個藥物的 7,372 條研發路徑、5,820 次階段轉換。第三期是到送審（60.1%），送審到核准另計（83.2%）；有些論文把兩者相乘，寫成第三期到核准 50.0%。",
-     "en": "All indications, phase-by-phase method: 835 companies, 7,372 development paths of 4,451 drugs and 5,820 phase transitions. Phase 3 runs to filing (60.1%) and filing to approval is counted separately (83.2%); some papers multiply the two into a Phase 3 to approval figure of 50.0%."
+     "zh": "所有適應症、逐階段算法；835 家公司、4,451 個藥物的 7,372 條研發路徑、5,820 次階段轉換。第三期是到送審（約 60%），送審到核准另計（約 83%）；有些論文把兩者相乘，寫成第三期到核准 50.0%。",
+     "en": "All indications, phase-by-phase method: 835 companies, 7,372 development paths of 4,451 drugs and 5,820 phase transitions. Phase 3 runs to filing (about 60%) and filing to approval is counted separately (about 83%); some papers multiply the two into a Phase 3 to approval figure of 50.0%."
     },
     "rates": {
      "phase1": 64.5,
      "phase2": 32.4,
-     "phase3": 60.1,
-     "nda": 83.2,
+     "phase3": 60,
+     "nda": 83,
      "overall": 10.4
     },
     "src": [
+     "x43",
      "x10",
      "x42",
      "x8"
@@ -1865,6 +1866,12 @@
    "title": "Schuhmacher et al. Benchmarking R&D success rates of leading pharmaceutical companies (Drug Discovery Today, 2025; quotes Hay et al.'s phase rates)",
    "publisher": "Elsevier",
    "url": "https://doi.org/10.1016/j.drudis.2025.104291",
+   "checked": "2026-12-27"
+  },
+  "x43": {
+   "title": "Hay et al. Clinical development success rates for investigational drugs (journal page; full text needs a subscription)",
+   "publisher": "Nature Biotechnology",
+   "url": "https://doi.org/10.1038/nbt.2786",
    "checked": "2026-12-27"
   }
  }

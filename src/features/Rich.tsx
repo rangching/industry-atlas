@@ -33,5 +33,5 @@ function Tip({ w, g }: { w: string; g: Term }) {
     const w = e.offsetWidth, h = e.offsetHeight; e.style.left = Math.max(12, Math.min(a.left, innerWidth - w - 12)) + 'px'; e.style.top = (a.bottom + h + 16 > innerHeight && a.top > h + 16 ? a.top - h - 8 : a.bottom + 8) + 'px'
   }
   const toggle = (e: React.ToggleEvent) => { if (e.newState === 'open') { place(); addEventListener('scroll', () => box.current?.hidePopover?.(), { capture: true, once: true }) } }
-  return <><button ref={at} type="button" className="term" popoverTarget={id}>{w}</button><span ref={box} id={id} popover="auto" className="tip" onToggle={toggle}><b>{b(g.term)}</b>{lang === 'zh' && g.term.en !== g.term.zh && <i lang="en">{g.term.en}</i>}<span>{b(g.def)}</span></span></>
+  return <><button ref={at} type="button" className="term" popoverTarget={id} onBlur={() => box.current?.hidePopover?.()}>{w}</button><span ref={box} id={id} popover="auto" className="tip" onToggle={toggle}><b>{b(g.term)}</b>{lang === 'zh' && g.term.en !== g.term.zh && <i lang="en">{g.term.en}</i>}<span>{b(g.def)}</span></span></>
 }

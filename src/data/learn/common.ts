@@ -6,7 +6,7 @@ export const COMMON: Term[] = [
   T('微米', 'micrometer (µm)', '長度單位，一公釐的千分之一。', 'A thousandth of a millimeter.', ['µm', 'μm', 'micrometer', 'micrometers', 'micron', 'microns']),
   T('千瓦', 'kilowatt (kW)', '每秒用掉或送出多少能量的單位，1 千瓦等於 1,000 瓦。一台電暖器大約 1 千瓦。', 'A rate of using or delivering energy: 1,000 watts. A space heater runs at about 1 kW.', ['kW', 'kilowatts']),
   T('百萬瓦', 'megawatt (MW)', '1 百萬瓦等於 1,000 千瓦，大約是一千台電暖器同時開。', '1,000 kilowatts, about a thousand space heaters running at once.', ['MW', 'megawatts']),
-  T('千伏', 'kilovolt (kV)', '電壓單位，1 千伏等於 1,000 伏特。台灣家用插座是 110 伏特。', '1,000 volts. A household outlet in Taiwan is 110 volts.', ['kV', 'kilovolts']),
+  T('千伏', 'kilovolt (kV)', '電壓單位，1 千伏等於 1,000 伏特。臺灣家用插座是 110 伏特。', '1,000 volts. A household outlet in Taiwan is 110 volts.', ['kV', 'kilovolts']),
   T('GHz', 'gigahertz (GHz)', '頻率單位，每秒振動十億次。家裡的 Wi-Fi 用的是 2.4 與 5 GHz 等頻段。', 'A billion cycles per second. Home Wi-Fi uses bands such as 2.4 and 5 GHz.'),
   T('分貝', 'decibel (dB)', '用倍數比較強弱的單位。少 3 分貝大約剩一半，少 10 分貝剩十分之一。', 'A unit for comparing strength as a ratio. Losing 3 dB leaves about half; losing 10 dB leaves a tenth.', ['dB', 'decibels']),
   T('電漿', 'plasma', '氣體熱到或被電到電子脫離原子後的狀態，會發光。閃電和霓虹燈裡都有。', 'A gas whose electrons have been knocked loose by heat or electricity. It glows, as in lightning and neon signs.'),

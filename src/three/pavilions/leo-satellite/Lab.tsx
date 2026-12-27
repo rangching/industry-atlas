@@ -22,8 +22,8 @@ export default function Lab() {
     : h < 800
       ? t(`低軌：訊號走一趟只要 ${num(ms, 1)} 毫秒，但一顆衛星只照顧得到半徑 ${num(r)} 公里的地方，而且約 ${num(T)} 分鐘就繞地球一圈、很快飛過頭頂，要很多顆衛星接力。`,
         `Low orbit: a one-way trip takes only ${num(ms, 1)} ms, but one satellite reaches just ${num(r)} km around the point below it. It circles Earth in about ${num(T)} minutes and soon passes by, so many satellites must take turns.`)
-      : t(`較高的低軌：一顆衛星照顧的範圍擴大到半徑 ${num(r)} 公里，需要的衛星比較少；代價是訊號走一趟要 ${num(ms, 1)} 毫秒，路愈遠訊號也愈弱。`,
-        `Higher low orbit: one satellite now reaches ${num(r)} km, so fewer satellites are needed. The price is a ${num(ms, 1)} ms one-way trip and a weaker signal over the longer path.`)
+      : t(`較高的低軌：同樣仰角下，一顆衛星照顧的範圍比低處大；現在半徑是 ${num(r)} 公里。代價是訊號走一趟要 ${num(ms, 1)} 毫秒，路愈遠訊號也愈弱。`,
+        `Higher low orbit: at the same elevation angle one satellite covers more than a lower one; the radius is now ${num(r)} km. The price is a ${num(ms, 1)} ms one-way trip and a weaker signal over the longer path.`)
 
   /* 主圖：依比例。比例尺同時容得下高度與覆蓋寬度 */
   const k = Math.min(halfW / Math.max(1, RE * Math.sin(lam) * 1.12), drop / (h + RE * (1 - Math.cos(lam))))

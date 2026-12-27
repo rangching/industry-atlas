@@ -35,7 +35,7 @@ export default function Lab() {
     </>}
     readouts={<>
       <Readout label={t('只吃一次的最高濃度', 'Peak after one dose')} value={n(cmax(p))} unit="mg/L" />
-      <Readout label={t('吃下後多久最高（達峰時間）', 'Time to the peak')} value={n(tmax(p))} unit={t('小時', 'h')} />
+      <Readout label={t('吃下後多久濃度最高（Tmax）', 'Time to the peak (Tmax)')} value={n(tmax(p))} unit={t('小時', 'h')} />
       <Readout label={t('身體清掉一半要多久（排除半衰期）', 'Time to clear half (elimination half-life)')} value={n(h)} unit={t('小時', 'h')} />
       <Readout label={t('吃很多次後的最高／最低（穩態）', 'High / low after many doses (steady state)')} value={t(`${n(ss.max)}／${n(ss.min)}`, `${n(ss.max)} / ${n(ss.min)}`)} unit="mg/L" alert={over || under} />
       <Readout label={t('最高濃度是第一次的幾倍（累積）', 'Peak compared with the first dose (build-up)')} value={ss.ratio.toFixed(ss.ratio < 10 ? 2 : 1)} unit={t('倍', '×')} />

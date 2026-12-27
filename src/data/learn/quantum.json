@@ -142,6 +142,10 @@
    "why": {
     "zh": "每一步都有一點機會出錯，要全部沒錯就得一直乘下去。30 步剩約 46%，再做 30 步等於再乘一次 46%，剩約 21%。",
     "en": "Each step has a small chance of error, and they multiply. About 46% survives 30 steps; 30 more multiply by 46% again, leaving about 21%."
+   },
+   "seen": {
+    "zh": "從頭到尾全部做對的機會：46 % → 21 %",
+    "en": "Chance everything is right: 46 % → 21 %"
    }
   },
   {
@@ -192,6 +196,10 @@
    "why": {
     "zh": "每一層每個位元都做一步，位元多 5 倍，總步數也多 5 倍，要全部沒錯就難得多。位元多不夠，還要夠準或靠量子糾錯。",
     "en": "Every qubit takes a step in every layer, so 5 times the qubits means 5 times the steps. More qubits are not enough without accuracy or error correction."
+   },
+   "seen": {
+    "zh": "從頭到尾全部做對的機會：46 % → 2.06 %",
+    "en": "Chance everything is right: 46 % → 2.06 %"
    }
   },
   {
@@ -242,6 +250,10 @@
    "why": {
     "zh": "這組設定裡，每一步的錯大約八成來自操作本身的控制誤差，能量流失只占一小部分。只改善一項，其他錯誤照樣在。看圖下方的長條就知道。",
     "en": "Here about 80% of each step’s error is control error, and energy loss is only a small slice. Fixing one source leaves the rest. Check the bar under the chart."
+   },
+   "seen": {
+    "zh": "從頭到尾全部做對的機會：46 % → 48 %",
+    "en": "Chance everything is right: 46 % → 48 %"
    }
   }
  ],
@@ -319,7 +331,7 @@
     "en": "Quantum computers cannot solve most everyday problems yet. Is the big research spending worth it?"
    },
    "hint": {
-    "zh": "看實驗裡錯誤累積得多快、冷凍機房降溫要多久，再看台灣量子平台的進度。",
+    "zh": "看實驗裡錯誤累積得多快、冷凍機房降溫要多久，再看臺灣量子平台的進度。",
     "en": "Look at how fast errors pile up in the experiment, how long cooldown takes, and how Taiwan’s platforms are progressing."
    },
    "src": [
@@ -341,5 +353,12 @@
    "zh": "現在的量子位元會出錯，步驟越多越難全部做對。",
    "en": "Today’s qubits make errors, so more steps make success harder."
   }
+ ],
+ "words": [
+  "量子位元",
+  "超導",
+  "微波",
+  "氦三",
+  "隔熱屏"
  ]
 }

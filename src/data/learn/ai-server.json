@@ -138,6 +138,10 @@
    "why": {
     "zh": "要帶走的熱變成三倍，水的升溫不變，需要的水也就是三倍。",
     "en": "Three times the heat at the same temperature rise needs three times the water."
+   },
+   "seen": {
+    "zh": "每分鐘要流多少水（冷卻水流量）：69 L/min → 207 L/min",
+    "en": "Water needed each minute (flow): 69 L/min → 207 L/min"
    }
   },
   {
@@ -184,6 +188,10 @@
    "why": {
     "zh": "每公升水多升溫一倍，就多帶走一倍的熱，所以水只要一半。",
     "en": "Each liter warms twice as much and carries twice the heat, so half the water is enough."
+   },
+   "seen": {
+    "zh": "每分鐘要流多少水（冷卻水流量）：276 L/min → 138 L/min",
+    "en": "Water needed each minute (flow): 276 L/min → 138 L/min"
    }
   },
   {
@@ -230,6 +238,10 @@
    "why": {
     "zh": "靠風的熱從 20% 變成 40%，是兩倍，風量也跟著翻倍。只看「少了 20 個百分點」很容易低估。",
     "en": "The heat left to air goes from 20% to 40%, so airflow doubles. “Only 20 points less” badly understates it."
+   },
+   "seen": {
+    "zh": "剩下的熱要吹多少風（風量）：5,970 m³/h → 11,940 m³/h",
+    "en": "Air needed for the rest of the heat: 5,970 m³/h → 11,940 m³/h"
    }
   }
  ],
@@ -328,5 +340,16 @@
    "zh": "熱最後要排到室外；電則從電網一路降壓送進機櫃。",
    "en": "The heat ends up outdoors, while power is stepped down from the grid to the rack."
   }
+ ],
+ "after": {
+  "zh": "走完後打開「一層一層看產業鏈」，每組找一層，說明這類公司做什麼。",
+  "en": "Then open “The chain, layer by layer”. Each group picks one layer and explains what its companies do."
+ },
+ "words": [
+  "冷板",
+  "匯流排",
+  "快接頭",
+  "冷卻分配單元（CDU）",
+  "訓練與推論"
  ]
 }

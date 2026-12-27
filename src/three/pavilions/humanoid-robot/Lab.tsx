@@ -74,7 +74,7 @@ export default function Lab() {
     </svg>
     <svg style={{ width: '100%' }} viewBox={narrow ? `0 0 ${W} 156` : `0 228 ${W} 190`} role="img" aria-label={t('減速比對輸出扭力與關節轉速的曲線', 'Output torque and joint speed against gear ratio')}>
       <text x="0" y={narrow ? 13 : 246} className="svg-t" style={{ fill: 'var(--enamel)', fontWeight: 700 }}>{t('實線：力氣', 'Solid: torque')}</text>
-      <text x={narrow ? 0 : 150} y={narrow ? 31 : 246} className="svg-t" style={ink}>{t('點線：轉速（倍數 10 起）', 'Dotted: speed (ratio 10 up)')}</text>
+      <text x={narrow ? 0 : 150} y={narrow ? 31 : 246} className="svg-t" style={ink}>{t('點線：轉速（倍數 10 起）', 'Dotted: speed (from ratio 10)')}</text>
       <text x={W} y={narrow ? 13 : 246} textAnchor="end" className="svg-t" style={{ fill: 'var(--cut)' }}>{t('虛線：需要的力氣', 'Dashed: needed')}</text>
       <line x1={gx} x2={gx + gw} y1={gy + gh} y2={gy + gh} className="svg-axis" /><line x1={gx} x2={gx} y1={gy} y2={gy + gh} className="svg-axis" /><line x1={gx + gw} x2={gx + gw} y1={gy} y2={gy + gh} className="svg-axis" />
       {nMin < N_MAX && need > 0 && <rect x={X(Math.max(1, nMin))} y={gy} width={gx + gw - X(Math.max(1, nMin))} height={gh} fill="var(--enamel)" opacity=".1" />}
@@ -85,7 +85,7 @@ export default function Lab() {
       <text x={gx - 6} y={gy + 6} textAnchor="end" className="svg-t">{fix(top)}</text><text x={gx - 6} y={gy + gh} textAnchor="end" className="svg-t">0</text>
       <text x={gx + gw + 6} y={gy + 6} className="svg-t">{Math.round(sMax)}</text><text x={gx + gw + 6} y={gy + 22} className="svg-t">°/s</text><text x={gx - 6} y={gy + 22} textAnchor="end" className="svg-t">N·m</text>
       {(narrow ? [1, 80, 160] : [1, 40, 80, 120, 160]).map(n => <text key={n} x={X(n)} y={gy + gh + 18} className="svg-t" style={mid}>{n}</text>)}
-      <text x={gx + gw / 2} y={gy + gh + 36} className="svg-t" style={mid}>{nMin < N_MAX && need > 0 ? t(`齒輪倍數（淺色區＝撐得住，至少 ${Math.max(1, Math.ceil(nMin))}）`, `Gear ratio (shaded holds, ${Math.max(1, Math.ceil(nMin))} up)`) : need > 0 ? t('齒輪倍數（調到 160 仍撐不住）', 'Gear ratio (still too weak at 160)') : t('齒輪倍數', 'Gear ratio')}</text>
+      <text x={gx + gw / 2} y={gy + gh + 36} className="svg-t" style={mid}>{nMin < N_MAX && need > 0 ? t(`齒輪倍數（淺色區＝撐得住，至少 ${Math.max(1, Math.ceil(nMin))}）`, `Gear ratio (shaded = holds, from ${Math.max(1, Math.ceil(nMin))}:1)`) : need > 0 ? t('齒輪倍數（調到 160 仍撐不住）', 'Gear ratio (still too weak at 160)') : t('齒輪倍數', 'Gear ratio')}</text>
     </svg>
     </div>
   </LabFrame>

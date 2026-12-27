@@ -8,7 +8,7 @@ export default function Compare() {
   const { t, b } = useT(), { compare, favs, toggleCompare, clearCompare } = usePrefs(), atlas = useAtlas(), q = useQuotes()?.quotes ?? {}
   const cs = compare.map(id => atlas?.companies.get(id)).filter(x => !!x), fs = favs.map(id => atlas?.companies.get(id)).filter(x => !!x)
   const rows: [string, (id: string) => React.ReactNode][] = [
-    [t('收盤價', 'Close'), id => fmt(q[id]?.close)], [t('日漲跌', 'Day change'), id => <span className={tone(q[id])}>{signed(q[id]?.pct)}</span>],
+    [t('收盤價', 'Closing price'), id => fmt(q[id]?.close)], [t('日漲跌', 'Day change'), id => <span className={tone(q[id])}>{signed(q[id]?.pct)}</span>],
     [t('本益比', 'P/E'), id => fmt(q[id]?.pe)], [t('股價淨值比', 'P/B'), id => fmt(q[id]?.pb)], [t('殖利率', 'Dividend yield'), id => q[id]?.yield == null ? '–' : fmt(q[id].yield) + '%'],
     [t('月營收年增', 'Revenue vs. last year'), id => signed(q[id]?.revYoY)], [t('走勢', 'Trend'), id => isTW(atlas!.companies.get(id)!.market) ? <Spark id={id} /> : '–'],
     [t('產業鏈位置', 'Position'), id => <ul className="plain">{(atlas!.appear[id] ?? []).map((a, i) => <li key={i}><b>{b(entryOf(a.slug)!.name)}{t('／', ' / ')}{b(a.segmentName)}</b><br />{b(a.role)}</li>)}</ul>],

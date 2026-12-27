@@ -21,7 +21,7 @@ export type Pavilion = {
   sources: Record<string, Source>
 }
 /** 教學包 src/data/learn/<slug>.json：入門說明、先猜再驗證、測驗回看、討論題（格式見 research/LEARN.md） */
-export type Predict = { q: Bi; options: Bi[]; answer: number; from: Record<string, unknown>; to: Record<string, unknown>; change: Bi; watch: number; expect: [number, number]; why: Bi }
+export type Predict = { q: Bi; options: Bi[]; answer: number; from: Record<string, unknown>; to: Record<string, unknown>; change: Bi; watch: number; expect: [number, number]; why: Bi; /** 教案用的實測讀數，由 scripts/predict.mjs --write 產生並由自動檢查核對 */ seen: Bi }
 export type LearnPack = {
   slug: string
   /** life：這是什麼、跟我有什麼關係（兩句）；goals：看完能回答的三個問題；recap：導覽結束的三句重點 */
@@ -29,6 +29,10 @@ export type LearnPack = {
   plain: Record<string, Bi>
   /** 入門時顯示哪幾個實驗參數（controls 的順序，從 0 起算） */
   basic: number[]
+  /** 學習單第 3 大題的 5 個詞：填術語表的中文名，挑導覽或零件說明出現過的 */
+  words: string[]
+  /** 教案「一起拆開機器」那一段，走完導覽後再看哪裡（補足學習目標） */
+  after?: Bi
   predict: Predict[]
   review: string[]
   myths: { say: Bi; fact: Bi; src: string[] }[]

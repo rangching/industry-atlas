@@ -1057,7 +1057,7 @@
        "id": "META",
        "role": {
         "zh": "在資料中心網路廣泛部署 2×400G 光收發器",
-        "en": "Widely deploys 2x400G optics in its data-center networks"
+        "en": "Widely deploys 2×400G optics in its data-center networks"
        },
        "src": [
         "a73"
@@ -1326,7 +1326,7 @@
    "id": "fiber-port",
    "view": "machine",
    "name": {
-    "zh": "光纖接口",
+    "zh": "光纖插座",
     "en": "Optical port"
    },
    "what": {
@@ -1602,8 +1602,8 @@
     "en": "Co-packaged optical engine (CPO)"
    },
    "what": {
-    "zh": "把光引擎移到交換晶片旁、裝在同一封裝上，電訊號走很短距離就轉成光；雷射可改由外部光源模組供應。",
-    "en": "Moves the optical engine next to the switch chip in the same package, so signals turn into light after a very short electrical path. Lasers can come from an external source module."
+    "zh": "把光引擎移到交換晶片旁、裝在同一封裝上，電訊號走很短距離就轉成光；雷射可改由外部光源模組供應。模型裡青色光點是送出的光、紫色是收到的光，藍色光纖接外置雷射。",
+    "en": "Moves the optical engine next to the switch chip in the same package, so signals turn into light after a very short electrical path. Lasers can come from an external source module. In the model, cyan dots are outgoing light, purple dots are incoming, and the blue fiber comes from the external laser."
    },
    "why": {
     "zh": "縮短電通道可減少訊號損耗與功耗；相對地，光引擎通常不像可插拔模組能單獨抽換，對散熱與良率要求更高。",
@@ -1700,7 +1700,7 @@
      },
      "value": {
       "zh": "2026 年 5 月公布 Lumentum 訂購多台，用於磷化銦雷射與偵測器",
-      "en": "In May 2026 Lumentum was reported ordering several for InP lasers and detectors"
+      "en": "In May 2026 Lumentum reportedly ordered several for InP lasers and detectors"
      },
      "src": [
       "b16"
@@ -1984,7 +1984,7 @@
      },
      "value": {
       "zh": "TDECQ（PAM4 發射端色散與眼圖閉合量）",
-      "en": "TDECQ, transmitter dispersion eye closure for PAM4"
+      "en": "TDECQ (transmitter and dispersion eye closure quaternary)"
      },
      "src": [
       "b25"
@@ -2395,12 +2395,12 @@
    },
    "options": [
     {
-     "zh": "纖芯是最先接地的金屬接點",
-     "en": "The core is the first ground pin"
+     "zh": "中央靠近金屬外殼，易發熱",
+     "en": "The center touches the metal shell"
     },
     {
-     "zh": "外圍的刮痕過幾天會癒合",
-     "en": "Edge scratches heal in a few days"
+     "zh": "外圍的玻璃較硬，刮不傷",
+     "en": "The outer glass cannot be scratched"
     },
     {
      "zh": "光主要走纖芯，缺陷會擾光",
@@ -2413,8 +2413,8 @@
    ],
    "answer": 2,
    "why": {
-    "zh": "光在纖芯裡傳，刮傷會增加損耗與反射，所以檢查標準看纖芯和包層。纖芯是玻璃，不是金屬接點；固定接頭靠的是外殼與卡榫。",
-    "en": "Light travels in the core, so damage adds loss and reflection, and inspection judges core and cladding. The core is glass, not a contact; the shell does the latching."
+    "zh": "光在纖芯裡傳，刮傷會增加損耗與反射。外圍的包層也是玻璃、也會刮傷，只是影響較小；固定接頭靠的是外殼與卡榫。",
+    "en": "Light travels in the core, so damage there adds loss and reflection. The outer glass, the cladding, scratches too but matters less; the shell does the latching."
    }
   }
  ],
@@ -2454,8 +2454,8 @@
     "en": "QSFP-DD (quad small form-factor pluggable double density)"
    },
    "def": {
-    "zh": "雙密度四通道小型可插拔規格，電介面為 8 通道。",
-    "en": "Quad Small Form-factor Pluggable Double Density, with an 8-lane electrical interface."
+    "zh": "一種可插拔模組規格，電介面為 8 通道。",
+    "en": "A pluggable module format with an 8-lane electrical interface."
    }
   },
   {
@@ -2539,8 +2539,8 @@
     "en": "EML (electro-absorption modulated laser)"
    },
    "def": {
-    "zh": "電吸收調變雷射，雷射與調變器整合在同一晶片。",
-    "en": "Electro-absorption modulated laser, with laser and modulator on one chip."
+    "zh": "雷射與調變器整合在同一晶片。",
+    "en": "A laser and modulator on one chip."
    }
   },
   {
@@ -3195,8 +3195,8 @@
     "en": "Cloud firms design their own optical networks"
    },
    "text": {
-    "zh": "Google 在 Jupiter 資料中心網路用光路交換器，以微鏡把光導向不同連接埠；Meta 則公開其資料中心使用的 2×400G 光收發器規格方向。",
-    "en": "Google uses optical circuit switches in its Jupiter network, steering light between ports with tiny mirrors, and Meta has published the 2x400G optics it deploys in its data centers."
+    "zh": "Google 在 Jupiter 資料中心網路用光路交換器，以微鏡把光導向不同連接埠；Meta 則公開了資料中心使用的 2×400G 光收發器規格。",
+    "en": "Google uses optical circuit switches in its Jupiter network, steering light between ports with tiny mirrors, and Meta has published the 2×400G optics it deploys in its data centers."
    },
    "src": [
     "a72",

@@ -2536,8 +2536,8 @@
   },
   {
    "q": {
-    "zh": "三相線路送同樣的電力，距離、導線與功率因數不變。線電壓提高為 2 倍，線路總損耗約變為多少？",
-    "en": "A three-phase line sends the same power, with the same distance, wire and power factor. If line voltage doubles, what happens to total line loss?"
+    "zh": "送一樣多的電，距離和電線都不變，只把電壓提高成 2 倍，半路變成熱的電大約變成多少？",
+    "en": "You send the same power over the same wires and distance, but double the voltage. About how much is now lost as heat along the way?"
    },
    "options": [
     {
@@ -2799,7 +2799,7 @@
    },
    "def": {
     "zh": "百萬伏安，表示視在功率，常用來標示變壓器容量。",
-    "en": "Megavolt-ampere, a unit of apparent power used to rate transformers."
+    "en": "A unit of apparent power used to rate transformers."
    },
    "alias": [
     "megavolt-ampere",
@@ -2893,7 +2893,7 @@
    },
    "def": {
     "zh": "讓帶電導體安全穿過接地外殼的絕緣元件。",
-    "en": "An insulator that carries a live conductor through an grounded enclosure."
+    "en": "An insulator that carries a live conductor through a grounded enclosure."
    },
    "alias": [
     "bushings"
@@ -3005,8 +3005,8 @@
     "en": "SCADA (supervisory control and data acquisition)"
    },
    "def": {
-    "zh": "監控與資料擷取系統，用來遠端監視並操作設備。",
-    "en": "Supervisory control and data acquisition, used to monitor and operate equipment remotely."
+    "zh": "用來遠端監視並操作設備的系統。",
+    "en": "A system for monitoring and operating equipment remotely."
    },
    "alias": [
     "監控系統",
@@ -3256,7 +3256,7 @@
  "observe": [
   {
    "title": {
-    "zh": "台灣輸電的電壓階梯",
+    "zh": "臺灣輸電的電壓階梯",
     "en": "Taiwan’s transmission voltage ladder"
    },
    "text": {

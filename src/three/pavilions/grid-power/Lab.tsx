@@ -77,8 +77,8 @@ export default function Lab() {
       <line x1="0" x2={W} y1={g.BY} y2={g.BY} className="svg-axis" />
       <line x1="0" x2={W} y1={g.BY - g.BH} y2={g.BY - g.BH} className="svg-axis" strokeDasharray="4 4" />{level(solve({ mw, kv: VOLTS[VOLTS.length - 1], km, mm2, metal }).ratio) < .8 && <text x={W} y={g.BY - g.BH - 4} textAnchor="end" className="svg-t">100%</text>}
       {VOLTS.map((v, i) => { const q = solve({ mw, kv: v, km, mm2, metal }), h = level(q.ratio) * g.BH, x = g.x + i * g.step, mid = x + g.bw / 2, on = v === kv
-        return <g key={v}><rect x={x} y={g.BY - h} width={g.bw} height={h} className={on ? undefined : 'svg-wafer'} style={on ? HEAT : undefined} />
-          <text x={mid} y={g.BY - h - 6} textAnchor="middle" className="svg-t" style={on ? bold : undefined}>{q.reach ? `${pct(q.ratio)}%` : t('送不到', 'fails')}</text>
+        return <g key={v} className={on ? undefined : 'after'}><rect x={x} y={g.BY - h} width={g.bw} height={h} className={on ? undefined : 'svg-wafer'} style={on ? HEAT : undefined} />
+          <text x={mid} y={g.BY - h - 6} textAnchor="middle" className="svg-t" style={on ? bold : undefined}>{q.reach ? `${pct(q.ratio)}%` : t('送不到', 'can’t deliver')}</text>
           <text x={mid} y={g.BY + 18} textAnchor="middle" className="svg-t" style={on ? bold : undefined}>{v} kV</text>
           {q.over && <text x={mid} y={g.BY + 36} textAnchor="middle" className="svg-t" style={{ fill: 'var(--cut)', fontWeight: 700 }}>{t('會過熱', 'too hot')}</text>}</g> })}
     </svg>

@@ -28,8 +28,8 @@
    "en": "Data reaches the ground network through antennas, lasers and gateways."
   },
   {
-   "zh": "上太空前要通過振動、熱真空和天線測試。",
-   "en": "Before launch come vibration, thermal vacuum and antenna tests."
+   "zh": "太空沒有插座和空氣：靠太陽能板發電、反作用輪轉向、散熱面排熱。",
+   "en": "In orbit, panels make power, reaction wheels turn the craft and radiators shed heat."
   }
  ],
  "plain": {
@@ -42,8 +42,8 @@
    "en": "Where the satellite talks to the ground. Many small antennas send a tiny moment apart, so the beam turns with nothing moving, like a row of people clapping in turn."
   },
   "gateway-antenna": {
-   "zh": "把很多人的資料一起送回地面網路的大天線，像公車把乘客載到轉運站，再分頭前往各地。",
-   "en": "The antenna that carries many people’s data back to the ground network, like a bus taking passengers to a transfer station."
+   "zh": "衛星身上專門和地面閘道站傳資料的天線，把很多人的資料一起送下去，像公車把乘客載到轉運站，再分頭前往各地。",
+   "en": "The antenna on the satellite that talks to ground gateways, sending many users’ data down together, like a bus carrying riders to a hub."
   },
   "laser-terminal": {
    "zh": "衛星用紅外線雷射互相傳資料，像兩個人在夜裡用手電筒打訊號，只是光束細得多，得瞄得很準。",
@@ -150,6 +150,10 @@
    "why": {
     "zh": "延遲等於距離除以光速。35,786 公里大約是 550 公里的 65 倍，電波再快，路遠了就要花更多時間。",
     "en": "Delay is distance divided by the speed of light. 35,786 km is about 65 times 550 km, so even light-speed radio takes much longer."
+   },
+   "seen": {
+    "zh": "訊號走一趟最少要多久（單向延遲）：1.83 毫秒 → 119.4 毫秒",
+    "en": "Shortest one-way signal time (delay): 1.83 ms → 119.4 ms"
    }
   },
   {
@@ -194,6 +198,10 @@
    "why": {
     "zh": "公式裡用的是到地心的距離。加上約 6,378 公里的地球半徑後，軌道半徑只大約多 8%，週期增加約 12%。",
     "en": "The formula uses distance from Earth’s center. With Earth’s 6,378 km radius added, the orbit radius grows only about 8%, and the period about 12%."
+   },
+   "seen": {
+    "zh": "繞地球一圈要多久（週期 T）：95.6 分鐘 → 107.3 分鐘",
+    "en": "Time for one orbit (period T): 95.6 min → 107.3 min"
    }
   },
   {
@@ -238,11 +246,15 @@
    "why": {
     "zh": "天線只接受天空較高處的衛星，只有衛星正下方附近的人符合，可用範圍因此縮小，不只由高度決定。",
     "en": "Antennas now accept only satellites high in the sky, so only places nearer the point below qualify. Altitude is not the only factor."
+   },
+   "seen": {
+    "zh": "一顆衛星照顧多遠（覆蓋半徑）：941 公里 → 573 公里",
+    "en": "Reach on the ground (footprint radius): 941 km → 573 km"
    }
   }
  ],
  "review": [
-  "user-site",
+  "control-center",
   "control-center",
   "phased-array",
   "user-site",
@@ -322,5 +334,12 @@
     "c14"
    ]
   }
+ ],
+ "words": [
+  "低地球軌道（LEO）",
+  "閘道站",
+  "換手",
+  "波束",
+  "整流罩"
  ]
 }

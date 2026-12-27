@@ -371,7 +371,7 @@
       {
        "id": "1536",
        "role": {
-        "zh": "開發人形用行星減速機；研調指出規劃在台灣與美國建立生產據點（DIGITIMES，2026 年 12 月）",
+        "zh": "開發人形用行星減速機；研調指出規劃在臺灣與美國建立生產據點（DIGITIMES，2026 年 12 月）",
         "en": "Develops planetary reducers for humanoids; DIGITIMES reports plans for production sites in Taiwan and the US (December 2026)"
        },
        "src": [
@@ -1439,8 +1439,8 @@
     "en": "Three parts: an elliptical wave generator, a thin flexspline with outer teeth and a rigid circular spline with inner teeth. The turning ellipse flexes the flexspline so two tooth zones travel round, giving a large reduction. This model holds the flexspline and takes output from the circular spline, so output turns the same way as input. It has only 30 and 32 teeth so they are visible, giving 16:1. Real units have many more teeth, and if the circular spline is fixed and the flexspline drives the output, the direction reverses."
    },
    "why": {
-    "zh": "馬達轉得快但扭力小，關節要的是慢而有力。這種減速機一級就有很大的減速比，又薄又同軸，常見於手臂等講究精度與體積的關節。",
-    "en": "Motors spin fast with little torque, while joints need slow and strong motion. This reducer gives a large ratio in one thin coaxial stage, common where precision and compactness matter."
+    "zh": "馬達轉得快但扭力小，關節要的是慢而有力。這種減速機一級就有很大的減速比，又薄又同軸，常見於手臂等講究精度與體積的關節。三個主角是橢圓的波產生器、會變形的柔輪和外圈的剛輪；常見接法固定剛輪、由柔輪輸出，方向和馬達相反。",
+    "en": "Motors spin fast with little torque, while joints need slow and strong motion. This reducer gives a large ratio in one thin coaxial stage, common where precision and compactness matter. Its parts are the oval wave generator, the flexible flexspline and the outer circular spline; with the circular spline fixed, the flexspline output turns opposite to the motor."
    },
    "layer": "actuation",
    "segments": [
@@ -1501,8 +1501,8 @@
     "en": "A motor turns a nut or screw to convert rotation into straight push and pull. A planetary roller screw rings the screw with threaded rollers that share the load over many contact points."
    },
    "why": {
-    "zh": "部分人形機器人用它模擬肌肉拉動連桿，在狹長空間裡輸出大推力。代價是零件精密、螺紋要研磨，加工與組裝難度高。",
-    "en": "Some humanoids use it like a muscle pulling a linkage, delivering high force in a slim space. The price is precise parts and ground threads that are harder to make and assemble."
+    "zh": "部分人形機器人用它模擬肌肉拉動連桿，在狹長空間裡輸出大推力。代價是零件精密、螺紋要研磨，加工與組裝難度高。重量分到很多接觸點，每一點受力較小。",
+    "en": "Some humanoids use it like a muscle pulling a linkage, delivering high force in a slim space. The price is precise parts and ground threads that are harder to make and assemble. The load is shared by many contact points, so each carries less."
    },
    "layer": "actuation",
    "segments": [
@@ -1616,8 +1616,8 @@
     "en": "Lithium cells in series and parallel, often in the middle of the torso, with a battery management system watching voltage, current and temperature while powering motors, computer and sensors."
    },
    "why": {
-    "zh": "容量越大可工作越久，但也越重，走路更費力。人形機器人會跌倒又在人身邊工作，電池需要耐衝擊、防熱擴散與短路保護。",
-    "en": "More capacity means longer work but more weight to carry. Since humanoids can fall and work near people, packs need impact resistance, protection against heat spread and against short circuits."
+    "zh": "容量越大可工作越久，但也越重，走路更費力。人形機器人會跌倒又在人身邊工作，電池需要耐衝擊、防止熱失控擴散，並有短路保護。",
+    "en": "More capacity means longer work but more weight to carry. Since humanoids can fall and work near people, packs need impact resistance, protection against thermal runaway spreading between cells, and short-circuit protection."
    },
    "layer": "power-structure",
    "segments": [
@@ -2966,7 +2966,7 @@
   },
   {
    "term": {
-    "zh": "熱擴散",
+    "zh": "熱失控擴散",
     "en": "Thermal runaway propagation"
    },
    "def": {
@@ -3243,7 +3243,7 @@
   },
   {
    "title": {
-    "zh": "台灣零組件廠的量產進度",
+    "zh": "臺灣零組件廠的量產進度",
     "en": "Volume progress at Taiwanese suppliers"
    },
    "text": {

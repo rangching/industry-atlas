@@ -3,13 +3,14 @@ import type { Bi, LearnPack, Pavilion } from '../data/schema'
 import type { PavilionEntry } from '../data/pavilions/registry'
 import { pubName, useAsync, useAtlas, type Atlas } from '../data/useData'
 import { doneOf, useStage, usePrefs, useT, type Mode } from '../store'
-import { arrows, glide, go, useQuery } from '../router'
+import { arrows, focusAt, glide, go, useQuery } from '../router'
+import { gl } from '../gl'
 import { VISUALS } from '../three/pavilions/registry'
 import type { SceneDef } from '../three/Stage'
 import { Chip } from './Company'
 import { Market, Matrix } from './Tables'
 import { Glossary, Quiz } from './Learn'
-import { PackCtx, openPart, tourTo } from './pack'
+import { PackCtx, openPart, toLab, toQuiz, tourTo } from './pack'
 import { Rich } from './Rich'
 import { Figure } from './Figure'
 import { Next, Steps } from './Steps'
@@ -18,7 +19,6 @@ import { Broken, Catch } from './Catch'
 const Stage = lazy(() => import('../three/Stage'))
 const cam = (k: string) => window.dispatchEvent(new CustomEvent('stage-cam', { detail: k }))
 class Guard extends Component<{ children: ReactNode; fallback: ReactNode }, { bad: boolean }> { state = { bad: false }; static getDerivedStateFromError() { return { bad: true } } render() { return this.state.bad ? this.props.fallback : this.props.children } }
-const gl = (() => { try { return !!document.createElement('canvas').getContext('webgl2') } catch { return false } })()
 
 export default function PavilionPage({ entry }: { entry: PavilionEntry }) {
   const { t, b, lang } = useT(), d = useAsync('pav-' + entry.slug, () => entry.load!().then(m => m.default)), pack = useAsync('learn-' + entry.slug, () => entry.learn!().then(m => m.default)), atlas = useAtlas()
@@ -82,7 +82,7 @@ function StageBox({ d, entry, mode }: { d: Pavilion; entry: PavilionEntry; mode:
       <div className="stage-bot"><div className="ctl">
         <label className="ex"><span>{t('拆解', 'Take apart')}</span><input type="range" min={0} max={1} step={.01} value={explode} onChange={e => useStage.setState({ explode: +e.target.value })} /></label>
         <label className="sw"><input type="checkbox" checked={cut} onChange={e => useStage.setState({ cut: e.target.checked })} /><span>{t('剖開外殼', 'Cut open')}</span></label>
-        <div className="zoom"><button type="button" onClick={() => cam('out')} aria-label={t('縮小', 'Zoom out')}>−</button><button type="button" onClick={() => { useStage.getState().select(null); cam('home') }}>{t('全景', 'Reset')}</button><button type="button" onClick={() => cam('in')} aria-label={t('放大', 'Zoom in')}>+</button>
+        <div className="zoom"><button type="button" onClick={() => cam('out')} aria-label={t('縮小', 'Zoom out')}>−</button><button type="button" onClick={() => { useStage.getState().select(null); cam('home') }} aria-label={t('全景', 'Reset view')}>{t('全景', 'Reset')}{t('', ' view') && <span className="lg">{t('', ' view')}</span>}</button><button type="button" onClick={() => cam('in')} aria-label={t('放大', 'Zoom in')}>+</button>
           <button type="button" className="still" aria-pressed={still} onClick={() => usePrefs.getState().setStill(!still)} aria-label={t('暫停動畫', 'Pause motion')} title={still ? t('播放動畫', 'Play motion') : t('暫停動畫', 'Pause motion')}><svg viewBox="0 0 20 20" aria-hidden="true"><path d={still ? 'M6 4l10 6-10 6z' : 'M5 4h3.4v12H5zM11.6 4H15v12h-3.4z'} /></svg></button>
           <button type="button" className="wide-btn" aria-pressed={wide} onClick={() => useStage.setState({ wide: !wide })}>{wide ? t('顯示解說', 'Show notes') : t('放大畫面', 'Expand')}</button></div></div>
         <PartsRow parts={parts} /></div></>}
@@ -103,8 +103,8 @@ function Panel({ d, pack, atlas, mode, notice }: { d: Pavilion; pack: LearnPack;
   const { t, b } = useT(), { part, tour, company, back, ended } = useStage(), { depth, setDepth, seePart } = usePrefs(), box = useRef<HTMLElement>(null), easy = depth === 'easy'
   const info = d.parts.find(p => p.id === part), stop = tour != null ? d.tour[tour] : null, on = stop != null && stop.part === part, path = new URLSearchParams(useQuery()).get('path')
   useEffect(() => { box.current?.scrollTo({ top: 0 }); if (part) { seePart(d.slug, part); if (innerWidth <= 860 && mode !== 'lab') scrollTo({ top: 0, behavior: glide() }) } }, [part, tour]) // 手機：換零件時回到舞台，說明緊接在 3D 下方
-  const head = useRef<HTMLHeadingElement>(null), was = useRef({ tour, ended })
-  useEffect(() => { const w = was.current; was.current = { tour, ended }; if (w.tour === tour && w.ended === ended) return; if (tour != null || ended) head.current?.focus({ preventScroll: true }); else box.current?.querySelector<HTMLElement>('.btn.pri')?.focus({ preventScroll: true }) }, [tour, ended]) // 換站、完成、離開導覽時，鍵盤焦點跟著內容走
+  const head = useRef<HTMLHeadingElement>(null), away = useRef(false), was = useRef({ tour, ended })
+  useEffect(() => { const w = was.current; was.current = { tour, ended }; if (w.tour === tour && w.ended === ended) return; if (tour != null || ended) head.current?.focus({ preventScroll: true }); else if (!away.current) box.current?.querySelector<HTMLElement>('.btn.pri')?.focus({ preventScroll: true }); away.current = false }, [tour, ended]) // 換站、完成、離開導覽時，鍵盤焦點跟著內容走；直接去實驗或測驗時不搶焦點
   const goStop = (i: number | null) => tourTo(d, i)
   const all = () => { useStage.getState().select(null); setTimeout(() => document.querySelector<HTMLElement>(`.parts [data-p="${part}"]`)?.focus({ preventScroll: true }), 30) }
   const say = (p: Pavilion['parts'][0]) => easy && pack.plain[p.id] ? pack.plain[p.id] : p.what
@@ -112,12 +112,11 @@ function Panel({ d, pack, atlas, mode, notice }: { d: Pavilion; pack: LearnPack;
   const suppliers = segs.map(({ l, s }) => <Suppliers key={s.id} s={s} atlas={atlas} title={`${b(l.name)}${t('：', ': ')}${b(s.name)}`} />)
   return <aside className="panel" ref={box} aria-label={t('解說', 'Details')}>
     <p className="sr" role="status">{info ? (on ? t(`導覽第 ${tour! + 1} 站，共 ${d.tour.length} 站。`, `Tour stop ${tour! + 1} of ${d.tour.length}. `) : t('已選零件：', 'Selected part: ')) + b(info.name) + t('。', '. ') + (on ? b(stop.text) : b(say(info))) : ''}</p>
-    {path && !stop && <Suspense fallback={null}><PathCard id={path} d={d} /></Suspense>}
-    {back === 'quiz' && info && <button type="button" className="btn" onClick={() => { useStage.setState({ back: null }); document.getElementById('quiz')?.scrollIntoView({ behavior: glide() }) }}>{t('回到測驗', 'Back to the quiz')}</button>}
+    {path && !stop && <Catch fallback={null}><Suspense fallback={null}><PathCard id={path} d={d} /></Suspense></Catch>}
     {stop && tour != null ? <div className="tour"><p className="small">{t(`導覽 ${tour + 1} / ${d.tour.length}`, `Tour ${tour + 1} of ${d.tour.length}`)}</p>{on ? <><h2 ref={head} tabIndex={-1}>{info && b(info.name)}</h2><p className="say"><Rich x={stop.text} /></p></> : info && <h2>{b(info.name)}</h2>}
       <div className="row">{on ? <><button type="button" className="btn" disabled={tour === 0} onClick={() => goStop(tour - 1)}>{t('上一站', 'Back')}</button><button type="button" className="btn pri" onClick={() => goStop(tour + 1 < d.tour.length ? tour + 1 : null)}>{tour + 1 < d.tour.length ? t('下一站', 'Next stop') : t('完成導覽', 'Finish')}</button></> : <button type="button" className="btn pri" onClick={() => goStop(tour)}>{t(`回到導覽第 ${tour + 1} 站`, `Back to tour stop ${tour + 1}`)}</button>}<button type="button" className="link" onClick={() => useStage.setState({ tour: null })}>{t('離開導覽', 'Leave the tour')}</button></div></div>
-      : info ? <div className="info"><button type="button" className="link" onClick={all}>{t('← 全部零件', '← All parts')}</button><h2>{b(info.name)}</h2></div>
-        : ended ? <div className="info"><h2 ref={head} tabIndex={-1}>{t('導覽走完了，記住這三件事', 'Tour complete. Three things to remember')}</h2><ol className="recap">{pack.recap.map((r, i) => <li key={i}><Rich x={r} /></li>)}</ol><div className="row"><button type="button" className="btn pri" onClick={() => { useStage.getState().setMode('lab'); scrollTo({ top: 0 }) }}>{t('先猜，再做實驗', 'Guess, then experiment')}</button><button type="button" className="btn" onClick={() => { useStage.setState({ ended: false }); document.getElementById('quiz')?.scrollIntoView({ behavior: glide() }) }}>{t('做 10 題測驗', 'Take the quiz')}</button><button type="button" className="link" onClick={() => useStage.setState({ ended: false })}>{t('回到館首頁', 'Back to the start')}</button></div></div>
+      : info ? <div className="info"><button type="button" className="link" onClick={all}>{t('← 全部零件', '← All parts')}</button><h2>{b(info.name)}</h2>{back === 'quiz' && <button type="button" className="btn" onClick={() => { useStage.setState({ back: null }); toQuiz() }}>{t('回到測驗', 'Back to the quiz')}</button>}</div>
+        : ended ? <div className="info"><h2 ref={head} tabIndex={-1}>{t('導覽走完了，記住這三件事', 'Tour complete. Three things to remember')}</h2><ol className="recap">{pack.recap.map((r, i) => <li key={i}><span><Rich x={r} /></span></li>)}</ol><div className="row"><button type="button" className="btn pri" onClick={() => { away.current = true; toLab() }}>{t('先猜，再做實驗', 'Guess, then experiment')}</button><button type="button" className="btn" onClick={() => { away.current = true; useStage.setState({ ended: false }); toQuiz() }}>{t('做 10 題測驗', 'Take the quiz')}</button><button type="button" className="link" onClick={() => useStage.setState({ ended: false })}>{t('回到館首頁', 'Back to the start')}</button></div></div>
         : <div className="info"><h1>{b(d.title)}</h1><p className="say">{b(pack.life)}</p>{notice && <p className="small">{b(notice)}</p>}<Next d={d} pack={pack} tour={() => goStop(0)} />
           <Steps d={d} pack={pack} tour={() => goStop(0)} />
           <details className="more"><summary>{t('看完你能回答什麼', 'What you will be able to answer')}</summary><ul className="dots">{pack.goals.map((g, i) => <li key={i}>{b(g)}</li>)}</ul></details>
@@ -138,7 +137,7 @@ function Chain({ d, atlas }: { d: Pavilion; atlas: Atlas }) {
   const { t, b } = useT(), [id, setId] = useState(d.layers[0].id), l = d.layers.find(x => x.id === id)!
   useEffect(() => { const f = (e: Event) => setId((e as CustomEvent<string>).detail); addEventListener('open-layer', f); return () => removeEventListener('open-layer', f) }, [])
   const partOf = (s: string) => d.parts.filter(p => p.segments.includes(s))
-  const show = (s: string) => { useStage.setState({ jump: { slug: d.slug, segment: s } }); setTimeout(() => document.querySelector<HTMLElement>('.view')?.focus({ preventScroll: true }), 30) }
+  const show = (s: string) => { useStage.setState({ jump: { slug: d.slug, segment: s } }); focusAt(gl ? '.view' : '.flat .fig [aria-pressed=true]') }
   return <div className="chain"><div className="tabs" role="tablist" aria-label={t('產業層', 'Layers')} onKeyDown={arrows}>{d.layers.map(x => <button key={x.id} id={'tab-' + x.id} type="button" role="tab" aria-controls="layer" aria-selected={x.id === id} tabIndex={x.id === id ? 0 : -1} onClick={() => setId(x.id)}>{b(x.name)}<span>{layerCount(x)}</span></button>)}</div>
-    <div role="tabpanel" id="layer" aria-labelledby={'tab-' + id}><p className="lead"><Rich x={l.summary} /></p>{l.segments.map(s => <section key={s.id} id={'seg-' + s.id} className="segm"><div><h3>{b(s.name)}</h3><p><Rich x={s.note} /></p>{partOf(s.id).length > 0 && <button type="button" className="link" onClick={() => show(s.id)}>{t('在 3D 裡看', 'Show in 3D')}</button>}</div><div className="chips">{s.companies.map(c => <Chip key={c.id} c={atlas.companies.get(c.id)!} role={b(c.role)} />)}</div></section>)}</div></div>
+    <div role="tabpanel" id="layer" aria-labelledby={'tab-' + id}><p className="lead"><Rich x={l.summary} /></p>{l.segments.map(s => <section key={s.id} id={'seg-' + s.id} className="segm"><div><h3>{b(s.name)}</h3><p><Rich x={s.note} /></p>{partOf(s.id).length > 0 && <button type="button" className="link" onClick={() => show(s.id)}>{gl ? t('在 3D 裡看', 'Show in 3D') : t('在圖上看', 'Show on the picture')}</button>}</div><div className="chips">{s.companies.map(c => <Chip key={c.id} c={atlas.companies.get(c.id)!} role={b(c.role)} />)}</div></section>)}</div></div>
 }

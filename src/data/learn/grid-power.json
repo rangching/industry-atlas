@@ -140,6 +140,10 @@
    "why": {
     "zh": "送電量相同，電壓加倍，電流就減半。發熱損耗跟電流的平方有關，所以只剩約四分之一。",
     "en": "For the same power, doubling the voltage halves the current. Heating loss depends on current squared, so only about a quarter remains."
+   },
+   "seen": {
+    "zh": "路上變成熱的電（線損）：0.301 MW → 0.075 MW",
+    "en": "Power lost as heat (line loss): 0.301 MW → 0.075 MW"
    }
   },
   {
@@ -188,6 +192,10 @@
    "why": {
     "zh": "送電量加倍，電流也加倍；損耗跟電流的平方走，所以變成約 4 倍。用電尖峰時線路特別吃力，原因就在這裡。",
     "en": "Double the power means double the current, and loss follows current squared: about four times. That is why lines strain at peak demand."
+   },
+   "seen": {
+    "zh": "路上變成熱的電（線損）：0.377 MW → 1.51 MW",
+    "en": "Power lost as heat (line loss): 0.377 MW → 1.51 MW"
    }
   },
   {
@@ -236,6 +244,10 @@
    "why": {
     "zh": "導線加粗一倍，電阻減半，但電流沒變，所以損耗只減半。電壓加倍能減到四分之一，效果更大；兩種做法都要花錢，得一起評估。",
     "en": "Doubling the cross-section halves resistance, but current is unchanged, so loss only halves. Doubling voltage does better; both cost money and are weighed together."
+   },
+   "seen": {
+    "zh": "路上變成熱的電（線損）：1.51 MW → 0.753 MW",
+    "en": "Power lost as heat (line loss): 1.51 MW → 0.753 MW"
    }
   }
  ],
@@ -334,5 +346,16 @@
    "zh": "電網還要靠開關、保護、電纜和監控，缺一段就送不好電。",
    "en": "The grid also needs switches, protection, cables and monitoring to deliver power."
   }
+ ],
+ "after": {
+  "zh": "走完後再點開「斷路器與隔離開關」和「儲能系統」，說說它們和變壓器的工作有什麼不同。",
+  "en": "Then open the circuit breaker and energy storage parts, and discuss how their jobs differ from the transformer’s."
+ },
+ "words": [
+  "變壓器",
+  "鐵心",
+  "繞組",
+  "匝數比",
+  "變電所"
  ]
 }

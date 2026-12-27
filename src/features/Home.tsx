@@ -1,11 +1,11 @@
 import { Suspense, lazy } from 'react'
+import { gl } from '../gl'
 import { PAVILIONS } from '../data/pavilions/registry'
 import { Link } from '../router'
 import { usePrefs, useT } from '../store'
 import { useSteps } from './Steps'
 import { Catch } from './Catch'
 const Park = lazy(() => import('../three/Park'))
-const gl = (() => { try { return !!document.createElement('canvas').getContext('webgl2') } catch { return false } })()
 /** 做過的步驟打勾；還沒開始的館不顯示 */
 function Marks({ slug }: { slug: string }) { const { t } = useT(), ok = useSteps(slug), n = ok.filter(Boolean).length; return n ? <span className="done">{t(`完成 ${n}／4 步`, `${n} of 4 steps done`)}</span> : null }
 export default function Home() {

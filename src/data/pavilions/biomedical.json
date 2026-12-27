@@ -1712,8 +1712,8 @@
     "en": "Following an approved protocol, investigators and study nurses recruit participants, obtain informed consent, give the study drug, follow participants and record the data. Early trials adjust doses step by step and watch how the drug behaves in the body, which helps decide how much to give and how often. With a longer gap, for example, less drug is usually left just before the next dose."
    },
    "why": {
-    "zh": "藥物在人體是否安全、是否有預期效果，只能透過臨床試驗回答。分期逐步擴大人數，可以先控制風險，再蒐集較完整的證據。",
-    "en": "Only clinical trials can show whether a drug is safe in people and does what is expected. Enlarging the numbers phase by phase limits risk while building fuller evidence."
+    "zh": "藥物在人體是否安全、是否有預期效果，只能透過臨床試驗回答。分期逐步擴大人數，可以先控制風險，再蒐集較完整的證據。試驗也用來決定劑量與間隔；間隔拉長，下次給藥前體內剩下的藥通常較少。",
+    "en": "Only clinical trials can show whether a drug is safe in people and does what is expected. Enlarging the numbers phase by phase limits risk while building fuller evidence. Trials also set dose and timing; a longer gap usually leaves less drug before the next dose."
    },
    "layer": "clinical",
    "segments": [
@@ -1790,8 +1790,8 @@
     "en": "A clean production hall with several culture vessels. Cells are expanded in small containers and seeded stepwise into larger reactors, where they make antibodies and other proteins under controlled conditions. A drug company can produce in house or hire a contract drug maker (CDMO) to develop the process and manufacture."
    },
    "why": {
-    "zh": "生物藥的產量來自活細胞，擴增需要時間，任何污染都可能讓整批作廢。廠房的分區、人流物流與紀錄都是為了保護培養。",
-    "en": "Biologics output comes from living cells, which take time to expand, and contamination can scrap a whole batch. Zoning, personnel and material flows and records all protect the culture."
+    "zh": "生物藥的產量來自活細胞，擴增需要時間，任何污染都可能讓整批作廢。廠房的分區、人流物流與紀錄都是為了保護培養。有些藥廠把開發和生產交給代工藥廠（CDMO）。",
+    "en": "Biologics output comes from living cells, which take time to expand, and contamination can scrap a whole batch. Zoning, personnel and material flows and records all protect the culture. Some firms hire a contract maker (CDMO) to develop and produce."
    },
    "layer": "cdmo",
    "segments": [
@@ -2128,7 +2128,7 @@
     },
     {
      "label": {
-      "zh": "台灣細胞操作許可效期",
+      "zh": "臺灣細胞操作許可效期",
       "en": "Taiwan cell processing license"
      },
      "value": {
@@ -2206,7 +2206,7 @@
     },
     {
      "label": {
-      "zh": "台灣細胞保存庫併存文件保存期間",
+      "zh": "臺灣細胞保存庫併存文件保存期間",
       "en": "Taiwan cell bank file retention"
      },
      "value": {
@@ -2779,8 +2779,8 @@
     "en": "CDMO (contract development and manufacturing organization)"
    },
    "def": {
-    "zh": "委託開發暨製造組織，替藥廠開發製程並代工生產。",
-    "en": "Contract development and manufacturing organization that develops processes and produces for drug companies."
+    "zh": "替藥廠開發製程並代工生產的公司。",
+    "en": "A company that develops processes and manufactures for drug companies."
    },
    "alias": [
     "代工藥廠"
@@ -2792,8 +2792,8 @@
     "en": "CRO (contract research organization)"
    },
    "def": {
-    "zh": "受託研究機構，替委託者執行臨床前或臨床研究與資料處理。",
-    "en": "Contract research organization that runs preclinical or clinical studies and data work for sponsors."
+    "zh": "替委託者執行臨床前或臨床研究與資料處理的公司。",
+    "en": "A company that runs preclinical or clinical studies and data work for sponsors."
    }
   },
   {
@@ -2802,8 +2802,8 @@
     "en": "GCP (good clinical practice)"
    },
    "def": {
-    "zh": "優良臨床試驗規範，保護受試者並確保試驗資料可信。",
-    "en": "Good clinical practice: standards that protect participants and keep trial data credible."
+    "zh": "保護受試者並確保試驗資料可信的規範。",
+    "en": "Standards that protect participants and keep trial data credible."
    }
   },
   {
@@ -2899,7 +2899,7 @@
     "en": "Regenerative medicinal product"
    },
    "def": {
-    "zh": "含有基因、細胞及其衍生物、供人體使用的製劑，在台灣屬於藥品，需依專法查驗登記。",
+    "zh": "含有基因、細胞及其衍生物、供人體使用的製劑，在臺灣屬於藥品，需依專法查驗登記。",
     "en": "A preparation for human use containing genes, cells or their derivatives. In Taiwan it is a drug that must be registered under a dedicated act."
    }
   },

@@ -19,7 +19,7 @@ const initialTheme = (typeof document !== 'undefined' && document.documentElemen
 export const MAX_COMPARE = 4
 export const usePrefs = create<Prefs>()(persist(set => ({
   lang: 'zh', theme: initialTheme, still: false, favs: [], compare: [], best: {}, depth: 'easy', done: {}, paths: {},
-  setLang: lang => set({ lang }),
+  setLang: lang => { const u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.delete('lang'); history.replaceState(null, '', u) } set({ lang }) }, // 使用者自己切換後，網址不再指定語言
   setTheme: theme => { document.documentElement.dataset.theme = theme; set({ theme }) },
   setStill: still => set({ still }),
   toggleFav: id => set(s => ({ favs: s.favs.includes(id) ? s.favs.filter(x => x !== id) : [...s.favs, id] })),

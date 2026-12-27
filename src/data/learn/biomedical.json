@@ -72,8 +72,8 @@
    "en": "A clean hall with culture tanks. Cells move from small flasks to big tanks, like seedlings moving to ever larger pots."
   },
   "chromatography": {
-   "zh": "讓混合液流過裝滿小珠子的管子，珠子黏住想要的抗體，雜質流走，像用磁鐵吸出鐵屑。",
-   "en": "The mixture runs through a tube of tiny beads that hold the wanted antibody while impurities pass, like a magnet pulling out iron filings."
+   "zh": "讓混合液流過裝滿小珠子的管子。珠子只黏住想要的抗體，雜質流走，像魔鬼氈只黏得住特定的布面。",
+   "en": "The mixture runs through a tube of tiny beads. The beads hold only the antibody while the rest flows by, like a hook-and-loop strip that grips only certain fabric."
   },
   "fill-line": {
    "zh": "在超乾淨的隔離區把藥液裝進小瓶並封蓋，人手盡量不靠近，像在玻璃櫃裡分裝。",
@@ -156,6 +156,10 @@
    "why": {
     "zh": "在這個簡化模型裡，濃度和劑量成正比：藥量加倍，曲線每一點都加倍。真實藥物不一定這麼單純。",
     "en": "In this simple model the level is proportional to dose, so doubling the amount doubles every point. Real drugs are not always so simple."
+   },
+   "seen": {
+    "zh": "只吃一次的最高濃度：4.6 mg/L → 9.3 mg/L",
+    "en": "Peak after one dose: 4.6 mg/L → 9.3 mg/L"
    }
   },
   {
@@ -204,6 +208,10 @@
    "why": {
     "zh": "一天給藥次數變成三分之一，最高濃度卻還有約六成，因為單次那一劑本身就有高峰；下降更多的是下次給藥前的濃度。教學示範，不是用藥建議。",
     "en": "Doses per day drop to a third, yet about 60 percent of the peak remains, since one dose makes its own peak. The low point falls far more. Demo only, not advice."
+   },
+   "seen": {
+    "zh": "吃很多次後的最高／最低（穩態）：9.0／5.4 mg/L → 5.2／0.7 mg/L",
+    "en": "High / low after many doses (steady state): 9.0 / 5.4 mg/L → 5.2 / 0.7 mg/L"
    }
   },
   {
@@ -252,6 +260,10 @@
    "why": {
     "zh": "藥散到更大的空間，血中濃度變低；身體每小時清的血液量沒變，清掉一半就要花兩倍時間。",
     "en": "The drug spreads into more space, so blood levels drop. The body still clears the same volume of blood each hour, so halving takes twice as long."
+   },
+   "seen": {
+    "zh": "身體清掉一半要多久（排除半衰期）：6.9 小時 → 14 小時",
+    "en": "Time to clear half (elimination half-life): 6.9 h → 14 h"
    }
   }
  ],
@@ -355,16 +367,23 @@
  ],
  "recap": [
   {
-   "zh": "生物藥靠活細胞製造，要控好溫度、氧氣、酸鹼值和無菌",
-   "en": "Biologics are made by living cells, so temperature, oxygen, pH and sterility matter"
+   "zh": "生物藥靠活細胞製造，要控好溫度、氧氣、酸鹼值和無菌。",
+   "en": "Biologics are made by living cells, so temperature, oxygen, pH and sterility matter."
   },
   {
-   "zh": "做出來的液體要經多道純化，才能在乾淨環境裝瓶",
-   "en": "The liquid goes through several purification steps before clean filling"
+   "zh": "做出來的液體要經多道純化，才能在乾淨環境裝瓶。",
+   "en": "The liquid goes through several purification steps before clean filling."
   },
   {
-   "zh": "劑量和間隔靠臨床試驗決定，實驗分頁只是虛構示範",
-   "en": "Clinical trials set dose and timing; the lab tab is only a made-up demo"
+   "zh": "劑量和間隔靠臨床試驗決定，實驗分頁只是虛構示範。",
+   "en": "Clinical trials set dose and timing; the lab tab is only a made-up demo."
   }
+ ],
+ "words": [
+  "生物反應器",
+  "單株抗體",
+  "層析",
+  "無菌操作",
+  "臨床試驗"
  ]
 }

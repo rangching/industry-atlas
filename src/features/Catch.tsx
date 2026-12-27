@@ -8,5 +8,5 @@ export function Broken({ retry }: { retry?: () => void }) {
 export class Catch extends Component<{ children: ReactNode; fallback?: ReactNode }, { bad: boolean }> {
   state = { bad: false }
   static getDerivedStateFromError() { return { bad: true } }
-  render() { return this.state.bad ? this.props.fallback ?? <Broken /> : this.props.children }
+  render() { return this.state.bad ? this.props.fallback === undefined ? <Broken /> : this.props.fallback : this.props.children }
 }

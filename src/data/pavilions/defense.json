@@ -1013,7 +1013,7 @@
       "en": "Altimeter reference pressure"
      },
      "value": {
-      "zh": "海平面標準氣壓為 29.92 英寸汞柱",
+      "zh": "海平面標準氣壓為 29.92 英吋汞柱",
       "en": "Standard sea-level pressure is 29.92 inches of mercury"
      },
      "src": [
@@ -1186,19 +1186,19 @@
     },
     {
      "label": {
-      "zh": "對照：民航客艙高度上限",
-      "en": "For comparison: airliner cabin altitude limit"
+      "zh": "對照：民航機艙內的空氣最稀薄到什麼程度",
+      "en": "For comparison: how thin airliner cabin air may get"
      },
      "value": {
-      "zh": "正常運作時客艙氣壓高度不超過 8,000 英尺（約 2,438 公尺）",
-      "en": "No more than 8,000 ft (about 2,438 m) in normal operation"
+      "zh": "相當於海拔 2,438 公尺（8,000 英尺）以內的高山",
+      "en": "No thinner than on a mountain about 2,438 m (8,000 ft) high"
      },
      "src": [
       "b7"
      ],
      "like": {
-      "zh": "約 4.8 座台北 101 疊起來的高度",
-      "en": "about 4.8 Taipei 101 towers stacked up"
+      "zh": "比阿里山（約 2,200 公尺）再高一點",
+      "en": "a bit higher than Alishan (about 2,200 m)"
      }
     },
     {
@@ -1415,8 +1415,8 @@
     "en": "Nozzle"
    },
    "what": {
-    "zh": "噴嘴是引擎尾端形狀特定的管道，把高溫氣體排回大氣。本模型讓旁通與核心氣流混合後，從同一個可調噴嘴排出。可調噴嘴主要用在有後燃器（加力裝置）的引擎，沒有後燃器的多用固定噴嘴；大型民航引擎常讓兩股氣流分開排出。",
-    "en": "The nozzle is a shaped duct at the back of the engine that returns gas to the atmosphere. In this model the bypass and core streams mix and leave through one adjustable nozzle. Adjustable nozzles are mainly for engines with afterburners; engines without them usually have fixed ones, and large airliner engines often exhaust the two streams separately."
+    "zh": "噴嘴是引擎尾端形狀特定的管道，把高溫氣體排回大氣。本模型讓旁通與核心氣流混合後，從同一個可調噴嘴排出。可調噴嘴主要用在有後燃器（加力裝置）的引擎，沒有後燃器的多用固定噴嘴；大型民航引擎常讓兩股氣流分開排出。本模型沒有畫後燃器，噴口畫成可調只是為了示範這種構造。",
+    "en": "The nozzle is a shaped duct at the back of the engine that returns gas to the atmosphere. In this model the bypass and core streams mix and leave through one adjustable nozzle. Adjustable nozzles are mainly for engines with afterburners; engines without them usually have fixed ones, and large airliner engines often exhaust the two streams separately. The model has no afterburner; the adjustable opening is drawn only to show how such a nozzle works."
    },
    "why": {
     "zh": "氣體向後噴出的速度和流量決定推力。噴嘴開口大小也限制引擎能通過多少空氣，開太小或太大都會讓前面的壓縮機和渦輪配合不好。",
@@ -1481,8 +1481,8 @@
     "en": "The landing gear holds the aircraft up when parked, taxiing, taking off and landing. It includes struts, wheels and brakes, and many aircraft fold it into the body or wings in flight."
    },
    "why": {
-    "zh": "落地瞬間的衝擊要由支柱吸收，煞車也要避免輪胎打滑。強度、疲勞與定期檢查是設計重點。",
-    "en": "The struts must absorb the impact of touchdown, and braking must avoid tire skids. Strength, fatigue and regular inspection are key design concerns."
+    "zh": "落地瞬間的衝擊要由支柱吸收，煞車也要避免輪胎打滑。強度、疲勞與定期檢查是設計重點。支柱裡的氣體像彈簧，液壓油流過小孔把衝擊能量耗掉。",
+    "en": "The struts must absorb the impact of touchdown, and braking must avoid tire skids. Strength, fatigue and regular inspection are key design concerns. Gas in the strut acts as a spring; oil forced through small holes soaks up the energy."
    },
    "layer": "aerostructure",
    "segments": [
@@ -1509,7 +1509,7 @@
       "en": "Design sink rate for airliners"
      },
      "value": {
-      "zh": "美國規章以設計落地重量下每秒 10 呎（約 3 公尺）的下沉速度作為設計條件",
+      "zh": "美國規章以設計落地重量下每秒 10 英尺（約 3 公尺）的下沉速度作為設計條件",
       "en": "US rules assume a touchdown at up to 10 feet per second (about 3 m/s) at design landing weight"
      },
      "src": [
@@ -1562,8 +1562,8 @@
       "en": "Buy-to-fly example"
      },
      "value": {
-      "zh": "波音 787 一個機翼與機身相接處的鈦梁約 25.6:1：買約 25.6 公斤材料，只有 1 公斤上天",
-      "en": "One Boeing 787 titanium beam where the wing meets the body is about 25.6:1: about 25.6 kg of metal is bought for every 1 kg that flies"
+      "zh": "波音 787 一個機翼與機身相接處的鈦梁，買飛比約 25.6:1：買約 25.6 公斤材料，只有 1 公斤上天",
+      "en": "One Boeing 787 titanium beam where the wing meets the body has a buy-to-fly ratio of about 25.6:1: about 25.6 kg of metal is bought for every 1 kg that flies"
      },
      "src": [
       "b17"
@@ -1683,7 +1683,7 @@
       "b19"
      ],
      "like": {
-      "zh": "約 5,000 多座標準游泳池的水量",
+      "zh": "超過 5,000 座標準游泳池的水量",
       "en": "enough to hold more than 5,000 Olympic swimming pools"
      }
     },
@@ -1894,8 +1894,8 @@
     "en": "Antenna and radar transmission, reception and pointing are measured under known conditions on an open range or in an anechoic chamber; concept view only."
    },
    "why": {
-    "zh": "雷達方程式給的是理論關係，實際表現還受損耗、雜訊與環境影響，必須靠量測確認與校正。",
-    "en": "The radar equation gives an idealized relation. Losses, noise and surroundings also matter, so measurement is needed to verify and calibrate."
+    "zh": "雷達方程式給的是理論關係，實際表現還受損耗、雜訊與環境影響，必須靠量測確認與校正。電波去和回各散開一次，看兩倍遠要 16 倍功率。",
+    "en": "The radar equation gives an idealized relation. Losses, noise and surroundings also matter, so measurement is needed to verify and calibrate. The wave spreads going and returning, so twice the range needs 16 times the power."
    },
    "layer": "electronics",
    "segments": [
@@ -1957,8 +1957,8 @@
       "en": "Full flight simulator"
      },
      "value": {
-      "zh": "座艙複製品加視景系統，運動系統至少能做三個方向的動作（三自由度）",
-      "en": "A cockpit replica with a visual system and a motion system with at least three degrees of freedom"
+      "zh": "座艙複製品加視景系統，給人的動作感至少要相當於「三自由度」（三種獨立動作）的運動平台",
+      "en": "A cockpit replica with a visual system and motion cues at least equivalent to those of a three-degree-of-freedom motion system (three independent movements)"
      },
      "src": [
       "b28"
@@ -3513,7 +3513,7 @@
    "checked": "2026-12-27"
   },
   "b31": {
-   "title": "F124 Turbofan Engine brochure",
+   "title": "F124 Turbofan Engine brochure (copy hosted by Targi Kielce)",
    "publisher": "Honeywell",
    "url": "https://www.targikielce.pl/storage/file/core_files/2022/8/10/c5ddc0ea6f431ecbae67e17e520c6bcc/F124TurboFanEngine-Bro.pdf",
    "checked": "2026-12-27"

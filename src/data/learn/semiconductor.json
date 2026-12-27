@@ -129,8 +129,8 @@
     "hp": 40
    },
    "change": {
-    "zh": "ArF 浸潤式 → EUV",
-    "en": "ArF immersion → EUV"
+    "zh": "換成整套 EUV 光學：波長 193 → 13.5 奈米，NA 1.35 → 0.33",
+    "en": "Switch to the full EUV optics: wavelength 193 → 13.5 nm, NA 1.35 → 0.33"
    },
    "watch": 2,
    "expect": [
@@ -138,8 +138,12 @@
     30
    ],
    "why": {
-    "zh": "波長越短，越能分得出細線。EUV 的波長不到 ArF 的十分之一，所以鏡頭開口比較小，對比仍然高很多。",
-    "en": "Shorter wavelengths can separate finer lines. EUV is less than a tenth of the ArF wavelength, so contrast is far higher even with a smaller lens opening."
+    "zh": "波長越短，越能分得出細線。EUV 的波長不到 ArF 的十分之一，所以就算它的鏡頭開口比較小（0.33，ArF 浸潤式是 1.35），對比仍然高很多。",
+    "en": "Shorter wavelengths can separate finer lines. EUV is less than a tenth of the ArF wavelength, so contrast is far higher even though its lens opening is smaller (0.33 against 1.35 for ArF immersion)."
+   },
+   "seen": {
+    "zh": "亮暗分得多清楚（成像對比）：4 % → 68 %",
+    "en": "How distinct light and dark are (image contrast): 4 % → 68 %"
    }
   },
   {
@@ -184,6 +188,10 @@
    "why": {
     "zh": "極限線寬＝0.25 × 波長 ÷ NA。開口變大 1.67 倍，極限線寬就縮成 0.6 倍。",
     "en": "Finest line = 0.25 × wavelength ÷ NA. Opening up by 1.67 times shrinks the limit to 0.6 times."
+   },
+   "seen": {
+    "zh": "理論極限（k₁＝0.25）：10.2 nm → 6.1 nm",
+    "en": "Theoretical limit (k₁ = 0.25): 10.2 nm → 6.1 nm"
    }
   },
   {
@@ -228,6 +236,10 @@
    "why": {
     "zh": "景深和 NA 的平方成反比，開口放大到 1.67 倍，景深只剩約三分之一。線印得更細，晶圓就要更平、對焦要更準。",
     "en": "Depth of focus falls with the square of NA, so a 1.67 times wider opening leaves about a third. Finer lines demand a flatter wafer and more exact focus."
+   },
+   "seen": {
+    "zh": "對焦容許的高低差（景深，約）：62 nm → 22 nm",
+    "en": "Focus error it can tolerate (depth of focus, approx.): 62 nm → 22 nm"
    }
   }
  ],
@@ -312,5 +324,16 @@
    "zh": "一座晶圓廠要靠設備、材料、設計、封裝測試等許多公司分工。",
    "en": "A fab depends on many kinds of companies: equipment, materials, design, packaging and test."
   }
+ ],
+ "after": {
+  "zh": "走完後再點開「投影光學」和「真空腔體與框架」，並打開「一層一層看產業鏈」，數出設計、製造、封測三類公司。",
+  "en": "Then open “Projection optics” and “Vacuum chamber and frame”, and go through “The chain, layer by layer” to find design, manufacturing and packaging companies."
+ },
+ "words": [
+  "極紫外光",
+  "光罩",
+  "數值孔徑",
+  "晶圓",
+  "蝕刻"
  ]
 }

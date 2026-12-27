@@ -9,7 +9,7 @@
   "en": "From flight-control chips to fields and bridges: who makes what in a drone"
  },
  "intro": {
-  "zh": "無人機是由飛控、動力、感測、通訊與機體組成的飛行機器人，常見民用任務包括農噴、設施巡檢、測繪、配送與救災支援。本館沿著晶片到應用服務七層看產業分工，列出的台灣上市櫃與興櫃公司以官方公開資料、公司公開發表內容或媒體轉述的公司說法為依據，列名不代表營收比重，也不構成任何投資建議。",
+  "zh": "無人機是由飛控、動力、感測、通訊與機體組成的飛行機器人，常見民用任務包括農噴、設施巡檢、測繪、配送與救災支援。本館沿著晶片到應用服務七層看產業分工，列出的臺灣上市櫃與興櫃公司以官方公開資料、公司公開發表內容或媒體轉述的公司說法為依據，列名不代表營收比重，也不構成任何投資建議。",
   "en": "A drone is a flying robot built from flight control, propulsion, sensing, communication and an airframe, used for spraying, inspection, mapping, delivery and disaster support. This pavilion walks through seven layers from chips to services. Company entries are based on official filings, company announcements, or media reports of what companies have said. Listing a company says nothing about revenue share and is not investment advice."
  },
  "layers": [
@@ -1035,8 +1035,8 @@
       {
        "id": "6232.T",
        "role": {
-        "zh": "無人機應用於郵務物流（含實證）與防災用途",
-        "en": "Uses drones for postal logistics, including trials, and disaster response."
+        "zh": "旗下無人機應用於郵務物流（含實證）與防災",
+        "en": "Its drones are used for postal delivery, including trials, and for disaster response."
        },
        "src": [
         "a58"
@@ -2448,8 +2448,8 @@
     "en": "ESC (electronic speed controller)"
    },
    "def": {
-    "zh": "電子變速器，依指令把電池直流電切換成三相電流驅動馬達。",
-    "en": "Electronic speed controller, which switches battery DC into three-phase current as commanded."
+    "zh": "依指令把電池直流電切換成三相電流，用來驅動馬達。",
+    "en": "Switches battery DC into three-phase current as commanded, to drive the motor."
    },
    "alias": [
     "電子變速器",
@@ -2606,8 +2606,8 @@
     "en": "RTK (real-time kinematic positioning)"
    },
    "def": {
-    "zh": "即時動態定位，利用基站的載波相位修正把定位提升到公分級。",
-    "en": "Real-time kinematic positioning, using carrier-phase corrections from a base for centimeter accuracy."
+    "zh": "利用基站的載波相位修正，把定位提升到公分級。",
+    "en": "Uses carrier-phase corrections from a base station for centimeter accuracy."
    },
    "alias": [
     "即時動態定位"
@@ -3038,7 +3038,7 @@
     "en": "Value of finished-drone exports"
    },
    "text": {
-    "zh": "工研院統計，2026 年 1 至 10 月台灣無人機整機累計出口 102.1 億元，其中捷克與波蘭合計占近八成。可留意全年統計與市場集中度（報導日期 2026-12-08）。",
+    "zh": "工研院統計，2026 年 1 至 10 月臺灣無人機整機累計出口 102.1 億元，其中捷克與波蘭合計占近八成。可留意全年統計與市場集中度（報導日期 2026-12-08）。",
     "en": "ITRI figures put Taiwan's finished-drone exports for January–October 2026 at NT$10.21 billion, nearly 80% to the Czech Republic and Poland (reported 2026-12-08). Watch the full-year figure and market concentration."
    },
    "src": [
@@ -3052,7 +3052,7 @@
    },
    "text": {
     "zh": "美國聯邦航空總署 2025 年 8 月公告超視距（BVLOS）規則提案，2026 年初重開意見期；定案版已於 2026-12-22 完成白宮法規審查（修改後同意）。截至 2026-12-27 查無聯邦公報刊登，尚未生效，可追蹤刊登日與最終條文。",
-    "en": "The FAA proposed a beyond-visual-line-of-sight rule in August 2025 and reopened comments in early 2026. The final rule cleared White House review on 2026-12-22 (consistent with change). As of 2026-12-27 no Federal Register publication was found, so it is not in effect."
+    "en": "The FAA proposed a beyond-visual-line-of-sight rule in August 2025 and reopened comments in early 2026. The final rule cleared White House review on 2026-12-22 (approved with changes). As of 2026-12-27 no Federal Register publication was found, so it is not in effect."
    },
    "src": [
     "a74",

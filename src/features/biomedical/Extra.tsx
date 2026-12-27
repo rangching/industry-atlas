@@ -2,6 +2,7 @@ import { arrows } from '../../router'
 import { useState } from 'react'
 import type { Bi, Source } from '../../data/schema'
 import { useT } from '../../store'
+import { pubName, useAtlas } from '../../data/useData'
 import raw from '../../data/biomedical/extra.json'
 import './extra.css'
 
@@ -16,8 +17,9 @@ export type ExtraData = {
 const X = raw as unknown as ExtraData
 /** 同一出處連續出現時改顯示文件名稱，免得兩個連結看起來一樣 */
 const Cite = ({ ids }: { ids: string[] }) => {
-  const { t } = useT(), src = ids.map(i => X.sources[i]).filter(Boolean), same = new Set(src.map(s => s.publisher)).size < src.length
-  return <p className="small bx-cite">{t('來源：', 'Source: ')}{src.map(s => <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title}>{same ? s.title : s.publisher}</a>)}{t(`（查證 ${src[0]?.checked}）`, ` (checked ${src[0]?.checked})`)}</p>
+  const { t, lang } = useT(), atlas = useAtlas(), src = ids.map(i => X.sources[i]).filter(Boolean), same = new Set(src.map(s => s.publisher)).size < src.length
+  const say = (s: Source, i: number) => !same ? pubName(s, lang, atlas) : lang === 'zh' || !/[\u4e00-\u9fff]/.test(s.title) ? s.title : `${pubName(s, lang, atlas)} ${i + 1}` // 中文文件名在英文版只放 title 屬性
+  return <p className="small bx-cite">{t('來源：', 'Source: ')}{src.map((s, i) => <a key={s.url} href={s.url} target="_blank" rel="noreferrer" title={s.title}>{say(s, i)}</a>)}{t(`（查證 ${src[0]?.checked}）`, ` (checked ${src[0]?.checked})`)}</p>
 }
 
 export default function Extra() {
@@ -43,7 +45,7 @@ function Pipeline() {
 function Regulation() {
   const { t, b } = useT(), R = X.regulation, [id, setId] = useState(R.routes[0].id), r = R.routes.find(x => x.id === id)!
   const ST: Record<Status, string> = { 'in-force': t('已施行', 'In force'), partial: t('部分施行', 'Partly in force'), 'not-yet': t('尚未施行', 'Not yet in force'), unverified: t('未查證', 'Unverified') }
-  return <article><h3>{t('台灣的三條法規路線', 'Three regulatory routes in Taiwan')}</h3><p className="lead">{b(R.intro)}</p>
+  return <article><h3>{t('臺灣的三條法規路線', 'Three regulatory routes in Taiwan')}</h3><p className="lead">{b(R.intro)}</p>
     <div className="seg-ctl bx-seg" role="radiogroup" onKeyDown={arrows} aria-label={t('法規路線', 'Route')}>{R.routes.map(x => <button key={x.id} type="button" role="radio" tabIndex={x.id === id ? 0 : -1} aria-checked={x.id === id} onClick={() => setId(x.id)}>{b(x.name)}</button>)}</div>
     <p className="lead">{b(r.summary)}</p>
     <ol className="bx-steps">{r.steps.map((s, i) => <li key={i}><i>{i + 1}</i><h4>{b(s.name)}</h4><p>{b(s.text)}</p><p className="bx-note">{b(s.law)}</p><Cite ids={s.src} /></li>)}</ol>

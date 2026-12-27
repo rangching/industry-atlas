@@ -64,7 +64,7 @@
    "en": "Thin fiber sheets are stacked and baked hard, like a layered pastry that comes out light and strong. The angles and temperature must be controlled."
   },
   "final-assembly": {
-   "zh": "各地做好的機身、機翼和引擎在這裡接成一架飛機，像組裝大型模型，每個接口都要對得準。",
+   "zh": "各地做好的機身、機翼和引擎在這裡接成一架飛機，像組裝大型模型，每個接合處都要對得準。",
    "en": "Bodies, wings and engines made in many places are joined into one aircraft here, like a giant model kit where every joint must fit."
   },
   "engine-test": {
@@ -91,7 +91,8 @@
  "basic": [
   0,
   2,
-  4
+  4,
+  5
  ],
  "predict": [
   {
@@ -142,6 +143,10 @@
    "why": {
     "zh": "電波去程攤開一次、回程又攤開一次，距離只跟功率的四次方根成正比。16 的四次方根是 2。",
     "en": "The wave spreads out going and again returning, so range grows only with the fourth root of power. The fourth root of 16 is 2."
+   },
+   "seen": {
+    "zh": "最遠能發現多遠：53.2 km → 106 km",
+    "en": "Farthest it can detect: 53.2 km → 106 km"
    }
   },
   {
@@ -192,6 +197,10 @@
    "why": {
     "zh": "截面積和功率一樣在公式的四次方根裡。10 的四次方根約 1.8，目標大很多，距離只多不到一倍。",
     "en": "Cross section sits under the same fourth root as power. The fourth root of 10 is about 1.8, so a much bigger echo adds less than double the range."
+   },
+   "seen": {
+    "zh": "最遠能發現多遠：53.2 km → 94.6 km",
+    "en": "Farthest it can detect: 53.2 km → 94.6 km"
    }
   },
   {
@@ -242,6 +251,10 @@
    "why": {
     "zh": "同一支天線送出和接收各用一次，增益在公式裡是平方。4 倍增益等於回波強 16 倍，效果和功率變 16 倍一樣。",
     "en": "The same antenna works when sending and receiving, so gain counts squared. Four times the gain gives 16 times the echo, like 16 times the power."
+   },
+   "seen": {
+    "zh": "最遠能發現多遠：53.2 km → 106 km",
+    "en": "Farthest it can detect: 53.2 km → 106 km"
    }
   }
  ],
@@ -344,16 +357,23 @@
  ],
  "recap": [
   {
-   "zh": "噴射引擎依序吸氣、壓緊、燃燒、噴出，渦輪負責帶動前面的葉片",
-   "en": "A jet engine sucks, squeezes, burns and blows, and the turbine drives the blades in front"
+   "zh": "噴射引擎依序吸氣、壓緊、燃燒、噴出，渦輪負責帶動前面的葉片。",
+   "en": "A jet engine sucks, squeezes, burns and blows, and the turbine drives the blades in front."
   },
   {
-   "zh": "飛機要又輕又強，材料、製程和定期檢查缺一不可",
-   "en": "Aircraft must be light and strong, which takes materials, process control and regular checks"
+   "zh": "飛機要又輕又強，材料、製程和定期檢查缺一不可。",
+   "en": "Aircraft must be light and strong, which takes materials, process control and regular checks."
   },
   {
-   "zh": "雷達功率變 16 倍，距離才變 2 倍，因為電波一去一回",
-   "en": "Radar needs 16 times the power for double range, because the wave goes out and back"
+   "zh": "雷達要看得更遠沒那麼容易，到實驗分頁猜猜看。",
+   "en": "Making radar see farther is harder than it sounds. Try guessing in the experiment tab."
   }
+ ],
+ "words": [
+  "壓縮機",
+  "渦輪",
+  "推力",
+  "升力",
+  "雷達"
  ]
 }

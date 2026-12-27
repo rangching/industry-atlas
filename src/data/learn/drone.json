@@ -152,6 +152,10 @@
    "why": {
     "zh": "大槳掃過的面積多，空氣不用推那麼快就有同樣升力，所以省電。這個模型沒有算大槳自己增加的重量。",
     "en": "A larger rotor moves more air more gently for the same lift, so it needs less power. This model ignores the extra weight of bigger propellers."
+   },
+   "seen": {
+    "zh": "停著不動要多少電力（懸停功率）：1028 W → 743 W",
+    "en": "Power needed to hover: 1028 W → 743 W"
    }
   },
   {
@@ -198,6 +202,10 @@
    "why": {
     "zh": "電量加倍，但電池也多了 2.5 公斤，停在空中更耗電，一部分新增的電被用來扛電池。",
     "en": "Energy doubles, but the pack also gains 2.5 kg, so hovering draws more power and part of the new energy just lifts the battery."
+   },
+   "seen": {
+    "zh": "停在空中能飛多久（滯空時間）：32.3 分鐘 → 44.5 分鐘",
+    "en": "How long it can hover (endurance): 32.3 min → 44.5 min"
    }
   },
   {
@@ -244,6 +252,10 @@
    "why": {
     "zh": "多帶的電全被多出的重量吃掉了。真實的飛機這麼重，還得先確認馬達和螺旋槳推不推得動。",
     "en": "The extra weight eats all the extra energy. A real aircraft this heavy would also need its motors and propellers checked for enough thrust."
+   },
+   "seen": {
+    "zh": "停在空中能飛多久（滯空時間）：51.7 分鐘 → 51.5 分鐘",
+    "en": "How long it can hover (endurance): 51.7 min → 51.5 min"
    }
   }
  ],
@@ -327,5 +339,12 @@
     "a66"
    ]
   }
+ ],
+ "words": [
+  "飛控",
+  "酬載",
+  "雲台",
+  "電調",
+  "GNSS"
  ]
 }
