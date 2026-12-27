@@ -1,10 +1,10 @@
 # 交接（2026-12-27）
 
-狀態：階段 1 完成（共用引擎＋半導體館），已上線，風格第 2 版已上線（2026-12-27，明亮博物館教具），使用者已同意開始第 2 批（2026-12-27）。
+狀態：階段 1（共用引擎＋半導體館）與第 2 批（AI 伺服器、光通訊、重電電網）已上線，風格第 2 版（明亮博物館教具，2026-12-27）。
 線上：https://rangching.github.io/industry-atlas/　repo：rangching/industry-atlas（commit 用 noreply 信箱）
 
 ## 接下來
-- **現在做：第 2 批三館，規格見 `research/BATCH-2.md`**（代號已凍結、尚未開始研究）。上線後停下來回報。
+- **第 2 批**（AI 伺服器、光通訊、重電電網）：2026-12-27 完成並上線，紀錄見 `research/<slug>/verify.md`。
 - **第 3 批**（人形機器人、低軌衛星、無人機）：規格 `research/BATCH-3.md`，獨立工作階段與分支。
 - **第 4 批**（量子、軍工）：規格 `research/BATCH-4.md`，獨立工作階段與分支。
 - 四批同時進行（使用者 2026-12-27 指定），上線順序不限，規則見 `research/PARALLEL.md`；截圖與檢查用 `scripts/remote.sh` 分到 M5、M4。
@@ -23,6 +23,9 @@
 - 每館完成後跑 README 的檢查；開發截圖用 `scripts/near.mjs`（零件近看）與 `scripts/shot.mjs`（整頁）。
 
 ## 已知事項
+- 第 2 批：`research/<slug>/layers.json`、`learn.json` 是查證前的草稿，不可再拿來合併；定稿只有 `src/data/pavilions/<slug>.json`。光通訊實驗常數的來源在 `research/optical/learn.json` 的 `lab`。
+- 第 2 批會過期的內容：GB200 NVL72 規格、OCP／JEDEC 標準版本、西門子能源改名 Omterra（進行中）、Marvell 併購 Lumentum（未完成）。伊頓、嘉吉、邁威爾官網擋自動讀取，只由搜尋摘要確認，下次更新時人工開一次。
+- 3D 作法補充：機櫃用 `Corner`（右後角剖開）加薄板盒 `hb`，外殼才會是細紅邊；新館公司要先跑 `build_index`，否則頁面讀不到公司會整頁出錯。
 - 台積電月營收、SEMI、WSTS、出口管制等觀察數字會過期，見 `research/semiconductor/verify.md`。
 - 走勢圖從 2026-12-24 開始累積，滿 20 個交易日才顯示。
 - 開發伺服器首次載入可能因 Vite 重新整理而短暫停在載入畫面，正式建置沒有這個情況。

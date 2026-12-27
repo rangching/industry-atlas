@@ -1,0 +1,1607 @@
+{
+ "title": {
+  "zh": "光通訊館",
+  "en": "Optical Communications Pavilion"
+ },
+ "tagline": {
+  "zh": "把電訊號變成光，讓資料沿著玻璃纖維傳到遠方",
+  "en": "Turning electrical signals into light that carries data through glass fiber"
+ },
+ "intro": {
+  "zh": "光通訊用雷射把電訊號變成光，經光纖送出，再由光偵測器還原。從長途海纜、光纖到府到資料中心內的伺服器連線都靠它。臺灣在磊晶、雷射、光被動元件、模組封裝與交換器等環節都有公司參與，多家在上櫃市場。本館依由下而上的順序分成七層，說明各層的分工與代表公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Optical communication uses lasers to turn electrical signals into light, sends it down fiber, and recovers it with photodetectors. It links submarine cables, fiber-to-the-home and servers inside data centers. Taiwanese firms take part in epitaxy, lasers, passive optics, module packaging and switches, many of them on the TPEx market. This pavilion walks up seven layers and shows who does what. It is educational and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "material",
+   "name": {
+    "zh": "磊晶與基板",
+    "en": "Substrates and Epitaxy"
+   },
+   "summary": {
+    "zh": "光通訊的雷射與光偵測器多做在磷化銦、砷化鎵這類化合物半導體上，矽光子則用 SOI 晶圓。這一層先備好基板，再長出一層層功能薄膜。",
+    "en": "Lasers and photodetectors are mostly built on compound semiconductors such as indium phosphide and gallium arsenide, while silicon photonics uses SOI wafers. This layer supplies substrates and grows the functional films on them."
+   },
+   "segments": [
+    {
+     "id": "epi",
+     "name": {
+      "zh": "磊晶",
+      "en": "Epitaxy"
+     },
+     "note": {
+      "zh": "在基板上依序長出多層薄膜，膜層的材料與厚度決定元件的發光或收光特性。",
+      "en": "Growing stacked thin films on a substrate; their composition and thickness set how a device emits or detects light."
+     },
+     "companies": [
+      {
+       "id": "2455",
+       "role": {
+        "zh": "供應光偵測器與雷射二極體用的磊晶片",
+        "en": "Supplies epiwafers for photodetectors and laser diodes"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "3081",
+       "role": {
+        "zh": "生產砷化鎵與磷化銦基板的化合物磊晶片",
+        "en": "Makes III-V epiwafers on GaAs and InP substrates"
+       },
+       "src": [
+        "a2"
+       ]
+      },
+      {
+       "id": "4971",
+       "role": {
+        "zh": "以分子束磊晶代工磷化銦與砷化鎵磊晶片",
+        "en": "Provides MBE epiwafer foundry on InP and GaAs"
+       },
+       "src": [
+        "a3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "substrate",
+     "name": {
+      "zh": "基板",
+      "en": "Substrates"
+     },
+     "note": {
+      "zh": "磊晶與矽光子製程的起點晶圓，品質影響後段良率。",
+      "en": "The starting wafers for epitaxy and silicon photonics; their quality affects downstream yield."
+     },
+     "companies": [
+      {
+       "id": "AXTI",
+       "role": {
+        "zh": "製造磷化銦、砷化鎵與鍺等半導體基板",
+        "en": "Manufactures InP, GaAs and germanium substrates"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "5802.T",
+       "role": {
+        "zh": "透過子公司生產磷化銦與砷化鎵晶圓",
+        "en": "Produces InP and GaAs wafers through a subsidiary"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "SOI.PA",
+       "role": {
+        "zh": "供應矽光子用的 Photonics-SOI 基板",
+        "en": "Supplies Photonics-SOI substrates for silicon photonics"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "6488",
+       "role": {
+        "zh": "供應可製作矽光子波導的 12 吋 SOI 晶圓",
+        "en": "Supplies 300 mm SOI wafers used for silicon photonic waveguides"
+       },
+       "src": [
+        "a7"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chip",
+   "name": {
+    "zh": "光晶片與電晶片",
+    "en": "Photonic and Electronic Chips"
+   },
+   "summary": {
+    "zh": "這一層做出發光、收光、調變與驅動用的晶片。雷射提供光源，光偵測器把光變回電，矽光子把光路做在矽上，DSP 與驅動晶片負責處理高速訊號。",
+    "en": "Chips that emit, detect, modulate and drive: lasers provide light, photodetectors turn it back into current, silicon photonics puts optical circuits on silicon, and DSPs and drivers handle the high-speed signals."
+   },
+   "segments": [
+    {
+     "id": "laser",
+     "name": {
+      "zh": "雷射",
+      "en": "Lasers"
+     },
+     "note": {
+      "zh": "光纖通訊的光源，常見有 VCSEL、DFB、EML 與供矽光子使用的連續波雷射。",
+      "en": "The light sources of fiber links, including VCSEL, DFB, EML and continuous-wave lasers for silicon photonics."
+     },
+     "companies": [
+      {
+       "id": "4979",
+       "role": {
+        "zh": "製作光通訊雷射與檢光二極體晶粒及次模組",
+        "en": "Makes laser and photodiode dies and optical subassemblies"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "3234",
+       "role": {
+        "zh": "開發高速半導體雷射、檢光二極體與光引擎",
+        "en": "Develops high-speed laser diodes, photodiodes and light engines"
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "LITE",
+       "role": {
+        "zh": "供應 EML 與外部雷射光源等雷射元件",
+        "en": "Supplies EMLs and external laser source modules"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "6503.T",
+       "role": {
+        "zh": "生產資料中心光模組用的 EML 雷射晶片",
+        "en": "Produces EML laser chips for data-center optics"
+       },
+       "src": [
+        "a11"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "photodiode",
+     "name": {
+      "zh": "光偵測器",
+      "en": "Photodetectors"
+     },
+     "note": {
+      "zh": "把收到的光轉成電流，常見為 PIN 與 APD 二極體。",
+      "en": "Devices that convert incoming light into current, typically PIN and APD photodiodes."
+     },
+     "companies": [
+      {
+       "id": "4991",
+       "role": {
+        "zh": "提供光偵測器與雷射的光電晶圓代工",
+        "en": "Offers optoelectronic foundry for photodetectors and lasers"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "3105",
+       "role": {
+        "zh": "提供雷射與光二極體元件的晶圓代工服務",
+        "en": "Provides foundry services for lasers and photodiodes"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "MTSI",
+       "role": {
+        "zh": "供應高速 PIN、APD 光偵測器與轉阻放大器",
+        "en": "Supplies high-speed PIN/APD photodiodes and TIAs"
+       },
+       "src": [
+        "a14"
+       ]
+      },
+      {
+       "id": "6965.T",
+       "role": {
+        "zh": "生產砷化銦鎵等光二極體，應用含光通訊",
+        "en": "Makes InGaAs and other photodiodes, including for optical links"
+       },
+       "src": [
+        "a15"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "silicon-photonics",
+     "name": {
+      "zh": "矽光子",
+      "en": "Silicon photonics"
+     },
+     "note": {
+      "zh": "用半導體製程把波導、調變器、偵測器做在矽晶片上。",
+      "en": "Using chip processes to build waveguides, modulators and detectors on silicon."
+     },
+     "companies": [
+      {
+       "id": "2330",
+       "role": {
+        "zh": "以 COUPE 技術整合電子晶片與光子晶片",
+        "en": "Integrates electronic and photonic dies with its COUPE technology"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "2303",
+       "role": {
+        "zh": "取得 imec 製程授權，發展 12 吋矽光子平台",
+        "en": "Licenses imec technology to build a 300 mm photonics platform"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "GFS",
+       "role": {
+        "zh": "提供矽光子製程，支援可插拔模組與 CPO",
+        "en": "Offers silicon photonics processes for pluggables and CPO"
+       },
+       "src": [
+        "a18"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "driver-dsp",
+     "name": {
+      "zh": "訊號處理與驅動晶片",
+      "en": "DSPs and drivers"
+     },
+     "note": {
+      "zh": "補償高速訊號的失真，並驅動雷射或調變器、放大接收訊號。",
+      "en": "Chips that correct signal distortion, drive lasers or modulators and amplify received signals."
+     },
+     "companies": [
+      {
+       "id": "MRVL",
+       "role": {
+        "zh": "開發 1.6T 光模組用的 PAM4 訊號處理晶片",
+        "en": "Develops PAM4 DSPs for 1.6T optical modules"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "AVGO",
+       "role": {
+        "zh": "開發高速光收發模組用的 PAM-4 光 DSP",
+        "en": "Develops PAM-4 optical DSPs for high-speed transceivers"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "SMTC",
+       "role": {
+        "zh": "供應光模組用的驅動、時脈回復與轉阻晶片",
+        "en": "Supplies drivers, CDRs and TIAs for optical modules"
+       },
+       "src": [
+        "a21"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "component",
+   "name": {
+    "zh": "光學元件與光纖",
+    "en": "Optical Components and Fiber"
+   },
+   "summary": {
+    "zh": "晶片發出的光要靠透鏡、濾光片、隔離器、光纖陣列與連接器導引，才能進出模組，再透過光纜傳到遠方。",
+    "en": "Light from a chip is steered by lenses, filters, isolators, fiber arrays and connectors into and out of modules, then carried over fiber cable."
+   },
+   "segments": [
+    {
+     "id": "lens-isolator",
+     "name": {
+      "zh": "透鏡、濾光與隔離器",
+      "en": "Lenses, filters and isolators"
+     },
+     "note": {
+      "zh": "聚焦、分波與阻擋反射光的微型光學元件。",
+      "en": "Tiny optics that focus light, separate wavelengths and block back-reflections."
+     },
+     "companies": [
+      {
+       "id": "3163",
+       "role": {
+        "zh": "製作自由空間光隔離器，抑制模組內反射光",
+        "en": "Makes free-space isolators that suppress back-reflections"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "6426",
+       "role": {
+        "zh": "製造分波多工用的薄膜濾光片等光學元件",
+        "en": "Makes thin-film filters and optics for wavelength multiplexing"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "6770.T",
+       "role": {
+        "zh": "供應光通訊模組用的非球面玻璃透鏡",
+        "en": "Supplies aspherical glass lenses for optical communications"
+       },
+       "src": [
+        "a24"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fiber-connector",
+     "name": {
+      "zh": "光纖陣列與連接器",
+      "en": "Fiber arrays and connectors"
+     },
+     "note": {
+      "zh": "把多根光纖精準排列、可插拔地接到晶片、模組與面板上。",
+      "en": "Parts that align many fibers precisely and plug them into chips, modules and faceplates."
+     },
+     "companies": [
+      {
+       "id": "3363",
+       "role": {
+        "zh": "生產矽光子用光纖陣列與光被動元件",
+        "en": "Makes fiber arrays for silicon photonics and passive optics"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "3163",
+       "role": {
+        "zh": "供應資料中心光模組用的光纖陣列",
+        "en": "Supplies fiber arrays for data-center optical modules"
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "6442",
+       "role": {
+        "zh": "供應資料中心用光被動元件與高芯數布線產品",
+        "en": "Supplies passive optics and high-fiber-count cabling for data centers"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "3665",
+       "role": {
+        "zh": "提供光纖陣列、分光器與光纖配線元件",
+        "en": "Offers fiber arrays, splitters and fiber routing components"
+       },
+       "src": [
+        "a28"
+       ]
+      },
+      {
+       "id": "senko",
+       "role": {
+        "zh": "開發資料中心與 CPO 用的高密度光纖連接器",
+        "en": "Develops high-density fiber connectors for data centers and CPO"
+       },
+       "src": [
+        "a29"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fiber-cable",
+     "name": {
+      "zh": "光纖與光纜",
+      "en": "Fiber and cable"
+     },
+     "note": {
+      "zh": "把玻璃光纖集合成可佈放的纜線，用於城市、海底與機房。",
+      "en": "Glass fibers assembled into deployable cables for cities, seabeds and server halls."
+     },
+     "companies": [
+      {
+       "id": "GLW",
+       "role": {
+        "zh": "供應電信與資料中心的光纖及光連接方案",
+        "en": "Supplies optical fiber connectivity for carriers and data centers"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "5803.T",
+       "role": {
+        "zh": "製造超高芯數光纜，供大型資料中心使用",
+        "en": "Makes ultra-high-fiber-count cable for hyperscale data centers"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "5802.T",
+       "role": {
+        "zh": "提供資料中心用高芯數光纜與連接器",
+        "en": "Provides high-fiber-count cables and connectors for data centers"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "1605",
+       "role": {
+        "zh": "電線電纜事業中包含通信光纜產品",
+        "en": "Its wire and cable business includes telecom optical cable"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "1609",
+       "role": {
+        "zh": "生產符合 ITU 與 IEC 規範的光纖電纜",
+        "en": "Produces optical fiber cables to ITU and IEC standards"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "1618",
+       "role": {
+        "zh": "供應電信與軌道通訊系統使用的各式光纜",
+        "en": "Supplies optical cables for telecom and rail communications"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "4903",
+       "role": {
+        "zh": "供應光纖纜線並承作通訊系統建設工程",
+        "en": "Supplies fiber cable and builds communication systems"
+       },
+       "src": [
+        "a36"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "module",
+   "name": {
+    "zh": "光模組與封裝",
+    "en": "Modules and Packaging"
+   },
+   "summary": {
+    "zh": "把雷射、偵測器、晶片與光學元件裝成可用的產品。主流是插在交換器面板上的可插拔收發模組，新方向是把光引擎移到交換晶片旁的 CPO。",
+    "en": "Lasers, detectors, chips and optics are assembled into products: today mostly pluggable transceivers on the switch faceplate, and increasingly co-packaged optics that sit beside the switch chip."
+   },
+   "segments": [
+    {
+     "id": "transceiver",
+     "name": {
+      "zh": "光收發模組",
+      "en": "Transceivers"
+     },
+     "note": {
+      "zh": "一端接電訊號、一端接光纖的模組，可依速率與距離更換。",
+      "en": "Modules with electrical contacts on one side and fiber on the other, swappable by speed and reach."
+     },
+     "companies": [
+      {
+       "id": "4977",
+       "role": {
+        "zh": "代工設計與製造高速光收發模組及次組件",
+        "en": "Designs and builds high-speed transceivers and subassemblies"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "4908",
+       "role": {
+        "zh": "製造多種速率的光收發模組與次模組",
+        "en": "Makes optical transceivers and submodules across speeds"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "6530",
+       "role": {
+        "zh": "生產 SFP、XFP 等規格的光收發模組",
+        "en": "Produces SFP, XFP and other optical transceivers"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "4906",
+       "role": {
+        "zh": "提供 1G 至 3.2T 的光收發模組產品",
+        "en": "Offers optical transceivers from 1G to 3.2T"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "6197",
+       "role": {
+        "zh": "供應 400G 至 1.6T 光收發模組與高速線纜",
+        "en": "Supplies 400G to 1.6T transceivers and high-speed cables"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "4979",
+       "role": {
+        "zh": "提供光纖收發模組與高速光引擎代工",
+        "en": "Provides contract manufacturing of transceivers and light engines"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "3450",
+       "role": {
+        "zh": "從事雷射二極體等光電元件的封裝代工",
+        "en": "Packages laser diodes and other optoelectronic components"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "COHR",
+       "role": {
+        "zh": "供應資料中心與電信用可插拔光收發模組",
+        "en": "Supplies pluggable transceivers for data centers and telecom"
+       },
+       "src": [
+        "a43"
+       ]
+      },
+      {
+       "id": "300308.SZ",
+       "role": {
+        "zh": "推出資料中心用 800G 與 1.6T 光收發模組",
+        "en": "Offers 800G and 1.6T transceivers for data centers"
+       },
+       "src": [
+        "a44"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cpo",
+     "name": {
+      "zh": "共同封裝光學",
+      "en": "Co-packaged optics"
+     },
+     "note": {
+      "zh": "把光引擎和交換或運算晶片放在同一封裝，縮短高速電訊號走線。",
+      "en": "Placing optical engines in the same package as switch or compute chips to shorten high-speed electrical traces."
+     },
+     "companies": [
+      {
+       "id": "6451",
+       "role": {
+        "zh": "量產 800G、1.6T 產品並送樣 CPO 光模組",
+        "en": "Ships 800G and 1.6T optics and samples CPO modules"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "3711",
+       "role": {
+        "zh": "展示多顆光引擎裝上基板的 CPO 元件",
+        "en": "Demonstrated a CPO device with multiple optical engines on a substrate"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "AVGO",
+       "role": {
+        "zh": "推出搭載共同封裝光學的 102.4T 交換晶片",
+        "en": "Offers a 102.4T Ethernet switch with co-packaged optics"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "2454",
+       "role": {
+        "zh": "提供結合共同封裝光學的 ASIC 設計平台",
+        "en": "Offers an ASIC design platform with co-packaged optics"
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "3450",
+       "role": {
+        "zh": "提供共同封裝光學相關的封裝解決方案",
+        "en": "Offers packaging solutions for co-packaged optics"
+       },
+       "src": [
+        "a49"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "name": {
+    "zh": "測試與設備",
+    "en": "Test and Equipment"
+   },
+   "summary": {
+    "zh": "光元件要同時量電性與光性，光纖對準又以次微米計。這一層提供量測儀器、探針與測試介面，以及耦光對位的自動化設備。",
+    "en": "Optical parts must be tested both electrically and optically, and fibers aligned to sub-micron precision. This layer supplies instruments, probes, test interfaces and automated alignment equipment."
+   },
+   "segments": [
+    {
+     "id": "optical-test",
+     "name": {
+      "zh": "光電測試",
+      "en": "Optical test"
+     },
+     "note": {
+      "zh": "檢查晶圓、晶片與模組的光功率、波長與訊號品質。",
+      "en": "Checking optical power, wavelength and signal quality of wafers, chips and modules."
+     },
+     "companies": [
+      {
+       "id": "6223",
+       "role": {
+        "zh": "提供矽光子晶圓探針量測與光纖對位系統",
+        "en": "Provides silicon photonics wafer probing with fiber alignment"
+       },
+       "src": [
+        "a50"
+       ]
+      },
+      {
+       "id": "2360",
+       "role": {
+        "zh": "供應雷射二極體與光偵測器的測試設備",
+        "en": "Supplies test systems for laser diodes and photodetectors"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "6515",
+       "role": {
+        "zh": "開發 CPO 晶圓、晶片與模組級測試介面",
+        "en": "Develops test interfaces for CPO at wafer, chip and module level"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "KEYS",
+       "role": {
+        "zh": "提供 1.6T 光收發器測試用取樣示波器",
+        "en": "Offers sampling oscilloscopes for 1.6T transceiver testing"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "VIAV",
+       "role": {
+        "zh": "供應 1.6T 光收發模組驗證與製造測試平台",
+        "en": "Supplies test platforms for 1.6T transceiver validation and production"
+       },
+       "src": [
+        "a54"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "alignment",
+     "name": {
+      "zh": "耦光與組裝設備",
+      "en": "Alignment and assembly"
+     },
+     "note": {
+      "zh": "讓雷射、透鏡、光纖陣列與光晶片精準對位並固定的自動化機台。",
+      "en": "Automated tools that align and fix lasers, lenses, fiber arrays and photonic chips."
+     },
+     "companies": [
+      {
+       "id": "4573",
+       "role": {
+        "zh": "製造光纖陣列與透鏡的主動對位耦合設備",
+        "en": "Builds active alignment tools for fiber arrays and lenses"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "6187",
+       "role": {
+        "zh": "開發矽光子與 CPO 用的高精度光耦合設備",
+        "en": "Develops precision optical coupling tools for CPO"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "ficontec",
+       "role": {
+        "zh": "製造光子元件的自動化組裝與測試設備",
+        "en": "Makes automated assembly and test machines for photonics"
+       },
+       "src": [
+        "a57"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "system",
+   "name": {
+    "zh": "交換器與系統",
+    "en": "Switches and Systems"
+   },
+   "summary": {
+    "zh": "光模組插在交換器與傳輸設備上才能組成網路。這一層包含資料中心交換器，以及電信網路的接取與長途傳輸設備。",
+    "en": "Optical modules become a network once they sit in switches and transport gear: data-center switches plus telecom access and long-haul equipment."
+   },
+   "segments": [
+    {
+     "id": "switch",
+     "name": {
+      "zh": "資料中心交換器",
+      "en": "Data-center switches"
+     },
+     "note": {
+      "zh": "在伺服器之間轉送資料封包，速率與埠數不斷提高。",
+      "en": "Forwarding packets between servers, with ever-higher speeds and port counts."
+     },
+     "companies": [
+      {
+       "id": "2345",
+       "role": {
+        "zh": "設計製造資料中心高速網路交換器",
+        "en": "Designs and builds high-speed data-center switches"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "3380",
+       "role": {
+        "zh": "開發 400G 與 1.6T 資料中心交換器",
+        "en": "Develops 400G and 1.6T data-center switches"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "6285",
+       "role": {
+        "zh": "提供 100G、400G 資料中心交換器設備",
+        "en": "Offers 100G and 400G data-center switches"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "2317",
+       "role": {
+        "zh": "與輝達合作矽光子交換器的製程與供應鏈",
+        "en": "Partners with NVIDIA on silicon photonics switch supply chain"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "NVDA",
+       "role": {
+        "zh": "推出採共同封裝矽光子的網路交換器",
+        "en": "Offers network switches with co-packaged silicon photonics"
+       },
+       "src": [
+        "a62"
+       ]
+      },
+      {
+       "id": "ANET",
+       "role": {
+        "zh": "供應 AI 與雲端資料中心的高速交換器",
+        "en": "Supplies high-speed switches for AI and cloud data centers"
+       },
+       "src": [
+        "a63"
+       ]
+      },
+      {
+       "id": "CSCO",
+       "role": {
+        "zh": "推出交換晶片、交換系統與高速光模組",
+        "en": "Offers switch silicon, switch systems and high-speed optics"
+       },
+       "src": [
+        "a64"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "telecom-equipment",
+     "name": {
+      "zh": "電信網路設備",
+      "en": "Telecom equipment"
+     },
+     "note": {
+      "zh": "光纖到府的局端與用戶端設備，以及城市與長途的光傳輸系統。",
+      "en": "Fiber-to-the-home equipment and metro or long-haul optical transport systems."
+     },
+     "companies": [
+      {
+       "id": "5388",
+       "role": {
+        "zh": "供應 XGS-PON 等光纖到府接取設備",
+        "en": "Supplies XGS-PON and other fiber-to-the-home equipment"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "3704",
+       "role": {
+        "zh": "供應光纖局端 OLT 與用戶端 ONT 設備",
+        "en": "Supplies fiber access OLT and ONT equipment"
+       },
+       "src": [
+        "a66"
+       ]
+      },
+      {
+       "id": "NOKIA.HE",
+       "role": {
+        "zh": "推出資料中心互連等用途的同調光傳輸方案",
+        "en": "Offers coherent optical transport for uses including DCI"
+       },
+       "src": [
+        "a67"
+       ]
+      },
+      {
+       "id": "CIEN",
+       "role": {
+        "zh": "開發同調光引擎與光傳輸設備",
+        "en": "Develops coherent optical engines and transport systems"
+       },
+       "src": [
+        "a68"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demand",
+   "name": {
+    "zh": "電信與雲端",
+    "en": "Carriers and Cloud"
+   },
+   "summary": {
+    "zh": "網路的使用端。電信業者鋪設固網與海纜，雲端業者在資料中心內外大量使用光連結，兩者的需求決定上游產品的規格。",
+    "en": "The users of the network: carriers lay fixed and submarine lines, and cloud firms use optical links inside and between data centers. Their needs shape upstream product specs."
+   },
+   "segments": [
+    {
+     "id": "operator",
+     "name": {
+      "zh": "電信業者",
+      "en": "Carriers"
+     },
+     "note": {
+      "zh": "經營行動、固網與海纜，是光纖網路的建置與營運者。",
+      "en": "They build and run mobile, fixed-line and submarine fiber networks."
+     },
+     "companies": [
+      {
+       "id": "2412",
+       "role": {
+        "zh": "建置海纜與全光網路骨幹，經營通訊服務",
+        "en": "Builds submarine cables and an all-optical backbone"
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "3045",
+       "role": {
+        "zh": "投資海纜並規劃固網骨幹改為全光網路",
+        "en": "Invests in submarine cable and plans an all-optical backbone"
+       },
+       "src": [
+        "a70"
+       ]
+      },
+      {
+       "id": "4904",
+       "role": {
+        "zh": "以自有光纖骨幹提供企業寬頻電路服務",
+        "en": "Sells enterprise broadband circuits over its own fiber backbone"
+       },
+       "src": [
+        "a71"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cloud",
+     "name": {
+      "zh": "雲端業者",
+      "en": "Cloud providers"
+     },
+     "note": {
+      "zh": "自建大型資料中心，在機房內外部署大量光連結。",
+      "en": "They run very large data centers with huge numbers of optical links inside and between them."
+     },
+     "companies": [
+      {
+       "id": "GOOGL",
+       "role": {
+        "zh": "在資料中心網路導入光路交換與分波多工",
+        "en": "Uses optical circuit switching and WDM in data-center networks"
+       },
+       "src": [
+        "a72"
+       ]
+      },
+      {
+       "id": "META",
+       "role": {
+        "zh": "在資料中心網路廣泛部署 2×400G 光收發器",
+        "en": "Widely deploys 2x400G optics in its data-center networks"
+       },
+       "src": [
+        "a73"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "光引擎往交換晶片靠近",
+    "en": "Optics move closer to the switch chip"
+   },
+   "text": {
+    "zh": "傳統做法是把收發模組插在面板上，電訊號要先走一段電路板。CPO 改把光引擎放到晶片封裝旁，已有廠商展示或推出相關產品；可插拔模組仍同時存在。",
+    "en": "Pluggable modules sit on the faceplate, so electrical signals cross the board first. CPO moves optical engines next to the chip package; vendors have shown or launched such products while pluggables remain in use."
+   },
+   "src": [
+    "a61",
+    "a46",
+    "a47"
+   ]
+  },
+  {
+   "title": {
+    "zh": "每條通道愈跑愈快",
+    "en": "Each lane keeps getting faster"
+   },
+   "text": {
+    "zh": "1.6T 模組可用 8 條各 200G 的光通道組成；2026 年已有業者發表每通道 400G 的光 DSP。通道速率提高，代表相同頻寬可用較少的雷射與光纖。",
+    "en": "A 1.6T module can use eight 200G optical lanes, and in 2026 a 400G-per-lane optical DSP was announced. Faster lanes mean the same bandwidth needs fewer lasers and fibers."
+   },
+   "src": [
+    "a19",
+    "a20"
+   ]
+  },
+  {
+   "title": {
+    "zh": "磷化銦是光源的關鍵材料",
+    "en": "Indium phosphide underpins the light sources"
+   },
+   "text": {
+    "zh": "長距離與高速用的雷射、偵測器多以磷化銦為基板。2026 年媒體報導基板供應吃緊，基板商 AXT 則表示全球高品質供應者只有三家。",
+    "en": "Many high-speed lasers and detectors are built on InP. Trade media reported tight substrate supply in 2026, and substrate maker AXT says there are only three high-quality providers worldwide."
+   },
+   "src": [
+    "a74",
+    "a4"
+   ]
+  },
+  {
+   "title": {
+    "zh": "線性可插拔：少一顆處理晶片來省電",
+    "en": "Linear pluggables save power by dropping the retimer"
+   },
+   "text": {
+    "zh": "線性可插拔光模組（LPO）把訊號處理工作交給交換晶片端，模組內不再重整訊號。Cisco 表示其模組功耗比重整型模組低約五成。",
+    "en": "Linear pluggable optics leave signal processing to the switch chip instead of retiming inside the module. Cisco states its LPO cuts optical module power by 50% versus retimed modules."
+   },
+   "src": [
+    "a75",
+    "a64"
+   ]
+  },
+  {
+   "title": {
+    "zh": "雲端業者自己設計光網路",
+    "en": "Cloud firms design their own optical networks"
+   },
+   "text": {
+    "zh": "Google 在 Jupiter 資料中心網路用光路交換器，以微鏡把光導向不同連接埠；Meta 則公開其資料中心使用的 2×400G 光收發器規格方向。",
+    "en": "Google uses optical circuit switches in its Jupiter network, steering light between ports with tiny mirrors, and Meta has published the 2x400G optics it deploys in its data centers."
+   },
+   "src": [
+    "a72",
+    "a73"
+   ]
+  },
+  {
+   "title": {
+    "zh": "對準光纖是量產難關",
+    "en": "Aligning fibers is a manufacturing hurdle"
+   },
+   "text": {
+    "zh": "光要從晶片進入光纖，位置誤差必須極小，封裝基板翹曲也會影響耦光。因此主動對位與自動化耦合設備，成為 CPO 量產的重要環節。",
+    "en": "Getting light from chip to fiber leaves very little positional tolerance, and substrate warpage affects coupling. Active alignment and automated coupling tools are therefore central to CPO production."
+   },
+   "src": [
+    "a46",
+    "a56"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "全新光電 產品資訊（光電子磊晶片）",
+   "publisher": "全新光電",
+   "url": "http://www.vpec.com.tw/vpec/homeweb/about.php?menu1=M100002&menu2=M200010&menu3=M300019&level=3",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "關於聯亞",
+   "publisher": "聯亞光電",
+   "url": "https://www.lmoc.com.tw/about",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "關於英特磊",
+   "publisher": "英特磊科技",
+   "url": "https://www.intelliepi.com.tw/profile.html",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "AXT: InP, GaAs & Ge Semiconductor Substrate Manufacturer",
+   "publisher": "AXT",
+   "url": "https://www.axt.com/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "Sumiden Semiconductor Materials Co., Ltd.",
+   "publisher": "Sumitomo Electric",
+   "url": "https://sumitomoelectric.com/company/office_group_companies/sumiden-semiconductor-materials-co-ltd",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "Photonics-SOI substrate",
+   "publisher": "Soitec",
+   "url": "https://www.soitec.com/home/products/product-platforms/photonics-soi",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "「AI帶來結構性改變！」環球晶切入先進封裝與矽光子",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/92079/globalwafers-advanced-packaging-cpo-soi-wafer",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "華星光通科技官方網站",
+   "publisher": "華星光通",
+   "url": "https://www.luxnetcorp.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "關於光環",
+   "publisher": "光環科技",
+   "url": "https://www.truelight.com.tw/about/About_TrueLight/",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "Lumentum 官方網站（產品總覽）",
+   "publisher": "Lumentum",
+   "url": "https://www.lumentum.com/en",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "Semiconductor & Device Business Strategy (May 29, 2026)",
+   "publisher": "Mitsubishi Electric",
+   "url": "https://www.mitsubishielectric.com/en/pr/2026/pdf/0529_co5.pdf",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Company Profile",
+   "publisher": "Global Communication Semiconductors (GCS)",
+   "url": "http://gcsincorp.com/about/company_profile.php",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "WIN Semiconductors Launches optical device Foundry Services",
+   "publisher": "Compound Semiconductor",
+   "url": "https://compoundsemiconductor.net/article/98983/WIN_Semiconductors_Launches_optical_device_Foundry_Services",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "Optical Products",
+   "publisher": "MACOM",
+   "url": "https://www.macom.com/products/optical",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "InGaAs photodiodes",
+   "publisher": "Hamamatsu Photonics",
+   "url": "https://www.hamamatsu.com/eu/en/product/optical-sensors/photodiodes/ingaas-photodiode.html",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "藉由光電整合，台積電揭示從 CPO 封裝到矽光子 COUPE 技術布局",
+   "publisher": "TechNews 科技新報",
+   "url": "https://technews.tw/2026/05/14/tsmc-reveals-its-technology-layout-from-cpo-packaging-to-silicon-photonics-coupe/",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "UMC Licenses imec’s iSiPP300 Technology to Extend Silicon Photonics Capabilities",
+   "publisher": "imec",
+   "url": "https://www.imec-int.com/en/press/umc-licenses-imecs-isipp300-technology-extend-silicon-photonics-capabilities-next-generation",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "Silicon photonics technology",
+   "publisher": "GlobalFoundries",
+   "url": "https://gf.com/technologies/silicon-photonics/",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "Marvell Unveils Industry’s First 3nm 1.6 Tbps PAM4 Interconnect Platform",
+   "publisher": "Marvell",
+   "url": "https://investor.marvell.com/news-events/press-releases/detail/120/marvell-unveils-industrys-first-3nm-1-6-tbps-pam4-interconnect-platform-to-scale-accelerated-infrastructure",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "PODCAST: Broadcom raises the 400G/lane optical DSP stakes",
+   "publisher": "Lightwave",
+   "url": "https://www.lightwaveonline.com/home/podcast/55364563/podcast-broadcom-raises-the-400g-lane-optical-dsp-stakes",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Signal Integrity: Optical Communications",
+   "publisher": "Semtech",
+   "url": "https://www.semtech.com/products/signal-integrity",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "自由空間光隔離器",
+   "publisher": "波若威科技",
+   "url": "https://www.browave.com/product/category/18",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "APOGEE 統新光訊官方網站",
+   "publisher": "統新光訊",
+   "url": "http://www.nextapogee.com.tw/ch/index.php",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "Aspherical Glass Lenses",
+   "publisher": "Alps Alpine",
+   "url": "https://tech.alpsalpine.com/e/products/category/aspherical-glass-lenses/",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "主動式光學產品（產品總覽）",
+   "publisher": "上詮光纖通信",
+   "url": "https://www.foci.com.tw/en-gb/product-category/1",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "光纖陣列",
+   "publisher": "波若威科技",
+   "url": "https://www.browave.com/product/category/12",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "光聖受惠 AI 資料中心光通訊需求，出貨旺、海外產能同步到位",
+   "publisher": "TechNews 科技新報",
+   "url": "https://finance.technews.tw/2025/12/03/ezconn/",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "Fiber Optic Components",
+   "publisher": "BizLink 貿聯",
+   "url": "https://www.bizlinktech.com/product-categories/optics",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "The Evolution of Fiber Connectivity: From Pluggable Optics to Co-Packaged Optics",
+   "publisher": "SENKO Advanced Components",
+   "url": "https://www.senko.com/the-evolution-of-fiber-connectivity-from-pluggable-optics-to-co-packaged-optics-cpo/",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "Corning Optical Communications",
+   "publisher": "Corning",
+   "url": "https://www.corning.com/optical-communications/worldwide/en/home.html",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "世界初「13824心SWR/WTC」の販売開始",
+   "publisher": "フジクラ",
+   "url": "https://www.fujikura.co.jp/en/news/pressrelease/2025071813824swrwtc.html",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "Sumitomo Electric to Showcase Next-Generation Data Center Solutions (2026)",
+   "publisher": "Sumitomo Electric",
+   "url": "https://sumitomoelectric.com/press/2026/09/prs036",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "電線電纜事業",
+   "publisher": "華新麗華",
+   "url": "https://www.walsin.com/our-business/wire-cable/",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "大亞集團官方網站（光纖電纜）",
+   "publisher": "大亞電線電纜",
+   "url": "https://www.taya.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "通信線：光纜",
+   "publisher": "合機電線電纜",
+   "url": "https://WWW.HOLD-KEY.COM.TW/communication_tw_1.php",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "聯合光纖通信官方網站",
+   "publisher": "聯合光纖通信",
+   "url": "https://www.ufoc.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "Company - PCL Technologies",
+   "publisher": "眾達科技",
+   "url": "https://www.pcltech.com/about/",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "APAC Opto Electronics 官方網站（產品）",
+   "publisher": "前鼎光電",
+   "url": "https://www.apacoe.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "Axcen Photonics 官方網站",
+   "publisher": "創威光電",
+   "url": "https://www.axcen.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "光收發模組",
+   "publisher": "正文科技",
+   "url": "https://www.gemteks.com/products/optical_transceivers",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "JPC connectivity 官方網站",
+   "publisher": "佳必琪國際",
+   "url": "https://www.jpcco.com/",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "關於聯鈞",
+   "publisher": "聯鈞光電",
+   "url": "https://www.elaser.com.tw/about.htm",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "Optical Transceivers",
+   "publisher": "Coherent",
+   "url": "https://www.coherent.com/datacenter-and-communications/optical-transceivers.html",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "InnoLight Demonstrates Pluggable 1.6T OSFP-XD DR8+ and Low Power 800G Optical Transceivers",
+   "publisher": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/innolight-demonstrates-pluggable-1-6t-osfp-xd-dr8-and-low-power-800g-optical-transceivers-at-ofc-2023--301757786.html",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "訊芯衝刺AI光通訊商機 NPO與CPO明年下半年放量",
+   "publisher": "自由財經",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5670223",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "ASE Demonstrates CPO that Improves Energy Efficiency for AI applications",
+   "publisher": "日月光投控",
+   "url": "https://www.aseglobal.com/press-room/ase-demonstrates-cpo-for-ai-applications",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "Broadcom Announces Tomahawk 6 – Davisson, 102.4-Tbps Ethernet Switch with Co-Packaged Optics",
+   "publisher": "Broadcom",
+   "url": "https://www.broadcom.com/company/news/product-releases/63626",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "MediaTek launches next-generation ASIC design platform with co-packaged optics solutions",
+   "publisher": "聯發科",
+   "url": "https://www.mediatek.com/press-room/mediatek-launches-next-generation-asic-design-platform-with-co-packaged-optics-solutions-at-ofc-2024",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "產品與服務：CPO 解決方案",
+   "publisher": "聯鈞光電",
+   "url": "https://www.elaser.com.tw/products-cpo.htm",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "Silicon Photonics (SiPH) Probe Systems",
+   "publisher": "旺矽科技 MPI",
+   "url": "https://www.mpi-corporation.com/ast/engineering-probe-systems/mpi-automated-systems/siph-upgrade/",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "Photonics Test Solutions",
+   "publisher": "致茂電子 Chroma",
+   "url": "https://www.chromaate.com/en/test_solutions/photonics_test_solution",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "喜迎高速傳輸新世代！穎崴掌握 CPO 測試介面商機",
+   "publisher": "TechNews 科技新報",
+   "url": "https://technews.tw/2026/05/14/winway-technology-2026-cpo/",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "Keysight’s New Sampling Oscilloscopes Revolutionize 1.6T Transceiver Optical Testing",
+   "publisher": "Keysight",
+   "url": "https://www.keysight.com/us/en/about/newsroom/news-releases/2025/0325-pr25-056-keysights-new-sampling-oscilloscopes-revolutionize-1-6t-transceiver-optical-testing-for-ai-data-centers.html",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "ONE-1600ER OSFP 1600Gb/s Test Module",
+   "publisher": "VIAVI Solutions",
+   "url": "https://www.viavisolutions.com/en-us/products/one-1600er-osfp-1600gb-s-test-module",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "高明鐵官方網站（耦光對位設備）",
+   "publisher": "高明鐵",
+   "url": "https://www.gmtglobalinc.com/",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "高精度光學耦合技術，驅動新一代光電整合應用",
+   "publisher": "萬潤科技",
+   "url": "https://www.allring-tech.com.tw/product-detail20.htm",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "Photonics assembly and testing: From Lab to Fab",
+   "publisher": "ficonTEC",
+   "url": "https://www.ficontec.com/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "Accton Technology 官方網站",
+   "publisher": "智邦科技",
+   "url": "https://www.accton.com/",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "明泰 2026 揮別谷底迎執行年！AI 交換器 1.6T 與美印雙引擎",
+   "publisher": "TechNews 科技新報",
+   "url": "https://finance.technews.tw/2026/02/26/irvine/",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "網路基礎建設",
+   "publisher": "啟碁科技",
+   "url": "https://www.wnc.com.tw/network-access/network-infrastructure",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "NVIDIA Announces Spectrum-X Photonics, Co-Packaged Optics Networking Switches",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-spectrum-x-co-packaged-optics-networking-switches-ai-factories",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "Silicon Photonics Networking",
+   "publisher": "NVIDIA",
+   "url": "https://www.nvidia.com/en-us/networking/products/silicon-photonics/",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "Arista Unveils Etherlink AI Networking Platforms",
+   "publisher": "Arista",
+   "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2024/Arista-Unveils-Etherlink-AI-Networking-Platforms/default.aspx",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "Cisco Announces New Silicon One G300, Advanced Systems and Optics",
+   "publisher": "Cisco",
+   "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m02/cisco-announces-new-silicon-one-g300.html",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "FTTx: Broadband Solutions",
+   "publisher": "中磊電子 Sercomm",
+   "url": "https://www.sercomm.com/en/solutions/product/6/0/19",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "10G 光纖 x AI 智能 x 雲端管理：合勤科技 Network X 2025",
+   "publisher": "合勤投控",
+   "url": "https://www.zyxelgroup.com/Press_Room&show_type=D&id=278",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "Nokia launches suite of application-optimized optical solutions for AI-era networks",
+   "publisher": "Nokia",
+   "url": "https://www.nokia.com/newsroom/nokia-launches-suite-of-applicationoptimized-optical-solutions-for-ai-era-networks/",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "Ciena introduces single-carrier 1.6-Tbps WaveLogic 6 coherent optical engines",
+   "publisher": "Lightwave",
+   "url": "https://www.lightwaveonline.com/optical-tech/transmission/article/14290118/ciena-introduces-single-carrier-16-tbps-wavelogic-6-coherent-optical-engines",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "中華電信2026「智慧韌性贏信賴、AI乘光展未來」",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/0312-1330",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "台灣大3引擎點火 將重啟境外海纜投資",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202604290172.aspx",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "大寬頻企業光纖：產品介紹",
+   "publisher": "遠傳電信",
+   "url": "https://enterprise.fetnet.net/content/ebu/tw/product/broadband_product/broadband/adsl-fttx/adsl-fttx-intro.html",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "The evolution of Google’s Jupiter data center network",
+   "publisher": "Google Cloud",
+   "url": "https://cloud.google.com/blog/topics/systems/the-evolution-of-googles-jupiter-data-center-network",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "OCP Summit 2025: The Open Future of Networking Hardware for AI",
+   "publisher": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2025/10/13/data-infrastructure/ocp-summit-2025-the-open-future-of-networking-hardware-for-ai/",
+   "checked": "2026-12-27"
+  },
+  "a74": {
+   "title": "應對 InP 基板缺貨荒！台灣上游「磊晶部隊」成光通訊大廠關鍵後盾",
+   "publisher": "TechNews 科技新報",
+   "url": "https://technews.tw/2026/03/17/taiwan-epi-wafers-and-optical-communication/",
+   "checked": "2026-12-27"
+  },
+  "a75": {
+   "title": "Arista 7060X6 Series: AI Networking at 800G (White Paper)",
+   "publisher": "Arista",
+   "url": "https://www.arista.com/assets/data/pdf/Whitepapers/7060X6-Series-AI-Networking-at-800G-White-Paper.pdf",
+   "checked": "2026-12-27"
+  }
+ }
+}

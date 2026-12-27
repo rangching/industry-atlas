@@ -4,4 +4,7 @@ import type { SceneDef } from '../Stage'
 export type PavilionVisual = { machine: () => Promise<{ default: SceneDef }>; campus: () => Promise<{ default: SceneDef }>; lab: () => Promise<{ default: ComponentType }> }
 export const VISUALS: Record<string, PavilionVisual> = {
   semiconductor: { machine: () => import('./semiconductor/Machine'), campus: () => import('./semiconductor/Campus'), lab: () => import('./semiconductor/Lab') },
+  'ai-server': { machine: () => import('./ai-server/Machine'), campus: () => import('./ai-server/Campus'), lab: () => import('./ai-server/Lab') },
+  optical: { machine: () => import('./optical/Machine'), campus: () => import('./optical/Campus'), lab: () => import('./optical/Lab') },
+  'grid-power': { machine: () => import('./grid-power/Machine'), campus: () => import('./grid-power/Campus'), lab: () => import('./grid-power/Lab') },
 }

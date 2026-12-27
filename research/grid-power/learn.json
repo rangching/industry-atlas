@@ -1,0 +1,1725 @@
+{
+ "parts": [
+  {
+   "id": "core",
+   "view": "machine",
+   "name": {
+    "zh": "鐵心",
+    "en": "Core"
+   },
+   "what": {
+    "zh": "用很薄的方向性矽鋼片一層層疊成的磁路骨架，繞組套在鐵心柱上。交流電在一側繞組建立的磁通，沿鐵心傳到另一側繞組。",
+    "en": "A magnetic frame stacked from thin grain-oriented silicon steel sheets, with the windings mounted on its legs. Flux set up by one winding travels through the core to the other."
+   },
+   "why": {
+    "zh": "磁通集中在鐵心裡，兩側繞組才能緊密耦合。只要變壓器帶電，鐵心就持續產生無載損耗，所以鋼片品質直接影響長期耗電。",
+    "en": "Keeping the flux in the core couples the windings tightly. The core loses energy whenever the transformer is energized, even with no load, so steel quality shapes long-term consumption."
+   },
+   "layer": "material",
+   "segments": [
+    "silicon-steel"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "材料",
+      "en": "Material"
+     },
+     "value": {
+      "zh": "高導磁方向性矽鋼片",
+      "en": "High-permeability grain-oriented silicon steel"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "鋼片厚度範例",
+      "en": "Example sheet thickness"
+     },
+     "value": {
+      "zh": "某原廠高導磁鋼片提供 0.20–0.35 mm",
+      "en": "One maker offers high-permeability grades of 0.20–0.35 mm"
+     },
+     "src": [
+      "b14"
+     ]
+    },
+    {
+     "label": {
+      "zh": "鐵心鋼用量",
+      "en": "Core steel quantity"
+     },
+     "value": {
+      "zh": "300–500 MVA 機型約需 77–100 公噸",
+      "en": "About 77–100 metric tons for a 300–500 MVA unit"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "windings",
+   "view": "machine",
+   "name": {
+    "zh": "繞組",
+    "en": "Windings"
+   },
+   "what": {
+    "zh": "繞在鐵心柱上的銅導體線圈，分成高壓側與低壓側。兩側匝數不同，電壓就依匝數比升高或降低，電流則往相反方向變化。",
+    "en": "Copper conductor coils around the core legs, split into high-voltage and low-voltage sides. Their turns ratio steps voltage up or down, while current changes the opposite way."
+   },
+   "why": {
+    "zh": "繞組是電流實際流過的地方，電阻會讓它發熱，稱為負載損耗。導體截面、匝數與油道配置，決定容量、損耗與溫升能否達標。",
+    "en": "Current actually flows here, and resistance turns some of it into heat, called load loss. Conductor size, turn count and oil ducts decide rating, losses and temperature rise."
+   },
+   "layer": "material",
+   "segments": [
+    "copper-wire"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "導體",
+      "en": "Conductor"
+     },
+     "value": {
+      "zh": "以銅為主，外覆絕緣材料",
+      "en": "Mainly copper, covered with insulation"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "匝數與電壓",
+      "en": "Turns and voltage"
+     },
+     "value": {
+      "zh": "理想情況下，電壓比等於匝數比",
+      "en": "Ideally the voltage ratio equals the turns ratio"
+     },
+     "src": [
+      "b16"
+     ]
+    },
+    {
+     "label": {
+      "zh": "平均溫升限值",
+      "en": "Average temperature rise limit"
+     },
+     "value": {
+      "zh": "自然或強迫油循環（ON、OF）為 65 K",
+      "en": "65 K for ON and OF oil circulation"
+     },
+     "src": [
+      "b3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insulation",
+   "view": "machine",
+   "name": {
+    "zh": "絕緣紙板與絕緣油",
+    "en": "Pressboard and insulating oil"
+   },
+   "what": {
+    "zh": "繞組之間、繞組與接地金屬之間，以紙和紙板隔開，整組再浸在絕緣油裡。紙板由纖維素製成，吸飽油後一起承受高電壓。",
+    "en": "Paper and pressboard separate the windings from each other and from earthed metal, and the whole assembly sits in insulating oil. The oil-soaked cellulose withstands high voltage."
+   },
+   "why": {
+    "zh": "絕緣一旦劣化就可能造成內部短路。油同時負責把熱帶走；紙絕緣受熱老化後無法自行復原，因此熱點溫度是壽命管理重點。",
+    "en": "Degraded insulation can lead to internal short circuits. The oil also carries heat away, and heat-aged paper does not recover, so hot-spot temperature is central to managing life."
+   },
+   "layer": "material",
+   "segments": [
+    "insulation"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "紙板原料",
+      "en": "Pressboard raw material"
+     },
+     "value": {
+      "zh": "取自長纖維針葉木的未漂白纖維素",
+      "en": "Unbleached cellulose from long-fibred softwood"
+     },
+     "src": [
+      "b9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "絕緣油功能",
+      "en": "Role of the oil"
+     },
+     "value": {
+      "zh": "同時提供電氣絕緣與冷卻",
+      "en": "Provides both electrical insulation and cooling"
+     },
+     "src": [
+      "b10"
+     ]
+    },
+    {
+     "label": {
+      "zh": "熱老化速率",
+      "en": "Thermal ageing rate"
+     },
+     "value": {
+      "zh": "以熱點 98 °C 為基準，每高 6 K 速率加倍",
+      "en": "Referenced to a 98 °C hot spot, doubling every 6 K above"
+     },
+     "src": [
+      "b11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tank",
+   "view": "machine",
+   "name": {
+    "zh": "油箱",
+    "en": "Tank"
+   },
+   "what": {
+    "zh": "包住鐵心、繞組與絕緣油的矩形鋼製容器，套管、散熱器等附件裝在箱體上。組裝時要先除去鐵心與繞組的水分，再裝箱注油。",
+    "en": "A rectangular steel container holding the core, windings and oil, with bushings, radiators and other fittings mounted on it. The core and windings are dried before they go in."
+   },
+   "why": {
+    "zh": "油箱把絕緣油和濕氣、灰塵隔開，也承受整組內部構件的重量。大型機組非常重，運輸時常需放油並拆下附件，因此尺寸受運輸條件限制。",
+    "en": "The tank keeps moisture and dust away from the oil and supports the heavy internals. Large units are so heavy that oil and fittings are removed for shipping, which constrains their size."
+   },
+   "layer": "transformer",
+   "segments": [
+    "power-transformer"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "大型變壓器重量",
+      "en": "Large unit weight"
+     },
+     "value": {
+      "zh": "約 90–360 公噸",
+      "en": "About 90–360 metric tons"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "230/115 kV、300 MVA 範例",
+      "en": "230/115 kV, 300 MVA example"
+     },
+     "value": {
+      "zh": "約 154 公噸（三相）",
+      "en": "About 154 metric tons, three-phase"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "運輸前處理",
+      "en": "Before transport"
+     },
+     "value": {
+      "zh": "放油，並拆下散熱器、套管等附件",
+      "en": "Oil drained; radiators, bushings and fittings removed"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bushings",
+   "view": "machine",
+   "name": {
+    "zh": "套管",
+    "en": "Bushings"
+   },
+   "what": {
+    "zh": "讓帶電導體穿過接地油箱的絕緣元件，外側接輸電線路，內側接繞組。高壓套管常用電容分壓設計，在紙層之間插入鋁箔。",
+    "en": "Insulating parts that carry a live conductor through the earthed tank, connecting the line outside to the winding inside. High-voltage types often grade the field with aluminium foils in paper."
+   },
+   "why": {
+    "zh": "導體與油箱之間距離很近、電壓差很大，電場容易集中。套管把電壓分層分攤，避免擊穿；高壓套管多為客製，也是交期較長的元件。",
+    "en": "A large voltage difference across a short distance concentrates the electric field. The bushing shares that voltage in layers to prevent breakdown; high-voltage types are usually custom and slow to deliver."
+   },
+   "layer": "transformer",
+   "segments": [
+    "power-transformer"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "電容式結構",
+      "en": "Condenser design"
+     },
+     "value": {
+      "zh": "同軸鋁箔與牛皮紙層形成串聯電容",
+      "en": "Coaxial aluminium foils and kraft paper form series capacitors"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "常見絕緣型式",
+      "en": "Common insulation types"
+     },
+     "value": {
+      "zh": "油浸紙（OIP）與樹脂浸漬紙（RIP）",
+      "en": "Oil-impregnated (OIP) and resin-impregnated (RIP) paper"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "高壓套管交期",
+      "en": "Lead time for HV bushings"
+     },
+     "value": {
+      "zh": "可長達 5 個月（2014 年報告）",
+      "en": "Up to five months, per a 2014 report"
+     },
+     "src": [
+      "b1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radiators",
+   "view": "machine",
+   "name": {
+    "zh": "散熱片與風扇",
+    "en": "Radiators and fans"
+   },
+   "what": {
+    "zh": "裝在油箱外側的一排排散熱片，熱油從上方流入、降溫後從下方回到油箱。需要更大散熱能力時啟動風扇，有些機型再加油泵。",
+    "en": "Rows of cooling panels outside the tank: hot oil enters at the top, cools and returns at the bottom. Fans start when more cooling is needed, and some designs add oil pumps."
+   },
+   "why": {
+    "zh": "損耗最後都變成熱，熱排不掉就會加速絕緣老化。分段啟動風扇可讓同一台變壓器在不同負載下使用不同的冷卻能力。",
+    "en": "All losses end up as heat, and trapped heat ages the insulation faster. Switching fans in stages gives one transformer different cooling capacities for different loads."
+   },
+   "layer": "transformer",
+   "segments": [
+    "power-transformer"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "ONAN 的意思",
+      "en": "What ONAN means"
+     },
+     "value": {
+      "zh": "油自然循環、空氣自然對流",
+      "en": "Natural oil circulation and natural air convection"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "ONAN/ONAF",
+      "en": "ONAN/ONAF"
+     },
+     "value": {
+      "zh": "高負載時可啟動風扇加強散熱",
+      "en": "Fans can be switched in at high load"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "頂層油溫升限值",
+      "en": "Top-oil temperature rise limit"
+     },
+     "value": {
+      "zh": "60 K（正常冷卻條件）",
+      "en": "60 K under normal cooling conditions"
+     },
+     "src": [
+      "b3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conservator",
+   "view": "machine",
+   "name": {
+    "zh": "儲油櫃與呼吸器",
+    "en": "Conservator and breather"
+   },
+   "what": {
+    "zh": "位在油箱上方的圓筒形儲油容器，以管路與油箱相通。油熱脹時流入、冷縮時流回；空氣進出口裝有填矽膠的除濕呼吸器。",
+    "en": "A cylindrical oil reservoir above the tank, joined to it by a pipe. Oil moves in as it warms and expands and back as it cools; air passes through a silica-gel breather."
+   },
+   "why": {
+    "zh": "它讓油箱保持充滿油，又能容納油量的體積變化。油冷縮時會吸入外部空氣，呼吸器先吸掉濕氣，避免水分降低絕緣能力。",
+    "en": "It keeps the tank full while absorbing changes in oil volume. As the oil contracts, outside air is drawn in, and the breather removes moisture before it can weaken the insulation."
+   },
+   "layer": "transformer",
+   "segments": [
+    "power-transformer"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "吸濕劑",
+      "en": "Desiccant"
+     },
+     "value": {
+      "zh": "矽膠（二氧化矽），附變色指示",
+      "en": "Silica gel (silicon oxide) with colour indicators"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "吸氣時機",
+      "en": "When air is drawn in"
+     },
+     "value": {
+      "zh": "絕緣油受冷收縮時",
+      "en": "As the oil mass contracts on cooling"
+     },
+     "src": [
+      "b8"
+     ]
+    },
+    {
+     "label": {
+      "zh": "連通管上的保護",
+      "en": "Protection on the pipe"
+     },
+     "value": {
+      "zh": "油箱與儲油櫃間的管路裝布赫電驛",
+      "en": "A Buchholz relay sits in the pipe to the conservator"
+     },
+     "src": [
+      "b6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tap-changer",
+   "view": "machine",
+   "name": {
+    "zh": "分接頭切換器",
+    "en": "Tap changer"
+   },
+   "what": {
+    "zh": "連接在繞組調壓抽頭上的切換機構，藉由增減匝數改變電壓比。有載型可在持續供電時切換，切換瞬間以電阻或電抗器跨接相鄰抽頭。",
+    "en": "A switching mechanism on the regulating winding taps that adds or removes turns to change the ratio. On-load types switch while supplying power, bridging adjacent taps with a resistor or reactor."
+   },
+   "why": {
+    "zh": "電網電壓會隨負載與發電狀況起伏，分接頭切換器可在不停電下修正輸出電壓。它是少數有機械動作的元件，需要依次數維護。",
+    "en": "Grid voltage drifts with load and generation, and the tap changer corrects the output without an outage. It is one of the few moving parts, so maintenance follows its operation count."
+   },
+   "layer": "transformer",
+   "segments": [
+    "power-transformer"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "每級電壓",
+      "en": "Step voltage"
+     },
+     "value": {
+      "zh": "通常為額定電壓的 0.8%–2.5%",
+      "en": "Normally 0.8% to 2.5% of rated voltage"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "切換原則",
+      "en": "Switching principle"
+     },
+     "value": {
+      "zh": "先接通下一抽頭，再斷開原抽頭",
+      "en": "Make the next tap before breaking the old one"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "真空型維護間隔範例",
+      "en": "Vacuum-type service example"
+     },
+     "value": {
+      "zh": "某型號 300,000 次切換免維護",
+      "en": "One model: 300,000 operations without maintenance"
+     },
+     "src": [
+      "b5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protection",
+   "view": "machine",
+   "name": {
+    "zh": "保護與監測",
+    "en": "Protection and monitoring"
+   },
+   "what": {
+    "zh": "包含布赫電驛、油位與油溫指示器、壓力保護元件，以及油中溶解氣體分析。它們偵測氣體、油流、溫度和壓力的異常，發出警報或跳脫。",
+    "en": "Buchholz relays, oil level and temperature indicators, pressure devices and dissolved gas analysis. They watch for abnormal gas, oil flow, temperature and pressure, then alarm or trip."
+   },
+   "why": {
+    "zh": "內部局部放電或過熱會分解絕緣油與紙，產生特徵氣體。及早發現可在故障擴大前停機檢查，避免昂貴設備受到嚴重損壞。",
+    "en": "Partial discharge or overheating inside breaks down oil and paper into telltale gases. Catching this early allows inspection before a fault spreads and badly damages costly equipment."
+   },
+   "layer": "switchgear",
+   "segments": [
+    "relay"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "布赫電驛位置",
+      "en": "Buchholz relay location"
+     },
+     "value": {
+      "zh": "油箱與儲油櫃之間的管路",
+      "en": "In the pipe between tank and conservator"
+     },
+     "src": [
+      "b6"
+     ]
+    },
+    {
+     "label": {
+      "zh": "低能量局部放電",
+      "en": "Low-energy partial discharge"
+     },
+     "value": {
+      "zh": "主要累積氫氣",
+      "en": "Mainly accumulates hydrogen"
+     },
+     "src": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "zh": "乙炔的意義",
+      "en": "Meaning of acetylene"
+     },
+     "value": {
+      "zh": "需至少 800 °C，大量出現多與電弧有關",
+      "en": "Needs at least 800 °C; large amounts point mainly to arcing"
+     },
+     "src": [
+      "b7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transmission-line",
+   "view": "campus",
+   "name": {
+    "zh": "輸電鐵塔",
+    "en": "Transmission tower"
+   },
+   "what": {
+    "zh": "以鋼構鐵塔把架空導線撐在高處，導線與塔身之間用礙子絕緣。發電端先升壓，再沿線路把電力送到遠方的變電所。",
+    "en": "Steel towers hold overhead conductors high above the ground, insulated from the structure by insulator strings. Voltage is stepped up at the source and power travels to distant substations."
+   },
+   "why": {
+    "zh": "傳送相同功率時，電壓越高、電流越小，線路電阻造成的損耗就越低。長距離輸電因此使用高電壓，到了用電端再逐級降壓。",
+    "en": "For the same power, higher voltage means lower current and less resistive loss in the line. Long distances therefore use high voltage, stepped down again near users."
+   },
+   "layer": "cable",
+   "segments": [
+    "power-cable"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "臺灣輸電電壓",
+      "en": "Taiwan transmission voltages"
+     },
+     "value": {
+      "zh": "345 kV、161 kV、69 kV",
+      "en": "345 kV, 161 kV and 69 kV"
+     },
+     "src": [
+      "b17"
+     ]
+    },
+    {
+     "label": {
+      "zh": "345 kV 架空導線範例",
+      "en": "Example 345 kV conductor"
+     },
+     "value": {
+      "zh": "鋼心鋁線 ACSR 795",
+      "en": "ACSR 795, aluminium conductor steel reinforced"
+     },
+     "src": [
+      "b17"
+     ]
+    },
+    {
+     "label": {
+      "zh": "高壓輸電原理",
+      "en": "Why high voltage"
+     },
+     "value": {
+      "zh": "相同功率下以低電流降低 I²R 損耗",
+      "en": "Lower current cuts I²R loss for the same power"
+     },
+     "src": [
+      "b16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gis-hall",
+   "view": "campus",
+   "name": {
+    "zh": "氣體絕緣開關",
+    "en": "Gas-insulated switchgear"
+   },
+   "what": {
+    "zh": "把斷路器、隔離開關與匯流排封裝在接地金屬筒內，以氣體絕緣。外觀是一組組管狀模組，多安裝在室內或用地有限的變電所。",
+    "en": "Circuit breakers, disconnectors and busbars enclosed in earthed metal tubes with gas insulation. It looks like groups of pipe-like modules, often indoors or where land is scarce."
+   },
+   "why": {
+    "zh": "金屬封閉讓帶電部分可以靠得更近，大幅節省空間，也減少鹽霧、灰塵的影響。常用的 SF6 是很強的溫室氣體，需要嚴格管理。",
+    "en": "Metal enclosure lets live parts sit closer, saving space and shielding them from salt and dust. The commonly used SF6 is a potent greenhouse gas that needs careful handling."
+   },
+   "layer": "switchgear",
+   "segments": [
+    "gis"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "適用場合",
+      "en": "Where it is used"
+     },
+     "value": {
+      "zh": "城市建物、屋頂、離岸平台等空間受限處",
+      "en": "City buildings, roofs, offshore platforms and other tight sites"
+     },
+     "src": [
+      "b19"
+     ]
+    },
+    {
+     "label": {
+      "zh": "電壓範圍範例",
+      "en": "Example voltage range"
+     },
+     "value": {
+      "zh": "72.5 kV 至 1200 kV",
+      "en": "72.5 kV to 1200 kV"
+     },
+     "src": [
+      "b19"
+     ]
+    },
+    {
+     "label": {
+      "zh": "SF6 溫室效應",
+      "en": "SF6 warming potential"
+     },
+     "value": {
+      "zh": "100 年尺度約為 CO2 的 23,500 倍",
+      "en": "About 23,500 times CO2 over 100 years"
+     },
+     "src": [
+      "b20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "main-transformer",
+   "view": "campus",
+   "name": {
+    "zh": "主變壓器",
+    "en": "Main transformer"
+   },
+   "what": {
+    "zh": "變電所裡負責升壓或降壓的大型電力變壓器，通常是油浸式，旁邊配有散熱器、儲油櫃與套管。不同層級的變電所用不同電壓比。",
+    "en": "The large power transformer that steps voltage up or down in a substation, usually oil-immersed, with radiators, conservator and bushings. Each substation level uses its own ratio."
+   },
+   "why": {
+    "zh": "它是不同電壓等級之間的橋梁，一台停用就會影響下游供電能力。大型機組多為客製、製造期長，所以電網規劃要考慮備援。",
+    "en": "It bridges voltage levels, so losing one reduces downstream capacity. Large units are custom-built with long lead times, which is why grid planning allows for redundancy."
+   },
+   "layer": "transformer",
+   "segments": [
+    "power-transformer"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "臺灣常見電壓比",
+      "en": "Common Taiwan ratios"
+     },
+     "value": {
+      "zh": "超高壓變電所 345/161 kV；一次變電所 161/69 kV",
+      "en": "345/161 kV at extra-high-voltage and 161/69 kV at primary substations"
+     },
+     "src": [
+      "b17"
+     ]
+    },
+    {
+     "label": {
+      "zh": "效率",
+      "en": "Efficiency"
+     },
+     "value": {
+      "zh": "通常高於 99%",
+      "en": "Typically above 99%"
+     },
+     "src": [
+      "b15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "大型機組設計壽命",
+      "en": "Design life of large units"
+     },
+     "value": {
+      "zh": "一般以約 40 年考量",
+      "en": "Typically on the order of 40 years"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "breaker-yard",
+   "view": "campus",
+   "name": {
+    "zh": "斷路器與隔離開關",
+    "en": "Breakers and disconnectors"
+   },
+   "what": {
+    "zh": "戶外開關場中成排的開關設備。斷路器能在負載或故障電流下切斷電路；隔離開關則提供明確的斷開點，讓設備與電網隔離。",
+    "en": "Rows of switching equipment in an outdoor yard. Circuit breakers can open a circuit under load or fault current; disconnectors provide a clear isolating point for equipment."
+   },
+   "why": {
+    "zh": "故障發生時，保護電驛下令斷路器跳脫，把故障區段切離。檢修前再操作隔離開關，兩者分工，不能互相取代。",
+    "en": "When a fault occurs, protective relays trip the breaker to cut off the faulty section. Disconnectors are then used to isolate equipment for work. Their roles differ."
+   },
+   "layer": "switchgear",
+   "segments": [
+    "breaker"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "隔離開關用途",
+      "en": "Disconnector duty"
+     },
+     "value": {
+      "zh": "隔離設備；僅切換極小電流或兩端幾無壓差者",
+      "en": "Isolation; switches only very small currents or negligible voltage change"
+     },
+     "src": [
+      "b21"
+     ]
+    },
+    {
+     "label": {
+      "zh": "隔離開關電壓範例",
+      "en": "Disconnector range example"
+     },
+     "value": {
+      "zh": "72.5 kV 至 550 kV",
+      "en": "72.5 kV to 550 kV"
+     },
+     "src": [
+      "b21"
+     ]
+    },
+    {
+     "label": {
+      "zh": "斷路器啟斷電流範例",
+      "en": "Breaker interrupting example"
+     },
+     "value": {
+      "zh": "72.5–170 kV 某系列最高 40 kA",
+      "en": "Up to 40 kA for one 72.5–170 kV series"
+     },
+     "src": [
+      "b22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "control-room",
+   "view": "campus",
+   "name": {
+    "zh": "控制室",
+    "en": "Control room"
+   },
+   "what": {
+    "zh": "集中顯示並操作變電所設備的地方，接收保護電驛與量測裝置的資料。監控系統（SCADA）呈現開關狀態、電壓、電流與警報。",
+    "en": "The place where substation equipment is monitored and operated, gathering data from relays and meters. SCADA software shows switch positions, voltages, currents and alarms."
+   },
+   "why": {
+    "zh": "運轉人員需要即時知道系統狀態，才能安全地操作開關並處理異常。共通的通訊標準讓不同廠牌的裝置可以交換資料。",
+    "en": "Operators need real-time status to switch safely and handle abnormal events. A common communication standard lets devices from different makers exchange data."
+   },
+   "layer": "control",
+   "segments": [
+    "scada-meter"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "通訊標準",
+      "en": "Communication standard"
+     },
+     "value": {
+      "zh": "台電訂有 IEC 61850 互操作性試驗辦法",
+      "en": "Taipower has an IEC 61850 interoperability test procedure"
+     },
+     "src": [
+      "b18"
+     ]
+    },
+    {
+     "label": {
+      "zh": "涵蓋電壓層級",
+      "en": "Voltage levels covered"
+     },
+     "value": {
+      "zh": "輸電 69/161/345 kV 與配電 11.4/22.8 kV 裝置",
+      "en": "69/161/345 kV transmission and 11.4/22.8 kV distribution devices"
+     },
+     "src": [
+      "b18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "battery-storage",
+   "view": "campus",
+   "name": {
+    "zh": "儲能系統",
+    "en": "Battery energy storage"
+   },
+   "what": {
+    "zh": "由成櫃的鋰電池、雙向電力轉換器與控制系統組成。充電時把電網交流電轉成直流存入電池，放電時再轉回交流送回電網。",
+    "en": "Cabinets of lithium batteries, a bidirectional power converter and controls. Charging turns grid AC into DC for the batteries; discharging turns it back into AC."
+   },
+   "why": {
+    "zh": "它能快速調整充放電功率，協助維持頻率，也能把某個時段的電移到另一時段使用。充放電有損失，並不是發電設備。",
+    "en": "It can change power quickly to help hold frequency and can shift energy from one time to another. Each cycle loses some energy, and storage does not generate it."
+   },
+   "layer": "generation",
+   "segments": [
+    "storage"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "兩個規格",
+      "en": "Two ratings"
+     },
+     "value": {
+      "zh": "功率容量（MW）與能量容量（MWh）",
+      "en": "Power capacity (MW) and energy capacity (MWh)"
+     },
+     "src": [
+      "b24"
+     ]
+    },
+    {
+     "label": {
+      "zh": "往返效率假設值",
+      "en": "Assumed round-trip efficiency"
+     },
+     "value": {
+      "zh": "85%（2024 年版成本基準）",
+      "en": "85% in the 2024 technology baseline"
+     },
+     "src": [
+      "b23"
+     ]
+    },
+    {
+     "label": {
+      "zh": "轉換器功能",
+      "en": "Converter function"
+     },
+     "value": {
+      "zh": "直流與交流雙向轉換",
+      "en": "Two-way conversion between DC and AC"
+     },
+     "src": [
+      "b25"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "distribution",
+   "view": "campus",
+   "name": {
+    "zh": "配電線路",
+    "en": "Distribution lines"
+   },
+   "what": {
+    "zh": "從配電變電所出發，沿架空線或地下電纜把中壓電力送到街道與用戶附近，再由配電變壓器降成家庭與商店使用的低電壓。",
+    "en": "From distribution substations, overhead lines or underground cables carry medium-voltage power to streets and customers, where distribution transformers step it down for homes and shops."
+   },
+   "why": {
+    "zh": "這是電網離用戶最近、分布最廣的一段。地下電纜需要接頭與終端等附件，施工品質和線路配置會影響停電範圍與復電速度。",
+    "en": "This is the most widespread part of the grid and the closest to users. Underground cables need joints and terminations, and workmanship and layout affect outage extent and restoration."
+   },
+   "layer": "cable",
+   "segments": [
+    "power-cable",
+    "cable-accessory"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "台電配電變電所降壓",
+      "en": "Taipower substation step-down"
+     },
+     "value": {
+      "zh": "161 kV 或 69 kV 降至 11.95–23.9 kV",
+      "en": "161 kV or 69 kV down to 11.95–23.9 kV"
+     },
+     "src": [
+      "b17"
+     ]
+    },
+    {
+     "label": {
+      "zh": "末端電壓（美國教材範例）",
+      "en": "Household voltage in a textbook"
+     },
+     "value": {
+      "zh": "進屋前降到 110 或 220 V",
+      "en": "Stepped down to 110 or 220 V before entering homes"
+     },
+     "src": [
+      "b16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data-center",
+   "view": "campus",
+   "name": {
+    "zh": "資料中心用戶端",
+    "en": "Data center customer"
+   },
+   "what": {
+    "zh": "大量伺服器、網路設備與冷卻系統集中的用電場所。電力經專屬變電設備降壓後分送各機房，並配置不斷電系統與備用電源。",
+    "en": "A site packed with servers, network gear and cooling. Its own substation equipment steps power down and feeds the halls, backed by uninterruptible and standby power."
+   },
+   "why": {
+    "zh": "單一場址的用電量可能很大，而且長時間持續運轉。新增這類負載時，電網需要評估變壓器、開關與線路容量是否足夠。",
+    "en": "A single site can draw a great deal of power around the clock. Adding such a load means checking whether transformers, switchgear and lines have enough capacity."
+   },
+   "layer": "utility",
+   "segments": [
+    "grid-operator",
+    "epc"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "美國資料中心用電",
+      "en": "US data center use"
+     },
+     "value": {
+      "zh": "2023 年 176 TWh，約占全美用電 4.4%",
+      "en": "176 TWh in 2023, about 4.4% of US electricity"
+     },
+     "src": [
+      "b26"
+     ]
+    },
+    {
+     "label": {
+      "zh": "2028 年推估",
+      "en": "2028 projection"
+     },
+     "value": {
+      "zh": "占全美用電約 6.7%–12%",
+      "en": "About 6.7% to 12% of US electricity"
+     },
+     "src": [
+      "b26"
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "core",
+   "text": {
+    "zh": "從變壓器的心臟開始。薄矽鋼片疊成的鐵心替磁通鋪路，讓能量不必靠導線相接，就能從一側繞組傳到另一側。",
+    "en": "Start at the heart. The core of thin steel sheets gives magnetic flux a path, so energy passes from one winding to the other without a wire between them."
+   }
+  },
+  {
+   "part": "windings",
+   "text": {
+    "zh": "套在鐵心上的銅繞組決定電壓。匝數比多少，電壓就大致按多少比例升降；電流流過銅線時也會發熱。",
+    "en": "The copper windings on the core set the voltage, which scales roughly with the turns ratio. Current in the copper also produces heat."
+   }
+  },
+  {
+   "part": "insulation",
+   "text": {
+    "zh": "高電壓靠紙板和絕緣油擋住。油一邊絕緣、一邊帶走熱；紙一旦老化就回不去，所以要盯緊熱點溫度。",
+    "en": "Pressboard and oil hold back the high voltage. The oil insulates and carries heat; aged paper cannot be restored, so hot spots are watched closely."
+   }
+  },
+  {
+   "part": "radiators",
+   "text": {
+    "zh": "熱油升到上方、流進散熱片，降溫後從下方回到油箱。負載變高時，風扇啟動幫忙排熱。",
+    "en": "Warm oil rises into the radiators, cools and returns at the bottom. When load climbs, fans start to help."
+   }
+  },
+  {
+   "part": "tap-changer",
+   "text": {
+    "zh": "電網電壓會起伏。分接頭切換器在不停電的情況下增減幾匝線圈，把輸出電壓調回目標附近。",
+    "en": "Grid voltage moves up and down. The tap changer adds or removes a few turns without an outage to bring the output back near target."
+   }
+  },
+  {
+   "part": "transmission-line",
+   "text": {
+    "zh": "走出油箱，來看整個電網。升壓後的電力沿鐵塔上的導線遠行，電壓高、電流小，路上損耗較少。",
+    "en": "Now step out to the grid. Stepped-up power travels along tower lines, where high voltage and low current keep losses down."
+   }
+  },
+  {
+   "part": "gis-hall",
+   "text": {
+    "zh": "到了變電所，開關設備負責接通與切斷。氣體絕緣開關把它們收進金屬筒，在狹小用地裡也放得下。",
+    "en": "At the substation, switchgear connects and disconnects. Gas-insulated designs tuck it into metal tubes that fit on tight sites."
+   }
+  },
+  {
+   "part": "main-transformer",
+   "text": {
+    "zh": "主變壓器把電壓降到下一個層級。剛才看過的鐵心、繞組與冷卻系統，都在這座大油箱裡一起工作。",
+    "en": "The main transformer steps voltage down to the next level. The core, windings and cooling you just saw work together inside this large tank."
+   }
+  },
+  {
+   "part": "data-center",
+   "text": {
+    "zh": "最後抵達用戶端。資料中心全天候大量用電，它的成長讓上游的變壓器、開關與線路容量成為重要課題。",
+    "en": "Finally, the customer. Data centers draw heavily around the clock, making upstream transformer, switchgear and line capacity an important question."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "變壓器鐵心主要的作用是什麼？",
+    "en": "What is the main job of a transformer core?"
+   },
+   "options": [
+    {
+     "zh": "把直流電轉換成交流電源",
+     "en": "To convert a DC supply into AC"
+    },
+    {
+     "zh": "儲存電能供停電時使用",
+     "en": "To store energy for use in outages"
+    },
+    {
+     "zh": "提供繞組間的磁通路徑",
+     "en": "To carry flux between windings"
+    },
+    {
+     "zh": "把熱量直接排到空氣中",
+     "en": "To vent heat straight into the air"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "鐵心讓磁通集中通過兩側繞組，使能量經由磁場傳遞。",
+    "en": "The core channels flux through both windings, so energy transfers through the magnetic field."
+   }
+  },
+  {
+   "q": {
+    "zh": "降壓變壓器的二次側匝數較少，理想情況下會怎樣？",
+    "en": "A step-down transformer has fewer secondary turns. Ideally, what happens?"
+   },
+   "options": [
+    {
+     "zh": "電壓降低，電流可提高",
+     "en": "Voltage falls and current can rise"
+    },
+    {
+     "zh": "電壓降低，電流同比降低",
+     "en": "Voltage and current both fall equally"
+    },
+    {
+     "zh": "電壓升高，電流可提高",
+     "en": "Voltage and current both rise"
+    },
+    {
+     "zh": "電壓不變，頻率會降低",
+     "en": "Voltage holds and frequency falls"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "理想變壓器輸入與輸出功率相同，電壓降低時電流相對提高，頻率不變。",
+    "en": "An ideal transformer keeps power equal, so lower voltage allows higher current; frequency is unchanged."
+   }
+  },
+  {
+   "q": {
+    "zh": "三相送電功率、距離、導線與功率因數都不變，線電壓提高為 2 倍，線路總損耗約變為多少？",
+    "en": "With three-phase power, distance, conductor and power factor fixed, doubling line voltage changes total line loss to about what?"
+   },
+   "options": [
+    {
+     "zh": "原來的 2 倍",
+     "en": "Twice the original loss"
+    },
+    {
+     "zh": "原來的 1/2",
+     "en": "Half of the original loss"
+    },
+    {
+     "zh": "與原來大致相同",
+     "en": "The same loss as before"
+    },
+    {
+     "zh": "原來的 1/4",
+     "en": "A quarter of the original"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "P＝√3·V·I·pf，V 加倍則 I 減半；損耗 3I²R 因此變為四分之一。",
+    "en": "P = √3·V·I·pf, so doubling V halves I, and the 3I²R loss becomes one quarter."
+   }
+  },
+  {
+   "q": {
+    "zh": "油浸式變壓器的絕緣油，除了絕緣還負責什麼？",
+    "en": "Besides insulating, what else does transformer oil do?"
+   },
+   "options": [
+    {
+     "zh": "增強鐵心裡的磁通量",
+     "en": "Boost the flux in the core"
+    },
+    {
+     "zh": "把熱量帶到散熱器",
+     "en": "Carry heat to the radiators"
+    },
+    {
+     "zh": "提高繞組兩側匝數比",
+     "en": "Raise the winding turns ratio"
+    },
+    {
+     "zh": "把交流電整流成直流",
+     "en": "Rectify AC into DC"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "熱油流經散熱器降溫後再回到油箱，同時維持絕緣。",
+    "en": "Oil carries heat to the radiators and returns cooled, while also insulating."
+   }
+  },
+  {
+   "q": {
+    "zh": "冷卻方式標示 ONAN/ONAF，第二種模式多了什麼？",
+    "en": "In the rating ONAN/ONAF, what does the second mode add?"
+   },
+   "options": [
+    {
+     "zh": "用水在油箱外循環降溫",
+     "en": "Water circulation outside the tank"
+    },
+    {
+     "zh": "用風扇強迫空氣流動",
+     "en": "Fans that force air flow"
+    },
+    {
+     "zh": "用油泵直接噴向鐵心",
+     "en": "Pumps spraying oil on the core"
+    },
+    {
+     "zh": "用冷媒壓縮機主動製冷",
+     "en": "A refrigerant compressor"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "最後兩碼代表外部冷卻介質與循環方式：AF 是以風扇強迫空氣流動。",
+    "en": "The last two letters give the external medium and circulation: AF means forced air."
+   }
+  },
+  {
+   "q": {
+    "zh": "有載分接頭切換器能做到什麼？",
+    "en": "What can an on-load tap changer do?"
+   },
+   "options": [
+    {
+     "zh": "持續供電時調整電壓比",
+     "en": "Adjust the ratio while supplying"
+    },
+    {
+     "zh": "持續供電時改變電網頻率",
+     "en": "Change grid frequency while supplying"
+    },
+    {
+     "zh": "停電期間替用戶儲存電力",
+     "en": "Store power for users in an outage"
+    },
+    {
+     "zh": "短路時直接切斷故障電流",
+     "en": "Interrupt short-circuit current"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "它在調壓繞組上切換抽頭以增減匝數，切換時不中斷負載。",
+    "en": "It switches taps on the regulating winding to add or remove turns without interrupting the load."
+   }
+  },
+  {
+   "q": {
+    "zh": "儲油櫃的呼吸器裝矽膠，主要目的是什麼？",
+    "en": "Why does the conservator breather contain silica gel?"
+   },
+   "options": [
+    {
+     "zh": "吸收油中產生的全部氣體",
+     "en": "To absorb all gases made in the oil"
+    },
+    {
+     "zh": "降低風扇運轉時的噪音",
+     "en": "To quieten the cooling fans"
+    },
+    {
+     "zh": "中和鐵心產生的漏磁通",
+     "en": "To cancel stray flux from the core"
+    },
+    {
+     "zh": "吸除進入空氣中的水分",
+     "en": "To dry the air being drawn in"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "油冷縮時會吸入空氣，矽膠先除濕，保護油與紙的絕緣能力。",
+    "en": "Contracting oil draws in air; silica gel dries it to protect the oil and paper insulation."
+   }
+  },
+  {
+   "q": {
+    "zh": "關於斷路器與隔離開關，哪個說法正確？",
+    "en": "Which statement about breakers and disconnectors is correct?"
+   },
+   "options": [
+    {
+     "zh": "隔離開關專門切斷短路電流",
+     "en": "Disconnectors clear short circuits"
+    },
+    {
+     "zh": "斷路器只能在完全無電時操作",
+     "en": "Breakers work only when de-energized"
+    },
+    {
+     "zh": "故障電流由斷路器負責切斷",
+     "en": "Breakers interrupt fault current"
+    },
+    {
+     "zh": "兩者功能相同可以任意互換",
+     "en": "They are fully interchangeable"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "斷路器可啟斷故障電流；隔離開關用來提供隔離點。",
+    "en": "Breakers can interrupt fault current; disconnectors provide isolation."
+   }
+  },
+  {
+   "q": {
+    "zh": "氣體絕緣開關（GIS）相較戶外空氣絕緣設備的主要特點是什麼？",
+    "en": "What is a key feature of GIS compared with outdoor air-insulated gear?"
+   },
+   "options": [
+    {
+     "zh": "完全不需要任何保護電驛",
+     "en": "It needs no protective relays"
+    },
+    {
+     "zh": "可直接儲存大量的電能",
+     "en": "It stores large amounts of energy"
+    },
+    {
+     "zh": "能自行把交流電變直流",
+     "en": "It converts AC to DC by itself"
+    },
+    {
+     "zh": "金屬封閉且占地較小",
+     "en": "Enclosed, with a small footprint"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "GIS 把開關元件封在金屬筒內，適合空間受限的場所。",
+    "en": "GIS encloses switching parts in metal, suiting space-limited sites."
+   }
+  },
+  {
+   "q": {
+    "zh": "電池儲能標示 100 MW／400 MWh，以額定功率放電大約可持續多久（忽略損失）？",
+    "en": "A battery is rated 100 MW / 400 MWh. Ignoring losses, how long can it discharge at rated power?"
+   },
+   "options": [
+    {
+     "zh": "大約 4 小時",
+     "en": "About 4 hours"
+    },
+    {
+     "zh": "大約 40 小時",
+     "en": "About 40 hours"
+    },
+    {
+     "zh": "大約 15 分鐘",
+     "en": "About 15 minutes"
+    },
+    {
+     "zh": "大約 100 小時",
+     "en": "About 100 hours"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "能量容量除以功率：400 MWh ÷ 100 MW＝4 小時。",
+    "en": "Energy divided by power: 400 MWh ÷ 100 MW = 4 hours."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "變壓器",
+    "en": "Transformer"
+   },
+   "def": {
+    "zh": "利用電磁感應改變交流電壓的設備。",
+    "en": "A device that changes AC voltage by electromagnetic induction."
+   }
+  },
+  {
+   "term": {
+    "zh": "匝數比",
+    "en": "Turns ratio"
+   },
+   "def": {
+    "zh": "兩側繞組匝數的比值，決定理想電壓比。",
+    "en": "The ratio of turns on the two windings, which sets the ideal voltage ratio."
+   }
+  },
+  {
+   "term": {
+    "zh": "MVA",
+    "en": "MVA"
+   },
+   "def": {
+    "zh": "百萬伏安，表示視在功率，常用來標示變壓器容量。",
+    "en": "Megavolt-ampere, a unit of apparent power used to rate transformers."
+   }
+  },
+  {
+   "term": {
+    "zh": "功率因數",
+    "en": "Power factor"
+   },
+   "def": {
+    "zh": "實功率與視在功率的比值，介於 0 與 1。",
+    "en": "Real power divided by apparent power, between 0 and 1."
+   }
+  },
+  {
+   "term": {
+    "zh": "方向性矽鋼",
+    "en": "Grain-oriented electrical steel"
+   },
+   "def": {
+    "zh": "晶粒方向一致、沿軋延方向容易磁化的鐵心鋼片。",
+    "en": "Core steel with aligned grains that magnetizes easily along the rolling direction."
+   }
+  },
+  {
+   "term": {
+    "zh": "無載損耗",
+    "en": "No-load loss"
+   },
+   "def": {
+    "zh": "變壓器帶電就存在的損耗，主要來自鐵心。",
+    "en": "Loss present whenever the transformer is energized, mainly in the core."
+   }
+  },
+  {
+   "term": {
+    "zh": "負載損耗",
+    "en": "Load loss"
+   },
+   "def": {
+    "zh": "隨負載電流增加的損耗，主要是繞組電阻發熱。",
+    "en": "Loss that rises with load current, mainly resistive heating in the windings."
+   }
+  },
+  {
+   "term": {
+    "zh": "溫升",
+    "en": "Temperature rise"
+   },
+   "def": {
+    "zh": "某部位溫度高出外部冷卻介質的量，常以 K 表示。",
+    "en": "How far a part runs above the external cooling medium, usually in kelvin."
+   }
+  },
+  {
+   "term": {
+    "zh": "熱點",
+    "en": "Hot spot"
+   },
+   "def": {
+    "zh": "繞組中溫度最高的位置，影響絕緣老化。",
+    "en": "The hottest point in a winding, which drives insulation ageing."
+   }
+  },
+  {
+   "term": {
+    "zh": "ONAN",
+    "en": "ONAN"
+   },
+   "def": {
+    "zh": "油自然循環、空氣自然對流的冷卻方式。",
+    "en": "Cooling by natural oil circulation and natural air convection."
+   }
+  },
+  {
+   "term": {
+    "zh": "套管",
+    "en": "Bushing"
+   },
+   "def": {
+    "zh": "讓帶電導體安全穿過接地外殼的絕緣元件。",
+    "en": "An insulator that carries a live conductor through an earthed enclosure."
+   }
+  },
+  {
+   "term": {
+    "zh": "有載分接頭切換器",
+    "en": "On-load tap changer"
+   },
+   "def": {
+    "zh": "不中斷供電即可切換繞組抽頭的裝置。",
+    "en": "A device that changes winding taps without interrupting supply."
+   }
+  },
+  {
+   "term": {
+    "zh": "布赫電驛",
+    "en": "Buchholz relay"
+   },
+   "def": {
+    "zh": "裝在油管路上，偵測氣體累積與異常油流的保護元件。",
+    "en": "A protection device in the oil pipe that detects gas build-up and abnormal oil flow."
+   }
+  },
+  {
+   "term": {
+    "zh": "溶解氣體分析",
+    "en": "Dissolved gas analysis"
+   },
+   "def": {
+    "zh": "分析油中氣體種類與含量，推測內部異常。",
+    "en": "Analysing gases dissolved in oil to infer internal problems."
+   }
+  },
+  {
+   "term": {
+    "zh": "變電所",
+    "en": "Substation"
+   },
+   "def": {
+    "zh": "集中變壓器與開關設備，進行變壓和電力調度的場所。",
+    "en": "A site with transformers and switchgear for changing voltage and routing power."
+   }
+  },
+  {
+   "term": {
+    "zh": "氣體絕緣開關",
+    "en": "Gas-insulated switchgear"
+   },
+   "def": {
+    "zh": "以氣體絕緣、金屬封閉的高壓開關設備。",
+    "en": "Metal-enclosed high-voltage switchgear insulated by gas."
+   }
+  },
+  {
+   "term": {
+    "zh": "斷路器",
+    "en": "Circuit breaker"
+   },
+   "def": {
+    "zh": "能在負載與故障電流下啟斷電路的開關。",
+    "en": "A switch that can interrupt load and fault currents."
+   }
+  },
+  {
+   "term": {
+    "zh": "隔離開關",
+    "en": "Disconnector"
+   },
+   "def": {
+    "zh": "提供明確斷開點、讓設備隔離的開關，不用於啟斷故障電流。",
+    "en": "A switch giving a clear isolating gap, not used to interrupt fault current."
+   }
+  },
+  {
+   "term": {
+    "zh": "保護電驛",
+    "en": "Protective relay"
+   },
+   "def": {
+    "zh": "偵測異常並下令斷路器跳脫的裝置。",
+    "en": "A device that detects abnormal conditions and trips breakers."
+   }
+  },
+  {
+   "term": {
+    "zh": "SCADA",
+    "en": "SCADA"
+   },
+   "def": {
+    "zh": "監控與資料擷取系統，用來遠端監視並操作設備。",
+    "en": "Supervisory control and data acquisition, used to monitor and operate equipment remotely."
+   }
+  },
+  {
+   "term": {
+    "zh": "往返效率",
+    "en": "Round-trip efficiency"
+   },
+   "def": {
+    "zh": "儲能放出的能量除以充入的能量。",
+    "en": "Energy delivered by storage divided by energy put in."
+   }
+  }
+ ],
+ "sources": {
+  "b1": {
+   "title": "Large Power Transformers and the U.S. Electric Grid (April 2014 update)",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/sites/prod/files/2014/04/f15/LPTStudyUpdate-040914.pdf",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "Large Power Transformer Resilience: Report to Congress (July 2024)",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/sites/default/files/2024-10/EXEC-2022-001242%20-%20Large%20Power%20Transformer%20Resilience%20Report%207-10-24.pdf",
+   "checked": "2026-12-27"
+  },
+  "b3": {
+   "title": "IEC 60076-2:2011 Power transformers – Temperature rise for liquid-immersed transformers (preview)",
+   "publisher": "IEC / iTeh Standards",
+   "url": "https://cdn.standards.iteh.ai/samples/15221/c6a77584aa9145539aadd9eb505ea4c1/IEC-60076-2-2011.pdf",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "On-Load Tap-Changers for Power Transformers (Dieter Dohnal)",
+   "publisher": "Maschinenfabrik Reinhausen",
+   "url": "https://www.reinhausen.com/fileadmin/downloadcenter/company/publikationen/f0126405_on-load_tap-changers_for_power_transformers.pdf",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "VACUTAP VR on-load tap-changer flyer",
+   "publisher": "Maschinenfabrik Reinhausen",
+   "url": "https://www.reinhausen.com/fileadmin/downloadcenter/products/oltc/vr/flyer/in5062036_en.pdf",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "Buchholz relays",
+   "publisher": "Maschinenfabrik Reinhausen",
+   "url": "https://www.reinhausen.com/portfolio/protective-devices/buchholz-relays",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "IEC 60599:1999 Guide to the interpretation of dissolved and free gases analysis (preview)",
+   "publisher": "IEC / iTeh Standards",
+   "url": "https://cdn.standards.iteh.ai/samples/4337/c70dd99304d048488f7e85c43d330fa8/IEC-60599-1999.pdf",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "Conventional dehydrating breather",
+   "publisher": "Hitachi Energy",
+   "url": "https://www.hitachienergy.com/products-and-solutions/insulation-and-components/transformer-insulation-components/measurement-and-safety-devices/dehydrating-breathers/conventional",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "Transformer Insulation Pressboards",
+   "publisher": "Hitachi Energy",
+   "url": "https://www.hitachienergy.com/products-and-solutions/insulation-and-components/transformer-insulation-components/insulation-components-and-materials/pressboard",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "Transformer oils",
+   "publisher": "Nynas",
+   "url": "https://www.nynas.com/en/products/transformer-oils/",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "Bayesian Physics Informed Neural Networks for Reliable Transformer Prognostics (summarizes IEC 60076-7 ageing model)",
+   "publisher": "arXiv preprint 2509.15933",
+   "url": "https://arxiv.org/pdf/2509.15933",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "Bushings for extra-high voltage transformers (K.K. Murty, Special Edition: Bushings, 2017)",
+   "publisher": "Transformers Magazine",
+   "url": "https://hrcak.srce.hr/file/298135",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "Grain-Oriented Electrical Steel Sheets",
+   "publisher": "Nippon Steel",
+   "url": "https://www.nipponsteel.com/en/product/electrolytic-tinplate/02.html",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "Transforming revenue (ABB Review 2|15)",
+   "publisher": "ABB",
+   "url": "https://library.e.abb.com/public/929bc703922d49069e6920d5ce6ab9c1/53-57%202m522_EN_72dpi.pdf",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "University Physics Volume 2, 15.6 Transformers",
+   "publisher": "OpenStax",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "第六輸變電計畫（修正計畫）",
+   "publisher": "台灣電力公司",
+   "url": "https://service.taipower.com.tw/data/opendata/apply/file/d023004/001.pdf",
+   "checked": "2026-12-27"
+  },
+  "b18": {
+   "title": "台灣電力股份有限公司 IEC 61850 互操作性試驗作業辦法（第 4 版）",
+   "publisher": "台灣電力公司",
+   "url": "https://service.taipower.com.tw/TPRI/media/zsiie3kc/%E5%8F%B0%E7%81%A3%E9%9B%BB%E5%8A%9B%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8iec-61850%E4%BA%92%E6%93%8D%E4%BD%9C%E6%80%A7%E8%A9%A6%E9%A9%97%E4%BD%9C%E6%A5%AD%E8%BE%A6%E6%B3%95-%E7%AC%AC4%E7%89%88%E5%85%AC%E5%91%8A%E7%89%88-_1130702.pdf?mediaDL=true",
+   "checked": "2026-12-27"
+  },
+  "b19": {
+   "title": "Gas-insulated switchgear (GIS) portfolio",
+   "publisher": "Hitachi Energy",
+   "url": "https://www.hitachienergy.com/products-and-solutions/high-voltage-switchgear-and-breakers/gas-insulated-switchgear",
+   "checked": "2026-12-27"
+  },
+  "b20": {
+   "title": "Sulfur Hexafluoride (SF6) Basics",
+   "publisher": "U.S. Environmental Protection Agency",
+   "url": "https://www.epa.gov/eps-partnership/sulfur-hexafluoride-sf6-basics",
+   "checked": "2026-12-27"
+  },
+  "b21": {
+   "title": "Disconnectors",
+   "publisher": "Hitachi Energy",
+   "url": "https://www.hitachienergy.com/products-and-solutions/disconnectors",
+   "checked": "2026-12-27"
+  },
+  "b22": {
+   "title": "Live Tank Circuit Breaker LTB D 72.5–170 kV",
+   "publisher": "Hitachi Energy",
+   "url": "https://www.hitachienergy.com/products-and-solutions/high-voltage-switchgear-and-breakers/air-insulated-switchgear/live-tank-circuit-breaker-ltb-d-72-5-170-kv",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "Utility-Scale Battery Storage, 2024 Annual Technology Baseline",
+   "publisher": "National Laboratory of the Rockies (formerly NREL)",
+   "url": "https://atb.nlr.gov/electricity/2024/utility-scale_battery_storage",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "Energy storage for electricity generation",
+   "publisher": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php",
+   "checked": "2026-12-27"
+  },
+  "b25": {
+   "title": "Power Conversion Solutions",
+   "publisher": "Hitachi Energy",
+   "url": "https://www.hitachienergy.com/products-and-solutions/grid-edge-solutions/our-offering/e-mesh/powerstore",
+   "checked": "2026-12-27"
+  },
+  "b26": {
+   "title": "DOE Releases New Report Evaluating Increase in Electricity Demand from Data Centers",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers",
+   "checked": "2026-12-27"
+  }
+ }
+}

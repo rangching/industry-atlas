@@ -1,0 +1,1815 @@
+{
+ "parts": [
+  {
+   "id": "housing",
+   "view": "machine",
+   "name": {
+    "zh": "外殼與拉環",
+    "en": "Housing and pull tab"
+   },
+   "what": {
+    "zh": "包住電路板與光學元件的金屬殼，兼做固定、散熱與電磁屏蔽。前端拉環用來解開卡扣，把模組從面板抽出。",
+    "en": "A metal shell around the circuit board and optics that holds them, sheds heat and blocks electromagnetic interference. The pull tab at the front releases the latch so the module slides out."
+   },
+   "why": {
+    "zh": "交換器面板插滿模組時，熱要靠外殼與散熱鰭片帶走；共通的尺寸規格，讓不同廠商的模組能插進同一種籠座。",
+    "en": "With a switch faceplate full of modules, heat must leave through the shell and fins. Shared mechanical specs let modules from different vendors fit the same cage."
+   },
+   "layer": "module",
+   "segments": [
+    "transceiver"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "QSFP-DD 功率等級",
+      "en": "QSFP-DD power classes"
+     },
+     "value": {
+      "zh": "第 1 級 1.5 W 到第 7 級 14 W，第 8 級超過 14 W",
+      "en": "Class 1 at 1.5 W up to class 7 at 14 W; class 8 is above 14 W"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "QSFP-DD1600 散熱能力",
+      "en": "QSFP-DD1600 thermal headroom"
+     },
+     "value": {
+      "zh": "規格指出模組功耗至少 40 W 具可行性",
+      "en": "The spec cites feasibility of at least 40 W module dissipation"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "OSFP1600 最大功耗",
+      "en": "OSFP1600 maximum power"
+     },
+     "value": {
+      "zh": "42.9 W；OSFP 模組含氣冷整合散熱器",
+      "en": "42.9 W; OSFP modules include an air-cooled integrated heat sink"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "laser",
+   "view": "machine",
+   "name": {
+    "zh": "雷射",
+    "en": "Laser"
+   },
+   "what": {
+    "zh": "提供承載資料的光源，多以磷化銦等化合物半導體製成。短距多模模組用 850 nm，單模多用 1310 nm 附近。",
+    "en": "The light source that carries the data, usually made from compound semiconductors such as indium phosphide. Short multimode links use 850 nm; single-mode links often use about 1310 nm."
+   },
+   "why": {
+    "zh": "波長與輸出功率是否穩定，決定光能傳多遠、接收端收不收得到；雷射對溫度敏感，出貨前要經過篩選。",
+    "en": "Stable wavelength and power decide how far the light travels and whether the receiver can read it. Lasers are temperature sensitive and are screened before shipment."
+   },
+   "layer": "chip",
+   "segments": [
+    "laser"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "400G DR4 中心波長",
+      "en": "400G DR4 centre wavelength"
+     },
+     "value": {
+      "zh": "1304.5 到 1317.5 nm",
+      "en": "1304.5 to 1317.5 nm"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "CPO 外部光源每纖功率能力",
+      "en": "CPO external laser power per fiber"
+     },
+     "value": {
+      "zh": "8 纖型至少 18.5 dBm",
+      "en": "At least 18.5 dBm for the 8-fiber variant"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "單通道 200G 的磷化銦元件",
+      "en": "200G-per-lane InP devices"
+     },
+     "value": {
+      "zh": "電吸收調變雷射（EML）與整合 Mach-Zehnder 調變器的 DFB 雷射",
+      "en": "Electro-absorption modulated lasers (EML) and DFB lasers with integrated Mach-Zehnder modulators"
+     },
+     "src": [
+      "b15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modulator",
+   "view": "machine",
+   "name": {
+    "zh": "調變器／矽光晶片",
+    "en": "Modulator / silicon photonics chip"
+   },
+   "what": {
+    "zh": "把電訊號寫到光上的元件。矽光晶片在矽上做波導與調變器，常見有 Mach-Zehnder 干涉式與微環共振式兩類。",
+    "en": "The part that writes the electrical signal onto light. Silicon photonics builds waveguides and modulators in silicon, commonly as Mach-Zehnder interferometers or microring resonators."
+   },
+   "why": {
+    "zh": "速率越高，調變器的頻寬與驅動方式越關鍵。微環體積小、有利於密集排列，但對溫度敏感，需要加熱電路穩定。",
+    "en": "At higher rates the modulator's bandwidth and drive become critical. Microrings are compact and pack densely but are temperature sensitive and need heater circuits."
+   },
+   "layer": "chip",
+   "segments": [
+    "silicon-photonics"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "兩種調變器比較",
+      "en": "Two modulator types"
+     },
+     "value": {
+      "zh": "Mach-Zehnder 體積明顯較大；微環小得多，但每個都需要加熱控制",
+      "en": "Mach-Zehnder devices are considerably larger; microrings are far smaller but each needs a heater"
+     },
+     "src": [
+      "b13"
+     ]
+    },
+    {
+     "label": {
+      "zh": "雷射位置",
+      "en": "Where the laser sits"
+     },
+     "value": {
+      "zh": "雷射用非矽材料製成，CPO 中仍放在外部",
+      "en": "Lasers use non-silicon materials and stay external in CPO"
+     },
+     "src": [
+      "b13"
+     ]
+    },
+    {
+     "label": {
+      "zh": "400G DR4 調變格式",
+      "en": "400G DR4 modulation"
+     },
+     "value": {
+      "zh": "PAM4（四階振幅調變）",
+      "en": "PAM4 (four-level amplitude modulation)"
+     },
+     "src": [
+      "b4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lens-coupling",
+   "view": "machine",
+   "name": {
+    "zh": "透鏡與耦合",
+    "en": "Lens and coupling"
+   },
+   "what": {
+    "zh": "透鏡、隔離器與耦合結構，把雷射或矽波導射出的光整形，送進光纖。兩端的光點大小常差很多。",
+    "en": "Lenses, isolators and coupling structures that reshape light from a laser or silicon waveguide and feed it into fiber, whose spot size is usually very different."
+   },
+   "why": {
+    "zh": "對位差幾微米就可能多掉不少光，直接吃掉鏈路的功率餘裕；隔離器則減少反射光回到雷射造成干擾。",
+    "en": "A few micrometres of misalignment can lose significant light and eat into the link margin. The isolator limits reflected light from disturbing the laser."
+   },
+   "layer": "component",
+   "segments": [
+    "lens-isolator"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "單模光纖模場直徑",
+      "en": "Single-mode mode field diameter"
+     },
+     "value": {
+      "zh": "1310 nm 時約 9.2 ± 0.4 µm（SMF-28 Ultra）",
+      "en": "About 9.2 ± 0.4 µm at 1310 nm (SMF-28 Ultra)"
+     },
+     "src": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "zh": "尺寸落差",
+      "en": "Size mismatch"
+     },
+     "value": {
+      "zh": "矽波導僅數百奈米，與單模光纖光場差距很大",
+      "en": "Silicon waveguides are only hundreds of nanometres, far smaller than the fiber mode"
+     },
+     "src": [
+      "b19"
+     ]
+    },
+    {
+     "label": {
+      "zh": "邊緣耦合器容差實例",
+      "en": "Edge coupler tolerance example"
+     },
+     "value": {
+      "zh": "某設計多 1 dB 損耗的對光纖對位容差大於 2 µm",
+      "en": "One design tolerates more than 2 µm of fiber offset for 1 dB excess loss"
+     },
+     "src": [
+      "b18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiber-port",
+   "view": "machine",
+   "name": {
+    "zh": "光纖接口",
+    "en": "Optical port"
+   },
+   "what": {
+    "zh": "模組前端插光纖的插座，常見雙工 LC（一發一收兩芯）或多芯 MPO。接頭讓兩端纖芯對準相接。",
+    "en": "The socket at the front of the module, commonly duplex LC (one transmit, one receive fiber) or multi-fiber MPO. The connector lines up the two fiber cores."
+   },
+   "why": {
+    "zh": "端面沾灰或刮傷會增加損耗與反射，插接前要檢查清潔。介面型式也決定機房要鋪哪一種光纖跳線。",
+    "en": "Dirt or scratches on the end face add loss and reflections, so inspect before mating. The port type also decides which patch cords the data hall needs."
+   },
+   "layer": "component",
+   "segments": [
+    "fiber-connector",
+    "fiber-cable"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "QSFP-DD 列出的光介面",
+      "en": "Optical interfaces in the QSFP-DD spec"
+     },
+     "value": {
+      "zh": "MPO-12、MPO-16、雙工 LC、SN、MDC 等",
+      "en": "MPO-12, MPO-16, duplex LC, SN, MDC and others"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "400G DR4 與 FR4 介面（Cisco）",
+      "en": "400G DR4 and FR4 ports (Cisco)"
+     },
+     "value": {
+      "zh": "DR4 用 MPO-12、500 m；FR4 用雙工 LC、2 km",
+      "en": "DR4: MPO-12, 500 m; FR4: duplex LC, 2 km"
+     },
+     "src": [
+      "b6"
+     ]
+    },
+    {
+     "label": {
+      "zh": "OM4 多模光纖尺寸",
+      "en": "OM4 multimode geometry"
+     },
+     "value": {
+      "zh": "纖芯 50 ± 2.5 µm、包層 125 µm",
+      "en": "50 ± 2.5 µm core, 125 µm cladding"
+     },
+     "src": [
+      "b8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dsp",
+   "view": "machine",
+   "name": {
+    "zh": "訊號處理晶片（DSP）",
+    "en": "Signal processor (DSP)"
+   },
+   "what": {
+    "zh": "位在電介面與光元件之間，對高速訊號做時脈回復、等化與 PAM4 處理，再送往雷射或調變器的驅動電路。",
+    "en": "Sits between the electrical connector and the optics, recovering timing, equalising and handling PAM4 before the signal reaches the laser or modulator drivers."
+   },
+   "why": {
+    "zh": "每通道 200G 的訊號在電路與光路上都會失真，需要它補償；它也是模組耗電的重要來源，攸關整機散熱。",
+    "en": "At 200G per lane, signals distort on both electrical and optical paths and need correction. It is also a major power draw, which matters for cooling."
+   },
+   "layer": "chip",
+   "segments": [
+    "driver-dsp"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "通道配置（Marvell Ara）",
+      "en": "Lane layout (Marvell Ara)"
+     },
+     "value": {
+      "zh": "電、光兩側各 8 × 200 Gbps，合計 1.6 Tbps",
+      "en": "8 × 200 Gbps on both electrical and optical sides, 1.6 Tbps total"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "製程與整合",
+      "en": "Process and integration"
+     },
+     "value": {
+      "zh": "3 nm 製程，整合雷射調變器驅動器",
+      "en": "3 nm process with integrated laser-modulator drivers"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "省電幅度（原廠宣稱）",
+      "en": "Power saving (vendor claim)"
+     },
+     "value": {
+      "zh": "1.6T 光模組功耗降低 20% 以上",
+      "en": "Reduces 1.6T module power by over 20%"
+     },
+     "src": [
+      "b12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "photodetector",
+   "view": "machine",
+   "name": {
+    "zh": "光偵測器與放大器",
+    "en": "Photodetector and amplifier"
+   },
+   "what": {
+    "zh": "接收端的光二極體把光變成微弱電流，再由轉阻放大器（TIA）轉成電壓並放大，交給後面的訊號處理。",
+    "en": "On the receive side a photodiode turns light into a tiny current, and a transimpedance amplifier (TIA) converts and boosts it into a voltage for signal processing."
+   },
+   "why": {
+    "zh": "光經過光纖與接頭已經變弱，還要分辨 PAM4 的四個準位；接收靈敏度決定鏈路還能承受多少損耗。",
+    "en": "The light is already weakened by fiber and connectors, yet four PAM4 levels must be told apart. Receiver sensitivity sets how much loss the link can bear."
+   },
+   "layer": "chip",
+   "segments": [
+    "photodiode",
+    "driver-dsp"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "400G DR4 接收靈敏度（參考值）",
+      "en": "400G DR4 receiver sensitivity (informative)"
+     },
+     "value": {
+      "zh": "每通道 OMA 上限 −4.4 dBm（發射端 SECQ 0.9 dB 時）",
+      "en": "−4.4 dBm OMA per lane maximum, for a transmitter with 0.9 dB SECQ"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "400G DR4 損傷門檻",
+      "en": "400G DR4 damage threshold"
+     },
+     "value": {
+      "zh": "平均光功率 5 dBm",
+      "en": "5 dBm average optical power"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "200G 接收端研究實例",
+      "en": "200G receiver research example"
+     },
+     "value": {
+      "zh": "矽光鍺偵測器搭配 SiGe 放大器，做到 200 Gbps PAM4 接收",
+      "en": "A silicon photonic Ge detector with a SiGe TIA received 200 Gbps PAM4"
+     },
+     "src": [
+      "b22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gold-finger",
+   "view": "machine",
+   "name": {
+    "zh": "金手指與電路板",
+    "en": "Edge connector and circuit board"
+   },
+   "what": {
+    "zh": "電路板尾端的一排金屬接點（俗稱金手指），插進主機籠座後，傳送高速差動訊號、電源與管理訊號。",
+    "en": "The row of metal pads at the back of the board. Once seated in the host cage it carries high-speed differential signals, power and management signals."
+   },
+   "why": {
+    "zh": "接點長短分成三段，插入時接地先通、再供電、最後才是訊號，降低靜電與突波損壞；接點數也限定通道數。",
+    "en": "Pads come in three lengths, so ground mates first, then power, then signals, limiting damage from static and surges. The pad count also fixes the lane count."
+   },
+   "layer": "module",
+   "segments": [
+    "transceiver"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "QSFP-DD 接點數",
+      "en": "QSFP-DD pad count"
+     },
+     "value": {
+      "zh": "上下各 38 個，共 76 個",
+      "en": "38 on top and 38 on the bottom, 76 in total"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "OSFP 接點與通道",
+      "en": "OSFP contacts and lanes"
+     },
+     "value": {
+      "zh": "60 個接點，含 8 對高速發送與 8 對高速接收差動訊號",
+      "en": "60 contacts, including 8 transmit and 8 receive differential pairs"
+     },
+     "src": [
+      "b2"
+     ]
+    },
+    {
+     "label": {
+      "zh": "接觸順序",
+      "en": "Mating order"
+     },
+     "value": {
+      "zh": "接地 → 電源 → 訊號",
+      "en": "Ground, then power, then signal"
+     },
+     "src": [
+      "b1",
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cpo-engine",
+   "view": "machine",
+   "name": {
+    "zh": "共同封裝光引擎（CPO）",
+    "en": "Co-packaged optical engine (CPO)"
+   },
+   "what": {
+    "zh": "把光引擎移到交換晶片旁、裝在同一封裝上，電訊號走很短距離就轉成光；雷射可改由外部光源模組供應。",
+    "en": "Moves the optical engine next to the switch chip in the same package, so signals turn into light after a very short electrical path. Lasers can come from an external source module."
+   },
+   "why": {
+    "zh": "縮短電通道可減少訊號損耗與功耗；相對地，光引擎不像可插拔模組能單獨抽換，對散熱與良率要求更高。",
+    "en": "A shorter electrical path cuts signal loss and power. In exchange, the engine cannot be swapped like a pluggable and demands more from cooling and yield."
+   },
+   "layer": "module",
+   "segments": [
+    "cpo"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "OIF 3.2T 模組配置",
+      "en": "OIF 3.2T module layout"
+     },
+     "value": {
+      "zh": "51.2 Tb/s 交換晶片周圍排 16 個模組",
+      "en": "16 modules around a 51.2 Tb/s switch chip"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "模組最大功耗（OIF 3.2T）",
+      "en": "Maximum module power (OIF 3.2T)"
+     },
+     "value": {
+      "zh": "內建雷射 56 W；外部雷射 48 W",
+      "en": "56 W with integrated laser; 48 W without"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "電訊號損耗（NVIDIA 宣稱）",
+      "en": "Electrical loss (NVIDIA claim)"
+     },
+     "value": {
+      "zh": "200G 通道由最高約 22 dB 降到約 4 dB",
+      "en": "For 200G channels, from up to about 22 dB down to about 4 dB"
+     },
+     "src": [
+      "b14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epi-room",
+   "view": "campus",
+   "name": {
+    "zh": "磊晶區",
+    "en": "Epitaxy bay"
+   },
+   "what": {
+    "zh": "用有機金屬化學氣相沉積（MOCVD），在磷化銦或砷化鎵基板上一層層長出薄膜，形成雷射與偵測器的主動區。",
+    "en": "Metal-organic chemical vapour deposition (MOCVD) grows thin layers on indium phosphide or gallium arsenide substrates, forming the active regions of lasers and detectors."
+   },
+   "why": {
+    "zh": "薄膜的厚度與成分，從這一步就決定波長與增益；整片晶圓是否均勻，直接影響能用的晶粒有多少。",
+    "en": "Layer thickness and composition set wavelength and gain from the start, and uniformity across the wafer decides how many dies are usable."
+   },
+   "layer": "material",
+   "segments": [
+    "epi",
+    "substrate"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "MOCVD 機台晶圓尺寸（G10-AsP）",
+      "en": "MOCVD wafer sizes (G10-AsP)"
+     },
+     "value": {
+      "zh": "支援 75、100、150、200 mm，可一次放 8 片 150 mm",
+      "en": "75, 100, 150 and 200 mm; configurable for 8 × 150 mm"
+     },
+     "src": [
+      "b17"
+     ]
+    },
+    {
+     "label": {
+      "zh": "擴產實例",
+      "en": "Capacity example"
+     },
+     "value": {
+      "zh": "2026 年 5 月公布 Lumentum 訂購多台，用於磷化銦雷射與偵測器",
+      "en": "In May 2026 Lumentum was reported ordering several for InP lasers and detectors"
+     },
+     "src": [
+      "b16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chip-fab",
+   "view": "campus",
+   "name": {
+    "zh": "光晶片製程區",
+    "en": "Photonic chip fab"
+   },
+   "what": {
+    "zh": "磊晶片經曝光、蝕刻、鍍膜與金屬電極等步驟，做出雷射、偵測器等元件，再分割成晶粒並處理端面。",
+    "en": "Epitaxial wafers go through lithography, etching, coating and metal contacts to form lasers, detectors and other devices, then are split into dies and facet-treated."
+   },
+   "why": {
+    "zh": "磷化銦晶圓向來比矽晶圓小，放大尺寸能讓每片產出更多晶粒；製程精度則影響波長與出光特性。",
+    "en": "Indium phosphide wafers have been far smaller than silicon ones, so larger wafers yield more dies each, while process precision shapes wavelength and output."
+   },
+   "layer": "chip",
+   "segments": [
+    "laser",
+    "photodiode"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "6 吋磷化銦產線",
+      "en": "6-inch InP line"
+     },
+     "value": {
+      "zh": "Coherent 於 2024 年宣布在美國 Sherman 與瑞典 Järfälla 廠建立能力",
+      "en": "Coherent announced the capability in 2024 at Sherman (US) and Järfälla (Sweden)"
+     },
+     "src": [
+      "b15"
+     ]
+    },
+    {
+     "label": {
+      "zh": "放大尺寸效益（原廠說法）",
+      "en": "Benefit of larger wafers (vendor figures)"
+     },
+     "value": {
+      "zh": "產能約 4 倍，晶粒成本降低 60% 以上",
+      "en": "About 4 times the capacity and over 60% lower die cost"
+     },
+     "src": [
+      "b15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "die-bond",
+   "view": "campus",
+   "name": {
+    "zh": "貼晶區",
+    "en": "Die bonding"
+   },
+   "what": {
+    "zh": "用高精度固晶機把雷射、偵測器、放大器等裸晶放到載板或子基板上，再以導電膠或金錫共晶固定。",
+    "en": "Precision die bonders place bare lasers, detectors and amplifiers on carriers or submounts, fixing them with adhesive or gold-tin eutectic solder."
+   },
+   "why": {
+    "zh": "晶粒的位置決定後面透鏡與光纖能否對上，也影響散熱路徑；偏移過大時，後段耦合很難補救。",
+    "en": "Die position decides whether lenses and fiber can be aligned later and shapes the heat path. Large offsets are hard to recover in later coupling steps."
+   },
+   "layer": "test",
+   "segments": [
+    "alignment"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "機台精度（MRSI-HVM）",
+      "en": "Machine accuracy (MRSI-HVM)"
+     },
+     "value": {
+      "zh": "±1.5 µm（3 個標準差）",
+      "en": "±1.5 µm at 3 sigma"
+     },
+     "src": [
+      "b21"
+     ]
+    },
+    {
+     "label": {
+      "zh": "金錫共晶接合後精度",
+      "en": "Accuracy after AuSn eutectic bonding"
+     },
+     "value": {
+      "zh": "±3 µm（該廠客戶產線資料）",
+      "en": "±3 µm, from the maker's customer production data"
+     },
+     "src": [
+      "b21"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wire-bond",
+   "view": "campus",
+   "name": {
+    "zh": "打線區",
+    "en": "Wire bonding"
+   },
+   "what": {
+    "zh": "用很細的金屬線把裸晶上的接墊與電路板或其他晶片連起來，例如偵測器接到轉阻放大器。",
+    "en": "Very fine metal wires connect pads on bare dies to the board or to other chips, for example from a photodiode to its transimpedance amplifier."
+   },
+   "why": {
+    "zh": "金屬線帶有寄生電感，線越長越限制高頻頻寬；高速模組因此要求打線短且一致，或改用覆晶接合。",
+    "en": "Bond wires add parasitic inductance that limits bandwidth as they lengthen, so fast modules need short, consistent bonds or use flip-chip instead."
+   },
+   "layer": "module",
+   "segments": [
+    "transceiver"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "打線對頻寬的影響（研究實例）",
+      "en": "Effect of bond wires (research example)"
+     },
+     "value": {
+      "zh": "放大器本身 62 GHz；計入偵測器與打線（200 pH）模型後為 50 GHz",
+      "en": "The TIA alone reaches 62 GHz; adding the photodiode and 200 pH bond-wire model gives 50 GHz"
+     },
+     "src": [
+      "b22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alignment-line",
+   "view": "campus",
+   "name": {
+    "zh": "主動對準耦合線",
+    "en": "Active alignment line"
+   },
+   "what": {
+    "zh": "讓元件通電發光或接收，機台一邊微調透鏡或光纖、一邊量功率，找到最佳位置後點膠固化或焊接固定。",
+    "en": "With the device powered, the machine nudges the lens or fiber while measuring power, then fixes it at the best position with cured adhesive, soldering or welding."
+   },
+   "why": {
+    "zh": "耦合容差只有微米等級，單靠零件公差通常不夠；這一站耗時且精密，是量產良率與效率的關鍵。",
+    "en": "Coupling tolerances are only micrometres, which part tolerances alone rarely meet. The step is slow and delicate, and central to yield and throughput."
+   },
+   "layer": "test",
+   "segments": [
+    "alignment"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "對準精度等級",
+      "en": "Alignment precision"
+     },
+     "value": {
+      "zh": "多軸、次微米級的主動或被動對準",
+      "en": "Multi-axis, sub-micron passive or active alignment"
+     },
+     "src": [
+      "b20"
+     ]
+    },
+    {
+     "label": {
+      "zh": "固定方式",
+      "en": "Fixing methods"
+     },
+     "value": {
+      "zh": "紫外線膠、熱固化或雷射焊接等",
+      "en": "UV epoxy, thermal or laser soldering, or laser welding"
+     },
+     "src": [
+      "b20"
+     ]
+    },
+    {
+     "label": {
+      "zh": "耦合容差實例",
+      "en": "Coupling tolerance example"
+     },
+     "value": {
+      "zh": "某邊緣耦合器多 1 dB 損耗的容差：水平 2.5 µm、垂直 2 µm",
+      "en": "One edge coupler: 2.5 µm horizontal and 2 µm vertical for 1 dB excess loss"
+     },
+     "src": [
+      "b18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "burn-in",
+   "view": "campus",
+   "name": {
+    "zh": "老化測試區",
+    "en": "Burn-in area"
+   },
+   "what": {
+    "zh": "讓雷射或模組在高溫下通電一段時間，使帶有潛在缺陷的元件提早劣化，再量測並挑出來。",
+    "en": "Lasers or modules run powered at high temperature for a set time so that parts with hidden defects degrade early and can be measured and removed."
+   },
+   "why": {
+    "zh": "先在廠內淘汰早期失效品，可以降低出貨後在機房故障的機會；條件要夠嚴，又不能傷到良品。",
+    "en": "Removing early failures at the factory lowers the chance of faults in the field. Conditions must be harsh enough to screen without harming good parts."
+   },
+   "layer": "test",
+   "segments": [
+    "optical-test"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "篩選條件實例（NASA 高功率雷射陣列指引）",
+      "en": "Screening example (NASA high-power laser array guideline)"
+     },
+     "value": {
+      "zh": "70°C 或最高工作溫度下 96 小時",
+      "en": "96 hours at 70°C or maximum operating temperature"
+     },
+     "src": [
+      "b24"
+     ]
+    },
+    {
+     "label": {
+      "zh": "可靠度驗證實例（非量產篩選）",
+      "en": "Qualification example (not production screening)"
+     },
+     "value": {
+      "zh": "某 25G SFP28 模組依 GR-468 做 85°C、3.3 V 加速老化逾 2000 小時",
+      "en": "A 25G SFP28 module report: GR-468 accelerated aging at 85°C, 3.3 V for over 2000 hours"
+     },
+     "src": [
+      "b23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "optical-test",
+   "view": "campus",
+   "name": {
+    "zh": "光電測試區",
+    "en": "Optoelectronic test"
+   },
+   "what": {
+    "zh": "用取樣示波器、誤碼測試儀與光功率計等儀器，量眼圖、TDECQ、發射功率、波長與接收靈敏度。",
+    "en": "Sampling oscilloscopes, bit error testers and power meters measure eye diagrams, TDECQ, launch power, wavelength and receiver sensitivity."
+   },
+   "why": {
+    "zh": "PAM4 四個準位間距小，只看平均功率不夠；逐顆對照標準量測，才能讓不同廠商的兩端順利互通。",
+    "en": "PAM4 levels sit close together, so average power is not enough. Checking each unit against the standard helps different vendors' ends interoperate."
+   },
+   "layer": "test",
+   "segments": [
+    "optical-test"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "發射端品質主要指標",
+      "en": "Main transmitter metric"
+     },
+     "value": {
+      "zh": "TDECQ（PAM4 發射端色散與眼圖閉合量）",
+      "en": "TDECQ, transmitter dispersion eye closure for PAM4"
+     },
+     "src": [
+      "b25"
+     ]
+    },
+    {
+     "label": {
+      "zh": "400G DR4 受壓接收靈敏度",
+      "en": "400G DR4 stressed receiver sensitivity"
+     },
+     "value": {
+      "zh": "OMA 上限 −1.9 dBm（位元錯誤率 2.4×10⁻⁴）",
+      "en": "−1.9 dBm OMA maximum at a bit error ratio of 2.4×10⁻⁴"
+     },
+     "src": [
+      "b4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shipping",
+   "view": "campus",
+   "name": {
+    "zh": "包裝出貨",
+    "en": "Packing and shipping"
+   },
+   "what": {
+    "zh": "通過測試的模組寫入識別與校正資料、貼上標籤，光口塞上防塵塞，放進防靜電包裝後出貨。",
+    "en": "Modules that pass get identification and calibration data, labels and dust plugs, then go into anti-static packaging for shipment."
+   },
+   "why": {
+    "zh": "光纖端面沾一點灰就可能讓鏈路不穩，電子元件也怕靜電；標示要能對上雷射安全等級與批號追溯。",
+    "en": "A speck of dust on a fiber face can destabilise a link, and electronics fear static. Labels must match the laser safety class and allow lot tracing."
+   },
+   "layer": "module",
+   "segments": [
+    "transceiver"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "雷射安全等級（400G DR4 實例）",
+      "en": "Laser safety class (400G DR4 example)"
+     },
+     "value": {
+      "zh": "Class 1 雷射產品",
+      "en": "Class 1 laser product"
+     },
+     "src": [
+      "b4"
+     ]
+    },
+    {
+     "label": {
+      "zh": "端面檢查標準",
+      "en": "End-face inspection standard"
+     },
+     "value": {
+      "zh": "IEC 61300-3-35:2022 以纖芯與包層兩區判定合格與否",
+      "en": "IEC 61300-3-35:2022 applies pass/fail to the core and cladding zones"
+     },
+     "src": [
+      "b26"
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "gold-finger",
+   "text": {
+    "zh": "從插槽這一端出發。交換器送來的高速電訊號，經由金手指進入模組，通道數在這裡就定好了。",
+    "en": "Start at the back. High-speed electrical signals from the switch enter through the edge connector, where the lane count is set."
+   }
+  },
+  {
+   "part": "dsp",
+   "text": {
+    "zh": "訊號先到 DSP 整理時脈、補償失真，切成 PAM4 的四個準位，準備交給光的那一側。",
+    "en": "The DSP first cleans up timing, corrects distortion and shapes the four PAM4 levels before handing over to the optics."
+   }
+  },
+  {
+   "part": "laser",
+   "text": {
+    "zh": "雷射提供穩定的光。它像一盞不能忽明忽暗的燈，波長和功率都要守在規格內。",
+    "en": "The laser supplies steady light, with wavelength and power held inside the specification."
+   }
+  },
+  {
+   "part": "modulator",
+   "text": {
+    "zh": "調變器把電訊號刻到光上。矽光做法把波導和調變器做在矽晶片上，雷射常另外配置。",
+    "en": "The modulator imprints the signal onto the light. Silicon photonics puts waveguides and modulators on silicon, often with a separate laser."
+   }
+  },
+  {
+   "part": "lens-coupling",
+   "text": {
+    "zh": "把光送進髮絲般的光纖並不容易：纖芯很小，差幾微米就會漏掉不少光。",
+    "en": "Getting light into a hair-thin fiber is not easy: the core is tiny, and a few micrometres of offset loses light."
+   }
+  },
+  {
+   "part": "photodetector",
+   "text": {
+    "zh": "反方向進來的光，由光偵測器變成電流，再由放大器放大。旁邊的 CPO 模型則示範另一種配置：把光引擎搬到交換晶片旁。",
+    "en": "Incoming light becomes current in the photodetector and is amplified. The CPO model alongside shows another layout, with the optics beside the switch chip."
+   }
+  },
+  {
+   "part": "epi-room",
+   "text": {
+    "zh": "走進園區。光晶片從磊晶開始，在基板上長出一層層薄膜，波長在這裡就打下基礎。",
+    "en": "Into the campus. Photonic chips begin with epitaxy, growing layer upon layer that sets the wavelength."
+   }
+  },
+  {
+   "part": "alignment-line",
+   "text": {
+    "zh": "晶粒貼合、打線之後，機台通電量光，一點一點把透鏡和光纖調到最佳位置再固定。",
+    "en": "After die and wire bonding, machines power the part, adjust lens and fiber step by step while measuring light, then fix them."
+   }
+  },
+  {
+   "part": "optical-test",
+   "text": {
+    "zh": "最後逐顆量眼圖、功率與靈敏度；通過的模組才會包裝出貨，裝進資料中心與電信機房。",
+    "en": "Finally each unit's eye diagram, power and sensitivity are checked before it ships to data centres and telecom sites."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "PAM4 調變中，一個符號可以攜帶幾個位元？",
+    "en": "How many bits does one PAM4 symbol carry?"
+   },
+   "options": [
+    {
+     "zh": "1 個位元",
+     "en": "1 bit"
+    },
+    {
+     "zh": "2 個位元",
+     "en": "2 bits"
+    },
+    {
+     "zh": "4 個位元",
+     "en": "4 bits"
+    },
+    {
+     "zh": "8 個位元",
+     "en": "8 bits"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "PAM4 用四個振幅準位，每個符號代表 2 個位元。",
+    "en": "PAM4 uses four amplitude levels, so each symbol represents 2 bits."
+   }
+  },
+  {
+   "q": {
+    "zh": "模組插入籠座時，金手指上哪一種接點最先接通？",
+    "en": "Which pads mate first when a module is inserted?"
+   },
+   "options": [
+    {
+     "zh": "高速訊號接點",
+     "en": "High-speed signal pads"
+    },
+    {
+     "zh": "低速控制接點",
+     "en": "Low-speed control pads"
+    },
+    {
+     "zh": "電源供應接點",
+     "en": "Power supply pads"
+    },
+    {
+     "zh": "接地參考接點",
+     "en": "Ground reference pads"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "接地墊最長，先接地、再供電、最後接訊號。",
+    "en": "Ground pads are longest: ground first, then power, then signals."
+   }
+  },
+  {
+   "q": {
+    "zh": "在 G.652.D 單模光纖中，下列哪個波長的衰減最低？",
+    "en": "Which wavelength has the lowest loss in G.652.D fiber?"
+   },
+   "options": [
+    {
+     "zh": "1550 nm",
+     "en": "1550 nm"
+    },
+    {
+     "zh": "1310 nm",
+     "en": "1310 nm"
+    },
+    {
+     "zh": "850 nm",
+     "en": "850 nm"
+    },
+    {
+     "zh": "650 nm",
+     "en": "650 nm"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "1550 nm 附近衰減最低，所以長距離傳輸常用這個波段。",
+    "en": "Loss is lowest near 1550 nm, which is why long-haul links use it."
+   }
+  },
+  {
+   "q": {
+    "zh": "矽光模組或 CPO 的雷射為什麼常另外配置？",
+    "en": "Why is the laser often separate in silicon photonics and CPO?"
+   },
+   "options": [
+    {
+     "zh": "矽波導無法讓光線通過",
+     "en": "Silicon waveguides block all light"
+    },
+    {
+     "zh": "矽晶片無法通入電流",
+     "en": "Silicon cannot carry current"
+    },
+    {
+     "zh": "雷射需用非矽材料製作",
+     "en": "Lasers need non-silicon materials"
+    },
+    {
+     "zh": "法規禁止兩者放一起",
+     "en": "Rules forbid combining them"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "矽不適合當發光材料，雷射多用磷化銦等化合物半導體。",
+    "en": "Silicon is a poor light emitter; lasers use compounds such as indium phosphide."
+   }
+  },
+  {
+   "q": {
+    "zh": "轉阻放大器（TIA）在接收端做什麼？",
+    "en": "What does a transimpedance amplifier do in the receiver?"
+   },
+   "options": [
+    {
+     "zh": "把電壓訊號轉成雷射光",
+     "en": "Turns voltage into laser light"
+    },
+    {
+     "zh": "把微弱電流轉成電壓放大",
+     "en": "Turns weak current into voltage"
+    },
+    {
+     "zh": "把多個波長的光合併進光纖",
+     "en": "Combines wavelengths into a fiber"
+    },
+    {
+     "zh": "把光纖端面的灰塵清除",
+     "en": "Cleans the fiber end face"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "光偵測器輸出的是很小的電流，TIA 把它轉成較大的電壓訊號。",
+    "en": "The photodiode outputs a small current, which the TIA turns into a larger voltage signal."
+   }
+  },
+  {
+   "q": {
+    "zh": "「主動對準」指的是什麼？",
+    "en": "What does active alignment mean?"
+   },
+   "options": [
+    {
+     "zh": "通電量光功率並同時調整位置",
+     "en": "Adjusting while measuring live light"
+    },
+    {
+     "zh": "只依圖面座標放置後直接固定",
+     "en": "Placing by drawing coordinates only"
+    },
+    {
+     "zh": "出貨後由使用者自行旋轉做調整",
+     "en": "Users rotate the part after delivery"
+    },
+    {
+     "zh": "用顯微鏡目視對齊外殼邊緣",
+     "en": "Matching housing edges by eye"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "元件通電、一邊量光一邊移動，找到功率最大處再固定。",
+    "en": "The device is powered and moved while light is measured, then fixed at peak power."
+   }
+  },
+  {
+   "q": {
+    "zh": "CPO 與可插拔模組相比，最主要的改變是什麼？",
+    "en": "What is the main change in CPO compared with pluggables?"
+   },
+   "options": [
+    {
+     "zh": "改用銅纜取代光纖做傳輸",
+     "en": "Copper replaces the optical fiber link"
+    },
+    {
+     "zh": "模組改裝在機櫃最下方",
+     "en": "Modules move to the rack bottom"
+    },
+    {
+     "zh": "取消交換晶片直接連線",
+     "en": "The switch chip is removed"
+    },
+    {
+     "zh": "光引擎移到交換晶片旁",
+     "en": "Optics move beside the switch chip"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "光引擎與交換晶片同封裝，電訊號路徑大幅縮短。",
+    "en": "Sharing a package with the switch chip greatly shortens the electrical path."
+   }
+  },
+  {
+   "q": {
+    "zh": "微環調變器的主要弱點是什麼？",
+    "en": "What is the main weakness of a microring modulator?"
+   },
+   "options": [
+    {
+     "zh": "體積遠大於其他調變器",
+     "en": "It is far larger than others"
+    },
+    {
+     "zh": "只能使用 850 nm 的光源",
+     "en": "It only works with 850 nm light"
+    },
+    {
+     "zh": "對溫度變化相當敏感",
+     "en": "It is sensitive to temperature"
+    },
+    {
+     "zh": "無法做在矽晶片上面",
+     "en": "It cannot be made on silicon"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "共振波長會隨溫度漂移，需要加熱電路控制。",
+    "en": "Its resonance drifts with temperature, so heater control is needed."
+   }
+  },
+  {
+   "q": {
+    "zh": "發射 −1 dBm、全鏈路損耗 2.5 dB、靈敏度 −4.4 dBm，餘裕是多少？",
+    "en": "Launch −1 dBm, total loss 2.5 dB, sensitivity −4.4 dBm: what is the margin?"
+   },
+   "options": [
+    {
+     "zh": "0.9 dB",
+     "en": "0.9 dB"
+    },
+    {
+     "zh": "1.9 dB",
+     "en": "1.9 dB"
+    },
+    {
+     "zh": "3.4 dB",
+     "en": "3.4 dB"
+    },
+    {
+     "zh": "5.4 dB",
+     "en": "5.4 dB"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "接收功率為 −1 − 2.5 = −3.5 dBm，比靈敏度高 0.9 dB。",
+    "en": "Received power is −1 − 2.5 = −3.5 dBm, 0.9 dB above sensitivity."
+   }
+  },
+  {
+   "q": {
+    "zh": "依 IEC 61300-3-35:2022，光纖端面哪些區域仍做合格判定？",
+    "en": "Under IEC 61300-3-35:2022, which end-face zones are pass/fail?"
+   },
+   "options": [
+    {
+     "zh": "黏著膠區與接觸區",
+     "en": "Adhesive and contact zones"
+    },
+    {
+     "zh": "纖芯區與包層區",
+     "en": "Core and cladding zones"
+    },
+    {
+     "zh": "接頭外殼與卡榫",
+     "en": "Housing and latch"
+    },
+    {
+     "zh": "線纜外皮與標籤",
+     "en": "Jacket and label"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "2022 版把膠區與接觸區移出合格判定，保留纖芯與包層。",
+    "en": "The 2022 edition dropped the adhesive and contact zones, keeping core and cladding."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "光收發模組",
+    "en": "Optical transceiver"
+   },
+   "def": {
+    "zh": "插在交換器或伺服器上，把電訊號與光訊號互相轉換的元件。",
+    "en": "A unit plugged into switches or servers that converts between electrical and optical signals."
+   }
+  },
+  {
+   "term": {
+    "zh": "可插拔模組",
+    "en": "Pluggable module"
+   },
+   "def": {
+    "zh": "不必拆機就能插入或抽換的模組，例如 QSFP-DD、OSFP。",
+    "en": "A module that can be inserted or replaced without opening the system, such as QSFP-DD or OSFP."
+   }
+  },
+  {
+   "term": {
+    "zh": "QSFP-DD",
+    "en": "QSFP-DD"
+   },
+   "def": {
+    "zh": "雙密度四通道小型可插拔規格，電介面為 8 通道。",
+    "en": "Quad Small Form-factor Pluggable Double Density, with an 8-lane electrical interface."
+   }
+  },
+  {
+   "term": {
+    "zh": "OSFP",
+    "en": "OSFP"
+   },
+   "def": {
+    "zh": "八通道小型可插拔規格，外型略大，可帶整合散熱器。",
+    "en": "Octal Small Form Factor Pluggable, slightly larger and able to carry an integrated heat sink."
+   }
+  },
+  {
+   "term": {
+    "zh": "通道",
+    "en": "Lane"
+   },
+   "def": {
+    "zh": "一條獨立的高速訊號路徑；400G DR4 由 4 條 100G 光通道組成。",
+    "en": "One independent high-speed path; 400G DR4 uses four 100G optical lanes."
+   }
+  },
+  {
+   "term": {
+    "zh": "PAM4",
+    "en": "PAM4"
+   },
+   "def": {
+    "zh": "用四個振幅準位傳資料，每個符號帶 2 個位元。",
+    "en": "Signalling with four amplitude levels, carrying 2 bits per symbol."
+   }
+  },
+  {
+   "term": {
+    "zh": "DSP",
+    "en": "DSP"
+   },
+   "def": {
+    "zh": "數位訊號處理晶片，負責時脈回復與失真補償。",
+    "en": "A digital signal processor that recovers timing and compensates distortion."
+   }
+  },
+  {
+   "term": {
+    "zh": "TIA",
+    "en": "TIA"
+   },
+   "def": {
+    "zh": "轉阻放大器，把光偵測器的電流轉成電壓。",
+    "en": "Transimpedance amplifier, turning photodiode current into voltage."
+   }
+  },
+  {
+   "term": {
+    "zh": "VCSEL",
+    "en": "VCSEL"
+   },
+   "def": {
+    "zh": "垂直腔面射型雷射，光從晶片表面射出，常用於短距多模。",
+    "en": "Vertical-cavity surface-emitting laser, emitting from the chip surface and common in short multimode links."
+   }
+  },
+  {
+   "term": {
+    "zh": "EML",
+    "en": "EML"
+   },
+   "def": {
+    "zh": "電吸收調變雷射，雷射與調變器整合在同一晶片。",
+    "en": "Electro-absorption modulated laser, with laser and modulator on one chip."
+   }
+  },
+  {
+   "term": {
+    "zh": "矽光子",
+    "en": "Silicon photonics"
+   },
+   "def": {
+    "zh": "用半導體製程在矽晶片上做波導、調變器等光路元件。",
+    "en": "Building waveguides, modulators and other optics on silicon with chip processes."
+   }
+  },
+  {
+   "term": {
+    "zh": "CPO",
+    "en": "Co-packaged optics"
+   },
+   "def": {
+    "zh": "共同封裝光學，把光引擎和交換晶片放在同一封裝。",
+    "en": "Placing optical engines in the same package as the switch chip."
+   }
+  },
+  {
+   "term": {
+    "zh": "磷化銦（InP）",
+    "en": "Indium phosphide (InP)"
+   },
+   "def": {
+    "zh": "能有效發光與偵測通訊波段光的化合物半導體。",
+    "en": "A compound semiconductor that emits and detects light at telecom wavelengths efficiently."
+   }
+  },
+  {
+   "term": {
+    "zh": "磊晶",
+    "en": "Epitaxy"
+   },
+   "def": {
+    "zh": "在單晶基板上依原子排列一層層長出新薄膜。",
+    "en": "Growing new crystalline layers that follow the atomic order of a substrate."
+   }
+  },
+  {
+   "term": {
+    "zh": "單模光纖",
+    "en": "Single-mode fiber"
+   },
+   "def": {
+    "zh": "纖芯很細、只傳一種模態的光纖，適合較長距離。",
+    "en": "Fiber with a very small core carrying one mode, suited to longer distances."
+   }
+  },
+  {
+   "term": {
+    "zh": "多模光纖",
+    "en": "Multimode fiber"
+   },
+   "def": {
+    "zh": "纖芯較粗、可傳多種模態，OM4 是常見等級，用於短距。",
+    "en": "Fiber with a larger core carrying many modes; OM4 is a common grade for short links."
+   }
+  },
+  {
+   "term": {
+    "zh": "dB 與 dBm",
+    "en": "dB and dBm"
+   },
+   "def": {
+    "zh": "dB 表示比值或損耗；dBm 是以 1 毫瓦為基準的功率。",
+    "en": "dB expresses a ratio or loss; dBm is power referenced to 1 milliwatt."
+   }
+  },
+  {
+   "term": {
+    "zh": "插入損耗",
+    "en": "Insertion loss"
+   },
+   "def": {
+    "zh": "光通過接頭、熔接點或元件後減少的量，以 dB 表示。",
+    "en": "Light lost passing through a connector, splice or component, in dB."
+   }
+  },
+  {
+   "term": {
+    "zh": "熔接",
+    "en": "Fusion splice"
+   },
+   "def": {
+    "zh": "用電弧把兩段光纖端部熔合成一體的接法。",
+    "en": "Joining two fibers by melting their ends together with an electric arc."
+   }
+  },
+  {
+   "term": {
+    "zh": "鏈路預算",
+    "en": "Link budget"
+   },
+   "def": {
+    "zh": "發射功率扣掉各段損耗後，與接收靈敏度相比的計算。",
+    "en": "Launch power minus all losses, compared with receiver sensitivity."
+   }
+  },
+  {
+   "term": {
+    "zh": "接收靈敏度",
+    "en": "Receiver sensitivity"
+   },
+   "def": {
+    "zh": "接收端能正確判讀所需的最低光功率。",
+    "en": "The lowest optical power the receiver needs to read data correctly."
+   }
+  },
+  {
+   "term": {
+    "zh": "OMA",
+    "en": "OMA"
+   },
+   "def": {
+    "zh": "光調變振幅，代表最高與最低準位的功率差。",
+    "en": "Optical modulation amplitude, the power difference between the top and bottom levels."
+   }
+  },
+  {
+   "term": {
+    "zh": "TDECQ",
+    "en": "TDECQ"
+   },
+   "def": {
+    "zh": "評估 PAM4 發射訊號眼圖閉合程度的指標，單位 dB，越小越好。",
+    "en": "A measure in dB of eye closure for a PAM4 transmitter; lower is better."
+   }
+  },
+  {
+   "term": {
+    "zh": "MPO 接頭",
+    "en": "MPO connector"
+   },
+   "def": {
+    "zh": "一個插頭內含多芯光纖的接頭，用於並行傳輸。",
+    "en": "A connector holding many fibers in one ferrule, used for parallel optics."
+   }
+  }
+ ],
+ "lab": {
+  "note": {
+   "zh": "接收功率（dBm）＝ 發射功率 − 衰減係數 × 長度 − 接頭損耗 × 個數 − 熔接損耗 × 個數。餘裕 ＝ 接收功率 − 接收靈敏度；發射功率與靈敏度要用同一種量（本表範例皆為 OMA）。",
+   "en": "Received power (dBm) = launch power − fiber loss × length − connector loss × count − splice loss × count. Margin = received power − sensitivity. Use the same quantity for both (the presets use OMA)."
+  },
+  "fiber": [
+   {
+    "wavelength": 850,
+    "fiber": "OM4",
+    "dbPerKm": 2.3,
+    "basis": {
+     "zh": "Corning ClearCurve OM4 光纖最大值",
+     "en": "Corning ClearCurve OM4 fiber maximum"
+    },
+    "src": [
+     "b8"
+    ]
+   },
+   {
+    "wavelength": 1310,
+    "fiber": "G.652.D",
+    "dbPerKm": 0.32,
+    "cableMaxDbPerKm": 0.4,
+    "basis": {
+     "zh": "dbPerKm 為 SMF-28 Ultra 裸纖最大值；cableMaxDbPerKm 為 ITU-T G.652.D 成纜上限",
+     "en": "dbPerKm: SMF-28 Ultra fiber maximum; cableMaxDbPerKm: ITU-T G.652.D cabled limit"
+    },
+    "src": [
+     "b7",
+     "b9"
+    ]
+   },
+   {
+    "wavelength": 1550,
+    "fiber": "G.652.D",
+    "dbPerKm": 0.18,
+    "cableMaxDbPerKm": 0.3,
+    "basis": {
+     "zh": "dbPerKm 為 SMF-28 Ultra 裸纖最大值；cableMaxDbPerKm 為 G.652.D 在 1530–1565 nm 的成纜上限",
+     "en": "dbPerKm: SMF-28 Ultra fiber maximum; cableMaxDbPerKm: G.652.D cabled limit at 1530–1565 nm"
+    },
+    "src": [
+     "b7",
+     "b9"
+    ]
+   }
+  ],
+  "connector": {
+   "typicalDb": 0.3,
+   "smFactoryRangeDb": [
+    0.1,
+    0.2
+   ],
+   "maxDb": 0.75,
+   "basis": {
+    "zh": "每一對插接的接頭；0.3 dB 為常用估算值，0.1–0.2 dB 為工廠製作的單模接頭，0.75 dB 為 TIA-568 上限",
+    "en": "Per mated pair: 0.3 dB is the usual estimate, 0.1–0.2 dB for factory-made single-mode, 0.75 dB is the TIA-568 limit"
+   },
+   "src": [
+    "b10",
+    "b11"
+   ]
+  },
+  "splice": {
+   "smFusionTypicalDb": 0.05,
+   "smFusionDesignDb": 0.15,
+   "mmTypicalDb": 0.3,
+   "maxDb": 0.3,
+   "basis": {
+    "zh": "每個熔接或接續點；單模熔接通常低於 0.05 dB，估算常取 0.15 dB；多模接續平均約 0.3 dB；TIA-568 上限 0.3 dB",
+    "en": "Per splice: single-mode fusion is typically under 0.05 dB, 0.15 dB for budgeting; multimode about 0.3 dB; TIA-568 limit 0.3 dB"
+   },
+   "src": [
+    "b10",
+    "b11"
+   ]
+  },
+  "presets": [
+   {
+    "id": "400g-dr4",
+    "name": {
+     "zh": "400G DR4（1310 nm 單模，500 m）",
+     "en": "400G DR4 (1310 nm single-mode, 500 m)"
+    },
+    "wavelength": 1310,
+    "fiber": "G.652.D",
+    "reachM": 500,
+    "txOmaMinDbm": -0.8,
+    "txOmaMaxDbm": 4.2,
+    "rxSensitivityOmaDbm": -4.4,
+    "rxStressedSensitivityOmaDbm": -1.9,
+    "maxInsertionLossDb": 3,
+    "src": [
+     "b4",
+     "b6"
+    ]
+   },
+   {
+    "id": "800g-sr8",
+    "name": {
+     "zh": "800G SR8／2×SR4（850 nm OM4，50 m）",
+     "en": "800G SR8 / 2×SR4 (850 nm OM4, 50 m)"
+    },
+    "wavelength": 850,
+    "fiber": "OM4",
+    "reachM": 50,
+    "txOmaMinDbm": -2.1,
+    "txOmaMaxDbm": 3.5,
+    "rxSensitivityOmaDbm": -4.6,
+    "rxStressedSensitivityOmaDbm": -2.0,
+    "src": [
+     "b5"
+    ]
+   }
+  ]
+ },
+ "sources": {
+  "b1": {
+   "title": "QSFP-DD/QSFP-DD800/QSFP-DD1600 Hardware Specification, Rev 7.1",
+   "publisher": "QSFP-DD MSA",
+   "url": "http://www.qsfp-dd.com/wp-content/uploads/2024/07/QSFP-DD-Hardware-Rev7.1.pdf",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "Specification for OSFP Octal Small Form Factor Pluggable Modules, Rev 5.22",
+   "publisher": "OSFP MSA",
+   "url": "https://osfpmsa.org/assets/pdf/OSFP_Module_Specification_Rev5_22.pdf",
+   "checked": "2026-12-27"
+  },
+  "b3": {
+   "title": "Implementation Agreement for a 3.2Tb/s Co-Packaged (CPO) Module",
+   "publisher": "OIF",
+   "url": "https://www.oiforum.com/wp-content/uploads/OIF-Co-Packaging-3.2T-Module-01.0.pdf",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "MMS1V00-WM 400GbE QSFP-DD DR4 Transceiver Specifications",
+   "publisher": "NVIDIA",
+   "url": "https://networking-docs.nvidia.com/MMS1V00WM10/Specifications",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "MMA4Z00-NS 800Gb/s Twin-port OSFP 2xSR4 Specifications",
+   "publisher": "NVIDIA",
+   "url": "https://networking-docs.nvidia.com/800gmma4z00ns/specifications",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "Cisco 400G QSFP Transceiver Modules Data Sheet",
+   "publisher": "Cisco",
+   "url": "https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/400g-qsfp-transceiver-modules-ds.html",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "Corning SMF-28 Ultra Optical Fiber Product Information (PI1424)",
+   "publisher": "Corning",
+   "url": "https://www.corning.com/media/worldwide/coc/documents/Fiber/product-information-sheets/PI-1424-AEN.pdf",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "Corning ClearCurve OM2, OM3, and OM4 Optical Fibers (PI1468)",
+   "publisher": "Corning",
+   "url": "https://www.corning.com/media/worldwide/coc/documents/Fiber/product-information-sheets/PI-1468-AEN.pdf",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "Recommendation G.652 (08/2024): Characteristics of a single-mode optical fibre and cable",
+   "publisher": "ITU-T",
+   "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-G.652-202408-I!!PDF-E&type=items",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "Calculating Fiber Optic Loss Budgets",
+   "publisher": "The Fiber Optic Association",
+   "url": "https://www.thefoa.org/tech/lossbudg.htm",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "Guidelines On What Loss To Expect When Testing Fiber Optic Cables",
+   "publisher": "The Fiber Optic Association",
+   "url": "https://www.thefoa.org/tech/loss-est.htm",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "Marvell Unveils Industry's First 3nm 1.6 Tbps PAM4 Interconnect Platform",
+   "publisher": "Marvell",
+   "url": "https://investor.marvell.com/_assets/_88edfb3f52300551f17c1e541972f365/marvell/news/2024-12-03_Marvell_Unveils_Industry_s_First_3nm_1_6_Tbps_120.pdf",
+   "checked": "2026-12-27"
+  },
+  "b13": {
+   "title": "Nvidia Unveils Game-Changing Optical Network Switch",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/co-packaged-optics",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "Scaling AI Factories with Co-Packaged Optics for Better Power Efficiency",
+   "publisher": "NVIDIA Technical Blog",
+   "url": "https://developer.nvidia.com/blog/scaling-ai-factories-with-co-packaged-optics-for-better-power-efficiency/",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "6\" InP capability bringing unprecedented scale to Photonics",
+   "publisher": "Coherent",
+   "url": "https://www.coherent.com/blog/indium-phosphide-wafer-fab.html",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "Lumentum orders multiple Aixtron G10-AsP MOCVD systems",
+   "publisher": "Semiconductor Today",
+   "url": "https://www.semiconductor-today.com/news_items/2026/may/aixtron-200526.shtml",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "AIX G10-AsP product brochure",
+   "publisher": "AIXTRON",
+   "url": "https://aixtron.com/products/verbindungshalbleiter/g10-asp/pdfs/044-22003-AIX-Broschure-G10AsP-LY6.pdf",
+   "checked": "2026-12-27"
+  },
+  "b18": {
+   "title": "Edge Couplers in Silicon Photonic Integrated Circuits: A Review",
+   "publisher": "Applied Sciences (MDPI)",
+   "url": "https://www.mdpi.com/2076-3417/10/4/1538",
+   "checked": "2026-12-27"
+  },
+  "b19": {
+   "title": "Grating Couplers on Silicon Photonics: Design Principles, Emerging Trends and Practical Issues",
+   "publisher": "Micromachines (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7407772/",
+   "checked": "2026-12-27"
+  },
+  "b20": {
+   "title": "Photonics assembly and testing – From Lab to Fab",
+   "publisher": "ficonTEC",
+   "url": "https://www.ficontec.com/",
+   "checked": "2026-12-27"
+  },
+  "b21": {
+   "title": "Flexible die bonding solution targets modern photonics manufacturing",
+   "publisher": "Laser Focus World",
+   "url": "https://www.laserfocusworld.com/lasers-sources/article/14177411/flexible-die-bonding-solution-targets-modern-photonics-manufacturing",
+   "checked": "2026-12-27"
+  },
+  "b22": {
+   "title": "A 100 GBd PAM-4 Optical Receiver using a SiGe BiCMOS Traveling-Wave EIC and a Silicon Photonic Ge Photodetector (ECOC 2023)",
+   "publisher": "Ghent University – imec (Zenodo)",
+   "url": "https://zenodo.org/records/10459440/files/J.%20Declercq%20et%20al.,%20ECOC2023.pdf",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "SFP28 25G BX40-I Reliability Test Report",
+   "publisher": "FS",
+   "url": "https://img-en.fs.com/file/report/sfp28-25g-bx40-i-reliability-test-report.pdf",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "High Power Laser Diode Array Qualification and Guidelines for Space Flight Environments",
+   "publisher": "NASA NEPP",
+   "url": "https://nepp.nasa.gov/docuploads/B19AD2D1-FA12-4FD1-B11F2596C29F9475/HighPowerLDGuidelines20061.pdf",
+   "checked": "2026-12-27"
+  },
+  "b25": {
+   "title": "800G Optical Transceiver Test",
+   "publisher": "Keysight",
+   "url": "https://www.keysight.com/nl/en/assets/3121-1474/demos/800G-Optical-Transceiver-Test.html",
+   "checked": "2026-12-27"
+  },
+  "b26": {
+   "title": "Easier Fiber End Face Inspections: Changes to IEC 61300-3-35",
+   "publisher": "Fluke Networks",
+   "url": "https://www.flukenetworks.com/blog/cabling-chronicles/easier-fiber-end-face-inspection",
+   "checked": "2026-12-27"
+  }
+ }
+}

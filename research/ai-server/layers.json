@@ -1,0 +1,1856 @@
+{
+ "title": {
+  "zh": "AI 伺服器館",
+  "en": "AI Server Pavilion"
+ },
+ "tagline": {
+  "zh": "一座機櫃裡的運算、供電與散熱",
+  "en": "Compute, power and cooling inside one rack"
+ },
+ "intro": {
+  "zh": "訓練與使用大型 AI 模型，需要把許多加速器緊密連在一起。一台 AI 伺服器牽涉晶片、記憶體、電路板、電源、散熱、組裝，最後放進資料中心運轉。臺灣有不少公司投入電路板、電源、散熱、機構件與系統組裝。本館分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Training and running large AI models means wiring many accelerators tightly together. An AI server involves chips, memory, circuit boards, power, cooling and assembly before it runs in a data center. Many Taiwanese firms work on boards, power, cooling, mechanics and system assembly. This pavilion explains seven layers and the companies in them. It is educational and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "chip",
+   "name": {
+    "zh": "AI 晶片與設計服務",
+    "en": "AI chips and design services"
+   },
+   "summary": {
+    "zh": "AI 伺服器的運算核心，包括 GPU 等加速器、雲端業者委託開發的客製晶片、管理主機板的 BMC 晶片、晶片之間的高速連接晶片，以及把它們封裝起來的先進製程。",
+    "en": "The compute heart of an AI server: GPUs and other accelerators, custom chips developed for cloud firms, board-management (BMC) chips, high-speed connectivity chips, and the advanced packaging that brings them together."
+   },
+   "segments": [
+    {
+     "id": "accelerator",
+     "name": {
+      "zh": "AI 加速器",
+      "en": "AI accelerators"
+     },
+     "note": {
+      "zh": "專門處理大量平行運算的晶片，是模型訓練與推論的主力。",
+      "en": "Chips built for massively parallel math; they do the heavy lifting in model training and inference."
+     },
+     "companies": [
+      {
+       "id": "NVDA",
+       "role": {
+        "zh": "設計 GPU 與整櫃式 AI 系統，以高速互連串起多顆晶片",
+        "en": "Designs GPUs and rack-scale AI systems linked by high-speed interconnect"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "AMD",
+       "role": {
+        "zh": "設計資料中心 AI 用的 Instinct 系列 GPU",
+        "en": "Designs Instinct GPUs for data-center AI and high-performance computing"
+       },
+       "src": [
+        "a2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "asic-design",
+     "name": {
+      "zh": "客製晶片設計服務",
+      "en": "Custom chip design"
+     },
+     "note": {
+      "zh": "雲端或 AI 公司提出需求，由設計服務業者協助把專用晶片做出來。",
+      "en": "Cloud and AI companies specify the chip; design partners help turn it into silicon."
+     },
+     "companies": [
+      {
+       "id": "AVGO",
+       "role": {
+        "zh": "與客戶合作開發客製 AI 加速器與相關網路系統",
+        "en": "Co-develops custom AI accelerators and networking systems with customers"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "MRVL",
+       "role": {
+        "zh": "替雲端與 AI 資料中心客戶開發客製化晶片",
+        "en": "Develops custom silicon for cloud and AI data-center customers"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "3661",
+       "role": {
+        "zh": "提供高效能運算 ASIC 的設計與量產服務",
+        "en": "Offers design and turnkey production for high-performance ASICs"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "3443",
+       "role": {
+        "zh": "提供 ASIC 設計與量產服務，協助客戶完成客製晶片",
+        "en": "Provides ASIC design and production services for custom chips"
+       },
+       "src": [
+        "a6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bmc",
+     "name": {
+      "zh": "伺服器管理晶片（BMC）",
+      "en": "Baseboard management controllers"
+     },
+     "note": {
+      "zh": "主機板上的小型管理電腦，讓維運人員能遠端監看溫度、風扇與開關機。",
+      "en": "A small management computer on the motherboard that lets operators monitor temperatures and fans and power-cycle servers remotely."
+     },
+     "companies": [
+      {
+       "id": "5274",
+       "role": {
+        "zh": "設計伺服器遠端管理用的 BMC 系統單晶片",
+        "en": "Designs BMC system-on-chips for remote server management"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "4919",
+       "role": {
+        "zh": "供應整合遠端管理功能的 BMC 晶片",
+        "en": "Supplies BMC chips with integrated remote-management functions"
+       },
+       "src": [
+        "a8"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interconnect",
+     "name": {
+      "zh": "高速連接晶片",
+      "en": "High-speed connectivity chips"
+     },
+     "note": {
+      "zh": "訊號跑得愈快、傳得愈遠就愈容易失真，需要晶片重整與放大訊號。",
+      "en": "Faster and longer links distort signals, so dedicated chips recondition and boost them."
+     },
+     "companies": [
+      {
+       "id": "ALAB",
+       "role": {
+        "zh": "設計 PCIe 重定時器等 AI 機櫃用連接晶片",
+        "en": "Designs PCIe retimers and other connectivity chips for AI racks"
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "4966",
+       "role": {
+        "zh": "設計 PCIe 等高速介面的訊號轉接驅動晶片",
+        "en": "Designs signal redriver chips for PCIe and other high-speed links"
+       },
+       "src": [
+        "a10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "foundry-packaging",
+     "name": {
+      "zh": "晶圓製造與先進封裝",
+      "en": "Foundry and advanced packaging"
+     },
+     "note": {
+      "zh": "AI 晶片尺寸大，常需要把運算晶片與記憶體並排封裝在同一個基座上。",
+      "en": "AI chips are large and often place compute dies and memory side by side in one package."
+     },
+     "companies": [
+      {
+       "id": "2330",
+       "role": {
+        "zh": "提供 CoWoS 等先進封裝服務，承接 AI 晶片需求",
+        "en": "Provides CoWoS advanced packaging used to meet AI chip demand"
+       },
+       "src": [
+        "a11"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "memory-storage",
+   "name": {
+    "zh": "記憶體與儲存",
+    "en": "Memory and storage"
+   },
+   "summary": {
+    "zh": "加速器需要緊鄰的高頻寬記憶體持續供應資料，伺服器與儲存節點則用固態硬碟和硬碟保存訓練資料與模型。",
+    "en": "Accelerators need high-bandwidth memory right beside them, while servers and storage nodes keep datasets and models on SSDs and hard drives."
+   },
+   "segments": [
+    {
+     "id": "hbm",
+     "name": {
+      "zh": "高頻寬記憶體（HBM）",
+      "en": "High-bandwidth memory"
+     },
+     "note": {
+      "zh": "把多層 DRAM 垂直堆疊，緊靠運算晶片以提高傳輸頻寬。",
+      "en": "DRAM dies stacked vertically next to the processor to raise bandwidth."
+     },
+     "companies": [
+      {
+       "id": "000660.KS",
+       "role": {
+        "zh": "量產 HBM3E 等高頻寬記憶體",
+        "en": "Mass-produces high-bandwidth memory such as HBM3E"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "MU",
+       "role": {
+        "zh": "生產資料密集運算用的高頻寬記憶體",
+        "en": "Makes high-bandwidth memory for data-intensive computing"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "005930.KS",
+       "role": {
+        "zh": "生產供高效能運算使用的 HBM 產品",
+        "en": "Produces HBM products for high-performance computing"
+       },
+       "src": [
+        "a14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ssd-controller",
+     "name": {
+      "zh": "固態硬碟與控制晶片",
+      "en": "SSDs and controllers"
+     },
+     "note": {
+      "zh": "控制晶片管理快閃記憶體的讀寫、糾錯與壽命。",
+      "en": "The controller manages reads, writes, error correction and wear of NAND flash."
+     },
+     "companies": [
+      {
+       "id": "8299",
+       "role": {
+        "zh": "設計快閃記憶體控制晶片，並推出企業級固態硬碟",
+        "en": "Designs NAND controllers and offers enterprise SSDs"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "SIMO",
+       "role": {
+        "zh": "供應企業級與其他固態儲存用的控制晶片",
+        "en": "Supplies controllers for enterprise and other solid-state storage"
+       },
+       "src": [
+        "a16"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "enterprise-storage",
+     "name": {
+      "zh": "資料中心儲存裝置",
+      "en": "Data-center storage"
+     },
+     "note": {
+      "zh": "大量資料常放在大容量硬碟，需要快速存取時用固態硬碟。",
+      "en": "Bulk data often sits on high-capacity hard drives, with SSDs where fast access matters."
+     },
+     "companies": [
+      {
+       "id": "WDC",
+       "role": {
+        "zh": "供應資料中心用的大容量硬碟與儲存平台",
+        "en": "Supplies high-capacity hard drives and storage platforms for data centers"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "8299",
+       "role": {
+        "zh": "供應資料中心用的企業級固態硬碟",
+        "en": "Supplies enterprise-class SSDs for data centers"
+       },
+       "src": [
+        "a15"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "board",
+   "name": {
+    "zh": "電路板、載板與連接",
+    "en": "Boards, substrates and interconnect"
+   },
+   "summary": {
+    "zh": "晶片要裝在載板上，再焊到多層印刷電路板，並以連接器與線纜彼此相連。高速訊號讓層數、材料與加工精度的要求跟著提高。",
+    "en": "Chips sit on substrates, which are soldered to multilayer boards and linked by connectors and cables. High-speed signals raise the bar for layer count, materials and precision."
+   },
+   "segments": [
+    {
+     "id": "pcb",
+     "name": {
+      "zh": "伺服器印刷電路板",
+      "en": "Server PCBs"
+     },
+     "note": {
+      "zh": "承載晶片與零件的多層板，是訊號與電力的主要通道。",
+      "en": "Multilayer boards that carry components and route both signals and power."
+     },
+     "companies": [
+      {
+       "id": "2368",
+       "role": {
+        "zh": "製造 AI 與高階伺服器用的多層高密度電路板",
+        "en": "Makes multilayer HDI boards for AI and advanced servers"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "3044",
+       "role": {
+        "zh": "生產印刷電路板，應用類別包含伺服器與工作站",
+        "en": "Makes PCBs, with servers and workstations among its application areas"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "8155",
+       "role": {
+        "zh": "製造伺服器與網通用的多層板與高密度連接板",
+        "en": "Makes multilayer and HDI boards for servers and networking"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "3037",
+       "role": {
+        "zh": "製造高階伺服器與 AI 加速器用的多層電路板",
+        "en": "Makes multilayer boards for high-end servers and AI accelerators"
+       },
+       "src": [
+        "a21"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "substrate",
+     "name": {
+      "zh": "IC 載板",
+      "en": "IC substrates"
+     },
+     "note": {
+      "zh": "介於晶片與電路板之間的精密基板，把細密接點扇出到較大的間距。",
+      "en": "A precision carrier between die and board that fans dense contacts out to a wider pitch."
+     },
+     "companies": [
+      {
+       "id": "3037",
+       "role": {
+        "zh": "生產覆晶 BGA 載板，可用於 2.5D 與小晶片封裝",
+        "en": "Makes FCBGA substrates usable for 2.5D and chiplet packaging"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "8046",
+       "role": {
+        "zh": "生產 IC 覆晶載板與印刷電路板",
+        "en": "Produces flip-chip IC substrates and printed circuit boards"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "3189",
+       "role": {
+        "zh": "供應 IC 載板與相關封裝技術方案",
+        "en": "Supplies IC substrates and related packaging solutions"
+       },
+       "src": [
+        "a24"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ccl",
+     "name": {
+      "zh": "銅箔基板（CCL）",
+      "en": "Copper clad laminates"
+     },
+     "note": {
+      "zh": "電路板的基材；訊號速度愈高，愈需要低損耗材料。",
+      "en": "The base material of PCBs; faster signals call for lower-loss grades."
+     },
+     "companies": [
+      {
+       "id": "2383",
+       "role": {
+        "zh": "生產印刷電路板所需的銅箔基板與黏合片",
+        "en": "Produces copper clad laminates and prepreg for PCBs"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "6274",
+       "role": {
+        "zh": "開發低損耗銅箔基板，供高速電路板使用",
+        "en": "Develops low-loss laminates for high-speed circuit boards"
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "6213",
+       "role": {
+        "zh": "生產銅箔基板與膠片，應用含伺服器與網通產品",
+        "en": "Makes laminates and prepreg used in servers and networking gear"
+       },
+       "src": [
+        "a27"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "connector",
+     "name": {
+      "zh": "連接器與線纜",
+      "en": "Connectors and cables"
+     },
+     "note": {
+      "zh": "在晶片插槽、板卡與機櫃之間傳遞訊號與電力。",
+      "en": "They carry signals and power between sockets, boards and racks."
+     },
+     "companies": [
+      {
+       "id": "3533",
+       "role": {
+        "zh": "生產 CPU 插槽等各類連接器",
+        "en": "Makes CPU sockets and a range of other connectors"
+       },
+       "src": [
+        "a28"
+       ]
+      },
+      {
+       "id": "3665",
+       "role": {
+        "zh": "供應伺服器線纜、電源線組與資料中心匯流排",
+        "en": "Supplies server cables, power whips and data-center busbars"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "APH",
+       "role": {
+        "zh": "供應資料中心與伺服器用的高速與電源連接產品",
+        "en": "Supplies high-speed and power interconnects for data centers and servers"
+       },
+       "src": [
+        "a30"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "name": {
+    "zh": "電源與備援",
+    "en": "Power and backup"
+   },
+   "summary": {
+    "zh": "市電要經過多次轉換才能供晶片使用；機櫃功率提高後，供電架構、電池備援、機房不斷電系統與功率半導體都跟著調整。",
+    "en": "Grid power is converted several times before it reaches the chip. As rack power rises, distribution architecture, battery backup, UPS and power semiconductors all change with it."
+   },
+   "segments": [
+    {
+     "id": "psu",
+     "name": {
+      "zh": "伺服器電源與電源櫃",
+      "en": "Server PSUs and power shelves"
+     },
+     "note": {
+      "zh": "把交流電轉成伺服器匯流排使用的直流電，通常多顆模組並聯並保留備援。",
+      "en": "They turn AC into DC for the server busbar, usually with several modules in parallel for redundancy."
+     },
+     "companies": [
+      {
+       "id": "2308",
+       "role": {
+        "zh": "提供機櫃電源櫃與高壓直流供電方案",
+        "en": "Provides rack power shelves and high-voltage DC power solutions"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "2301",
+       "role": {
+        "zh": "提供伺服器電源等雲端資料中心電源系統",
+        "en": "Offers server power supplies and cloud data-center power systems"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "6282",
+       "role": {
+        "zh": "生產伺服器與儲存設備用的電源供應器",
+        "en": "Makes power supplies for servers and storage equipment"
+       },
+       "src": [
+        "a34"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bbu",
+     "name": {
+      "zh": "電池備援模組（BBU）",
+      "en": "Battery backup units"
+     },
+     "note": {
+      "zh": "裝在機櫃裡的鋰電池模組，市電瞬斷時先撐住伺服器。",
+      "en": "Lithium battery modules in the rack that hold up servers during a power dip."
+     },
+     "companies": [
+      {
+       "id": "6121",
+       "role": {
+        "zh": "生產電池模組，應用包含大型資料中心備援電池",
+        "en": "Makes battery packs, including backup batteries for large data centers"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "3211",
+       "role": {
+        "zh": "生產雲端伺服器用的備援電源電池模組",
+        "en": "Makes backup battery modules for cloud servers"
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "6781",
+       "role": {
+        "zh": "提供電池備援解決方案與儲能產品",
+        "en": "Provides battery backup and energy storage solutions"
+       },
+       "src": [
+        "a37"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "facility-power",
+     "name": {
+      "zh": "機房不斷電與配電",
+      "en": "Facility UPS and distribution"
+     },
+     "note": {
+      "zh": "在機房層級接收市電、穩定供電，並在停電到發電機接手前維持運轉。",
+      "en": "Room-level gear that conditions grid power and bridges outages until generators take over."
+     },
+     "companies": [
+      {
+       "id": "VRT",
+       "role": {
+        "zh": "供應資料中心用的不斷電系統",
+        "en": "Supplies uninterruptible power systems for data centers"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "ETN",
+       "role": {
+        "zh": "提供資料中心的不斷電系統與電力管理軟體",
+        "en": "Provides data-center UPS and power management software"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "2308",
+       "role": {
+        "zh": "供應資料中心用的不斷電系統",
+        "en": "Supplies UPS systems for data centers"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "6409",
+       "role": {
+        "zh": "設計與製造各類不斷電系統",
+        "en": "Designs and manufactures a range of UPS products"
+       },
+       "src": [
+        "a38"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "power-chip",
+     "name": {
+      "zh": "電源半導體",
+      "en": "Power semiconductors"
+     },
+     "note": {
+      "zh": "電源模組裡負責快速開關與控制的元件，影響轉換效率與體積。",
+      "en": "Devices that switch and control power inside supplies, shaping efficiency and size."
+     },
+     "companies": [
+      {
+       "id": "IFX.DE",
+       "role": {
+        "zh": "供應伺服器電源與電池備援用的功率半導體",
+        "en": "Supplies power semiconductors for server PSUs and battery backup"
+       },
+       "src": [
+        "a42",
+        "a43"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cooling",
+   "name": {
+    "zh": "散熱與液冷",
+    "en": "Cooling and liquid cooling"
+   },
+   "summary": {
+    "zh": "晶片功耗提高後，熱量要靠冷板內流動的液體帶走，再經冷卻分配裝置交給機房水路；風扇仍負責其他零件的散熱。",
+    "en": "As chip power climbs, liquid flowing through cold plates carries heat to a coolant distribution unit and on to the facility loop, while fans still cool the remaining parts."
+   },
+   "segments": [
+    {
+     "id": "cold-plate",
+     "name": {
+      "zh": "冷板與晶片散熱件",
+      "en": "Cold plates and lids"
+     },
+     "note": {
+      "zh": "貼在晶片上的金屬件，讓熱量傳進冷卻液或散熱模組。",
+      "en": "Metal parts on top of chips that move heat into coolant or a heatsink."
+     },
+     "companies": [
+      {
+       "id": "3017",
+       "role": {
+        "zh": "設計製造伺服器水冷板，並提供系統液冷整合",
+        "en": "Designs and makes server cold plates and integrates liquid cooling"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "3324",
+       "role": {
+        "zh": "提供水冷板與分歧管等液冷散熱元件",
+        "en": "Provides cold plates, manifolds and other liquid-cooling parts"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "3653",
+       "role": {
+        "zh": "生產晶片均熱片與微流道上蓋等散熱件",
+        "en": "Makes heat spreaders and micro-channel lids for chips"
+       },
+       "src": [
+        "a46"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cdu",
+     "name": {
+      "zh": "冷卻液分配裝置（CDU）",
+      "en": "Coolant distribution units"
+     },
+     "note": {
+      "zh": "以泵浦和熱交換器分隔機櫃迴路與機房迴路，控制流量與水溫。",
+      "en": "Pumps and a heat exchanger separate the rack loop from the facility loop and control flow and temperature."
+     },
+     "companies": [
+      {
+       "id": "2308",
+       "role": {
+        "zh": "推出液對液與液對氣的冷卻液分配裝置",
+        "en": "Offers liquid-to-liquid and liquid-to-air coolant distribution units"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "3324",
+       "role": {
+        "zh": "供應液冷分配裝置與機櫃液冷周邊",
+        "en": "Supplies coolant distribution units and rack cooling accessories"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "8996",
+       "role": {
+        "zh": "供應機櫃內 CDU 使用的硬焊型板式熱交換器",
+        "en": "Supplies brazed plate heat exchangers used in in-rack CDUs"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "SMCI",
+       "role": {
+        "zh": "提供含冷板與 CDU 的整櫃液冷方案",
+        "en": "Offers rack-level liquid cooling including cold plates and CDUs"
+       },
+       "src": [
+        "a59"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fan",
+     "name": {
+      "zh": "風扇與氣冷模組",
+      "en": "Fans and air cooling"
+     },
+     "note": {
+      "zh": "液冷機櫃裡的記憶體、電源等零件常仍靠風扇帶走熱量。",
+      "en": "Memory, power and other parts in a liquid-cooled rack often still rely on fans."
+     },
+     "companies": [
+      {
+       "id": "2421",
+       "role": {
+        "zh": "生產散熱風扇與散熱模組，也推出液冷方案",
+        "en": "Makes cooling fans and thermal modules, plus liquid-cooling solutions"
+       },
+       "src": [
+        "a48"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fittings",
+     "name": {
+      "zh": "快接頭與分歧管",
+      "en": "Quick couplings and manifolds"
+     },
+     "note": {
+      "zh": "分歧管把冷卻液分給各托盤，快接頭讓托盤能在不漏液下插拔。",
+      "en": "Manifolds split coolant to each tray; quick couplings let trays unplug without spilling."
+     },
+     "companies": [
+      {
+       "id": "6805",
+       "role": {
+        "zh": "供應液冷快接頭與冷水板等液冷零組件",
+        "en": "Supplies quick couplings, cold plates and other liquid-cooling parts"
+       },
+       "src": [
+        "a49"
+       ]
+      },
+      {
+       "id": "3324",
+       "role": {
+        "zh": "供應液冷快接頭與機櫃分歧管",
+        "en": "Supplies quick couplings and rack manifolds"
+       },
+       "src": [
+        "a45"
+       ]
+      },
+      {
+       "id": "3533",
+       "role": {
+        "zh": "推出伺服器液冷用的 MQD 快接頭",
+        "en": "Offers MQD quick couplings for server liquid cooling"
+       },
+       "src": [
+        "a28"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "facility-cooling",
+     "name": {
+      "zh": "機房冷卻設備",
+      "en": "Facility cooling"
+     },
+     "note": {
+      "zh": "冰水主機、冷卻塔與空調把整棟機房的熱量排到室外。",
+      "en": "Chillers, towers and air handlers reject the whole facility’s heat outdoors."
+     },
+     "companies": [
+      {
+       "id": "TT",
+       "role": {
+        "zh": "提供資料中心冰水主機與熱管理設備",
+        "en": "Provides chillers and thermal management equipment for data centers"
+       },
+       "src": [
+        "a50"
+       ]
+      },
+      {
+       "id": "VRT",
+       "role": {
+        "zh": "提供高密度資料中心的液冷與散熱方案",
+        "en": "Offers liquid and high-density cooling for data centers"
+       },
+       "src": [
+        "a39"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "system",
+   "name": {
+    "zh": "伺服器組裝與機構",
+    "en": "Server assembly and mechanics"
+   },
+   "summary": {
+    "zh": "系統廠把主機板、加速器、電源與散熱件組成伺服器與整櫃，搭配機殼、滑軌與網路交換器，測試後送進資料中心。",
+    "en": "System makers assemble boards, accelerators, power and cooling into servers and full racks, add chassis, rails and switches, test them and ship them to data centers."
+   },
+   "segments": [
+    {
+     "id": "odm",
+     "name": {
+      "zh": "伺服器設計與組裝",
+      "en": "Server design and assembly"
+     },
+     "note": {
+      "zh": "有些替雲端業者代工設計，有些以自有品牌銷售。",
+      "en": "Some design and build for cloud operators; others sell under their own brands."
+     },
+     "companies": [
+      {
+       "id": "2317",
+       "role": {
+        "zh": "生產伺服器與網通等雲端網路設備",
+        "en": "Makes servers, networking and other cloud infrastructure equipment"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "2382",
+       "role": {
+        "zh": "透過子公司雲達提供資料中心伺服器與機櫃方案",
+        "en": "Offers data-center servers and rack solutions through subsidiary QCT"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "3231",
+       "role": {
+        "zh": "製造伺服器，並承接日益複雜的系統整合",
+        "en": "Builds servers and takes on increasingly complex system integration"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "6669",
+       "role": {
+        "zh": "提供雲端資料中心伺服器與整櫃整合方案",
+        "en": "Provides cloud data-center servers and rack integration"
+       },
+       "src": [
+        "a54"
+       ]
+      },
+      {
+       "id": "2356",
+       "role": {
+        "zh": "開發與製造伺服器、網路交換器與儲存設備",
+        "en": "Develops and manufactures servers, switches and storage"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "2376",
+       "role": {
+        "zh": "推出 AI 伺服器與直接液冷伺服器",
+        "en": "Offers AI servers and direct liquid-cooled servers"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "3706",
+       "role": {
+        "zh": "透過子公司神雲供應 AI 與雲端伺服器平台",
+        "en": "Supplies AI and cloud server platforms through subsidiary MiTAC Computing"
+       },
+       "src": [
+        "a57",
+        "a58"
+       ]
+      },
+      {
+       "id": "SMCI",
+       "role": {
+        "zh": "設計銷售伺服器與整櫃式液冷系統",
+        "en": "Designs and sells servers and rack-scale liquid-cooled systems"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "DELL",
+       "role": {
+        "zh": "以自有品牌銷售 PowerEdge 伺服器",
+        "en": "Sells PowerEdge servers under its own brand"
+       },
+       "src": [
+        "a60"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "chassis",
+     "name": {
+      "zh": "機殼與機櫃",
+      "en": "Chassis and racks"
+     },
+     "note": {
+      "zh": "固定零件、引導氣流並容納液冷管路的金屬機構。",
+      "en": "Metalwork that holds components, guides airflow and houses coolant plumbing."
+     },
+     "companies": [
+      {
+       "id": "8210",
+       "role": {
+        "zh": "設計與製造各類伺服器機殼產品",
+        "en": "Designs and manufactures server chassis"
+       },
+       "src": [
+        "a61"
+       ]
+      },
+      {
+       "id": "3013",
+       "role": {
+        "zh": "生產伺服器機殼，並投入水冷機櫃與系統組裝",
+        "en": "Makes server chassis and works on water-cooled racks and integration"
+       },
+       "src": [
+        "a62",
+        "a63"
+       ]
+      },
+      {
+       "id": "2301",
+       "role": {
+        "zh": "提供雲端伺服器機櫃、機殼與機構件",
+        "en": "Provides cloud server racks, chassis and mechanical parts"
+       },
+       "src": [
+        "a33"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rail",
+     "name": {
+      "zh": "伺服器滑軌",
+      "en": "Server rails"
+     },
+     "note": {
+      "zh": "讓沉重的伺服器或托盤能從機櫃抽出維修。",
+      "en": "Rails let heavy servers or trays slide out of the rack for service."
+     },
+     "companies": [
+      {
+       "id": "2059",
+       "role": {
+        "zh": "設計製造伺服器滑軌與理線臂",
+        "en": "Designs and makes server rail kits and cable management arms"
+       },
+       "src": [
+        "a64"
+       ]
+      },
+      {
+       "id": "6584",
+       "role": {
+        "zh": "生產伺服器與機架用等各類滑軌",
+        "en": "Makes slides for servers, racks and other uses"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "6805",
+       "role": {
+        "zh": "供應伺服器機櫃中使用的滑軌產品",
+        "en": "Supplies server slide rails"
+       },
+       "src": [
+        "a49"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "switch",
+     "name": {
+      "zh": "資料中心交換器",
+      "en": "Data-center switches"
+     },
+     "note": {
+      "zh": "把大量伺服器連成叢集，讓加速器能交換資料。",
+      "en": "Switches join many servers into a cluster so accelerators can exchange data."
+     },
+     "companies": [
+      {
+       "id": "2345",
+       "role": {
+        "zh": "開發資料中心高速交換器與網路設備",
+        "en": "Develops high-speed data-center switches and networking gear"
+       },
+       "src": [
+        "a66"
+       ]
+      },
+      {
+       "id": "CSCO",
+       "role": {
+        "zh": "提供 AI 資料中心用的交換器與網路晶片",
+        "en": "Provides switches and networking silicon for AI data centers"
+       },
+       "src": [
+        "a67"
+       ]
+      },
+      {
+       "id": "NVDA",
+       "role": {
+        "zh": "提供機櫃內連接多顆 GPU 的 NVLink 交換技術",
+        "en": "Provides NVLink switching that connects GPUs within a rack"
+       },
+       "src": [
+        "a1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "name": {
+    "zh": "雲端與資料中心營運",
+    "en": "Cloud and data-center operation"
+   },
+   "summary": {
+    "zh": "最終由營運者把機櫃放進資料中心，供應電力、冷卻與網路，再把運算能力提供給自家服務或外部客戶。",
+    "en": "Operators place the racks in data centers, supply power, cooling and networks, and put the compute to work for their own services or for customers."
+   },
+   "segments": [
+    {
+     "id": "csp",
+     "name": {
+      "zh": "大型雲端業者",
+      "en": "Large cloud and platform firms"
+     },
+     "note": {
+      "zh": "自建全球資料中心，用於雲端服務與自家產品。",
+      "en": "They build global data centers for cloud services and their own products."
+     },
+     "companies": [
+      {
+       "id": "AMZN",
+       "role": {
+        "zh": "透過 AWS 在全球多個區域營運雲端資料中心",
+        "en": "Runs cloud data centers in many regions through AWS"
+       },
+       "src": [
+        "a68"
+       ]
+      },
+      {
+       "id": "MSFT",
+       "role": {
+        "zh": "建置與營運支撐雲端服務的資料中心",
+        "en": "Builds and operates data centers behind its cloud services"
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "GOOGL",
+       "role": {
+        "zh": "建置並營運自有的全球資料中心",
+        "en": "Builds and runs its own global data centers"
+       },
+       "src": [
+        "a70"
+       ]
+      },
+      {
+       "id": "META",
+       "role": {
+        "zh": "營運自有資料中心以支撐旗下網路服務",
+        "en": "Operates its own data centers to support its online services"
+       },
+       "src": [
+        "a71"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ai-cloud",
+     "name": {
+      "zh": "AI 運算雲",
+      "en": "AI compute clouds"
+     },
+     "note": {
+      "zh": "以出租 GPU 運算為主要服務的雲端業者。",
+      "en": "Cloud providers whose main service is renting GPU compute."
+     },
+     "companies": [
+      {
+       "id": "CRWV",
+       "role": {
+        "zh": "提供以 GPU 運算為主的 AI 雲端服務",
+        "en": "Provides an AI cloud built around GPU computing"
+       },
+       "src": [
+        "a72"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "colocation",
+     "name": {
+      "zh": "機房代管",
+      "en": "Colocation"
+     },
+     "note": {
+      "zh": "提供機房空間、電力、冷卻與網路，讓客戶放置自己的設備。",
+      "en": "Space, power, cooling and connectivity where customers install their own equipment."
+     },
+     "companies": [
+      {
+       "id": "EQIX",
+       "role": {
+        "zh": "在多國提供資料中心代管與網路互連服務",
+        "en": "Offers colocation and interconnection services in many countries"
+       },
+       "src": [
+        "a73"
+       ]
+      },
+      {
+       "id": "DLR",
+       "role": {
+        "zh": "開發營運資料中心並提供代管服務",
+        "en": "Develops and operates data centers and offers colocation"
+       },
+       "src": [
+        "a74"
+       ]
+      },
+      {
+       "id": "2412",
+       "role": {
+        "zh": "提供 IDC 機房與雲端相關服務",
+        "en": "Provides internet data center and cloud services"
+       },
+       "src": [
+        "a75"
+       ]
+      },
+      {
+       "id": "6561",
+       "role": {
+        "zh": "在臺灣經營 IDC 機房，並建置 AI 資料中心",
+        "en": "Runs data centers in Taiwan and is building an AI data center"
+       },
+       "src": [
+        "a76"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "整個機櫃當成一台電腦",
+    "en": "The rack as one computer"
+   },
+   "text": {
+    "zh": "NVIDIA 的 GB200 NVL72 在一個液冷機櫃內連接 36 顆 CPU 與 72 顆 GPU。看這類系統時，除了單顆晶片，也要看板卡、互連、供電與散熱如何一起設計。",
+    "en": "NVIDIA’s GB200 NVL72 links 36 CPUs and 72 GPUs in one liquid-cooled rack. With systems like this, boards, interconnect, power and cooling matter as much as any single chip."
+   },
+   "src": [
+    "a1"
+   ]
+  },
+  {
+   "title": {
+    "zh": "供電電壓往高處走",
+    "en": "Power moves to higher voltage"
+   },
+   "text": {
+    "zh": "台達在 2025 年 OCP 高峰會同時展示機櫃用的直流電源櫃，以及 800 V 與正負 400 V 高壓直流架構。同樣功率下電壓愈高，電流愈小，有助於降低線路損耗。",
+    "en": "At the 2025 OCP Summit, Delta showed rack DC power shelves alongside 800 V and ±400 V DC architectures. For the same power, higher voltage means less current and lower conductor loss."
+   },
+   "src": [
+    "a31"
+   ]
+  },
+  {
+   "title": {
+    "zh": "液冷要和建築接得起來",
+    "en": "Liquid cooling must connect to the building"
+   },
+   "text": {
+    "zh": "開放運算計畫（OCP）設有冷卻分配單元子計畫，討論如何透過液體分配把先進散熱方案接進新建與既有資料中心。改用液冷牽涉的不只是伺服器本身。",
+    "en": "The Open Compute Project runs a CDU sub-project on bringing advanced cooling into new and existing data centers through liquid distribution. Moving to liquid cooling involves more than the server."
+   },
+   "src": [
+    "a77"
+   ]
+  },
+  {
+   "title": {
+    "zh": "機櫃規格有開放標準",
+    "en": "Open rack standards"
+   },
+   "text": {
+    "zh": "OCP 的機櫃與電源專案同時涵蓋 19 吋 EIA 相容與 21 吋 Open Rack 架構。機櫃寬度、匯流排與電源櫃的規格，會影響各家零件能否互相搭配。",
+    "en": "OCP’s Rack & Power project covers both 19-inch EIA-compatible and 21-inch Open Rack architectures. Rack width, busbar and power-shelf specs affect whether parts from different vendors fit together."
+   },
+   "src": [
+    "a78"
+   ]
+  },
+  {
+   "title": {
+    "zh": "資料中心的用電",
+    "en": "Data-center electricity use"
+   },
+   "text": {
+    "zh": "美國能源部公布的報告指出，資料中心 2023 年約占美國總用電 4.4%，預估 2028 年為 6.7% 到 12%。這是美國的估計值，不代表其他國家。",
+    "en": "A report released by the US Department of Energy puts data centers at about 4.4% of US electricity in 2023, with 6.7–12% projected for 2028. These figures are for the US only."
+   },
+   "src": [
+    "a79"
+   ]
+  },
+  {
+   "title": {
+    "zh": "臺灣的外銷訂單",
+    "en": "Taiwan’s export orders"
+   },
+   "text": {
+    "zh": "經濟部統計顯示，2025 年臺灣資訊通信產品外銷訂單約 2,334 億美元，年增 35.7%，主要受伺服器、網通產品與顯示卡等接單帶動。訂單金額不等於在臺灣生產的金額。",
+    "en": "Official statistics show Taiwan’s 2025 export orders for ICT products at about US$233.4 billion, up 35.7%, driven mainly by servers, networking products and graphics cards. Orders are not the same as output made in Taiwan."
+   },
+   "src": [
+    "a80"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "GB200 NVL72",
+   "publisher": "NVIDIA",
+   "url": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "AMD Instinct GPUs",
+   "publisher": "AMD",
+   "url": "https://www.amd.com/en/products/accelerators/instinct.html",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators",
+   "publisher": "Broadcom",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-announce-strategic-collaboration-deploy-10",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "Custom ASICs",
+   "publisher": "Marvell",
+   "url": "https://www.marvell.com/products/custom-asic.html",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "Alchip Technologies",
+   "publisher": "Alchip",
+   "url": "https://www.alchip.com/en",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "Global Unichip Corp.",
+   "publisher": "創意電子 GUC",
+   "url": "https://www.guc-asic.com/en",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "AST2600 Server Management Processor",
+   "publisher": "ASPEED",
+   "url": "https://www.aspeedtech.com/server_ast2600/",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "iBMC",
+   "publisher": "Nuvoton 新唐科技",
+   "url": "https://www.nuvoton.com/products/cloud-computing/ibmc/",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "Astera Labs: Purpose-Built Connectivity for Rack-Scale AI",
+   "publisher": "Astera Labs",
+   "url": "https://www.asteralabs.com/",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "Products",
+   "publisher": "Parade Technologies",
+   "url": "https://www.paradetech.com/products/",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "TSMC 2024 Annual Report, p.102",
+   "publisher": "台積電 TSMC",
+   "url": "https://investor.tsmc.com/static/annualReports/2024/english/ebook/files/basic-html/page102.html",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "SK hynix Begins Volume Production of Industry’s First HBM3E",
+   "publisher": "SK hynix Newsroom",
+   "url": "https://news.skhynix.com/en/sk-hynix-begins-volume-production-of-industry-first-hbm3e/",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "High-bandwidth memory (HBM)",
+   "publisher": "Micron",
+   "url": "https://www.micron.com/products/memory/hbm",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "HBM",
+   "publisher": "Samsung Semiconductor",
+   "url": "https://semiconductor.samsung.com/dram/hbm/",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "PHISON Electronics",
+   "publisher": "群聯電子",
+   "url": "https://www.phison.com/",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "Silicon Motion",
+   "publisher": "Silicon Motion",
+   "url": "https://www.siliconmotion.com/",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Enterprise Data Center Storage Solutions",
+   "publisher": "Western Digital",
+   "url": "https://www.westerndigital.com/solutions/data-center",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "Products",
+   "publisher": "金像電子 GCE",
+   "url": "https://www.gce.com.tw/en/product.html",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "伺服器／工作站（應用類別）",
+   "publisher": "健鼎科技",
+   "url": "https://www.tripod-tech.com/article/%E4%BC%BA%E6%9C%8D%E5%99%A8%EF%BC%8F%E5%B7%A5%E4%BD%9C%E7%AB%99-61601e13859a0",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "ACCL 博智電子",
+   "publisher": "博智電子",
+   "url": "https://www.accl.com.tw/tw/",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Multi-layer PCB",
+   "publisher": "欣興電子 Unimicron",
+   "url": "https://www.unimicron.com/en/product_Multilayer.html",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "FCBGA",
+   "publisher": "欣興電子 Unimicron",
+   "url": "https://www.unimicron.com/en/product_FCBGA.html",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "南電首頁",
+   "publisher": "南亞電路板",
+   "url": "https://www.nanyapcb.com.tw/nypcb/chinese/index.aspx",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "景碩科技首頁",
+   "publisher": "景碩科技",
+   "url": "https://www.kinsus.com.tw/zh-tw",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "首頁",
+   "publisher": "台光電子 EMC",
+   "url": "https://www.emctw.com/zh-TW",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "Products",
+   "publisher": "台燿科技 TUC",
+   "url": "https://www.tuc.com.tw/en-us/products",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "聯茂電子 ITEQ",
+   "publisher": "聯茂電子",
+   "url": "https://www.iteqcorp.com/",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "LOTES",
+   "publisher": "嘉澤端子",
+   "url": "https://www.lotes.cc/en",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "BizLink",
+   "publisher": "貿聯 BizLink",
+   "url": "https://www.bizlinktech.com/",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "IT Datacom: Data Centers",
+   "publisher": "Amphenol",
+   "url": "https://www.amphenol.com/markets/it-datacom/data-centers",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "Delta to Demonstrate High Voltage DC Power, Advanced Cooling, and Networking Solutions (OCP 2025)",
+   "publisher": "台達電子",
+   "url": "https://www.deltaww.com/en-US/press/39922",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "Products: Power Solutions",
+   "publisher": "台達電子",
+   "url": "https://www.deltaww.com/en-US/products/power-solutions",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "光寶科技首頁",
+   "publisher": "光寶科技",
+   "url": "https://www.liteon.com/zh-tw/",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "AcBel Polytech",
+   "publisher": "康舒科技",
+   "url": "https://www.acbel.com/",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "Products Applications",
+   "publisher": "新普科技",
+   "url": "https://www.simplo.com.tw/article_d.php?lang=en&tb=2&cid=240&id=985",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "伺服器備用電源電池模組",
+   "publisher": "順達科技",
+   "url": "https://www.dynapack.com.tw/h/datadetail?key=iczce&cont=11405",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "Products",
+   "publisher": "AES-KY",
+   "url": "https://www.advancedenergysolution.com.tw/article.php?lang=en&tb=2",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "Voltronic Power",
+   "publisher": "旭隼科技",
+   "url": "http://voltronicpower.com/",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "High-Density Cooling Solutions",
+   "publisher": "Vertiv",
+   "url": "https://www.vertiv.com/en-us/products-catalog/thermal-management/high-density-solutions/",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "Uninterruptible Power Supplies",
+   "publisher": "Vertiv",
+   "url": "https://www.vertiv.com/en-us/products-catalog/critical-power/uninterruptible-power-supplies-ups/",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "Data centers",
+   "publisher": "Eaton",
+   "url": "https://www.eaton.com/us/en-us/markets/data-centers.html",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "Server power supply units (PSU)",
+   "publisher": "Infineon",
+   "url": "https://www.infineon.com/application/server-psu",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "Server battery backup units (BBU)",
+   "publisher": "Infineon",
+   "url": "https://www.infineon.com/application/server-bbu",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "AI 晶片散熱升級！水冷板價值看升",
+   "publisher": "經濟日報",
+   "url": "https://money.udn.com/money/story/5612/9689151",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "〈OCP峰會〉雙鴻超前部署關鍵散熱技術 提供最佳液冷散熱解決方案",
+   "publisher": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6192095",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "健策精密首頁",
+   "publisher": "健策精密",
+   "url": "https://www.jentech.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "Brazed Plate Heat Exchanger Applications in In-Rack CDU",
+   "publisher": "高力 Kaori",
+   "url": "https://www.kaori.com.tw/en/modules/news/article.php?storyid=198",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "SUNON 建準電機首頁",
+   "publisher": "建準電機",
+   "url": "https://www.sunon.com/index.aspx",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "富世達液冷接頭產能增溫，伺服器新案續放量",
+   "publisher": "MoneyDJ 理財網",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b70d3c88-b487-4655-92e4-303a48d9f4aa",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "Data Center Cooling Solutions",
+   "publisher": "Trane",
+   "url": "https://www.trane.com/commercial/north-america/us/en/markets/data-centers.html",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "服務與產品",
+   "publisher": "鴻海科技集團",
+   "url": "https://www.foxconn.com/zh-tw/products-and-services",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "A leading datacenter hardware solution provider",
+   "publisher": "雲達科技 QCT（廣達子公司）",
+   "url": "https://www.qct.io/",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "AI boom pushes server makers beyond traditional assembly role: Wistron",
+   "publisher": "Focus Taiwan 中央社",
+   "url": "https://focustaiwan.tw/sci-tech/202606040021",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "Wiwynn - Data Center Solutions, Cooling, and AI",
+   "publisher": "緯穎科技",
+   "url": "https://www.wiwynn.com/",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Inventec Enterprise Business Group",
+   "publisher": "英業達",
+   "url": "https://ebg.inventec.com/en",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "Enterprise Server & Data Center Infrastructure",
+   "publisher": "技嘉科技",
+   "url": "https://www.gigabyte.com/Enterprise",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "MiTAC Computing Technology",
+   "publisher": "神雲科技（神達子公司）",
+   "url": "https://www.mitaccomputing.com/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "神達旗下神雲瞄準代理AI商機 前進ISC 2026",
+   "publisher": "聯合新聞網",
+   "url": "https://udn.com/news/story/7240/9577001",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "Liquid Cooled Server Rack Solutions",
+   "publisher": "Supermicro",
+   "url": "https://www.supermicro.com/en/solutions/liquid-cooling",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "Dell PowerEdge servers（官網首頁）",
+   "publisher": "Dell",
+   "url": "https://www.dell.com/en-us",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "CHENBRO",
+   "publisher": "勤誠興業",
+   "url": "https://www.chenbro.com/zh-TW",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "伺服器標準品",
+   "publisher": "晟銘電子",
+   "url": "https://www.uneec.com/tw/products/18050411210111",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "晟銘電機櫃水冷機櫃、系統組裝Q4出貨",
+   "publisher": "晟銘電子",
+   "url": "https://www.uneec.com/tw/new_data/24060609585451",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "About King Slide",
+   "publisher": "川湖科技",
+   "url": "https://www.kingslide.com/about_intro",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "南俊國際 REPON SLIDES",
+   "publisher": "南俊國際",
+   "url": "https://repon.com.tw/tw/",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "Accton Technology",
+   "publisher": "智邦科技",
+   "url": "https://www.accton.com/",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "Powering the Future of AI: Cisco Nexus One",
+   "publisher": "Cisco Blogs",
+   "url": "https://blogs.cisco.com/datacenter/networking-for-the-agentic-era-cisco-unveils-new-innovations-in-scale-and-simplicity",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "全球基礎設施",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/tw/about-aws/global-infrastructure/",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "Microsoft Datacenters",
+   "publisher": "Microsoft",
+   "url": "https://datacenters.microsoft.com/",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "Google 資料中心",
+   "publisher": "Google",
+   "url": "https://datacenters.google/",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "Meta Data Centers",
+   "publisher": "Meta",
+   "url": "https://datacenters.atmeta.com/",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "The Essential Cloud for AI",
+   "publisher": "CoreWeave",
+   "url": "https://www.coreweave.com/",
+   "checked": "2026-12-27"
+  },
+  "a73": {
+   "title": "Data centers",
+   "publisher": "Equinix",
+   "url": "https://www.equinix.com/data-centers",
+   "checked": "2026-12-27"
+  },
+  "a74": {
+   "title": "Data Centers",
+   "publisher": "Digital Realty",
+   "url": "https://www.digitalrealty.com/data-centers",
+   "checked": "2026-12-27"
+  },
+  "a75": {
+   "title": "企業客戶解決方案（雲端 IDC）",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/enterprise",
+   "checked": "2026-12-27"
+  },
+  "a76": {
+   "title": "是方電訊首頁",
+   "publisher": "是方電訊",
+   "url": "https://www.chief.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a77": {
+   "title": "Coolant Distribution Unit Sub-Project",
+   "publisher": "Open Compute Project",
+   "url": "https://www.opencompute.org/projects/cooling-environments/coolant-distribution-unit/",
+   "checked": "2026-12-27"
+  },
+  "a78": {
+   "title": "Rack & Power Project",
+   "publisher": "Open Compute Project",
+   "url": "https://www.opencompute.org/projects/rack-and-power/",
+   "checked": "2026-12-27"
+  },
+  "a79": {
+   "title": "DOE Releases New Report Evaluating Increase in Electricity Demand from Data Centers",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers",
+   "checked": "2026-12-27"
+  },
+  "a80": {
+   "title": "2025年外銷訂單金額創新高 資訊通信、電子 貢獻逾90%",
+   "publisher": "聯合新聞網",
+   "url": "https://udn.com/news/story/7238/9278165",
+   "checked": "2026-12-27"
+  }
+ }
+}

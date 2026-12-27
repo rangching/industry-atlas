@@ -1,0 +1,1832 @@
+{
+ "title": {
+  "zh": "重電電網館",
+  "en": "Power Equipment and Grid Pavilion"
+ },
+ "tagline": {
+  "zh": "一度電從電廠出發，經過層層變壓與開關，走到機房",
+  "en": "How electricity travels through transformers and switchgear from power plant to server room"
+ },
+ "intro": {
+  "zh": "電力要送得遠又送得穩，靠的是一整套重電設備：矽鋼與銅做成變壓器，開關與電驛負責保護，電纜串起各站，電力電子與電表負責轉換和監看。本館依材料到用戶分成七層，說明各層在做什麼、有哪些公司。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Moving electricity far and reliably takes a whole chain of equipment: steel and copper become transformers, switchgear and relays protect, cables link sites, and electronics and meters convert and monitor. This pavilion walks through seven layers from materials to users. It is educational and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "material",
+   "name": {
+    "zh": "矽鋼、銅與絕緣",
+    "en": "Electrical steel, copper and insulation"
+   },
+   "summary": {
+    "zh": "變壓器與電纜的性能，從材料就開始決定。矽鋼片負責導磁，銅負責導電，絕緣紙板與絕緣液則把高電壓隔開，並協助把熱帶走。",
+    "en": "Transformer and cable performance starts with materials: electrical steel carries magnetic flux, copper carries current, and insulating board and fluids separate high voltages while helping remove heat."
+   },
+   "segments": [
+    {
+     "id": "silicon-steel",
+     "name": {
+      "zh": "矽鋼片（電磁鋼）",
+      "en": "Electrical steel"
+     },
+     "note": {
+      "zh": "疊成鐵心的薄鋼片。大型變壓器多用方向性矽鋼，馬達多用非方向性矽鋼。",
+      "en": "Thin sheets stacked into magnetic cores. Grain-oriented grades serve large transformers; non-oriented grades mostly serve motors."
+     },
+     "companies": [
+      {
+       "id": "2002",
+       "role": {
+        "zh": "生產非方向性電磁鋼捲，用於馬達與變壓器鐵心",
+        "en": "Makes non-oriented electrical steel coil for motor and transformer cores"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "5401.T",
+       "role": {
+        "zh": "生產方向性電磁鋼片，用於大小型變壓器鐵心",
+        "en": "Makes grain-oriented electrical steel for large and small transformer cores"
+       },
+       "src": [
+        "a2"
+       ]
+      },
+      {
+       "id": "5411.T",
+       "role": {
+        "zh": "生產電器與電機設備使用的電磁鋼片",
+        "en": "Makes electrical steel sheets for electrical equipment"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "CLF",
+       "role": {
+        "zh": "北美平軋鋼廠，產品類別包含電磁鋼",
+        "en": "North American flat-rolled steelmaker whose products include electrical steels"
+       },
+       "src": [
+        "a4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "copper-wire",
+     "name": {
+      "zh": "銅導體與繞組線",
+      "en": "Copper conductors and winding wire"
+     },
+     "note": {
+      "zh": "電解銅先軋成銅線桿，再抽成導線、做成漆包線或壓延成銅片。",
+      "en": "Refined copper is cast into rod, then drawn into conductors, enamelled into winding wire or rolled into strip."
+     },
+     "companies": [
+      {
+       "id": "1605",
+       "role": {
+        "zh": "生產銅線材，並經營電力與通信線纜事業",
+        "en": "Produces copper wire rod and runs power and communication cable businesses"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "1609",
+       "role": {
+        "zh": "生產漆包線與三層絕緣線，供線圈繞組使用",
+        "en": "Makes enamelled and triple-insulated wire for coil windings"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "1617",
+       "role": {
+        "zh": "專業漆包線廠，產品含耐熱與自融漆包線",
+        "en": "Specialist magnet wire maker, including heat-resistant and self-bonding grades"
+       },
+       "src": [
+        "a7"
+       ]
+      },
+      {
+       "id": "1608",
+       "role": {
+        "zh": "生產無氧銅棒、銅線與電纜用銅導線",
+        "en": "Produces oxygen-free copper rod and wire and copper conductors for cables"
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "2009",
+       "role": {
+        "zh": "生產銅與銅合金片，供電子、端子與建築使用",
+        "en": "Makes copper and copper-alloy strip for electronics, terminals and construction"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "NDA.DE",
+       "role": {
+        "zh": "生產連鑄銅線桿，是電纜與漆包線的起始材料",
+        "en": "Produces cast copper wire rod, the starting material for cables and enamelled wire"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "5802.T",
+       "role": {
+        "zh": "生產漆包線等線材，供各類電機元件使用",
+        "en": "Makes magnet wire and other wires used in electrical components"
+       },
+       "src": [
+        "a11"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "insulation",
+     "name": {
+      "zh": "絕緣紙板與絕緣液",
+      "en": "Insulating board and fluids"
+     },
+     "note": {
+      "zh": "油浸式變壓器用纖維素紙板分隔繞組，並灌注礦物油或酯類液體來絕緣與散熱。",
+      "en": "Oil-immersed transformers separate windings with cellulose board and are filled with mineral oil or ester fluid for insulation and cooling."
+     },
+     "companies": [
+      {
+       "id": "weidmann",
+       "role": {
+        "zh": "生產電力變壓器用的纖維素絕緣紙板",
+        "en": "Makes cellulose insulation board for power transformers"
+       },
+       "src": [
+        "a12"
+       ]
+      },
+      {
+       "id": "nynas",
+       "role": {
+        "zh": "供應電力與配電變壓器使用的絕緣油",
+        "en": "Supplies insulating oils for transformers"
+       },
+       "src": [
+        "a13"
+       ]
+      },
+      {
+       "id": "cargill",
+       "role": {
+        "zh": "供應植物油基的天然酯變壓器絕緣液",
+        "en": "Supplies vegetable-based natural ester fluid for transformers"
+       },
+       "src": [
+        "a14"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transformer",
+   "name": {
+    "zh": "變壓器",
+    "en": "Transformers"
+   },
+   "summary": {
+    "zh": "變壓器利用電磁感應升高或降低交流電壓。升壓後電流變小、線路損耗降低；接近用戶時再逐級降壓。大型電力變壓器與配電變壓器的容量和使用位置不同。",
+    "en": "Transformers step AC voltage up or down by electromagnetic induction. Higher voltage means lower current and lower line loss; voltage is stepped down again near users. Power and distribution transformers differ in rating and location."
+   },
+   "segments": [
+    {
+     "id": "power-transformer",
+     "name": {
+      "zh": "電力變壓器",
+      "en": "Power transformers"
+     },
+     "note": {
+      "zh": "用於發電廠升壓與輸電變電所，容量大、電壓高，多依客戶規格訂製。",
+      "en": "Used at generating stations and transmission substations; large, high-voltage and usually built to order."
+     },
+     "companies": [
+      {
+       "id": "1519",
+       "role": {
+        "zh": "製造電力變壓器，並提供重電工程服務",
+        "en": "Manufactures transformers and provides heavy-electrical engineering services"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "1503",
+       "role": {
+        "zh": "重電產品含最高 345 kV 級超高壓變壓器",
+        "en": "Heavy-electrical line includes extra-high-voltage transformers up to 345 kV"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "hitachi-energy",
+       "role": {
+        "zh": "提供電力變壓器與相關零組件，含超高壓等級",
+        "en": "Supplies power transformers and components, including extra-high-voltage classes"
+       },
+       "src": [
+        "a22"
+       ]
+      },
+      {
+       "id": "ENR.DE",
+       "role": {
+        "zh": "供應發電廠、輸電網與高壓直流用變壓器",
+        "en": "Supplies transformers for power plants, transmission grids and HVDC"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "GEV",
+       "role": {
+        "zh": "電網解決方案產品包含電力變壓器",
+        "en": "Grid solutions portfolio includes power transformers"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "267260.KS",
+       "role": {
+        "zh": "製造電力變壓器，含天然酯絕緣液機型",
+        "en": "Builds power transformers, including natural-ester-filled designs"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "298040.KS",
+       "role": {
+        "zh": "製造電力變壓器與並聯電抗器",
+        "en": "Manufactures power transformers and shunt reactors"
+       },
+       "src": [
+        "a28"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "distribution-transformer",
+     "name": {
+      "zh": "配電變壓器",
+      "en": "Distribution transformers"
+     },
+     "note": {
+      "zh": "把中壓電降到建築與工廠能直接使用的電壓，數量多、分布廣。",
+      "en": "Steps medium voltage down to levels buildings and factories use; numerous and widely distributed."
+     },
+     "companies": [
+      {
+       "id": "1514",
+       "role": {
+        "zh": "製造供工商與住宅負載配電的變壓器",
+        "en": "Makes transformers distributing power to industrial, commercial and residential loads"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "2371",
+       "role": {
+        "zh": "重電產品線包含變壓器與配電器材",
+        "en": "Heavy-electrical line includes transformers and distribution equipment"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "ETN",
+       "role": {
+        "zh": "中壓配電產品包含中壓變壓器",
+        "en": "Medium-voltage portfolio includes transformers"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "267260.KS",
+       "role": {
+        "zh": "產品線包含降壓供電用的配電變壓器",
+        "en": "Product range includes distribution transformers"
+       },
+       "src": [
+        "a27"
+       ]
+      },
+      {
+       "id": "298040.KS",
+       "role": {
+        "zh": "電力系統產品線包含配電變壓器",
+        "en": "Product range includes distribution transformers"
+       },
+       "src": [
+        "a28"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "switchgear",
+   "name": {
+    "zh": "開關與保護",
+    "en": "Switchgear and protection"
+   },
+   "summary": {
+    "zh": "開關設備負責接通與切斷電路，保護電驛偵測異常並下令跳脫。兩者配合，可把故障限制在小範圍，也讓維修人員能安全隔離設備。",
+    "en": "Switchgear makes and breaks circuits, while protective relays detect faults and order trips. Together they confine faults and let crews isolate equipment safely."
+   },
+   "segments": [
+    {
+     "id": "gis",
+     "name": {
+      "zh": "氣體絕緣開關（GIS）",
+      "en": "Gas-insulated switchgear"
+     },
+     "note": {
+      "zh": "把開關元件封在充入絕緣氣體的金屬外殼內，比空氣絕緣節省空間。",
+      "en": "Switching parts sealed in metal enclosures filled with insulating gas, saving space compared with air insulation."
+     },
+     "companies": [
+      {
+       "id": "1513",
+       "role": {
+        "zh": "發展並製造六氟化硫氣體絕緣開關設備",
+        "en": "Develops and manufactures SF6 gas-insulated switchgear"
+       },
+       "src": [
+        "a21"
+       ]
+      },
+      {
+       "id": "2371",
+       "role": {
+        "zh": "重電產品線包含氣體絕緣開關設備",
+        "en": "Heavy-electrical line includes gas-insulated switchgear"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "GEV",
+       "role": {
+        "zh": "供應氣體絕緣開關，含不使用 SF6 的方案",
+        "en": "Supplies gas-insulated switchgear, including SF6-free options"
+       },
+       "src": [
+        "a25"
+       ]
+      },
+      {
+       "id": "267260.KS",
+       "role": {
+        "zh": "開發不使用 SF6 的氣體絕緣開關",
+        "en": "Develops SF6-free gas-insulated switchgear"
+       },
+       "src": [
+        "a27"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "breaker",
+     "name": {
+      "zh": "斷路器",
+      "en": "Circuit breakers"
+     },
+     "note": {
+      "zh": "能在故障大電流下安全切斷電路，內部要迅速熄滅電弧。",
+      "en": "Interrupts large fault currents safely by quickly extinguishing the arc."
+     },
+     "companies": [
+      {
+       "id": "1503",
+       "role": {
+        "zh": "提供低壓開關產品與配電系統設備",
+        "en": "Supplies low-voltage switching products and distribution system equipment"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "ETN",
+       "role": {
+        "zh": "供應中壓斷路器、熔絲與相關控制設備",
+        "en": "Supplies medium-voltage circuit breakers, fuses and controls"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "ENR.DE",
+       "role": {
+        "zh": "輸電產品線包含斷路器與開關設備",
+        "en": "Transmission portfolio includes circuit breakers and switchgear"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "GEV",
+       "role": {
+        "zh": "供應空氣絕緣開關設備與高壓斷路器",
+        "en": "Supplies air-insulated switchgear and high-voltage circuit breakers"
+       },
+       "src": [
+        "a25"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "switchboard",
+     "name": {
+      "zh": "配電盤與開關櫃",
+      "en": "Switchboards and MV switchgear"
+     },
+     "note": {
+      "zh": "把斷路器、匯流排與儀表裝進櫃體，分配電力到各回路。",
+      "en": "Cabinets combining breakers, busbars and instruments to distribute power to feeders."
+     },
+     "companies": [
+      {
+       "id": "1519",
+       "role": {
+        "zh": "製造配電盤、開關設備與絕緣開關",
+        "en": "Manufactures switchboards, switchgear and insulated switches"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "1514",
+       "role": {
+        "zh": "生產低壓配電盤與馬達控制中心",
+        "en": "Produces low-voltage switchgear and motor control centres"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "2371",
+       "role": {
+        "zh": "重電產品線包含電力配電用的配電盤",
+        "en": "Heavy-electrical line includes switchboards"
+       },
+       "src": [
+        "a19"
+       ]
+      },
+      {
+       "id": "SU.PA",
+       "role": {
+        "zh": "供應中壓開關設備與能源自動化產品",
+        "en": "Supplies medium-voltage switchgear and energy automation"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "ABBN.SW",
+       "role": {
+        "zh": "供應連接與保護電網的中壓產品",
+        "en": "Offers medium-voltage products that connect and protect the grid"
+       },
+       "src": [
+        "a31"
+       ]
+      },
+      {
+       "id": "298040.KS",
+       "role": {
+        "zh": "產品線包含高壓與中低壓開關設備",
+        "en": "Product range includes high-, medium- and low-voltage switchgear"
+       },
+       "src": [
+        "a28"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "relay",
+     "name": {
+      "zh": "保護電驛",
+      "en": "Protective relays"
+     },
+     "note": {
+      "zh": "持續量測電壓電流，判斷故障位置與類型後送出跳脫訊號。",
+      "en": "Continuously measures voltage and current, identifies faults and issues trip signals."
+     },
+     "companies": [
+      {
+       "id": "sel",
+       "role": {
+        "zh": "生產輸電線路保護與自動化控制電驛",
+        "en": "Makes relays for transmission line protection, automation and control"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "ETN",
+       "role": {
+        "zh": "中壓產品線包含控制設備與保護電驛",
+        "en": "Medium-voltage portfolio includes controls and relays"
+       },
+       "src": [
+        "a29"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cable",
+   "name": {
+    "zh": "電線電纜",
+    "en": "Wire and cable"
+   },
+   "summary": {
+    "zh": "電纜把電力從一處送到另一處。高壓電纜由導體、絕緣層、遮蔽層與外被組成，兩段電纜之間、電纜與設備之間還需要專用的接頭與終端。",
+    "en": "Cables carry power from place to place. High-voltage cables combine conductor, insulation, screen and sheath, and need dedicated joints and terminations between lengths and at equipment."
+   },
+   "segments": [
+    {
+     "id": "power-cable",
+     "name": {
+      "zh": "電力電纜",
+      "en": "Power cables"
+     },
+     "note": {
+      "zh": "依電壓分低、中、高與超高壓；交連聚乙烯（XLPE）是常見絕緣材料。",
+      "en": "Classed from low to extra-high voltage; cross-linked polyethylene (XLPE) is a common insulation."
+     },
+     "companies": [
+      {
+       "id": "1605",
+       "role": {
+        "zh": "生產電力電纜、通信線纜與產業電纜",
+        "en": "Produces power, communication and industrial cables"
+       },
+       "src": [
+        "a5"
+       ]
+      },
+      {
+       "id": "1609",
+       "role": {
+        "zh": "生產交連 PE 與 PVC 電力電纜及耐燃電纜",
+        "en": "Makes XLPE and PVC power cables and fire-resistant cables"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "1608",
+       "role": {
+        "zh": "生產高中低壓電纜，並承攬超高壓與海纜工程",
+        "en": "Makes LV to HV power cables and undertakes EHV and submarine cable projects"
+       },
+       "src": [
+        "a9"
+       ]
+      },
+      {
+       "id": "1603",
+       "role": {
+        "zh": "製造多種規格與用途的電力電纜",
+        "en": "Manufactures a range of power cables"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "1612",
+       "role": {
+        "zh": "生產建築與公共工程使用的電力電纜",
+        "en": "Produces power cables for buildings and public works"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "1615",
+       "role": {
+        "zh": "生產中高壓與低壓交連 PE 電力電纜",
+        "en": "Makes medium-, high- and low-voltage XLPE cables"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "1616",
+       "role": {
+        "zh": "生產交連 PE 電力電纜與光纖、通信電纜",
+        "en": "Makes XLPE power cables plus optical fibre and communication cables"
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "1618",
+       "role": {
+        "zh": "生產 XLPE 電力電纜與 PVC 絕緣電線",
+        "en": "Produces XLPE power cables and PVC-insulated wires"
+       },
+       "src": [
+        "a37"
+       ]
+      },
+      {
+       "id": "PRY.MI",
+       "role": {
+        "zh": "供應輸電與配電網用的電纜系統",
+        "en": "Supplies cable systems for transmission and distribution grids"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "NEX.PA",
+       "role": {
+        "zh": "提供海底與陸上高壓電纜系統及安裝工程",
+        "en": "Delivers subsea and land high-voltage cable systems with installation"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "NKT.CO",
+       "role": {
+        "zh": "製造陸上與海底用的高壓電力電纜",
+        "en": "Manufactures onshore and offshore high-voltage cables"
+       },
+       "src": [
+        "a40"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cable-accessory",
+     "name": {
+      "zh": "電纜接頭與終端",
+      "en": "Cable accessories"
+     },
+     "note": {
+      "zh": "接頭與終端處的電場容易集中，需要專用設計與熟練施工。",
+      "en": "Electric fields concentrate at joints and terminations, which need dedicated design and skilled installation."
+     },
+     "companies": [
+      {
+       "id": "PFSE.DE",
+       "role": {
+        "zh": "生產高壓與超高壓電纜的接頭及終端",
+        "en": "Makes joints and terminations for high- and extra-high-voltage cables"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "NEX.PA",
+       "role": {
+        "zh": "在電纜系統中一併製造高壓電纜附件",
+        "en": "Produces high-voltage accessories as part of its cable systems"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "ETN",
+       "role": {
+        "zh": "中壓配電產品線包含電纜附件",
+        "en": "Medium-voltage portfolio includes cable accessories"
+       },
+       "src": [
+        "a29"
+       ]
+      },
+      {
+       "id": "1615",
+       "role": {
+        "zh": "承攬高壓電纜終端與接續安裝工程",
+        "en": "Installs terminations and joints for high-voltage cables"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "1618",
+       "role": {
+        "zh": "電力線產品包含電力附屬器材",
+        "en": "Product range includes power cable accessories and fittings"
+       },
+       "src": [
+        "a37"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "control",
+   "name": {
+    "zh": "電力電子與監控",
+    "en": "Power electronics and monitoring"
+   },
+   "summary": {
+    "zh": "太陽能與電池輸出直流電，要靠變流器轉成交流電才能併網。電表與監控系統蒐集用電與設備狀態，讓調度與維護有資料可依。",
+    "en": "Solar panels and batteries produce DC, which inverters convert to AC for the grid. Meters and monitoring systems collect usage and equipment data for dispatch and maintenance."
+   },
+   "segments": [
+    {
+     "id": "inverter",
+     "name": {
+      "zh": "變流器與功率調節",
+      "en": "Inverters and power conversion"
+     },
+     "note": {
+      "zh": "在直流與交流之間轉換電能；儲能用的功率調節系統（PCS）可雙向運作。",
+      "en": "Convert between DC and AC; storage power conversion systems (PCS) work in both directions."
+     },
+     "companies": [
+      {
+       "id": "2308",
+       "role": {
+        "zh": "生產儲能用電網級功率調節系統",
+        "en": "Makes grid-scale power conversion systems for energy storage"
+       },
+       "src": [
+        "a42"
+       ]
+      },
+      {
+       "id": "6409",
+       "role": {
+        "zh": "生產太陽能與離網變流器及不斷電系統",
+        "en": "Makes PV and off-grid inverters and uninterruptible power supplies"
+       },
+       "src": [
+        "a43"
+       ]
+      },
+      {
+       "id": "6282",
+       "role": {
+        "zh": "以電源技術跨入太陽能、儲能與智慧電網",
+        "en": "Extends power-supply technology into solar, storage and smart grid equipment"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "S92.DE",
+       "role": {
+        "zh": "生產太陽能與電池儲能用變流器",
+        "en": "Makes inverters for solar and battery storage"
+       },
+       "src": [
+        "a45"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "scada-meter",
+     "name": {
+      "zh": "智慧電表與監控",
+      "en": "Smart meters and SCADA"
+     },
+     "note": {
+      "zh": "SCADA 是遠端監視與控制系統；智慧電表定時回傳用電資料。",
+      "en": "SCADA provides remote supervision and control; smart meters report consumption at intervals."
+     },
+     "companies": [
+      {
+       "id": "2371",
+       "role": {
+        "zh": "生產智慧電表並提供電表基礎系統",
+        "en": "Makes smart meters and provides metering infrastructure systems"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "1514",
+       "role": {
+        "zh": "提供 SCADA 監控與多功能保護電驛方案",
+        "en": "Offers SCADA and multifunction protection relay solutions"
+       },
+       "src": [
+        "a18"
+       ]
+      },
+      {
+       "id": "LAND.SW",
+       "role": {
+        "zh": "為電力公司提供智慧電網裝置、資料與軟體",
+        "en": "Provides intelligent grid devices, data and software to utilities"
+       },
+       "src": [
+        "a46"
+       ]
+      },
+      {
+       "id": "ITRI",
+       "role": {
+        "zh": "提供電力公司智慧量測網路與軟體服務",
+        "en": "Provides intelligent metering networks, software and services to utilities"
+       },
+       "src": [
+        "a47"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "generation",
+   "name": {
+    "zh": "發電與儲能",
+    "en": "Generation and storage"
+   },
+   "summary": {
+    "zh": "電力可來自燃氣、汽電共生、太陽能與風力等來源。儲能系統在電多時充電、需要時放電，協助穩定電網。本層只介紹公開的產品與工程領域。",
+    "en": "Power comes from gas, cogeneration, solar, wind and other sources. Storage charges when supply is ample and discharges when needed. This layer covers only publicly described products and engineering fields."
+   },
+   "segments": [
+    {
+     "id": "renewable",
+     "name": {
+      "zh": "太陽能",
+      "en": "Solar power"
+     },
+     "note": {
+      "zh": "包含太陽能電池與模組製造，以及案場開發、建置與維運。",
+      "en": "Covers cell and module manufacturing as well as project development, construction and operation."
+     },
+     "companies": [
+      {
+       "id": "3576",
+       "role": {
+        "zh": "製造太陽能模組並經營太陽能系統業務",
+        "en": "Makes solar modules and runs a solar systems business"
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "6244",
+       "role": {
+        "zh": "生產太陽能電池與模組，並建置發電系統",
+        "en": "Produces solar cells and modules and builds PV systems"
+       },
+       "src": [
+        "a49"
+       ]
+      },
+      {
+       "id": "6869",
+       "role": {
+        "zh": "開發太陽光電案場，並經營綠電交易",
+        "en": "Develops solar PV projects and trades green power"
+       },
+       "src": [
+        "a50"
+       ]
+      },
+      {
+       "id": "6873",
+       "role": {
+        "zh": "提供太陽能電廠建置與維運管理服務",
+        "en": "Provides PV plant construction, operation and maintenance"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "1609",
+       "role": {
+        "zh": "投入屋頂型與地面型太陽能發電",
+        "en": "Engages in rooftop and ground-mounted solar"
+       },
+       "src": [
+        "a6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "wind",
+     "name": {
+      "zh": "風力發電",
+      "en": "Wind power"
+     },
+     "note": {
+      "zh": "離岸風電需要風機、水下與塔架結構、海纜，以及專用工程船舶。",
+      "en": "Offshore wind needs turbines, foundations and towers, subsea cables and specialised vessels."
+     },
+     "companies": [
+      {
+       "id": "9958",
+       "role": {
+        "zh": "投入離岸風電的鋼構製造與組裝",
+        "en": "Fabricates and assembles steel structures for offshore wind"
+       },
+       "src": [
+        "a52"
+       ]
+      },
+      {
+       "id": "7786",
+       "role": {
+        "zh": "營運離岸風場施工與運維用工程船舶",
+        "en": "Operates vessels for offshore wind construction and maintenance"
+       },
+       "src": [
+        "a53"
+       ]
+      },
+      {
+       "id": "VWS.CO",
+       "role": {
+        "zh": "製造陸域與離岸風力發電機組",
+        "en": "Manufactures onshore and offshore wind turbines"
+       },
+       "src": [
+        "a54"
+       ]
+      },
+      {
+       "id": "ENR.DE",
+       "role": {
+        "zh": "旗下 Siemens Gamesa 提供風力發電機組",
+        "en": "Its Siemens Gamesa subsidiary supplies wind turbines"
+       },
+       "src": [
+        "a24"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "storage",
+     "name": {
+      "zh": "儲能系統與電池",
+      "en": "Energy storage and batteries"
+     },
+     "note": {
+      "zh": "大型儲能由電池模組、電池管理系統、功率調節系統與消防溫控組成。",
+      "en": "Grid storage combines battery modules, management systems, power conversion, and fire and thermal protection."
+     },
+     "companies": [
+      {
+       "id": "6781",
+       "role": {
+        "zh": "生產中大型工業儲能系統用電池模組",
+        "en": "Makes battery modules for mid- to large-scale industrial storage"
+       },
+       "src": [
+        "a55"
+       ]
+      },
+      {
+       "id": "3211",
+       "role": {
+        "zh": "生產儲能系統與伺服器備援電池模組",
+        "en": "Makes battery modules for storage systems and server backup"
+       },
+       "src": [
+        "a56"
+       ]
+      },
+      {
+       "id": "4931",
+       "role": {
+        "zh": "開發儲能與電池備援系統產品",
+        "en": "Develops energy storage and battery backup products"
+       },
+       "src": [
+        "a57"
+       ]
+      },
+      {
+       "id": "7740",
+       "role": {
+        "zh": "提供儲能系統統包、能源管理與維運服務",
+        "en": "Provides storage EPC, energy management and O&M services"
+       },
+       "src": [
+        "a58"
+       ]
+      },
+      {
+       "id": "6692",
+       "role": {
+        "zh": "提供儲能與微電網規劃、施工與維運",
+        "en": "Plans, builds and maintains storage and microgrid systems"
+       },
+       "src": [
+        "a59"
+       ]
+      },
+      {
+       "id": "6873",
+       "role": {
+        "zh": "提供貨櫃式與工商用儲能設備及管理系統",
+        "en": "Offers containerised and commercial storage equipment with management systems"
+       },
+       "src": [
+        "a51"
+       ]
+      },
+      {
+       "id": "TSLA",
+       "role": {
+        "zh": "供應公用事業與工商用大型電池 Megapack",
+        "en": "Supplies Megapack large batteries for utility and business customers"
+       },
+       "src": [
+        "a60"
+       ]
+      },
+      {
+       "id": "FLNC",
+       "role": {
+        "zh": "提供儲能產品、服務與管理軟體",
+        "en": "Provides energy storage products, services and software"
+       },
+       "src": [
+        "a61"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "turbine",
+     "name": {
+      "zh": "渦輪機與汽電",
+      "en": "Turbines and cogeneration"
+     },
+     "note": {
+      "zh": "燃氣與蒸汽渦輪帶動發電機；汽電共生則同時供應電力與蒸汽。",
+      "en": "Gas and steam turbines drive generators; cogeneration supplies both electricity and steam."
+     },
+     "companies": [
+      {
+       "id": "GEV",
+       "role": {
+        "zh": "製造重型與航改型燃氣渦輪機",
+        "en": "Manufactures heavy-duty and aeroderivative gas turbines"
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "ENR.DE",
+       "role": {
+        "zh": "產品線包含燃氣渦輪、蒸汽渦輪與發電機",
+        "en": "Portfolio includes gas turbines, steam turbines and generators"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "7011.T",
+       "role": {
+        "zh": "旗下 Mitsubishi Power 供應燃氣渦輪機",
+        "en": "Its Mitsubishi Power business supplies gas turbines"
+       },
+       "src": [
+        "a62"
+       ]
+      },
+      {
+       "id": "8931",
+       "role": {
+        "zh": "經營汽電共生廠，供應電力與蒸汽",
+        "en": "Runs a cogeneration plant supplying electricity and steam"
+       },
+       "src": [
+        "a63"
+       ]
+      },
+      {
+       "id": "8926",
+       "role": {
+        "zh": "投資開發汽電共生、燃氣與再生能源電廠",
+        "en": "Invests in and develops cogeneration, gas and renewable power plants"
+       },
+       "src": [
+        "a64"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "utility",
+   "name": {
+    "zh": "電網營運與用戶",
+    "en": "Grid operators and users"
+   },
+   "summary": {
+    "zh": "電網營運者安排發電與輸配電，讓供需隨時平衡；工程公司負責把電廠與變電站蓋起來。資料中心等大型用戶則需要穩定的受電與備援系統。",
+    "en": "Grid operators coordinate generation and delivery to keep supply and demand balanced; engineering contractors build plants and substations. Large users such as data centres need dependable supply and backup."
+   },
+   "segments": [
+    {
+     "id": "grid-operator",
+     "name": {
+      "zh": "電網營運",
+      "en": "Grid operators"
+     },
+     "note": {
+      "zh": "負責輸電、配電與系統調度；各國分工方式不同。",
+      "en": "Handle transmission, distribution and system operation; the division of roles varies by country."
+     },
+     "companies": [
+      {
+       "id": "taipower",
+       "role": {
+        "zh": "國營綜合電業，負責發電、輸電、配電與售電",
+        "en": "State-owned utility covering generation, transmission, distribution and retail"
+       },
+       "src": [
+        "a65"
+       ]
+      },
+      {
+       "id": "015760.KS",
+       "role": {
+        "zh": "經營韓國的輸電網與配電網路",
+        "en": "Operates transmission and distribution networks in Korea"
+       },
+       "src": [
+        "a66"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "epc",
+     "name": {
+      "zh": "統包與機電工程",
+      "en": "EPC contractors"
+     },
+     "note": {
+      "zh": "EPC 指設計、採購與施工一併承攬，涵蓋電廠、變電站與輸電工程。",
+      "en": "EPC bundles engineering, procurement and construction for plants, substations and transmission works."
+     },
+     "companies": [
+      {
+       "id": "9933",
+       "role": {
+        "zh": "承攬燃氣電廠與變電站等統包工程",
+        "en": "Delivers EPC projects such as gas-fired plants and substations"
+       },
+       "src": [
+        "a67"
+       ]
+      },
+      {
+       "id": "1504",
+       "role": {
+        "zh": "提供變電站工程與電網韌性解決方案",
+        "en": "Offers substation engineering and grid resilience solutions"
+       },
+       "src": [
+        "a68"
+       ]
+      },
+      {
+       "id": "8926",
+       "role": {
+        "zh": "透過子公司承攬再生能源與輸變電工程",
+        "en": "Undertakes renewable and transmission-substation works through a subsidiary"
+       },
+       "src": [
+        "a64"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "large-user",
+     "name": {
+      "zh": "資料中心用戶",
+      "en": "Data-centre users"
+     },
+     "note": {
+      "zh": "資料中心用電量大且不能中斷，常配置不斷電系統與備用發電機。",
+      "en": "Data centres draw large, continuous loads and typically install UPS units and backup generators."
+     },
+     "companies": [
+      {
+       "id": "2412",
+       "role": {
+        "zh": "經營資料中心機房，配置不斷電與發電機備援",
+        "en": "Runs data centres with UPS and generator backup"
+       },
+       "src": [
+        "a69"
+       ]
+      },
+      {
+       "id": "EQIX",
+       "role": {
+        "zh": "經營多國的主機代管資料中心",
+        "en": "Operates colocation data centres in many countries"
+       },
+       "src": [
+        "a70"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "台灣輸電的電壓階梯",
+    "en": "Taiwan’s transmission voltage ladder"
+   },
+   "text": {
+    "zh": "台電輸變電計畫裡可以看到 345 kV 超高壓變電所、161 kV 一次變電所與降到 11.95 至 23.9 kV 的配電變電所。看到這些數字，就能分辨它在電力路途的哪一段。",
+    "en": "Taipower’s transmission plan lists 345 kV extra-high-voltage substations, 161 kV primary substations and distribution substations stepping down to 11.95–23.9 kV. The numbers tell you where in the journey a facility sits."
+   },
+   "src": [
+    "a72"
+   ]
+  },
+  {
+   "title": {
+    "zh": "電網有多大",
+    "en": "How big the grid is"
+   },
+   "text": {
+    "zh": "台電公布：截至 2025 年底全台有 627 座變電所，輸電線路 18,782 回線公里，配電線路 444,649 回線公里。家門口看到的配電設備，只是整張網的末端。",
+    "en": "Taipower reports 627 substations, 18,782 circuit-km of transmission lines and 444,649 circuit-km of distribution lines at the end of 2025. Street equipment is only the far end of the network."
+   },
+   "src": [
+    "a65"
+   ]
+  },
+  {
+   "title": {
+    "zh": "強化電網韌性建設計畫",
+    "en": "Grid resilience programme"
+   },
+   "text": {
+    "zh": "台電公布 10 年投入 5645 億元，主軸是分散、強固與防衛。觀察時可留意各項工程是在分散電網，還是在汰換與加固既有設備。",
+    "en": "Taipower announced a ten-year NT$564.5 billion programme built on decentralising, strengthening and protecting the grid. Watch whether a given project spreads the network out or upgrades existing equipment."
+   },
+   "src": [
+    "a71"
+   ]
+  },
+  {
+   "title": {
+    "zh": "開關裡的絕緣氣體",
+    "en": "Insulating gas inside switchgear"
+   },
+   "text": {
+    "zh": "氣體絕緣開關常用六氟化硫（SF6），它的溫室效應很強，因此已有廠商推出不使用 SF6 的機型。看產品說明時可以留意所用的絕緣介質。",
+    "en": "Gas-insulated switchgear often uses SF6, a potent greenhouse gas, so some makers now offer SF6-free models. Check which insulating medium a product uses."
+   },
+   "src": [
+    "a27"
+   ]
+  },
+  {
+   "title": {
+    "zh": "矽鋼片有兩種",
+    "en": "Two kinds of electrical steel"
+   },
+   "text": {
+    "zh": "方向性矽鋼在特定方向導磁特別好，常用於變壓器鐵心；非方向性矽鋼各方向性質均一。同樣叫電磁鋼，用途並不相同。",
+    "en": "Grain-oriented steel is especially permeable in one direction and is widely used in transformer cores, while non-oriented steel behaves uniformly. Both are electrical steel, but they serve different jobs."
+   },
+   "src": [
+    "a2",
+    "a1"
+   ]
+  },
+  {
+   "title": {
+    "zh": "變壓器裡不只有礦物油",
+    "en": "Not only mineral oil in transformers"
+   },
+   "text": {
+    "zh": "有些變壓器改用植物油製成的天然酯液體，供應商主打耐火性與較高的運轉溫度。這類數據來自廠商，引用時要分清楚。",
+    "en": "Some transformers use natural ester fluid made from vegetable oil; the supplier highlights fire safety and higher operating temperature. Treat these as vendor claims."
+   },
+   "src": [
+    "a14"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "鋼板產品：電磁鋼捲",
+   "publisher": "中國鋼鐵股份有限公司",
+   "url": "https://www.csc.com.tw/csc/pd/pd.html",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "Grain-Oriented Electrical Steel Sheets",
+   "publisher": "Nippon Steel",
+   "url": "https://www.nipponsteel.com/en/product/electrolytic-tinplate/02.html",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "JFE's Electrical Steel Sheets",
+   "publisher": "JFE Steel",
+   "url": "https://www.jfe-steel.co.jp/en/products/electrical/index.php",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "Steelmaking",
+   "publisher": "Cleveland-Cliffs",
+   "url": "https://www.clevelandcliffs.com/operations/steelmaking",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "華新麗華官網：事業版圖",
+   "publisher": "華新麗華",
+   "url": "https://www.walsin.com/",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "大亞集團官網：產品服務",
+   "publisher": "大亞電線電纜",
+   "url": "https://www.taya.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "榮星電線官網：漆包線產品",
+   "publisher": "榮星電線工業",
+   "url": "https://www.jswire.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "公司簡介與產品",
+   "publisher": "第一伸銅科技",
+   "url": "https://www.fcht.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "華榮電線電纜官網：產品介紹",
+   "publisher": "華榮電線電纜",
+   "url": "https://www.hegroup.com.tw/index.php",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "Wire Rod: Aurubis ROD and RheinROD",
+   "publisher": "Aurubis",
+   "url": "https://www.aurubis.com/en/products/copper-products/rod-and-specialty-wire/wire-rod",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "Wires",
+   "publisher": "Sumitomo Electric",
+   "url": "https://sumitomoelectric.com/wires",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Transformerboard",
+   "publisher": "Weidmann Electrical Technology",
+   "url": "https://www.weidmann-electrical.com/products/transformerboard/",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Transformer oils",
+   "publisher": "Nynas",
+   "url": "https://www.nynas.com/en/products/transformer-oils/",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "Why FR3 Fluid Beats Transformer Mineral Oil",
+   "publisher": "Cargill",
+   "url": "https://www.cargill.com/bioindustrial/fr3-fluid/why-fr3-fluid",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "華城電機官網：產品與服務",
+   "publisher": "華城電機",
+   "url": "https://www.fortune.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "公司簡介（重電產品）",
+   "publisher": "士林電機",
+   "url": "https://www.seec.com.tw/Content/Messagess/contents.aspx?SiteID=10&MmmID=655355404250425312",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Transformer",
+   "publisher": "Allis Electric",
+   "url": "https://www.allis.com.tw/en/product-c39455/Transformer.html",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "Allis Electric：公司與產品總覽",
+   "publisher": "Allis Electric",
+   "url": "https://www.allis.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "重電產品",
+   "publisher": "大同公司",
+   "url": "https://www.tatung.com/products/index/22",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "大同公司官網：產品與事業群",
+   "publisher": "大同公司",
+   "url": "https://www.tatung.com/",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "中興電工官網",
+   "publisher": "中興電工",
+   "url": "https://www.chem.com.tw/tc/index.aspx",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "Transformers",
+   "publisher": "Hitachi Energy",
+   "url": "https://www.hitachienergy.com/products-and-solutions/transformers",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "Transformers: power and distribution transformer solutions",
+   "publisher": "Omterra（Siemens Energy）",
+   "url": "https://www.omterra.com/global/en/home/products/transformers.html",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "Siemens Energy and Siemens Gamesa will become Omterra",
+   "publisher": "Siemens Energy",
+   "url": "https://www.omterra.com/global/en/home/press-releases/omterra-brand-announcement.html",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "GE Vernova Electrification",
+   "publisher": "GE Vernova",
+   "url": "https://www.gevernova.com/electrification/",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "Aeroderivative and Heavy-Duty Gas Turbines",
+   "publisher": "GE Vernova",
+   "url": "https://www.gevernova.com/gas-power/products/gas-turbines",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "GREENTRIC",
+   "publisher": "HD Hyundai Electric",
+   "url": "https://www.hd-hyundaielectric.com/elect/m/en/greentric/greentric.jsp",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "Power Products",
+   "publisher": "Hyosung Heavy Industries",
+   "url": "https://www.hyosungheavyindustries.com/en/business/power-products/P010106",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "Medium-voltage power distribution and control systems",
+   "publisher": "Eaton",
+   "url": "https://www.eaton.com/us/en-us/products/medium-voltage-power-distribution-control-systems.html",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "Medium Voltage Switchgear and Energy Automation",
+   "publisher": "Schneider Electric",
+   "url": "https://www.se.com/ww/en/work/products/medium-voltage-switchgear-and-energy-automation/",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "Medium Voltage",
+   "publisher": "ABB",
+   "url": "https://www.abb.com/global/en/areas/electrification/medium-voltage",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "SEL-421 Protection, Automation, and Control System",
+   "publisher": "Schweitzer Engineering Laboratories",
+   "url": "https://selinc.com/products/421/",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "中華電線電纜官網：我們的產品",
+   "publisher": "中華電線電纜",
+   "url": "https://www.cwco.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "宏泰電工官網：事業與產品",
+   "publisher": "宏泰電工",
+   "url": "https://www.hong-tai.com.tw/tc/index.htm",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "產品介紹",
+   "publisher": "大山電線電纜",
+   "url": "http://www.dahsan.com.tw/%E7%94%A2%E5%93%81%E4%BB%8B%E7%B4%B9",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "億泰電線電纜官網：公司簡介",
+   "publisher": "億泰電線電纜",
+   "url": "http://www.evertop.com/",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "合機電線電纜官網：產品",
+   "publisher": "合機電線電纜",
+   "url": "https://www.hold-key.com.tw/index_tw.php",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "Power Grid",
+   "publisher": "Prysmian",
+   "url": "https://www.prysmian.com/en/markets/power-grid",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "High-voltage power transmission cable systems",
+   "publisher": "Nexans",
+   "url": "https://www.nexans.com/electrification-solutions/markets/transmission/",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "High-voltage cable solutions",
+   "publisher": "NKT",
+   "url": "https://www.nkt.com/products/high-voltage-cables",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "Cable accessories for power grids: High and extra high voltage (catalog)",
+   "publisher": "Pfisterer",
+   "url": "https://www.pfisterer.com/sites/default/files/downloads/HV-Cable-Catalog-2of3-EN-WEB.pdf",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "電網級功率調節系統 PCS3000",
+   "publisher": "台達電子",
+   "url": "https://www.deltaww.com/zh-TW/products/Energy-Storage-Systems/PCS3000",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "Voltronic Power：產品",
+   "publisher": "Voltronic Power",
+   "url": "https://www.voltronicpower.com/",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "康舒科技官網：公司介紹",
+   "publisher": "康舒科技",
+   "url": "https://www.acbel.com/",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "PV Inverters, Battery Storage & Energy Management",
+   "publisher": "SMA Solar Technology",
+   "url": "https://www.sma.de/en/",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "Who We Are",
+   "publisher": "Landis+Gyr",
+   "url": "https://www.landisgyr.com/us/en/home/about-landis-gyr/who-we-are",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "Smart Energy and Water Solutions",
+   "publisher": "Itron",
+   "url": "https://na.itron.com/",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "聯合再生能源官網：事業與產品",
+   "publisher": "聯合再生能源",
+   "url": "https://www.urecorp.com/",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "太陽能電池、模組與發電系統",
+   "publisher": "茂迪",
+   "url": "https://www.motech.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "雲豹能源官網：核心事業",
+   "publisher": "雲豹能源",
+   "url": "https://www.jv-holding.com/",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "泓德能源官網：解決方案與產品",
+   "publisher": "泓德能源",
+   "url": "https://www.hdrenewables.com/",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "綠能產業：離岸風電產業鏈",
+   "publisher": "世紀鋼構",
+   "url": "https://www.century.com.tw/tw/",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "關於東方風能",
+   "publisher": "東方風能科技",
+   "url": "https://www.dfo.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "This is Vestas",
+   "publisher": "Vestas",
+   "url": "https://www.vestas.com/en/about/this-is-vestas",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "公司簡介（簡體中文版）",
+   "publisher": "AES（Advanced Energy Solution）",
+   "url": "https://www.advancedenergysolution.com.tw/article.php?lang=cn&tb=1",
+   "checked": "2026-12-27"
+  },
+  "a56": {
+   "title": "順達科技官網：產品介紹",
+   "publisher": "順達科技",
+   "url": "https://www.dynapack.com.tw/h/Index?key=iczce",
+   "checked": "2026-12-27"
+  },
+  "a57": {
+   "title": "新盛力科技官網：產品資訊",
+   "publisher": "新盛力科技",
+   "url": "https://www.stl-tech.com/",
+   "checked": "2026-12-27"
+  },
+  "a58": {
+   "title": "SEETEL New Energy",
+   "publisher": "熙特爾新能源",
+   "url": "https://www.seetel-energy.com/",
+   "checked": "2026-12-27"
+  },
+  "a59": {
+   "title": "進金生能源服務：服務項目",
+   "publisher": "進金生能源服務",
+   "url": "https://www.acmepointes.com/zh-tw",
+   "checked": "2026-12-27"
+  },
+  "a60": {
+   "title": "Tesla, Inc. Form 10-K（2025 年度）",
+   "publisher": "U.S. SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+   "checked": "2026-12-27"
+  },
+  "a61": {
+   "title": "Fluence: Energy Storage",
+   "publisher": "Fluence Energy",
+   "url": "https://fluenceenergy.com/",
+   "checked": "2026-12-27"
+  },
+  "a62": {
+   "title": "Gas Turbines",
+   "publisher": "Mitsubishi Power",
+   "url": "https://power.mhi.com/products/gasturbines",
+   "checked": "2026-12-27"
+  },
+  "a63": {
+   "title": "大園汽電共生公司簡介",
+   "publisher": "大園汽電共生",
+   "url": "https://www.tycc.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a64": {
+   "title": "台灣汽電共生：公司概況與專業服務",
+   "publisher": "台灣汽電共生",
+   "url": "https://www.cogen.com.tw/",
+   "checked": "2026-12-27"
+  },
+  "a65": {
+   "title": "台電經營概況（台電簡介）",
+   "publisher": "台灣電力公司",
+   "url": "https://service.taipower.com.tw/csr/sustainability/intro",
+   "checked": "2026-12-27"
+  },
+  "a66": {
+   "title": "Transmission and distribution business",
+   "publisher": "KEPCO",
+   "url": "https://www.kepco.co.kr/eng/business/domestic/transmission-and-distribution-business.do",
+   "checked": "2026-12-27"
+  },
+  "a67": {
+   "title": "中鼎工程 2026 年第一次法人說明會簡報",
+   "publisher": "中鼎工程",
+   "url": "https://www.ctci.com/www/ctci2022/pdf/CH/1150311_seminar.pdf",
+   "checked": "2026-12-27"
+  },
+  "a68": {
+   "title": "東元電機官網：解決方案",
+   "publisher": "東元電機",
+   "url": "https://www.teco.com.tw/zh-tw/",
+   "checked": "2026-12-27"
+  },
+  "a69": {
+   "title": "IDC 機房服務規格介紹",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/enterprise/products-services/cloud-idc/idc/idc-room",
+   "checked": "2026-12-27"
+  },
+  "a70": {
+   "title": "Data Centers",
+   "publisher": "Equinix",
+   "url": "https://www.equinix.com/data-centers",
+   "checked": "2026-12-27"
+  },
+  "a71": {
+   "title": "10 年投 5645 億：台電公布強化電網韌性建設計畫",
+   "publisher": "台灣電力公司",
+   "url": "https://www.taipower.com.tw/2289/2323/2324/7932/",
+   "checked": "2026-12-27"
+  },
+  "a72": {
+   "title": "第六輸變電計畫",
+   "publisher": "台灣電力公司",
+   "url": "https://service.taipower.com.tw/data/opendata/apply/file/d023004/001.pdf",
+   "checked": "2026-12-27"
+  }
+ }
+}

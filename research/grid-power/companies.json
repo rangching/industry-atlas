@@ -1,0 +1,728 @@
+[
+  {
+    "id": "2002",
+    "name": {
+      "zh": "中鋼",
+      "en": "China Steel"
+    },
+    "market": "TWSE",
+    "ticker": "2002",
+    "country": "TW",
+    "url": "https://www.csc.com.tw"
+  },
+  {
+    "id": "1605",
+    "name": {
+      "zh": "華新",
+      "en": "Walsin Lihwa"
+    },
+    "market": "TWSE",
+    "ticker": "1605",
+    "country": "TW",
+    "url": "https://www.walsin.com"
+  },
+  {
+    "id": "1609",
+    "name": {
+      "zh": "大亞",
+      "en": "TA YA Electric Wire & Cable"
+    },
+    "market": "TWSE",
+    "ticker": "1609",
+    "country": "TW",
+    "url": "https://www.taya.com.tw"
+  },
+  {
+    "id": "1617",
+    "name": {
+      "zh": "榮星",
+      "en": "Jung Shing Wire"
+    },
+    "market": "TWSE",
+    "ticker": "1617",
+    "country": "TW",
+    "url": "https://www.jswire.com.tw"
+  },
+  {
+    "id": "2009",
+    "name": {
+      "zh": "第一銅",
+      "en": "First Copper Technology"
+    },
+    "market": "TWSE",
+    "ticker": "2009",
+    "country": "TW",
+    "url": "https://www.fcht.com.tw"
+  },
+  {
+    "id": "1608",
+    "name": {
+      "zh": "華榮",
+      "en": "Hua Eng Wire & Cable"
+    },
+    "market": "TWSE",
+    "ticker": "1608",
+    "country": "TW",
+    "url": "https://www.hegroup.com.tw"
+  },
+  {
+    "id": "1603",
+    "name": {
+      "zh": "華電",
+      "en": "China Wire & Cable"
+    },
+    "market": "TWSE",
+    "ticker": "1603",
+    "country": "TW",
+    "url": "https://www.cwco.com.tw"
+  },
+  {
+    "id": "1612",
+    "name": {
+      "zh": "宏泰",
+      "en": "Hong Tai Electric"
+    },
+    "market": "TWSE",
+    "ticker": "1612",
+    "country": "TW",
+    "url": "https://www.hong-tai.com.tw"
+  },
+  {
+    "id": "1615",
+    "name": {
+      "zh": "大山",
+      "en": "Dah San Electric Wire & Cable"
+    },
+    "market": "TWSE",
+    "ticker": "1615",
+    "country": "TW",
+    "url": "https://www.dahsan.com.tw"
+  },
+  {
+    "id": "1616",
+    "name": {
+      "zh": "億泰",
+      "en": "Evertop Wire Cable"
+    },
+    "market": "TWSE",
+    "ticker": "1616",
+    "country": "TW",
+    "url": "http://www.evertop.com"
+  },
+  {
+    "id": "1618",
+    "name": {
+      "zh": "合機",
+      "en": "Hold-Key Electric Wire & Cable"
+    },
+    "market": "TWSE",
+    "ticker": "1618",
+    "country": "TW",
+    "url": "https://www.hold-key.com.tw"
+  },
+  {
+    "id": "1519",
+    "name": {
+      "zh": "華城",
+      "en": "Fortune Electric"
+    },
+    "market": "TWSE",
+    "ticker": "1519",
+    "country": "TW",
+    "url": "https://www.fortune.com.tw"
+  },
+  {
+    "id": "1503",
+    "name": {
+      "zh": "士電",
+      "en": "Shihlin Electric"
+    },
+    "market": "TWSE",
+    "ticker": "1503",
+    "country": "TW",
+    "url": "https://www.seec.com.tw"
+  },
+  {
+    "id": "1514",
+    "name": {
+      "zh": "亞力",
+      "en": "Allis Electric"
+    },
+    "market": "TWSE",
+    "ticker": "1514",
+    "country": "TW",
+    "url": "https://www.allis.com.tw"
+  },
+  {
+    "id": "2371",
+    "name": {
+      "zh": "大同",
+      "en": "Tatung"
+    },
+    "market": "TWSE",
+    "ticker": "2371",
+    "country": "TW",
+    "url": "https://www.tatung.com"
+  },
+  {
+    "id": "1513",
+    "name": {
+      "zh": "中興電",
+      "en": "Chung-Hsin Electric & Machinery"
+    },
+    "market": "TWSE",
+    "ticker": "1513",
+    "country": "TW",
+    "url": "https://www.chem.com.tw"
+  },
+  {
+    "id": "1504",
+    "name": {
+      "zh": "東元",
+      "en": "TECO"
+    },
+    "market": "TWSE",
+    "ticker": "1504",
+    "country": "TW",
+    "url": "https://www.teco.com.tw"
+  },
+  {
+    "id": "2308",
+    "name": {
+      "zh": "台達電",
+      "en": "Delta Electronics"
+    },
+    "market": "TWSE",
+    "ticker": "2308",
+    "country": "TW",
+    "url": "https://www.deltaww.com"
+  },
+  {
+    "id": "6409",
+    "name": {
+      "zh": "旭隼",
+      "en": "Voltronic Power"
+    },
+    "market": "TWSE",
+    "ticker": "6409",
+    "country": "TW",
+    "url": "https://www.voltronicpower.com"
+  },
+  {
+    "id": "6282",
+    "name": {
+      "zh": "康舒",
+      "en": "AcBel Polytech"
+    },
+    "market": "TWSE",
+    "ticker": "6282",
+    "country": "TW",
+    "url": "https://www.acbel.com"
+  },
+  {
+    "id": "3576",
+    "name": {
+      "zh": "聯合再生",
+      "en": "United Renewable Energy"
+    },
+    "market": "TWSE",
+    "ticker": "3576",
+    "country": "TW",
+    "url": "https://www.urecorp.com"
+  },
+  {
+    "id": "6244",
+    "name": {
+      "zh": "茂迪",
+      "en": "Motech Industries"
+    },
+    "market": "TPEX",
+    "ticker": "6244",
+    "country": "TW",
+    "url": "https://www.motech.com.tw"
+  },
+  {
+    "id": "6869",
+    "name": {
+      "zh": "雲豹能源",
+      "en": "J&V Energy"
+    },
+    "market": "TWSE",
+    "ticker": "6869",
+    "country": "TW",
+    "url": "https://www.jv-holding.com"
+  },
+  {
+    "id": "6873",
+    "name": {
+      "zh": "泓德能源",
+      "en": "HD Renewable Energy"
+    },
+    "market": "TWSE",
+    "ticker": "6873",
+    "country": "TW",
+    "url": "https://www.hdrenewables.com"
+  },
+  {
+    "id": "9958",
+    "name": {
+      "zh": "世紀鋼",
+      "en": "Century Iron and Steel"
+    },
+    "market": "TWSE",
+    "ticker": "9958",
+    "country": "TW",
+    "url": "https://www.century.com.tw"
+  },
+  {
+    "id": "7786",
+    "name": {
+      "zh": "東方風能",
+      "en": "Dong Fang Offshore"
+    },
+    "market": "TWSE",
+    "ticker": "7786",
+    "country": "TW",
+    "url": "https://www.dfo.com.tw"
+  },
+  {
+    "id": "6781",
+    "name": {
+      "zh": "AES-KY",
+      "en": "Advanced Energy Solution (AES)"
+    },
+    "market": "TWSE",
+    "ticker": "6781",
+    "country": "TW",
+    "url": "https://www.advancedenergysolution.com.tw"
+  },
+  {
+    "id": "3211",
+    "name": {
+      "zh": "順達",
+      "en": "Dynapack"
+    },
+    "market": "TPEX",
+    "ticker": "3211",
+    "country": "TW",
+    "url": "https://www.dynapack.com.tw"
+  },
+  {
+    "id": "4931",
+    "name": {
+      "zh": "新盛力",
+      "en": "STL Technology"
+    },
+    "market": "TPEX",
+    "ticker": "4931",
+    "country": "TW",
+    "url": "https://www.stl-tech.com"
+  },
+  {
+    "id": "7740",
+    "name": {
+      "zh": "熙特爾-創",
+      "en": "Seetel New Energy"
+    },
+    "market": "TWSE",
+    "ticker": "7740",
+    "country": "TW",
+    "url": "https://www.seetel-energy.com"
+  },
+  {
+    "id": "6692",
+    "name": {
+      "zh": "進能服",
+      "en": "Acmepoint Energy Services"
+    },
+    "market": "TPEX",
+    "ticker": "6692",
+    "country": "TW",
+    "url": "https://www.acmepointes.com"
+  },
+  {
+    "id": "8931",
+    "name": {
+      "zh": "大汽電",
+      "en": "Ta-Yuan Cogeneration"
+    },
+    "market": "TPEX",
+    "ticker": "8931",
+    "country": "TW",
+    "url": "https://www.tycc.com.tw"
+  },
+  {
+    "id": "8926",
+    "name": {
+      "zh": "台汽電",
+      "en": "Taiwan Cogeneration"
+    },
+    "market": "TWSE",
+    "ticker": "8926",
+    "country": "TW",
+    "url": "https://www.cogen.com.tw"
+  },
+  {
+    "id": "9933",
+    "name": {
+      "zh": "中鼎",
+      "en": "CTCI"
+    },
+    "market": "TWSE",
+    "ticker": "9933",
+    "country": "TW",
+    "url": "https://www.ctci.com"
+  },
+  {
+    "id": "2412",
+    "name": {
+      "zh": "中華電",
+      "en": "Chunghwa Telecom"
+    },
+    "market": "TWSE",
+    "ticker": "2412",
+    "country": "TW",
+    "url": "https://www.cht.com.tw"
+  },
+  {
+    "id": "taipower",
+    "name": {
+      "zh": "台電",
+      "en": "Taiwan Power Company"
+    },
+    "market": "PRIVATE",
+    "ticker": "",
+    "country": "TW",
+    "url": "https://www.taipower.com.tw"
+  },
+  {
+    "id": "5401.T",
+    "name": {
+      "zh": "日本製鐵",
+      "en": "Nippon Steel"
+    },
+    "market": "JP",
+    "ticker": "5401.T",
+    "country": "JP",
+    "url": "https://www.nipponsteel.com"
+  },
+  {
+    "id": "5411.T",
+    "name": {
+      "zh": "JFE 控股",
+      "en": "JFE Holdings"
+    },
+    "market": "JP",
+    "ticker": "5411.T",
+    "country": "JP",
+    "url": "https://www.jfe-steel.co.jp"
+  },
+  {
+    "id": "CLF",
+    "name": {
+      "zh": "Cleveland-Cliffs",
+      "en": "Cleveland-Cliffs"
+    },
+    "market": "US",
+    "ticker": "CLF",
+    "country": "US",
+    "url": "https://www.clevelandcliffs.com"
+  },
+  {
+    "id": "5802.T",
+    "name": {
+      "zh": "住友電工",
+      "en": "Sumitomo Electric"
+    },
+    "market": "JP",
+    "ticker": "5802.T",
+    "country": "JP",
+    "url": "https://sumitomoelectric.com"
+  },
+  {
+    "id": "NDA.DE",
+    "name": {
+      "zh": "Aurubis",
+      "en": "Aurubis"
+    },
+    "market": "EU",
+    "ticker": "NDA.DE",
+    "country": "DE",
+    "url": "https://www.aurubis.com"
+  },
+  {
+    "id": "weidmann",
+    "name": {
+      "zh": "Weidmann",
+      "en": "Weidmann Electrical Technology"
+    },
+    "market": "PRIVATE",
+    "ticker": "",
+    "country": "CH",
+    "url": "https://www.weidmann-electrical.com"
+  },
+  {
+    "id": "nynas",
+    "name": {
+      "zh": "Nynas",
+      "en": "Nynas"
+    },
+    "market": "PRIVATE",
+    "ticker": "",
+    "country": "SE",
+    "url": "https://www.nynas.com"
+  },
+  {
+    "id": "cargill",
+    "name": {
+      "zh": "嘉吉",
+      "en": "Cargill"
+    },
+    "market": "PRIVATE",
+    "ticker": "",
+    "country": "US",
+    "url": "https://www.cargill.com"
+  },
+  {
+    "id": "hitachi-energy",
+    "name": {
+      "zh": "日立能源",
+      "en": "Hitachi Energy"
+    },
+    "market": "PRIVATE",
+    "ticker": "",
+    "country": "CH",
+    "url": "https://www.hitachienergy.com"
+  },
+  {
+    "id": "ENR.DE",
+    "name": {
+      "zh": "西門子能源（品牌改為 Omterra）",
+      "en": "Siemens Energy (rebranding as Omterra)"
+    },
+    "market": "EU",
+    "ticker": "ENR.DE",
+    "country": "DE",
+    "url": "https://www.omterra.com"
+  },
+  {
+    "id": "GEV",
+    "name": {
+      "zh": "GE Vernova",
+      "en": "GE Vernova"
+    },
+    "market": "US",
+    "ticker": "GEV",
+    "country": "US",
+    "url": "https://www.gevernova.com"
+  },
+  {
+    "id": "267260.KS",
+    "name": {
+      "zh": "HD 現代電氣",
+      "en": "HD Hyundai Electric"
+    },
+    "market": "KR",
+    "ticker": "267260.KS",
+    "country": "KR",
+    "url": "https://www.hd-hyundaielectric.com"
+  },
+  {
+    "id": "298040.KS",
+    "name": {
+      "zh": "曉星重工業",
+      "en": "Hyosung Heavy Industries"
+    },
+    "market": "KR",
+    "ticker": "298040.KS",
+    "country": "KR",
+    "url": "https://www.hyosungheavyindustries.com"
+  },
+  {
+    "id": "ETN",
+    "name": {
+      "zh": "伊頓",
+      "en": "Eaton"
+    },
+    "market": "US",
+    "ticker": "ETN",
+    "country": "IE",
+    "url": "https://www.eaton.com"
+  },
+  {
+    "id": "SU.PA",
+    "name": {
+      "zh": "施耐德電機",
+      "en": "Schneider Electric"
+    },
+    "market": "EU",
+    "ticker": "SU.PA",
+    "country": "FR",
+    "url": "https://www.se.com"
+  },
+  {
+    "id": "ABBN.SW",
+    "name": {
+      "zh": "ABB",
+      "en": "ABB"
+    },
+    "market": "EU",
+    "ticker": "ABBN.SW",
+    "country": "CH",
+    "url": "https://www.abb.com"
+  },
+  {
+    "id": "sel",
+    "name": {
+      "zh": "SEL",
+      "en": "Schweitzer Engineering Laboratories"
+    },
+    "market": "PRIVATE",
+    "ticker": "",
+    "country": "US",
+    "url": "https://selinc.com"
+  },
+  {
+    "id": "PRY.MI",
+    "name": {
+      "zh": "Prysmian",
+      "en": "Prysmian"
+    },
+    "market": "EU",
+    "ticker": "PRY.MI",
+    "country": "IT",
+    "url": "https://www.prysmian.com"
+  },
+  {
+    "id": "NEX.PA",
+    "name": {
+      "zh": "Nexans",
+      "en": "Nexans"
+    },
+    "market": "EU",
+    "ticker": "NEX.PA",
+    "country": "FR",
+    "url": "https://www.nexans.com"
+  },
+  {
+    "id": "NKT.CO",
+    "name": {
+      "zh": "NKT",
+      "en": "NKT"
+    },
+    "market": "EU",
+    "ticker": "NKT.CO",
+    "country": "DK",
+    "url": "https://www.nkt.com"
+  },
+  {
+    "id": "PFSE.DE",
+    "name": {
+      "zh": "Pfisterer",
+      "en": "Pfisterer"
+    },
+    "market": "EU",
+    "ticker": "PFSE.DE",
+    "country": "DE",
+    "url": "https://www.pfisterer.com"
+  },
+  {
+    "id": "S92.DE",
+    "name": {
+      "zh": "SMA Solar",
+      "en": "SMA Solar Technology"
+    },
+    "market": "EU",
+    "ticker": "S92.DE",
+    "country": "DE",
+    "url": "https://www.sma.de"
+  },
+  {
+    "id": "LAND.SW",
+    "name": {
+      "zh": "Landis+Gyr",
+      "en": "Landis+Gyr"
+    },
+    "market": "EU",
+    "ticker": "LAND.SW",
+    "country": "CH",
+    "url": "https://www.landisgyr.com"
+  },
+  {
+    "id": "ITRI",
+    "name": {
+      "zh": "Itron",
+      "en": "Itron"
+    },
+    "market": "US",
+    "ticker": "ITRI",
+    "country": "US",
+    "url": "https://www.itron.com"
+  },
+  {
+    "id": "VWS.CO",
+    "name": {
+      "zh": "Vestas",
+      "en": "Vestas"
+    },
+    "market": "EU",
+    "ticker": "VWS.CO",
+    "country": "DK",
+    "url": "https://www.vestas.com"
+  },
+  {
+    "id": "7011.T",
+    "name": {
+      "zh": "三菱重工",
+      "en": "Mitsubishi Heavy Industries"
+    },
+    "market": "JP",
+    "ticker": "7011.T",
+    "country": "JP",
+    "url": "https://www.mhi.com"
+  },
+  {
+    "id": "TSLA",
+    "name": {
+      "zh": "特斯拉",
+      "en": "Tesla"
+    },
+    "market": "US",
+    "ticker": "TSLA",
+    "country": "US",
+    "url": "https://www.tesla.com"
+  },
+  {
+    "id": "FLNC",
+    "name": {
+      "zh": "Fluence",
+      "en": "Fluence Energy"
+    },
+    "market": "US",
+    "ticker": "FLNC",
+    "country": "US",
+    "url": "https://fluenceenergy.com"
+  },
+  {
+    "id": "015760.KS",
+    "name": {
+      "zh": "韓國電力公社",
+      "en": "KEPCO"
+    },
+    "market": "KR",
+    "ticker": "015760.KS",
+    "country": "KR",
+    "url": "https://www.kepco.co.kr"
+  },
+  {
+    "id": "EQIX",
+    "name": {
+      "zh": "Equinix",
+      "en": "Equinix"
+    },
+    "market": "US",
+    "ticker": "EQIX",
+    "country": "US",
+    "url": "https://www.equinix.com"
+  }
+]
