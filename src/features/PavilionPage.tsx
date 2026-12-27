@@ -1,5 +1,5 @@
 import { Component, Suspense, lazy, useEffect, useMemo, useRef, useState, type ComponentType, type ReactNode } from 'react'
-import type { Pavilion } from '../data/schema'
+import type { Bi, Pavilion } from '../data/schema'
 import type { PavilionEntry } from '../data/pavilions/registry'
 import { useAsync, useAtlas, type Atlas } from '../data/useData'
 import { useStage, useT, type Mode } from '../store'
@@ -16,6 +16,7 @@ const gl = (() => { try { return !!document.createElement('canvas').getContext('
 
 export default function PavilionPage({ entry }: { entry: PavilionEntry }) {
   const { t, b } = useT(), d = useAsync('pav-' + entry.slug, () => entry.load!().then(m => m.default)), atlas = useAtlas()
+  const Extra = useMemo(() => entry.extra && lazy(entry.extra.load), [entry.slug])
   const mode = useStage(s => s.mode), wide = useStage(s => s.wide)
   useEffect(() => { useStage.getState().reset() }, [entry.slug])
   useEffect(() => { // 從公司卡跳過來：高亮該鏈段對應的零件
@@ -29,10 +30,11 @@ export default function PavilionPage({ entry }: { entry: PavilionEntry }) {
   }, [d])
   if (!d || !atlas) return <main className="pav" aria-busy="true"><div className="work"><div className="stage"><p className="wait">{t('載入中', 'Loading')}</p></div><aside className="panel" /></div></main>
   return <main className="pav">
-    <div className="work" data-wide={wide || undefined}><StageBox d={d} entry={entry} mode={mode} /><Panel d={d} atlas={atlas} mode={mode} /></div>
-    <nav className="jump" aria-label={t('本頁段落', 'On this page')}>{([['chain', t('產業鏈', 'Chain')], ['matrix', t('公司圖譜', 'Company map')], ['market', t('行情', 'Quotes')], ['observe', t('觀察重點', 'What to watch')], ['quiz', t('測驗', 'Quiz')], ['glossary', t('術語', 'Glossary')], ['sources', t('來源', 'Sources')]]).map(([id, n]) => <a key={id} href={'#' + id}>{n}</a>)}</nav>
+    <div className="work" data-wide={wide || undefined}><StageBox d={d} entry={entry} mode={mode} /><Panel d={d} atlas={atlas} mode={mode} notice={entry.notice} /></div>
+    <nav className="jump" aria-label={t('本頁段落', 'On this page')}>{([['chain', t('產業鏈', 'Chain')], ...(entry.extra ? [['extra', b(entry.extra.nav)]] : []), ['matrix', t('公司圖譜', 'Company map')], ['market', t('行情', 'Quotes')], ['observe', t('觀察重點', 'What to watch')], ['quiz', t('測驗', 'Quiz')], ['glossary', t('術語', 'Glossary')], ['sources', t('來源', 'Sources')]]).map(([id, n]) => <a key={id} href={'#' + id}>{n}</a>)}</nav>
     <div className="page">
       <section id="chain"><h2>{t('一層一層看產業鏈', 'The chain, layer by layer')}</h2><Chain d={d} atlas={atlas} /></section>
+      {Extra && <section id="extra"><h2>{b(entry.extra!.title)}</h2><Suspense fallback={<p className="wait">{t('載入中', 'Loading')}</p>}><Extra /></Suspense></section>}
       <section id="matrix"><h2>{t('誰在哪一段、在哪裡掛牌', 'Who does what, and where they list')}</h2><Matrix d={d} atlas={atlas} /></section>
       <section id="market"><h2>{t('台股公司收盤與營收', 'Taiwan-listed companies at the close')}</h2><Market d={d} atlas={atlas} /></section>
       <section id="observe"><h2>{t('觀察這個產業時，先看什麼', 'What to watch in this industry')}</h2><div className="obs">{d.observe.map((o, i) => <article key={i}><h3>{b(o.title)}</h3><p>{b(o.text)}</p><Src d={d} ids={o.src} /></article>)}</div><p className="small">{t('這裡整理事實與觀察角度，不是投資建議。', 'Facts and viewpoints only. Not investment advice.')}</p></section>
@@ -74,7 +76,7 @@ function Suppliers({ s, title, atlas }: { s: Pavilion['layers'][0]['segments'][0
   const { b, t } = useT(), [all, setAll] = useState(false), n = s.companies.length
   return <section><h3>{title}</h3><div className="chips">{(all ? s.companies : s.companies.slice(0, 4)).map(c => <Chip key={c.id} c={atlas.companies.get(c.id)!} role={b(c.role)} />)}</div>{n > 4 && !all && <button type="button" className="link" onClick={() => setAll(true)}>{t(`看全部 ${n} 家`, `Show all ${n}`)}</button>}</section>
 }
-function Panel({ d, atlas, mode }: { d: Pavilion; atlas: Atlas; mode: Mode }) {
+function Panel({ d, atlas, mode, notice }: { d: Pavilion; atlas: Atlas; mode: Mode; notice?: Bi }) {
   const { t, b } = useT(), { part, tour, company } = useStage(), [, force] = useState(0)
   const info = d.parts.find(p => p.id === part), stop = tour != null ? d.tour[tour] : null
   const goStop = (i: number | null) => { if (i == null) { useStage.setState({ tour: null }); useStage.getState().select(null); return } const p = d.parts.find(x => x.id === d.tour[i].part)!; const s = useStage.getState(); if (s.mode !== p.view) s.setMode(p.view); useStage.setState({ tour: i, part: p.id, lit: [], company: null, explode: 0 }); force(n => n + 1) }
@@ -82,7 +84,7 @@ function Panel({ d, atlas, mode }: { d: Pavilion; atlas: Atlas; mode: Mode }) {
     {stop && tour != null ? <div className="tour"><p className="small">{t(`導覽 ${tour + 1} / ${d.tour.length}`, `Tour ${tour + 1} of ${d.tour.length}`)}</p><h2>{info && b(info.name)}</h2><p className="say">{b(stop.text)}</p>
       <div className="row"><button type="button" className="btn" disabled={tour === 0} onClick={() => goStop(tour - 1)}>{t('上一站', 'Back')}</button><button type="button" className="btn pri" onClick={() => goStop(tour + 1 < d.tour.length ? tour + 1 : null)}>{tour + 1 < d.tour.length ? t('下一站', 'Next stop') : t('完成導覽', 'Finish')}</button><button type="button" className="link" onClick={() => useStage.setState({ tour: null })}>{t('結束', 'Exit')}</button></div></div>
       : info ? <div className="info"><button type="button" className="link" onClick={() => useStage.getState().select(null)}>{t('← 全部零件', '← All parts')}</button><h2>{b(info.name)}</h2></div>
-        : <div className="info"><h1>{b(d.title)}</h1><p className="say">{b(d.tagline)}</p><button type="button" className="btn pri" onClick={() => goStop(0)}>{t(`開始導覽（${d.tour.length} 站）`, `Start the tour (${d.tour.length} stops)`)}</button><p>{t('也可以直接點 3D 模型上的編號，或從下方選一個零件。', 'Or click a number on the model, or pick a part below it.')}</p><details className="more"><summary>{t('關於這個產業', 'About this industry')}</summary><p>{b(d.intro)}</p></details>
+        : <div className="info"><h1>{b(d.title)}</h1><p className="say">{b(d.tagline)}</p>{notice && <p className="small">{b(notice)}</p>}<button type="button" className="btn pri" onClick={() => goStop(0)}>{t(`開始導覽（${d.tour.length} 站）`, `Start the tour (${d.tour.length} stops)`)}</button><p>{t('也可以直接點 3D 模型上的編號，或從下方選一個零件。', 'Or click a number on the model, or pick a part below it.')}</p><details className="more"><summary>{t('關於這個產業', 'About this industry')}</summary><p>{b(d.intro)}</p></details>
           <section><h2 className="h-s">{t(`產業鏈分成 ${d.layers.length} 層`, `${d.layers.length} layers of the chain`)}</h2><ol className="lay">{d.layers.map(l => <li key={l.id}><button type="button" onClick={() => { dispatchEvent(new CustomEvent('open-layer', { detail: l.id })); document.getElementById('chain')?.scrollIntoView({ behavior: 'smooth' }) }}><b>{b(l.name)}</b><span>{t(`${layerCount(l)} 家`, `${layerCount(l)}`)}</span></button></li>)}</ol></section></div>}
     {info ? <div className="info" key={info.id}>{!stop && <p className="say">{b(info.what)}</p>}
       <dl className="facts">{info.facts.map((f, i) => <div key={i}><dt>{b(f.label)}</dt><dd>{b(f.value)}</dd><Src d={d} ids={f.src} /></div>)}</dl>

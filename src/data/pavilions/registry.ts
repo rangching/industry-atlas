@@ -1,8 +1,13 @@
+import type { ComponentType } from 'react'
 import type { Bi, Pavilion } from '../schema'
 
 export type PavilionEntry = {
   slug: string; ready: boolean; name: Bi; machine: Bi; campus: Bi; lab: Bi
   load?: () => Promise<{ default: Pavilion }>
+  /** 首屏提醒（選填） */
+  notice?: Bi
+  /** 延伸內容：接在產業鏈之後的一段，延遲載入（選填） */
+  extra?: { title: Bi; nav: Bi; load: () => Promise<{ default: ComponentType }> }
 }
 const b = (zh: string, en: string): Bi => ({ zh, en })
 
