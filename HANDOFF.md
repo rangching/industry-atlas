@@ -5,7 +5,7 @@
 
 ## 接下來
 - **第 2 批**（AI 伺服器、光通訊、重電電網）：2026-12-27 完成並上線，紀錄見 `research/<slug>/verify.md`。
-- **第 3 批**（人形機器人、低軌衛星、無人機）：規格 `research/BATCH-3.md`，獨立工作階段與分支。
+- **第 3 批**（人形機器人、低軌衛星、無人機）：完成並上線（2026-12-27）。查證紀錄在各館 `research/<slug>/verify.md`；內容以 `src/data/pavilions/<slug>.json` 為準，`layers.json`、`learn.json` 是研究原稿，不可重新合併。待追蹤：美國超視距飛行規則（Part 108）刊登後要改無人機館 observe；和大簡報（a25）網站憑證鏈不完整，自動檢查會報連不上；新復興（4909）登記官網 www.nee.com.tw 目前 DNS 查無，下次更新再查。
 - **第 4 批**（量子、軍工）：2026-12-27 完成並上線，紀錄見 `research/quantum/verify.md`、`research/defense/verify.md`。待留意：華通、昇達科的量子金鑰定位只有政府網站研析佐證；龍德造船官網回 404，暫用鉅亨公司頁；精剛（1584）官方地址被截斷，沒有縣市；116 年度國防預算是送審數字，三讀後要更新。
 - 四批同時進行（使用者 2026-12-27 指定），上線順序不限，規則見 `research/PARALLEL.md`；截圖與檢查用 `scripts/remote.sh` 分到 M5、M4。
 - **第 5 批**（生技醫療加深版，原階段 3）：2026-12-27 完成並上線，紀錄見 `research/biomedical/verify-companies.md`、`verify-regulation.md`。
