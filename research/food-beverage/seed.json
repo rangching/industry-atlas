@@ -1,0 +1,522 @@
+{
+ "_note": "草稿，2026-12-27 評比時整理。evidence：A＝打開過官網或年報，B＝只有櫃買中心價值鏈分段；check 是另一位查證者的結果，unchecked＝沒抽查到。定稿以 src/data/pavilions/<slug>.json 為準，不可直接合併。",
+ "slug": "food-beverage",
+ "name": "食品飲料",
+ "nameEn": "Food & Beverage",
+ "lab": {
+  "question": "殺菌溫度調高幾度，時間可以縮短多少？風味受的熱又差多少？",
+  "formula": "D(T)＝D121×10^((121.1−T)÷z)；殘菌 log₁₀N＝log₁₀N0−t÷D(T)；F0＝t×10^((T−121.1)÷10)；風味受熱指標 C＝t×10^((T−121.1)÷33)",
+  "inputs": [
+   "殺菌溫度 T",
+   "保溫時間 t",
+   "初始菌數 N0",
+   "目標菌 D121 值",
+   "z 值"
+  ],
+  "outputs": [
+   "D(T)",
+   "對數減菌值",
+   "每瓶期望殘菌數",
+   "F0",
+   "風味受熱指標"
+  ],
+  "example": "取 D121＝0.2 分、z＝10°C、N0＝1,000：135°C 保溫 4 秒，F0≈1.64 分、減 8.2 個對數、殘菌約 6.6×10⁻⁶、風味指標 10.6 秒；121.1°C 要約 98 秒才有相同 F0，風味指標 98 秒。改 130°C、4 秒只減約 2.6 個對數，不足。",
+  "assumption": "一階對數死滅、瞬間升降溫、只算保溫段；D、z 與風味 z＝33°C 為示意值，不代表任何產品的合格殺菌條件，本館不做食安判定。",
+  "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/sterilizing-symbols-d-z-f"
+ },
+ "layers": [
+  {
+   "id": "materials",
+   "name": "農畜原料與油脂",
+   "tw": [
+    {
+     "ticker": "1210",
+     "name": "大成",
+     "role": "生產雞肉、蛋品與麵粉等食品原料與加工品",
+     "evidence": "A",
+     "url": "https://www.dachan.com/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1215",
+     "name": "卜蜂",
+     "role": "經營飼料、種雞、屠宰與肉品加工一貫作業",
+     "evidence": "A",
+     "url": "https://www.cptwn.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1232",
+     "name": "大統益",
+     "role": "以黃豆生產食用油脂與大豆蛋白原料",
+     "evidence": "A",
+     "url": "https://www.ttet.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1260",
+     "name": "富味鄉",
+     "role": "生產芝麻油等芝麻製品與食品原料",
+     "evidence": "A",
+     "url": "https://www.flavor.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1219",
+     "name": "福壽",
+     "role": "生產食用油、穀類食品與禽畜飼料",
+     "evidence": "A",
+     "url": "https://www.fwusow.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1225",
+     "name": "福懋油",
+     "role": "生產油脂等食品原料與加工品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "8345",
+     "name": "超秦",
+     "role": "生產冷凍肉品與食品加工原料",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1220",
+     "name": "台榮",
+     "role": "生產食品原料與加工食品品項",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1233",
+     "name": "天仁",
+     "role": "供應茶葉等食品原料並經營門市",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2913",
+     "name": "農林",
+     "role": "供應農產原料與加工食品品項",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "confirmed"
+    }
+   ],
+   "global": [
+    "Cargill（美，未上市）",
+    "ADM（美）",
+    "Bunge（美）"
+   ]
+  },
+  {
+   "id": "ingredients",
+   "name": "食品配料與半成品",
+   "tw": [
+    {
+     "ticker": "1264",
+     "name": "德麥",
+     "role": "供應烘焙用乳品、醬料與各式食品原料",
+     "evidence": "A",
+     "url": "https://www.tehmag.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1256",
+     "name": "鮮活果汁-KY",
+     "role": "生產果汁原漿、糖漿與果粉等飲品原料",
+     "evidence": "A",
+     "url": "https://www.sunjuice.com/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1702",
+     "name": "南僑",
+     "role": "生產烘焙用油脂與冷凍麵糰等半成品",
+     "evidence": "A",
+     "url": "https://www.namchow.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1737",
+     "name": "臺鹽",
+     "role": "供應鹽品等食品原料與營養食品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1295",
+     "name": "生合",
+     "role": "供應食品用原料（平台原物料段）",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1235",
+     "name": "興泰",
+     "role": "供應食品用原料（平台原物料段）",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1294",
+     "name": "漢田生技",
+     "role": "供應食品原料與加工食品品項",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "6578",
+     "name": "達邦蛋白",
+     "role": "供應蛋白類原料（平台原物料段）",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Kerry（愛爾蘭）",
+    "Givaudan（瑞士）",
+    "味之素（日）"
+   ]
+  },
+  {
+   "id": "foods",
+   "name": "食品加工製造",
+   "tw": [
+    {
+     "ticker": "1227",
+     "name": "佳格",
+     "role": "製造與銷售營養食品類產品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1231",
+     "name": "聯華食",
+     "role": "製造加工食品與休閒食品類產品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "4205",
+     "name": "中華食",
+     "role": "製造加工食品類產品與食材",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1203",
+     "name": "味王",
+     "role": "生產罐頭與脫水等加工食品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1229",
+     "name": "聯華",
+     "role": "生產加工食品與食品原料品項",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "8905",
+     "name": "裕國",
+     "role": "生產冷凍、罐頭等類型的加工食品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "7791",
+     "name": "皇家可口",
+     "role": "製造加工食品（平台加工食品段）",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "4207",
+     "name": "環泰",
+     "role": "製造加工食品（平台加工食品段）",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "7743",
+     "name": "金利食安",
+     "role": "製造加工食品（平台加工食品段）",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "6846",
+     "name": "綠茵",
+     "role": "製造加工與營養食品類產品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Nestlé（瑞士）",
+    "日清食品（日）",
+    "Danone（法）"
+   ]
+  },
+  {
+   "id": "drinks",
+   "name": "飲料製造與充填",
+   "tw": [
+    {
+     "ticker": "1216",
+     "name": "統一",
+     "role": "旗下食品製造事業體系生產飲料與食品",
+     "evidence": "A",
+     "url": "https://www.uni-president.com.tw/04business/departments.asp",
+     "check": "unsupported",
+     "checkNote": "統一（A，drinks）：該頁只列食品製造、流通等事業體系名稱，沒寫飲料；需換產品或年報來源"
+    },
+    {
+     "ticker": "1234",
+     "name": "黑松",
+     "role": "生產黑松沙士等碳酸與各式包裝飲料",
+     "evidence": "A",
+     "url": "https://www.heysong.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1217",
+     "name": "愛之味",
+     "role": "生產飲料食品，轉投資廠做無菌冷充填",
+     "evidence": "A",
+     "url": "https://www.agv.com.tw/%e7%84%a1%e8%8f%8c%e5%86%b7%e5%85%85%e5%a1%ab/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1218",
+     "name": "泰山",
+     "role": "生產包裝飲料、食用油與罐裝食品",
+     "evidence": "A",
+     "url": "https://www.taisun.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1201",
+     "name": "味全",
+     "role": "生產乳製品與罐裝加工食品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=M000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Coca-Cola（美）",
+    "Suntory（日）",
+    "金車（未上市）"
+   ]
+  },
+  {
+   "id": "packaging",
+   "name": "包裝容器與代工充填",
+   "tw": [
+    {
+     "ticker": "9939",
+     "name": "宏全",
+     "role": "做瓶蓋、瓶胚、寶特瓶並代工無菌充填",
+     "evidence": "A",
+     "url": "https://www.honchuan.com/en/beverage-oem/capability",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "9907",
+     "name": "統一實",
+     "role": "生產馬口鐵、鐵罐與寶特瓶相關產品",
+     "evidence": "A",
+     "url": "https://www.tonyi.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1402",
+     "name": "遠東新",
+     "role": "生產聚酯等石化原料與塑膠製品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=N000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "8411",
+     "name": "福貞-KY",
+     "role": "生產金屬包裝容器與金屬製品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Tetra Pak（瑞典，未上市）",
+    "Ball（美）",
+    "東洋製罐（日）"
+   ]
+  },
+  {
+   "id": "machinery",
+   "name": "吹瓶、充填與加工機械",
+   "tw": [
+    {
+     "ticker": "4575",
+     "name": "銓寶",
+     "role": "製造寶特瓶拉伸吹瓶機與整廠規劃",
+     "evidence": "A",
+     "url": "https://www.chumpower.com/en/index.html",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1580",
+     "name": "新麥",
+     "role": "製造烘焙攪拌機、整形機與烤爐等設備",
+     "evidence": "A",
+     "url": "https://www.sinmag.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "8421",
+     "name": "旭源",
+     "role": "供應食品相關專用機械（平台機械段）",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=P000",
+     "check": "wrong",
+     "checkNote": "旭源（B，machinery）：旭源包裝科技以熱收縮膜標籤（約九成）與套標機為主（第三方股市資訊站），不是食品專用機械；應改放包裝層"
+    }
+   ],
+   "global": [
+    "Krones（德）",
+    "Sidel（瑞士，未上市）",
+    "KHS（德）",
+    "澀谷工業 Shibuya（日）"
+   ]
+  },
+  {
+   "id": "channels",
+   "name": "冷鏈與零售通路",
+   "tw": [
+    {
+     "ticker": "2912",
+     "name": "統一超",
+     "role": "經營 7-ELEVEN 門市販售飲料與鮮食",
+     "evidence": "A",
+     "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH3_CH.pdf",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "5903",
+     "name": "全家",
+     "role": "經營全家便利商店販售飲料與鮮食",
+     "evidence": "A",
+     "url": "https://www.family.com.tw/Marketing/zh",
+     "check": "confirmed"
+    }
+   ],
+   "global": [
+    "Lineage（美，冷鏈倉儲）",
+    "全聯（未上市）"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "經濟部統計處：113 年（2024）台灣非酒精飲料業產值達 610 億元，首次突破 600 億元",
+   "value": "610 億元（2024），年增 3.9%",
+   "url": "https://www.moea.gov.tw/Mns/dos/bulletin/Bulletin.aspx?kind=9&html=1&menu_id=18808&bull_id=16643",
+   "publisher": "經濟部統計處",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "茶類飲料是台灣非酒精飲料的主力，113 年（2024）產值 216 億元、占 35.5%",
+   "value": "216 億元、35.5%（2024）",
+   "url": "https://www.moea.gov.tw/Mns/dos/bulletin/Bulletin.aspx?kind=9&html=1&menu_id=18808&bull_id=16643",
+   "publisher": "經濟部統計處",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "宏全官網列出台灣有 4 條無菌充填線，速度以 500 ml 寶特瓶計每分鐘 600 瓶",
+   "value": "4 條線、600 BPM（查閱年度 2026）",
+   "url": "https://www.honchuan.com/en/beverage-oem/capability",
+   "publisher": "宏全國際",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "corrected",
+   "correct": "能力頁摘要寫台灣 4 條無菌充填線、600 BPM，但同頁台灣設備表另列 PET 5 線 800 BPM（頁面自相矛盾）；寫法改為「公司官網稱台灣有 4 條以上，多為 600 BPM」並註明"
+  },
+  {
+   "claim": "宏全印尼廠的無菌充填系統採霧化過氧化氫殺菌，可連續生產最長 120 小時",
+   "value": "連續 120 小時（查閱年度 2026）",
+   "url": "https://www.honchuan.com/en/beverage-oem/capability",
+   "publisher": "宏全國際",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "D 值是在指定溫度下讓微生物減少 90% 所需的時間，z 值是讓 D 值改變一個對數週期所需的溫差；罐頭殺菌的 F 值慣例以 250°F、z＝18°F 為基準",
+   "value": "250°F（約 121°C）、z＝18°F（10°C）",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/sterilizing-symbols-d-z-f",
+   "publisher": "美國 FDA",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "宏全投資興建台中自貿港區無菌飲料廠，2025 年 6 月上樑時預計 2026 年第 2 季商業運轉",
+   "value": "19.2 億元（2025 公告）",
+   "url": "https://www.honchuan.com/tw/news/media-report/mm-20250619",
+   "publisher": "宏全國際",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "統一超商 2025 年永續報告書記載共有 7,248 家門市",
+   "value": "7,248 家（2025）",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH3_CH.pdf",
+   "publisher": "統一超商",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  }
+ ],
+ "unknowns": [
+  "全食品製造業最新年度產值未取得官方數字（只有非酒精飲料業 2024）",
+  "聯華食官網拒絕存取，列 B 級",
+  "中華食、大華、旭源等官網未找到或連不上",
+  "宏全台中自貿廠是否已依原訂 2026 年第 2 季投產",
+  "食安事件最新處理狀況未追蹤",
+  "多數 B 級角色依價值鏈分段撰寫，未查年報產品比重"
+ ],
+ "labCheck": {
+  "ok": true,
+  "note": "D、z、F 定義與 FDA 頁一致；python 重算 135°C/4 s：F0=98 s、8.2 log、6.6e-6、C=10.6 s；130°C 2.6 log，相符。注意 F0 固定 z=10，與可調 z 值輸入不一致；風味指標 z=33°C 的來源 FDA 頁沒有，需另附。"
+ }
+}

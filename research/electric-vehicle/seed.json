@@ -1,0 +1,560 @@
+{
+ "_note": "草稿，2026-12-27 評比時整理。evidence：A＝打開過官網或年報，B＝只有櫃買中心價值鏈分段；check 是另一位查證者的結果，unchecked＝沒抽查到。定稿以 src/data/pavilions/<slug>.json 為準，不可直接合併。",
+ "slug": "electric-vehicle",
+ "name": "電動車解剖館",
+ "nameEn": "Electric Vehicle Atlas",
+ "lab": {
+  "question": "車速、車重和風阻怎麼影響每百公里耗電與續航？",
+  "formula": "F = Crr·m·g + ½·ρ·Cd·A·v²；電池功率 P = F·v/η + P附屬；每百公里耗電 = P/v×100；續航 = 電池可用容量 ÷ 每公里耗電",
+  "inputs": [
+   "車速 v",
+   "車重 m",
+   "風阻係數 Cd",
+   "電池可用容量 kWh",
+   "附屬耗電（空調）kW"
+  ],
+  "outputs": [
+   "滾動阻力與空氣阻力占比",
+   "電池輸出功率 kW",
+   "每百公里耗電 kWh",
+   "估計續航 km"
+  ],
+  "example": "m=1,800 kg、Crr=0.010、Cd=0.25、A=2.3 m²、ρ=1.2、v=100 km/h、η=0.85、附屬 1 kW、可用 70 kWh：滾阻 176.6 N、風阻 266.2 N、輪端 12.3 kW、電池 15.47 kW、每百公里 15.5 kWh、續航約 452 km（滾阻占 40%）。",
+  "assumption": "平路、定速、無風；傳動到輪端效率固定 0.85；不含加減速、坡度、回收與低溫衰退。",
+  "url": "https://www.ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/cf3aaf55ae71710c9bfd3056515b9b67_MIT2_61S17_lec2.pdf"
+ },
+ "layers": [
+  {
+   "id": "battery",
+   "name": "電池材料與電池包",
+   "tw": [
+    {
+     "ticker": "5227",
+     "name": "立凱-KY",
+     "role": "生產磷酸鋰鐵系正極材料，供電動車與儲能電池廠",
+     "evidence": "A",
+     "url": "https://www.aleees.com/zh/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1723",
+     "name": "中碳",
+     "role": "以煤焦油副產品製介相瀝青碳材，用於鋰電池負極",
+     "evidence": "A",
+     "url": "https://www.cscc.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "4739",
+     "name": "康普",
+     "role": "製造硫酸鎳、硫酸鈷等電池材料與特用化學品",
+     "evidence": "A",
+     "url": "https://www.coremaxcorp.com/zh-tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "4721",
+     "name": "美琪瑪",
+     "role": "生產鎳鈷相關產品與電池材料，並做回收",
+     "evidence": "A",
+     "url": "https://www.mechema.com/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "6121",
+     "name": "新普",
+     "role": "把電芯組成電池模組並加上保護與管理電路",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=F000",
+     "check": "unsupported",
+     "checkNote": "[B] F000「電池」是電腦及週邊鏈，不支持車用電池模組；需補官網"
+    },
+    {
+     "ticker": "3211",
+     "name": "順達",
+     "role": "鋰電池模組的組裝與電池管理設計",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=F000",
+     "check": "unsupported",
+     "checkNote": "[B] F000 是電腦鏈；公司官網只說「輕型電動車」電池組，role 應限定輕型電動車並改引官網"
+    }
+   ],
+   "global": [
+    "CATL",
+    "LG Energy Solution",
+    "Panasonic Energy",
+    "BYD"
+   ]
+  },
+  {
+   "id": "powersemi",
+   "name": "功率半導體",
+   "tw": [
+    {
+     "ticker": "8255",
+     "name": "朋程",
+     "role": "車用二極體，並開發 IGBT 與碳化矽功率模組",
+     "evidence": "A",
+     "url": "https://www.actron.com.tw/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "3707",
+     "name": "漢磊",
+     "role": "碳化矽與氮化鎵功率元件的晶圓代工",
+     "evidence": "A",
+     "url": "https://www.episil.com/zh-tw",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2481",
+     "name": "強茂",
+     "role": "車規功率 MOSFET、二極體，用於車載充電器等",
+     "evidence": "A",
+     "url": "https://www.panjit.com.tw/en",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "5425",
+     "name": "台半",
+     "role": "車用 MOSFET、穩壓器與碳化矽二極體",
+     "evidence": "A",
+     "url": "https://www.taiwansemi.com/en/automotive/",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Infineon",
+    "STMicroelectronics",
+    "onsemi",
+    "Wolfspeed"
+   ]
+  },
+  {
+   "id": "motor",
+   "name": "馬達與傳動",
+   "tw": [
+    {
+     "ticker": "4590",
+     "name": "富田-創",
+     "role": "設計製造電動車牽引馬達與動力模組",
+     "evidence": "A",
+     "url": "https://www.fukuta-motor.com.tw/en/index.html",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1504",
+     "name": "東元",
+     "role": "提供電動巴士、商用車的馬達與驅動動力系統",
+     "evidence": "A",
+     "url": "https://www.teco.com.tw/zh-tw/solution/ev/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1536",
+     "name": "和大",
+     "role": "車用傳動系統的齒輪與軸件",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=P000",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2233",
+     "name": "宇隆",
+     "role": "汽車傳動系統的精密切削金屬零件",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=P000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Nidec",
+    "BorgWarner",
+    "ZF",
+    "Schaeffler"
+   ]
+  },
+  {
+   "id": "power",
+   "name": "電控、充電電源與高壓連接",
+   "tw": [
+    {
+     "ticker": "2308",
+     "name": "台達電",
+     "role": "車載充電器、直流轉換器與牽引逆變器",
+     "evidence": "A",
+     "url": "https://www.deltaww.com/en-US/company/our-businesses/mobility",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "6282",
+     "name": "康舒",
+     "role": "電動車電源與充電相關電力轉換產品",
+     "evidence": "A",
+     "url": "https://www.acbel.com/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "3665",
+     "name": "貿聯-KY",
+     "role": "車用高壓線束、匯流排與充電解決方案",
+     "evidence": "A",
+     "url": "https://www.bizlinktech.com/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "6279",
+     "name": "胡連",
+     "role": "汽機車端子與電動車高壓連接器",
+     "evidence": "A",
+     "url": "https://www.hulane.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "3003",
+     "name": "健和興",
+     "role": "端子、汽車連接器與電動車充電槍座",
+     "evidence": "A",
+     "url": "https://ksterminals.com/zh-hant/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "3023",
+     "name": "信邦",
+     "role": "連接線組與連接器的設計組裝",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=K000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Bosch",
+    "Aptiv",
+    "TE Connectivity",
+    "Yazaki"
+   ]
+  },
+  {
+   "id": "electronics",
+   "name": "車用電子與感測",
+   "tw": [
+    {
+     "ticker": "1533",
+     "name": "車王電",
+     "role": "電動車電池管理、配電單元與胎壓偵測器",
+     "evidence": "A",
+     "url": "https://www.mobiletron.com/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "3552",
+     "name": "同致",
+     "role": "停車輔助感測器與車用鏡頭等電子件",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unsupported",
+     "checkNote": "非電動車專屬：一般車用電子（ADAS／停車／HUD／胎壓），非電動車專屬，主機零件也沒有對應。只有官網查得到時才收，role 照官網寫"
+    },
+    {
+     "ticker": "2497",
+     "name": "怡利電",
+     "role": "車用抬頭顯示器、安全防護與後座娛樂系統",
+     "evidence": "A",
+     "url": "http://www.e-lead.com.tw/",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：一般車用電子（ADAS／停車／HUD／胎壓），非電動車專屬，主機零件也沒有對應。只有官網查得到時才收，role 照官網寫"
+    },
+    {
+     "ticker": "2252",
+     "name": "為昇科",
+     "role": "車用毫米波雷達感測模組",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：一般車用電子（ADAS／停車／HUD／胎壓），非電動車專屬，主機零件也沒有對應。只有官網查得到時才收，role 照官網寫"
+    },
+    {
+     "ticker": "2256",
+     "name": "歐特明",
+     "role": "以影像辨識做停車與駕駛輔助系統",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：一般車用電子（ADAS／停車／HUD／胎壓），非電動車專屬，主機零件也沒有對應。只有官網查得到時才收，role 照官網寫"
+    },
+    {
+     "ticker": "4554",
+     "name": "橙的",
+     "role": "胎壓偵測器等無線感測產品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：一般車用電子（ADAS／停車／HUD／胎壓），非電動車專屬，主機零件也沒有對應。只有官網查得到時才收，role 照官網寫"
+    },
+    {
+     "ticker": "6722",
+     "name": "輝創",
+     "role": "停車雷達等車用安全感測電子",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：一般車用電子（ADAS／停車／HUD／胎壓），非電動車專屬，主機零件也沒有對應。只有官網查得到時才收，role 照官網寫"
+    }
+   ],
+   "global": [
+    "Mobileye",
+    "Valeo",
+    "Continental",
+    "Denso"
+   ]
+  },
+  {
+   "id": "body",
+   "name": "車身、底盤與熱管理零件",
+   "tw": [
+    {
+     "ticker": "2241",
+     "name": "艾姆勒",
+     "role": "車用逆變器功率模組的水冷散熱底板",
+     "evidence": "A",
+     "url": "https://www.amulaire.com/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1319",
+     "name": "東陽",
+     "role": "保險桿等塑膠件、鈑金件與冷卻部品",
+     "evidence": "A",
+     "url": "https://www.tyg.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1563",
+     "name": "巧新",
+     "role": "鍛造鋁合金輪圈，減輕簧下重量",
+     "evidence": "A",
+     "url": "https://www.superalloy.tw/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "6605",
+     "name": "帝寶",
+     "role": "汽車頭燈與尾燈等車燈總成",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：車燈，燃油車相同、主機無對應零件。只有官網查得到時才收，role 照官網寫"
+    },
+    {
+     "ticker": "1522",
+     "name": "堤維西",
+     "role": "汽機車燈具的設計與製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：車燈，燃油車相同、主機無對應零件。只有官網查得到時才收，role 照官網寫"
+    },
+    {
+     "ticker": "1521",
+     "name": "大億",
+     "role": "供應車廠的汽車燈具總成",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：車燈，燃油車相同、主機無對應零件。只有官網查得到時才收，role 照官網寫"
+    },
+    {
+     "ticker": "1524",
+     "name": "耿鼎",
+     "role": "汽車鈑金沖壓件",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "1525",
+     "name": "江申",
+     "role": "車架、底盤等沖壓焊接組件",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "4502",
+     "name": "健信",
+     "role": "鋁合金輪圈鑄造與加工",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2106",
+     "name": "建大",
+     "role": "汽機車與自行車輪胎",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2101",
+     "name": "南港",
+     "role": "轎車與卡車輪胎",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2239",
+     "name": "英利-KY",
+     "role": "保險桿骨架等汽車金屬與塑膠結構件",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "4551",
+     "name": "智伸科",
+     "role": "汽車用精密切削零件",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked",
+     "checkNote": "非電動車專屬：一般汽車精密切削件，看不出電動車角色。只有官網查得到時才收，role 照官網寫"
+    }
+   ],
+   "global": [
+    "Magna",
+    "Michelin",
+    "Hanon Systems",
+    "Brembo"
+   ]
+  },
+  {
+   "id": "oem",
+   "name": "整車、代工與充電服務",
+   "tw": [
+    {
+     "ticker": "2258",
+     "name": "鴻華先進-創",
+     "role": "電動車平台與整車開發，推出 FOXTRON 車款",
+     "evidence": "A",
+     "url": "https://www.foxtronev.com/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2317",
+     "name": "鴻海",
+     "role": "以電動車為集團新事業，推動 MIH 開放聯盟",
+     "evidence": "A",
+     "url": "https://www.honhai.com/zh-tw/about/group-profile",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2204",
+     "name": "中華",
+     "role": "商用車與乘用車製造，並有 e-moving 電動二輪車",
+     "evidence": "A",
+     "url": "https://www.china-motor.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1519",
+     "name": "華城",
+     "role": "電動車充電設備與 EVALUE 充電服務",
+     "evidence": "A",
+     "url": "https://www.fortune.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2201",
+     "name": "裕隆",
+     "role": "汽車組裝製造，旗下有納智捷品牌",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=3000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Tesla",
+    "BYD",
+    "Toyota",
+    "Hyundai",
+    "ABB E-mobility"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "全球電動車新車占比",
+   "value": "2025 年全球每四輛新車約有一輛是電動車（含插電混合）",
+   "url": "https://ourworldindata.org/electric-car-sales",
+   "publisher": "Our World in Data",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "台灣公共充電樁與電動小客車數",
+   "value": "2025 年（114 年）7 月底公共充電樁 12,334 槍，電動小客車登記 110,768 輛，車樁比 9.0:1",
+   "url": "https://www.motc.gov.tw/ch/app/data/view?module=news&id=14&serno=3df3fb48-8179-4028-944c-6f4f7e99e2e9",
+   "publisher": "交通部",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "電動車的能量利用效率",
+   "value": "電動車約把電池與動能回收能量的 87–91% 用於推動車輛",
+   "url": "https://www.epa.gov/greenvehicles/electric-vehicle-myths",
+   "publisher": "US EPA",
+   "checked": "2026-12-27",
+   "estimate": true,
+   "check": "confirmed"
+  },
+  {
+   "claim": "行駛阻力的典型係數",
+   "value": "滾動阻力係數約 0.015、風阻係數約 0.3（教材示例值，2017 年課程）",
+   "url": "https://www.ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/cf3aaf55ae71710c9bfd3056515b9b67_MIT2_61S17_lec2.pdf",
+   "publisher": "MIT OpenCourseWare",
+   "checked": "2026-12-27",
+   "estimate": true,
+   "check": "confirmed"
+  },
+  {
+   "claim": "車載充電器功率與效率",
+   "value": "台達車載充電模組輸出 3.3–22 kW、效率高於 93%（2026 年官網）",
+   "url": "https://www.deltaww.com/en-GB/products/ev-power-electronics",
+   "publisher": "Delta Electronics",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "台灣廠商的車用碳化矽模組規格",
+   "value": "朋程官網列有 SiC MOSFET 1200 V／400 A 驅動功率模組（2026 年）",
+   "url": "https://www.actron.com.tw/",
+   "publisher": "朋程科技",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "台灣的磷酸鋰鐵正極產能紀錄",
+   "value": "立凱自述 LFP 正極材料累計量產銷售近 3 萬噸（2026 年官網）",
+   "url": "https://www.aleees.com/zh/",
+   "publisher": "立凱電能",
+   "checked": "2026-12-27",
+   "estimate": true,
+   "check": "confirmed"
+  }
+ ],
+ "unknowns": [
+  "櫃買平台「其他」區段只能證明屬汽車產業鏈，B 級角色說明需再逐家用官網確認",
+  "和大、同致、為升官網連不上，未能升 A（為升因平台區段不符，本次未列）",
+  "鴻華併購納智捷是否已交割未查證",
+  "IEA Global EV Outlook 2026 網頁回 403，未直接查證其 2,000 萬輛數字"
+ ],
+ "labCheck": {
+  "ok": true,
+  "note": "道路阻力式由 MIT OCW 講義支持；重算 176.6／266.2 N、12.3／15.47 kW、452 km。例題用 Crr 0.010、Cd 0.25，與講義示例 0.015／0.3 不同，屬可調假設"
+ }
+}
