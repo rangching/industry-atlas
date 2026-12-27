@@ -125,5 +125,5 @@ function Building() {
   </group>
 }
 const Scene = () => <group><Box a={[34, .1, 14]} p={[0, -.36, .6]} m="concrete" /><Building /><GasHandling /><FridgeHall /><Control /><Hpc /><ChipLab /><IonLab /><Software /><Qkd /></group>
-const def: SceneDef = { Scene, pos: [-7.5, 12.5, 32.5], target: [0, 5.1, 0], radius: 24, aspect: 1.8 }
+const def: SceneDef = { Scene, pos: [-7.6, 13, 34], target: [0, 5.1, 0], radius: 24, aspect: 1.8 }
 export default def

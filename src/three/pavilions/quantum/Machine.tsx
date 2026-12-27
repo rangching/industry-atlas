@@ -133,7 +133,7 @@ function Coax() {
 }
 function Amplifier() {
   const Sma = ({ p, axis = 'y' }: { p: V3; axis?: 'x' | 'y' | 'z' }) => <Cyl a={[.032, .032, .09]} axis={axis} p={p} m="gold" />
-  return <Part id="amplifier" explode={[-.4, .9, 3.4]} label={[-.2, P4 + .4, 1.25]} view={[-.25, .22, 1]} dist={10}>
+  return <Part id="amplifier" explode={[-.4, .9, 3.4]} label={[-.2, P4 + .4, 1.25]} view={[-.25, .22, 1]} dist={11.5}>
     {/* 4 K：低溫高電子遷移率電晶體放大器 */}
     {[-.36, 0].map(x => <group key={x} position={[x, P4 + .05, 1.12]}><Box a={[.3, .04, .42]} p={[0, .02, 0]} m="copper" bevel={.01} /><Box a={[.24, .15, .34]} p={[0, .115, 0]} m="gold" bevel={.015} /><Box a={[.18, .012, .26]} p={[0, .195, 0]} m="blue" bevel={.004} /><Bolts n={4} R={.13} size={.012} h={.012} p={[0, .19, 0]} m="steel" /><Sma axis="z" p={[0, .1, .21]} /><Sma axis="z" p={[0, .1, -.21]} />{[-.06, 0, .06].map(k => <Cyl key={k} a={[.008, .008, .06]} p={[k, .22, -.12]} m="gold" />)}</group>)}
     {[-.36, 0].map((x, i) => <group key={x}>

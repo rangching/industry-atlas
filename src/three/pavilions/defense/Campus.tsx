@@ -132,5 +132,5 @@ function Site() {
   </group>
 }
 const Scene = () => <group><Site /><Machining /><Composite /><Assembly /><EngineTest /><Training /><Mro /><Shipyard /><RadarSite /></group>
-const def: SceneDef = { Scene, pos: [-8, 20, 34], target: [.6, .3, .4], radius: 25, aspect: 1.75, ground: -1.95 }
+const def: SceneDef = { Scene, pos: [-7.8, 21, 36], target: [1.1, .3, .4], radius: 25, aspect: 1.75, ground: -1.95 }
 export default def
