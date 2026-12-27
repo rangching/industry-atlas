@@ -22,16 +22,16 @@ export const usePrefs = create<Prefs>()(persist(set => ({
 }), { name: 'atlas' }))
 
 type StageState = {
-  mode: Mode; part: string | null; hover: string | null; explode: number; cut: boolean; tour: number | null
+  mode: Mode; part: string | null; hover: string | null; explode: number; cut: boolean; wide: boolean; tour: number | null
   company: string | null; lit: string[]; companySheet: string | null
   reset(): void; setMode(m: Mode): void; select(id: string | null): void
 }
 /** 3D 舞台的暫時狀態；lit＝由公司反查而高亮的零件 */
 export const useStage = create<StageState>(set => ({
-  mode: 'machine', part: null, hover: null, explode: 0, cut: true, tour: null, company: null, lit: [], companySheet: null,
-  reset: () => set({ mode: 'machine', part: null, hover: null, explode: 0, cut: true, tour: null, company: null, lit: [] }),
+  mode: 'machine', part: null, hover: null, explode: 0, cut: true, wide: false, tour: null, company: null, lit: [], companySheet: null,
+  reset: () => set({ mode: 'machine', part: null, hover: null, explode: 0, cut: true, wide: false, tour: null, company: null, lit: [] }),
   setMode: mode => set({ mode, part: null, hover: null, explode: 0, tour: null, lit: [], company: null }),
-  select: part => set({ part, lit: [], company: null }),
+  select: part => set(part ? { part, wide: false, lit: [], company: null } : { part, lit: [], company: null }),
 }))
 export const openCompany = (id: string | null) => useStage.setState({ companySheet: id })
 

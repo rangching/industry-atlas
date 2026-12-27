@@ -2,12 +2,12 @@ import { useMemo, useRef, useState, type ReactNode } from 'react'
 import * as THREE from 'three'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { Track } from './Overlay'
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js'
-import { useEffect } from 'react'
+import { Studio } from './Stage'
+import { Post } from './Post'
 import { Ball, Beam, Box, Cyl, Many, Mover, Ring, Spin, reduced, type V3 } from './kit'
 import { PAVILIONS } from '../data/pavilions/registry'
 import { go } from '../router'
-import { usePrefs, useT } from '../store'
+import { useT } from '../store'
 
 /* 首頁園區：十座縮小模型，一館一座台基 */
 const MINI: Record<string, ReactNode> = {
@@ -22,7 +22,7 @@ const MINI: Record<string, ReactNode> = {
   defense: <group position={[0, 1.2, 0]} rotation={[.12, .5, 0]}><Cyl a={[.05, .2, .5]} axis="z" p={[0, 0, 1.05]} m="grey" /><Cyl a={[.2, .22, 1.6]} axis="z" m="grey" /><Box a={[1.8, .04, .5]} p={[0, 0, -.1]} m="darksteel" /><Box a={[.8, .04, .28]} p={[0, .03, -.75]} m="darksteel" /><Box a={[.04, .45, .34]} p={[0, .3, -.7]} m="darksteel" /><Ball a={.17} s={[.8, .8, 1.7]} p={[0, .17, .45]} m="glass" /></group>,
   biomedical: <><Cyl a={[.55, .55, 1.2]} p={[0, 1.25, 0]} m="glass" /><Cyl a={[.52, .52, .75]} p={[0, 1.04, 0]} m="fluid" /><Cyl a={[.6, .6, .1]} p={[0, 1.88, 0]} m="steel" /><Cyl a={[.03, .03, 1.3]} p={[0, 1.4, 0]} m="chrome" /><Spin speed={2} p={[0, .85, 0]}><Box a={[.6, .14, .04]} m="chrome" /></Spin><Ring a={[.56, .03]} r={[Math.PI / 2, 0, 0]} p={[0, .66, 0]} m="steel" /></>,
 }
-const POS = (i: number, narrow: boolean): V3 => narrow ? [((i % 2) - .5) * 4.4, 0, (Math.floor(i / 2) - 2) * 4.9] : [((i % 5) - 2) * 4.5, 0, i < 5 ? -2.9 : 2.7]
+const POS = (i: number, narrow: boolean): V3 => narrow ? [((i % 2) - .5) * 4.4, 0, (Math.floor(i / 2) - 2) * 6] : [((i % 5) - 2) * 4.5, 0, i < 5 ? -3.8 : 3.5]
 function Plot({ i, narrow }: { i: number; narrow: boolean }) {
   const e = PAVILIONS[i], [hot, setHot] = useState(false), g = useRef<THREE.Group>(null), p = POS(i, narrow)
   useFrame((_, dt) => { g.current!.position.y = reduced ? 0 : THREE.MathUtils.damp(g.current!.position.y, hot ? .35 : 0, 9, dt) })
@@ -31,22 +31,20 @@ function Plot({ i, narrow }: { i: number; narrow: boolean }) {
     <group ref={g}>{MINI[e.slug]}</group></group>
 }
 function World({ tags }: { tags: React.RefObject<HTMLDivElement | null> }) {
-  const { gl, scene, camera, size } = useThree(), dark = usePrefs(s => s.theme) === 'dark', narrow = size.width / size.height < .95
-  useEffect(() => { const pm = new THREE.PMREMGenerator(gl), rt = pm.fromScene(new RoomEnvironment(), .04); scene.environment = rt.texture; return () => { scene.environment = null; rt.dispose(); pm.dispose() } }, [gl, scene])
-  useEffect(() => { scene.environmentIntensity = dark ? .4 : .65 }, [dark, scene])
+  const { camera, size } = useThree(), narrow = size.width / size.height < .95
   useFrame(({ pointer }) => {
-    const a = size.width / size.height, d = narrow ? Math.max(38, 17 / a + 14) : Math.max(24, 48 / a), k = reduced ? 0 : 1
+    const a = size.width / size.height, d = narrow ? Math.max(44, 18 / a + 16) : Math.max(27, 49 / a), k = reduced ? 0 : 1
     const q = new THREE.Vector3(pointer.x * 1.6 * k, d * .74 - pointer.y * .8 * k, d * .78); camera.position.lerp(q, k ? .06 : 1); camera.lookAt(0, narrow ? 2.2 : 2.4, 0)
   })
   const road = useMemo<V3[]>(() => [[-11.6, .02, 0], [11.6, .02, 0]], [])
-  return <><hemisphereLight args={['#fff', '#8fa0a2', dark ? .4 : .62]} /><directionalLight position={[9, 17, 11]} intensity={dark ? 1.6 : 1.95} castShadow shadow-mapSize={[2048, 2048]} shadow-normalBias={.03} shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-14} />
-    <Box a={narrow ? [9.6, .2, 24.6] : [24, .2, 11]} p={[0, -.12, narrow ? 0 : .1]} m="concrete" bevel={.08} />{!narrow && <Many a={[.9, .01, .08]} at={Array.from({ length: 14 }, (_, i) => [-11 + i * 1.7, -.01, .1] as V3)} m="white" />}
+  return <><Studio radius={15} ground={-.24} /><Post radius={15} />
+    <Box a={narrow ? [9.6, .2, 30] : [24, .2, 13.4]} p={[0, -.12, narrow ? .3 : .3]} m="concrete" bevel={.08} />{!narrow && <Many a={[.9, .01, .08]} at={Array.from({ length: 14 }, (_, i) => [-11 + i * 1.7, -.01, .1] as V3)} m="white" />}
     {!narrow && [0, .33, .66].map((o, i) => <Mover key={i} path={road} speed={1.5} offset={o}><Box a={[.42, .4, .9]} p={[0, .25, 0]} m={i === 1 ? 'cut' : 'white'} bevel={.06} /></Mover>)}
-    <Track overlay={tags} where={(k, o) => { const q = POS(+k, narrow); o.set(q[0], .1, q[2] + 1.95); return true }} />
+    <Track overlay={tags} where={(k, o) => { const q = POS(+k, narrow); o.set(q[0], -.1, q[2] + (narrow ? 2.3 : 2.2)); return true }} />
     {PAVILIONS.map((p, i) => <Plot key={p.slug} i={i} narrow={narrow} />)}</>
 }
 export default function Park() {
   const tags = useRef<HTMLDivElement>(null), { b, t } = useT()
-  return <div className="canvas"><Canvas shadows dpr={[1, 1.75]} camera={{ fov: 30, position: [0, 13, 19] }}><World tags={tags} /></Canvas>
+  return <div className="canvas"><Canvas shadows dpr={[1, 1.75]} camera={{ fov: 30, near: 4, far: 160, position: [0, 13, 19] }} onCreated={({ gl }) => { gl.toneMapping = THREE.NeutralToneMapping }}><World tags={tags} /></Canvas>
     <div className="pins" ref={tags} aria-hidden="true">{PAVILIONS.map((e, i) => <span key={e.slug} data-k={i} className="plot" data-ready={e.ready || undefined}>{b(e.name)}{!e.ready && <small>{t('製作中', 'Soon')}</small>}</span>)}</div></div>
 }

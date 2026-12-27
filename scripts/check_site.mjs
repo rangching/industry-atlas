@@ -7,7 +7,7 @@ const slugs = args.filter(a => !a.startsWith('-')).length ? args.filter(a => !a.
 const b = await launch(), bad = [], info = [], jobs = [], T0 = Date.now()
 const LAYOUT = () => { // 水平溢出、控制項互相遮擋或超出畫面
   const out = []; if (document.documentElement.scrollWidth > innerWidth + 1) out.push('水平溢出 ' + document.documentElement.scrollWidth)
-  for (const e of document.querySelectorAll('.bar a,.bar button,.bar select,.seg-ctl button,.stage-bot input,.stage-bot button')) { const r = e.getBoundingClientRect(); if (!r.width) continue; if (r.left < -1 || r.right > innerWidth + 1) out.push('超出畫面 ' + (e.textContent || e.className).slice(0, 12)); if (r.top >= 0 && r.bottom <= innerHeight) { const h = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); if (h && !e.contains(h) && !h.contains(e)) out.push(`被遮擋 ${(e.textContent || e.className).slice(0, 12)} ← ${h.className || h.tagName}`) } }
+  for (const e of document.querySelectorAll('.bar a,.bar button,.bar select,.seg-ctl button,.ctl input,.ctl button')) { const r = e.getBoundingClientRect(); if (!r.width) continue; if (r.left < -1 || r.right > innerWidth + 1) out.push('超出畫面 ' + (e.textContent || e.className).slice(0, 12)); if (r.top >= 0 && r.bottom <= innerHeight) { const h = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); if (h && !e.contains(h) && !h.contains(e)) out.push(`被遮擋 ${(e.textContent || e.className).slice(0, 12)} ← ${h.className || h.tagName}`) } }
   return out
 }
 const pixels = async p => { // 畫布非空白：抽樣顏色種類

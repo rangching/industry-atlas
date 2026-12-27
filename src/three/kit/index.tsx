@@ -5,20 +5,22 @@ import { useFrame, type ThreeEvent } from '@react-three/fiber'
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import { useStage } from '../../store'
 import { mat, type MatName, type PartState } from './materials'
+import type { Section } from './studio'
 export { mat, type MatName } from './materials'
 
 export type V3 = [number, number, number]
 type Base = { p?: V3; r?: V3; s?: number | V3; m?: MatName; shadow?: boolean }
-const Ctx = createContext<PartState>('normal')
-export const useMat = (name: MatName) => mat(name, useContext(Ctx))
+export const Ctx = createContext<PartState>('normal')
+export const SecCtx = createContext<{ key: string; s: Section } | null>(null)
+export const useMat = (name: MatName) => mat(name, useContext(Ctx), useContext(SecCtx))
 export const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /* ---------- 幾何快取：相同尺寸共用一份 ---------- */
 const geos = new Map<string, THREE.BufferGeometry>()
-function geo(key: string, make: () => THREE.BufferGeometry) { let g = geos.get(key); if (!g) geos.set(key, (g = make())); return g }
+export function geo(key: string, make: () => THREE.BufferGeometry) { let g = geos.get(key); if (!g) geos.set(key, (g = make())); return g }
 export function disposeGeometries() { geos.forEach(g => g.dispose()); geos.clear() }
 
-function Mesh({ g, p, r, s, m = 'steel', shadow = true }: Base & { g: THREE.BufferGeometry }) {
+export function Mesh({ g, p, r, s, m = 'steel', shadow = true }: Base & { g: THREE.BufferGeometry }) {
   return <mesh geometry={g} material={useMat(m)} position={p} rotation={r} scale={s} castShadow={shadow} receiveShadow />
 }
 /** 方塊；bevel>0 時倒角（近看的主機零件才用） */

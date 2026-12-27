@@ -29,3 +29,7 @@ npm run quotes       # 更新台股收盤
 - 行情：臺灣證券交易所 OpenAPI、證券櫃檯買賣中心 OpenAPI，由 GitHub Actions 每個交易日更新。
 - 縣市界：內政部國土測繪中心，經 `taiwan-atlas`（MIT）。
 - 產業與公司定位：各館「來源」段落逐條列出。
+
+## 授權標示
+
+`src/three/kit/studio.ts` 與 `solid.tsx` 的攝影棚環境光、加工紋理、剖面著色器與旋轉體作法，改寫自 machine skill 的 lab-kit（MIT License，Copyright (c) 2026 Air Supply Technologies Inc.）。完整條款見 `LICENSES/machine-lab-kit.txt`。
