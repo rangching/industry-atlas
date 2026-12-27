@@ -1,9 +1,10 @@
 # 交接（2026-12-27）
 
-狀態：階段 1 完成（共用引擎＋半導體館），已上線，風格第 2 版已上線（2026-12-27，明亮博物館教具），★ 等使用者確認。確認前不要開始量產。
+狀態：階段 1 完成（共用引擎＋半導體館），已上線，風格第 2 版已上線（2026-12-27，明亮博物館教具），使用者已同意開始第 2 批（2026-12-27）。
 線上：https://rangching.github.io/industry-atlas/　repo：rangching/industry-atlas（commit 用 noreply 信箱）
 
 ## 接下來
+- **現在做：第 2 批三館，規格見 `research/BATCH-2.md`**（代號已凍結、尚未開始研究）。上線後停下來回報，再問是否做下一批。
 - 階段 2：AI 伺服器／光通訊／重電 → 機器人／衛星／無人機 → 量子／軍工。每館流程：研究兩路 → 獨立查證 → 建 3D 與實驗。
 - 階段 3：生技醫療（五個場景、新藥關卡圖、法規流程、產值並列來源年度，不做醫療建議）。
 - 階段 4：獨立審查者挑錯、修正、複查。
@@ -17,9 +18,11 @@
 - 解說欄順序：一段說明 → 數據 → 「為什麼重要」收合 → 供應公司先列 4 家。
 - 實驗公式放獨立檔並寫手算值測試（見 `optics.ts`、`optics.test.ts`）。
 - 顏色：台股紅漲綠跌。不使用公司商標。
-- 每館完成後跑 README 的檢查；開發截圖用 `scripts/shot.mjs`。
+- 每館完成後跑 README 的檢查；開發截圖用 `scripts/near.mjs`（零件近看）與 `scripts/shot.mjs`（整頁）。
 
 ## 已知事項
 - 台積電月營收、SEMI、WSTS、出口管制等觀察數字會過期，見 `research/semiconductor/verify.md`。
 - 走勢圖從 2026-12-24 開始累積，滿 20 個交易日才顯示。
 - 開發伺服器首次載入可能因 Vite 重新整理而短暫停在載入畫面，正式建置沒有這個情況。
+- `all_status.py gate` 算的是影片集數與渲染主機，網站工作不佔主機，不受它限制；週額度關卡照舊。
+- 研究 Workflow 範本：`~/.claude/projects/-Users-wuruiqingm6-Documents------74-----3D-/a7cef2e0-08f2-41fd-8f08-cfca230012ea/workflows/scripts/research-semiconductor-wf_28a09e6b-636.js`
