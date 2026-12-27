@@ -5,6 +5,7 @@
 | 2 | ai-server、optical、grid-power | 主資料夾，main | 5274／5275 |
 | 3 | humanoid-robot、leo-satellite、drone | 自己的 worktree 與分支 | 5284／5285 |
 | 4 | quantum、defense | 自己的 worktree 與分支 | 5294／5295 |
+| 5 | biomedical | 自己的 worktree 與分支 | 5264／5265 |
 
 - **埠**：不改 `vite.config.ts`，用參數：`npm run dev -- --port 5284`、`npm run preview -- --port 5285`；檢查腳本用 `--base=http://localhost:5285/industry-atlas`；`near.mjs`、`shot.mjs` 的最後一個參數是網址。只停自己啟動的伺服器。
 - **只寫自己的檔案**：`src/data/pavilions/<slug>.json`、`research/<slug>/`、`src/three/pavilions/<slug>/`，以及兩個 registry 中自己館的那一行。
