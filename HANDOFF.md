@@ -23,6 +23,8 @@
 - 每館完成後跑 README 的檢查；開發截圖用 `scripts/near.mjs`（零件近看）與 `scripts/shot.mjs`（整頁）。
 
 ## 已知事項
+- **待確認（12/28 週一 18:30 後）**：行情排程第一次自動執行。手動觸發成功，但當時行情沒有變動，所以「自動提交＋重新部署」這段還沒實際跑過。查 `gh run list -w quotes.yml` 與 github-actions[bot] 的 commit。
+- **待重查連結**：2026-12-27 對外網路不穩，全站 395 條來源沒有 404／410，但有 32 條多次逾時、episil.com 回 500。網路正常後重跑 `npm run check:data -- --links`。
 - 第 2 批：`research/<slug>/layers.json`、`learn.json` 是查證前的草稿，不可再拿來合併；定稿只有 `src/data/pavilions/<slug>.json`。光通訊實驗常數的來源在 `research/optical/learn.json` 的 `lab`。
 - 第 2 批會過期的內容：GB200 NVL72 規格、OCP／JEDEC 標準版本、西門子能源改名 Omterra（進行中）、Marvell 併購 Lumentum（未完成）。伊頓、嘉吉、邁威爾官網擋自動讀取，只由搜尋摘要確認，下次更新時人工開一次。
 - 3D 作法補充：機櫃用 `Corner`（右後角剖開）加薄板盒 `hb`，外殼才會是細紅邊；新館公司要先跑 `build_index`，否則頁面讀不到公司會整頁出錯。
