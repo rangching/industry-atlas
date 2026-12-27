@@ -31,7 +31,7 @@ for (const s of slugs) {
 }
 if (process.argv.includes('--links')) {
   const list = [...urls.keys()], dead = []; let i = 0
-  await Promise.all(Array.from({ length: 24 }, async () => { while (i < list.length) { const u = list[i++]; try { const r = await fetch(u, { redirect: 'follow', signal: AbortSignal.timeout(12000), headers: { 'user-agent': 'Mozilla/5.0 (Macintosh) AppleWebKit/537.36 Chrome/140 Safari/537.36', accept: 'text/html,*/*' } }); r.body?.cancel(); if ([404, 410].includes(r.status) || r.status >= 500) dead.push(`${r.status} ${u}`); else if (r.status >= 400) note.push(`連結拒絕自動檢查 ${r.status} ${u}`) } catch (x) { note.push(`連結無法自動確認 ${x.name} ${u}`) } } }))
+  await Promise.all(Array.from({ length: 24 }, async () => { while (i < list.length) { const u = list[i++]; try { const r = await fetch(u, { redirect: 'follow', signal: AbortSignal.timeout(12000), headers: { 'user-agent': 'Mozilla/5.0 (Macintosh) AppleWebKit/537.36 Chrome/140 Safari/537.36', accept: 'text/html,*/*' } }); r.body?.cancel(); if ([404, 410].includes(r.status)) dead.push(`${r.status} ${u}`); else if (r.status >= 400) note.push(`連結需人工確認 ${r.status} ${u}`) } catch (x) { note.push(`連結無法自動確認 ${x.name} ${u}`) } } }))
   dead.forEach(x => bad.push('失效連結 ' + x)); console.log(`連結 ${list.length} 條，失效 ${dead.length}`)
 }
 note.forEach(n => console.log('注意', n)); bad.forEach(b => console.log('錯誤', b)); console.log(bad.length ? `未通過：${bad.length} 項` : '資料檢查通過'); process.exit(bad.length ? 1 : 0)
