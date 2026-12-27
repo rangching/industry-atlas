@@ -4,7 +4,8 @@
 線上：https://rangching.github.io/industry-atlas/　repo：rangching/industry-atlas（commit 用 noreply 信箱）
 
 ## 接下來
-- **下一批新館**：使用者 2026-12-27 選定 5 館，評比見 `research/NEXT-PAVILIONS.md`。第 6 批（石化塑膠 → 鋼鐵 → 耐震建築）規格 `research/BATCH-6.md`，第 7 批（食品飲料 → 電動車）規格 `research/BATCH-7.md`，兩批同時進行；完成清單 `research/NEW-PAVILION.md`。首頁已預留位置，標示「製作中」。
+- **新館不放本站（2026-12-27 使用者決定）**：本站固定十館。第 6、7 批（石化塑膠、鋼鐵、耐震建築、食品飲料、電動車）只放擴充版「產業解剖館 Plus」（`75.產業園區3D館Plus`，repo `rangching/industry-atlas-plus`），規格與起始資料也在那裡。十館內容與共用程式仍以本站為準，改完再到 Plus 合併 `upstream/main`。本站先不連到 Plus，等新五館全部上線後再由使用者決定。
+- **第 6、7 批的 worktree 仍在本資料夾 `.claude/worktrees/`**，推送對象是遠端 `plus`，不可推到 `origin`。
 - **還沒做的教育功能**（審查者提出、這輪未排入）：沿路徑的流程動畫、設計挑戰、故障情境、大事時間線、來源性質標籤、中英並列術語表。
 - 會過期、要定期看的內容見下方「更新清單」。
 
