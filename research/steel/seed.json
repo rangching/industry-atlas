@@ -1,0 +1,540 @@
+{
+ "_note": "草稿，2026-12-27 評比時整理。evidence：A＝打開過官網或年報，B＝只有櫃買中心價值鏈分段；check 是另一位查證者的結果，unchecked＝沒抽查到。定稿以 src/data/pavilions/<slug>.json 為準，不可直接合併。",
+ "slug": "steel",
+ "name": "鋼鐵館",
+ "nameEn": "Steel",
+ "lab": {
+  "question": "把一爐冷廢鋼熔化並升到出鋼溫度，要多少電、通電多久？",
+  "formula": "Q = m·[cs·(Tm − T0) + Lf + cl·(T − Tm)]；E = Q ÷ (3600·η)；t = m·(E/m) ÷ P × 60（Q 單位 kJ、E 單位 kWh、P 單位 kW）",
+  "inputs": [
+   "每爐噸數 m",
+   "廢鋼預熱溫度 T0",
+   "出鋼溫度 T",
+   "能量效率 η",
+   "有效供電功率 P"
+  ],
+  "outputs": [
+   "每噸理論熱量",
+   "每噸實際用電",
+   "每爐通電時間",
+   "每噸用電排碳（0.467 kg/kWh）"
+  ],
+  "example": "m=100 t、T0=25°C、T=1620°C、η=0.65、P=70 MW，取 cs=0.70、cl=0.82 kJ/(kg·K)、Lf=247 kJ/kg、Tm=1530°C：Q=1,374 MJ/t（理論 382 kWh/t），實際約 587 kWh/t，通電約 50 分鐘，用電排碳約 0.27 t/t。預熱到 500°C 則約 445 kWh/t、38 分鐘。",
+  "assumption": "比熱取固定平均值、把廢鋼當純鐵、所有熱量由電提供（實爐另有氧、碳燃燒的化學熱，實際耗電較低）、不計爐渣與合金。",
+  "url": "https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat"
+ },
+ "layers": [
+  {
+   "id": "resource",
+   "name": "原料、爐用耗材與副產資源",
+   "tw": [
+    {
+     "ticker": "9930",
+     "name": "中聯資源",
+     "role": "把高爐爐石等鋼廠副產物製成爐石粉與高爐水泥",
+     "evidence": "A",
+     "url": "https://www.chc.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "6581",
+     "name": "鋼聯",
+     "role": "以旋轉窯處理電爐集塵灰，回收粗氧化鋅",
+     "evidence": "A",
+     "url": "https://www.tsutw.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1723",
+     "name": "中碳",
+     "role": "以煉焦副產的煤焦油、輕油等為原料製成化學品與碳材",
+     "evidence": "A",
+     "url": "https://www.cscc.com.tw/",
+     "check": "confirmed"
+    }
+   ],
+   "global": [
+    "Vale（鐵礦砂）",
+    "BHP（鐵礦砂、煉焦煤）",
+    "GrafTech（石墨電極）",
+    "RHI Magnesita（耐火材料）"
+   ]
+  },
+  {
+   "id": "steelmaking",
+   "name": "煉鋼與條鋼",
+   "tw": [
+    {
+     "ticker": "2002",
+     "name": "中鋼",
+     "role": "以燒結、高爐、轉爐一貫作業煉鋼",
+     "evidence": "A",
+     "url": "https://www.csc.com.tw/csc/pd/prs03.htm",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2006",
+     "name": "東和鋼鐵",
+     "role": "電爐熔煉廢鋼，生產鋼筋與型鋼",
+     "evidence": "A",
+     "url": "https://www.tunghosteel.com/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2038",
+     "name": "海光",
+     "role": "自有電弧爐與連續鑄造，軋成竹節鋼筋",
+     "evidence": "A",
+     "url": "https://www.haikwang.com.tw/h/about?key=986075855303&cont=196190",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2015",
+     "name": "豐興",
+     "role": "生產鋼胚、鋼筋與棒鋼盤元",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2028",
+     "name": "威致",
+     "role": "生產鋼胚、鋼筋與線材盤元",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2007",
+     "name": "燁興",
+     "role": "生產鋼筋、棒鋼與線材盤元",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2073",
+     "name": "雄順",
+     "role": "生產鋼筋與線材、棒鋼盤元",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "wrong",
+     "checkNote": "[B] 官網自述為「盤元線材專業加工廠」（冷打線材），不生產鋼筋，也不屬煉鋼與條鋼層；應改放線材扣件層並改 role"
+    }
+   ],
+   "global": [
+    "China Baowu",
+    "ArcelorMittal",
+    "Nippon Steel",
+    "Danieli（電弧爐與軋機設備）"
+   ]
+  },
+  {
+   "id": "flat",
+   "name": "板材軋延與鍍面",
+   "tw": [
+    {
+     "ticker": "2014",
+     "name": "中鴻",
+     "role": "生產熱軋、冷軋鋼捲與鋼管",
+     "evidence": "A",
+     "url": "https://www.chsteel.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2023",
+     "name": "燁輝",
+     "role": "生產鍍面與烤漆鋼捲",
+     "evidence": "A",
+     "url": "https://www.yiehphui.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2029",
+     "name": "盛餘",
+     "role": "冷軋、熱軋鋼捲類產品的生產",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "9907",
+     "name": "統一實",
+     "role": "冷熱軋鋼板捲與鋼製包材用薄板",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2008",
+     "name": "高興昌",
+     "role": "冷熱軋鋼板捲與鋼管製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "POSCO",
+    "BlueScope",
+    "SMS group（軋機設備）"
+   ]
+  },
+  {
+   "id": "stainless",
+   "name": "不鏽鋼與特殊鋼",
+   "tw": [
+    {
+     "ticker": "9957",
+     "name": "燁聯",
+     "role": "煉鋼、熱軋到冷軋的一貫作業不鏽鋼廠",
+     "evidence": "A",
+     "url": "https://www.yusco.com.tw/yu_web_m/GoToYU.aspx?Page=AboutUs",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "1605",
+     "name": "華新",
+     "role": "生產不鏽鋼鋼胚、盤元、棒材與鋼捲",
+     "evidence": "A",
+     "url": "https://www.walsin.com/",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "5009",
+     "name": "榮剛",
+     "role": "生產特殊鋼與不鏽鋼鋼胚、棒線",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2035",
+     "name": "唐榮公司",
+     "role": "生產不鏽鋼鋼胚",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2034",
+     "name": "允強",
+     "role": "不鏽鋼板捲、型鋼與鋼管製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2064",
+     "name": "晉椿",
+     "role": "生產不鏽鋼棒線與盤元加工品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "9962",
+     "name": "有益",
+     "role": "冷熱軋不鏽鋼板捲製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2069",
+     "name": "運錩",
+     "role": "不鏽鋼板捲裁剪與加工",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "5014",
+     "name": "建錩",
+     "role": "不鏽鋼板捲與裁剪加工",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Outokumpu",
+    "Acerinox",
+    "Aperam",
+    "青山控股（Tsingshan）"
+   ]
+  },
+  {
+   "id": "processing",
+   "name": "裁剪加工與鋼管",
+   "tw": [
+    {
+     "ticker": "2031",
+     "name": "新光鋼",
+     "role": "鋼捲鋼板裁剪配送的鋼鐵物流中心",
+     "evidence": "A",
+     "url": "https://www.hkssteel.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2010",
+     "name": "春源",
+     "role": "鋼捲矯平、裁剪、分條等鋼材加工",
+     "evidence": "A",
+     "url": "https://www.cysco.com.tw/businessdepartmentintroduction-01",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2020",
+     "name": "美亞",
+     "role": "製造碳鋼、鍍鋅與不鏽鋼鋼管",
+     "evidence": "A",
+     "url": "https://www.mayer.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2030",
+     "name": "彰源",
+     "role": "製管：不鏽鋼鋼管等管材製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2032",
+     "name": "新鋼",
+     "role": "鋼捲鋼板的裁剪加工",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "6248",
+     "name": "沛波",
+     "role": "鋼材裁剪加工",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Ryerson",
+    "Reliance",
+    "JFE Shoji"
+   ]
+  },
+  {
+   "id": "fastener",
+   "name": "線材製品與扣件",
+   "tw": [
+    {
+     "ticker": "2012",
+     "name": "春雨",
+     "role": "製造建築用扣件、高張力螺栓與工業扣件",
+     "evidence": "A",
+     "url": "https://www.chunyu.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "5007",
+     "name": "三星",
+     "role": "螺帽、螺絲與扣件模具製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2065",
+     "name": "世豐",
+     "role": "螺絲螺帽製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "8349",
+     "name": "恒耀國際",
+     "role": "螺絲螺帽等扣件製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2063",
+     "name": "世鎧精密",
+     "role": "螺絲與不鏽鋼棒線製品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "5011",
+     "name": "久陽",
+     "role": "螺絲螺帽製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "5015",
+     "name": "華祺",
+     "role": "螺絲螺帽製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "5538",
+     "name": "東明-KY",
+     "role": "螺絲螺帽製造",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "2017",
+     "name": "官田鋼",
+     "role": "線材盤元、鋼線與螺絲製品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "5016",
+     "name": "松和",
+     "role": "鋼線鋼纜製品",
+     "evidence": "B",
+     "url": "https://ic.tpex.org.tw/introduce.php?ic=Q000",
+     "check": "unchecked"
+    }
+   ],
+   "global": [
+    "Würth",
+    "LISI",
+    "Bulten"
+   ]
+  },
+  {
+   "id": "structure",
+   "name": "鋼結構與應用",
+   "tw": [
+    {
+     "ticker": "2013",
+     "name": "中鋼構",
+     "role": "製造高樓、廠房與橋梁鋼構及石化管架",
+     "evidence": "A",
+     "url": "https://www.cssc.com.tw/company/index.htm",
+     "check": "unchecked"
+    },
+    {
+     "ticker": "9958",
+     "name": "世紀鋼",
+     "role": "鋼骨結構製造，供公共工程與廠房",
+     "evidence": "A",
+     "url": "https://www.century.com.tw/",
+     "check": "confirmed"
+    },
+    {
+     "ticker": "2211",
+     "name": "長榮鋼",
+     "role": "生產鋼構產品，兼營貨櫃組裝維修",
+     "evidence": "A",
+     "url": "https://www.evergreennet.com/",
+     "check": "confirmed"
+    }
+   ],
+   "global": [
+    "Severfield",
+    "Canam Group"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "台灣 2025 年粗鋼產量",
+   "value": "1,720 萬噸（2025 年）",
+   "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+   "publisher": "World Steel Association",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "台灣粗鋼的製程比例",
+   "value": "2025 年轉爐 60.3%、電爐 39.7%；全球電爐占比 30.3%",
+   "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+   "publisher": "World Steel Association",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "中鋼集團在全球鋼廠的產量排名",
+   "value": "2025 年粗鋼 1,157 萬噸，排第 34",
+   "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+   "publisher": "World Steel Association",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  },
+  {
+   "claim": "電爐煉鋼的理論最低能量與實際用量",
+   "value": "1600°C 出鋼的理論最低約 1.3 GJ/噸，實際約 2.1–2.4 GJ/噸（2000 年研究）",
+   "url": "https://www.energy.gov/sites/prod/files/2013/11/f4/theoretical_minimum_energies.pdf",
+   "publisher": "U.S. Department of Energy",
+   "checked": "2026-12-27",
+   "estimate": true,
+   "check": "confirmed"
+  },
+  {
+   "claim": "電爐與高爐路線的能耗、碳排比較（公司說法）",
+   "value": "東和鋼鐵稱電爐煉鋼能耗約為高爐的 1/4、碳排強度約 1/5（網站未註明年度）",
+   "url": "https://www.tunghosteel.com/",
+   "publisher": "東和鋼鐵",
+   "checked": "2026-12-27",
+   "estimate": true,
+   "check": "confirmed"
+  },
+  {
+   "claim": "台灣的不鏽鋼一貫作業廠",
+   "value": "燁聯自述為國內唯一具煉鋼、熱軋、冷軋完整製程者，年煉鋼逾百萬噸（未註明年度）",
+   "url": "https://www.yusco.com.tw/yu_web_m/GoToYU.aspx?Page=AboutUs",
+   "publisher": "燁聯鋼鐵",
+   "checked": "2026-12-27",
+   "estimate": true,
+   "check": "confirmed",
+   "correct": "網頁寫「台灣唯一擁有煉鋼、熱軋及冷軋完整製程的不銹鋼廠」，屬公司自述，不宜當客觀事實寫"
+  },
+  {
+   "claim": "台灣電力排碳係數",
+   "value": "2025 年度公用售電業 0.467 公斤 CO2e/度",
+   "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=122891",
+   "publisher": "經濟部",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed",
+   "correct": "0.467 正確；同頁另有 114 年度「產業電力排碳係數」0.466，工廠實驗用 0.466 較貼切"
+  },
+  {
+   "claim": "高爐煉鐵的投料與產物",
+   "value": "爐頂加入鐵礦石、焦炭與助熔劑，爐下鼓入高溫熱風，產出鐵水與爐渣（現行網頁）",
+   "url": "https://www.csc.com.tw/csc/pd/prs03.htm",
+   "publisher": "中鋼公司",
+   "checked": "2026-12-27",
+   "estimate": false,
+   "check": "confirmed"
+  }
+ ],
+ "unknowns": [
+  "豐興官網連線逾時，電弧爐座數未用公司來源查證（新聞指有 2 座）",
+  "榮剛官網回 403，角色僅採價值鏈平台分段",
+  "盛餘官網無文字內容，角色僅依平台分段",
+  "大成鋼未列：台灣本業以金屬通路與海外為主，鋼鐵製造占比未查",
+  "B 級扣件與不鏽鋼公司的目前營運狀況未逐家確認",
+  "台灣電弧爐總座數與高爐現役座數沒有找到官方統計"
+ ],
+ "labCheck": {
+  "ok": true,
+  "note": "例題重算相符（1,374 MJ/t、382／587 kWh/t、50 min、0.274 t/t；預熱 445、38 min）。引用頁支持 Q＝mLf 形式，鐵的比熱、潛熱、熔點數值未附來源。587 kWh/t 高於現代電爐實際電耗，畫面須標明未計化學熱"
+ }
+}
