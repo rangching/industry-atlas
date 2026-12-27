@@ -14,7 +14,7 @@ export function Chip({ c, role, lit }: { c: CompanyX; role?: string; lit?: boole
   const { b } = useT(), q = useQuotes()?.quotes[c.id]
   return <button type="button" className="co" data-lit={lit || undefined} onClick={() => openCompany(c.id)}>
     <Mark c={c} /><span className="co-n"><b>{b(c.name)}</b>{role && <span>{role}</span>}</span>
-    <span className="co-t"><span>{c.ticker || MARKET_NAME[c.market].zh}</span>{q?.pct != null && <span className={tone(q)}>{signed(q.pct)}</span>}</span>
+    <span className="co-t"><span>{c.ticker || b(MARKET_NAME[c.market])}</span>{q?.pct != null && <span className={tone(q)}>{signed(q.pct)}</span>}</span>
   </button>
 }
 export function Spark({ id, big }: { id: string; big?: boolean }) {
