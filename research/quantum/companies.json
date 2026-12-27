@@ -1,0 +1,618 @@
+[
+ {
+  "id": "quantware",
+  "name": {
+   "zh": "QuantWare",
+   "en": "QuantWare"
+  },
+  "market": "PRIVATE",
+  "ticker": "quantware",
+  "country": "NL",
+  "url": "https://www.quantware.com"
+ },
+ {
+  "id": "seeqc",
+  "name": {
+   "zh": "SEEQC",
+   "en": "SEEQC"
+  },
+  "market": "PRIVATE",
+  "ticker": "seeqc",
+  "country": "US",
+  "url": "https://seeqc.com"
+ },
+ {
+  "id": "psiquantum",
+  "name": {
+   "zh": "PsiQuantum",
+   "en": "PsiQuantum"
+  },
+  "market": "PRIVATE",
+  "ticker": "psiquantum",
+  "country": "US",
+  "url": "https://www.psiquantum.com"
+ },
+ {
+  "id": "2317",
+  "name": {
+   "zh": "鴻海",
+   "en": "Foxconn (Hon Hai)"
+  },
+  "market": "TWSE",
+  "ticker": "2317",
+  "country": "TW",
+  "url": "https://www.foxconn.com"
+ },
+ {
+  "id": "2330",
+  "name": {
+   "zh": "台積電",
+   "en": "TSMC"
+  },
+  "market": "TWSE",
+  "ticker": "2330",
+  "country": "TW",
+  "url": "https://www.tsmc.com"
+ },
+ {
+  "id": "3711",
+  "name": {
+   "zh": "日月光投控",
+   "en": "ASE Technology Holding"
+  },
+  "market": "TWSE",
+  "ticker": "3711",
+  "country": "TW",
+  "url": "https://www.aseglobal.com"
+ },
+ {
+  "id": "GFS",
+  "name": {
+   "zh": "格羅方德",
+   "en": "GlobalFoundries"
+  },
+  "market": "US",
+  "ticker": "GFS",
+  "country": "US",
+  "url": "https://gf.com"
+ },
+ {
+  "id": "bluefors",
+  "name": {
+   "zh": "Bluefors",
+   "en": "Bluefors"
+  },
+  "market": "PRIVATE",
+  "ticker": "bluefors",
+  "country": "FI",
+  "url": "https://bluefors.com"
+ },
+ {
+  "id": "maybell",
+  "name": {
+   "zh": "Maybell Quantum",
+   "en": "Maybell Quantum"
+  },
+  "market": "PRIVATE",
+  "ticker": "maybell",
+  "country": "US",
+  "url": "https://maybellquantum.com"
+ },
+ {
+  "id": "6829",
+  "name": {
+   "zh": "千附精密",
+   "en": "Chenfull Precision"
+  },
+  "market": "TPEX",
+  "ticker": "6829",
+  "country": "TW",
+  "url": "https://www.cfprec.com.tw"
+ },
+ {
+  "id": "lnf",
+  "name": {
+   "zh": "Low Noise Factory",
+   "en": "Low Noise Factory"
+  },
+  "market": "PRIVATE",
+  "ticker": "lnf",
+  "country": "SE",
+  "url": "https://lownoisefactory.com"
+ },
+ {
+  "id": "2312",
+  "name": {
+   "zh": "金寶",
+   "en": "Kinpo Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "2312",
+  "country": "TW",
+  "url": "https://www.kinpo.com.tw"
+ },
+ {
+  "id": "quantum-machines",
+  "name": {
+   "zh": "Quantum Machines",
+   "en": "Quantum Machines"
+  },
+  "market": "PRIVATE",
+  "ticker": "quantum-machines",
+  "country": "IL",
+  "url": "https://www.quantum-machines.co"
+ },
+ {
+  "id": "KEYS",
+  "name": {
+   "zh": "是德科技",
+   "en": "Keysight"
+  },
+  "market": "US",
+  "ticker": "KEYS",
+  "country": "US",
+  "url": "https://www.keysight.com"
+ },
+ {
+  "id": "delft-circuits",
+  "name": {
+   "zh": "Delft Circuits",
+   "en": "Delft Circuits"
+  },
+  "market": "PRIVATE",
+  "ticker": "delft-circuits",
+  "country": "NL",
+  "url": "https://delft-circuits.com"
+ },
+ {
+  "id": "toptica",
+  "name": {
+   "zh": "TOPTICA",
+   "en": "TOPTICA Photonics"
+  },
+  "market": "PRIVATE",
+  "ticker": "toptica",
+  "country": "DE",
+  "url": "https://www.toptica.com"
+ },
+ {
+  "id": "IBM",
+  "name": {
+   "zh": "IBM",
+   "en": "IBM"
+  },
+  "market": "US",
+  "ticker": "IBM",
+  "country": "US",
+  "url": "https://www.ibm.com"
+ },
+ {
+  "id": "GOOGL",
+  "name": {
+   "zh": "Google",
+   "en": "Google (Alphabet)"
+  },
+  "market": "US",
+  "ticker": "GOOGL",
+  "country": "US",
+  "url": "https://abc.xyz"
+ },
+ {
+  "id": "IONQ",
+  "name": {
+   "zh": "IonQ",
+   "en": "IonQ"
+  },
+  "market": "US",
+  "ticker": "IONQ",
+  "country": "US",
+  "url": "https://ionq.com"
+ },
+ {
+  "id": "QNT",
+  "name": {
+   "zh": "Quantinuum",
+   "en": "Quantinuum"
+  },
+  "market": "US",
+  "ticker": "QNT",
+  "country": "US",
+  "url": "https://www.quantinuum.com"
+ },
+ {
+  "id": "IQMX",
+  "name": {
+   "zh": "IQM",
+   "en": "IQM Quantum Computers"
+  },
+  "market": "US",
+  "ticker": "IQMX",
+  "country": "FI",
+  "url": "https://iqm.tech"
+ },
+ {
+  "id": "RGTI",
+  "name": {
+   "zh": "Rigetti",
+   "en": "Rigetti Computing"
+  },
+  "market": "US",
+  "ticker": "RGTI",
+  "country": "US",
+  "url": "https://www.rigetti.com"
+ },
+ {
+  "id": "2382",
+  "name": {
+   "zh": "廣達",
+   "en": "Quanta Computer"
+  },
+  "market": "TWSE",
+  "ticker": "2382",
+  "country": "TW",
+  "url": "https://www.quantatw.com"
+ },
+ {
+  "id": "QBTS",
+  "name": {
+   "zh": "D-Wave",
+   "en": "D-Wave Quantum"
+  },
+  "market": "US",
+  "ticker": "QBTS",
+  "country": "US",
+  "url": "https://www.dwavequantum.com"
+ },
+ {
+  "id": "classiq",
+  "name": {
+   "zh": "Classiq",
+   "en": "Classiq"
+  },
+  "market": "PRIVATE",
+  "ticker": "classiq",
+  "country": "IL",
+  "url": "https://www.classiq.io"
+ },
+ {
+  "id": "NVDA",
+  "name": {
+   "zh": "輝達",
+   "en": "NVIDIA"
+  },
+  "market": "US",
+  "ticker": "NVDA",
+  "country": "US",
+  "url": "https://www.nvidia.com"
+ },
+ {
+  "id": "2324",
+  "name": {
+   "zh": "仁寶",
+   "en": "Compal Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "2324",
+  "country": "TW",
+  "url": "https://www.compal.com"
+ },
+ {
+  "id": "AMZN",
+  "name": {
+   "zh": "亞馬遜",
+   "en": "Amazon (AWS)"
+  },
+  "market": "US",
+  "ticker": "AMZN",
+  "country": "US",
+  "url": "https://www.amazon.com"
+ },
+ {
+  "id": "MSFT",
+  "name": {
+   "zh": "微軟",
+   "en": "Microsoft"
+  },
+  "market": "US",
+  "ticker": "MSFT",
+  "country": "US",
+  "url": "https://www.microsoft.com"
+ },
+ {
+  "id": "idq",
+  "name": {
+   "zh": "ID Quantique",
+   "en": "ID Quantique"
+  },
+  "market": "PRIVATE",
+  "ticker": "idq",
+  "country": "CH",
+  "url": "https://www.idquantique.com"
+ },
+ {
+  "id": "toshiba",
+  "name": {
+   "zh": "東芝",
+   "en": "Toshiba"
+  },
+  "market": "PRIVATE",
+  "ticker": "toshiba",
+  "country": "JP",
+  "url": "https://www.global.toshiba"
+ },
+ {
+  "id": "2313",
+  "name": {
+   "zh": "華通",
+   "en": "Compeq Manufacturing"
+  },
+  "market": "TWSE",
+  "ticker": "2313",
+  "country": "TW",
+  "url": "https://www.compeq.com.tw"
+ },
+ {
+  "id": "3491",
+  "name": {
+   "zh": "昇達科",
+   "en": "Universal Microwave Technology"
+  },
+  "market": "TPEX",
+  "ticker": "3491",
+  "country": "TW",
+  "url": "https://www.umt-tw.com"
+ },
+ {
+  "id": "3529",
+  "name": {
+   "zh": "力旺",
+   "en": "eMemory"
+  },
+  "market": "TPEX",
+  "ticker": "3529",
+  "country": "TW",
+  "url": "https://www.ememory.com.tw"
+ },
+ {
+  "id": "2379",
+  "name": {
+   "zh": "瑞昱",
+   "en": "Realtek"
+  },
+  "market": "TWSE",
+  "ticker": "2379",
+  "country": "TW",
+  "url": "https://www.realtek.com"
+ },
+ {
+  "id": "5274",
+  "name": {
+   "zh": "信驊",
+   "en": "ASPEED Technology"
+  },
+  "market": "TPEX",
+  "ticker": "5274",
+  "country": "TW",
+  "url": "https://www.aspeedtech.com"
+ },
+ {
+  "id": "4919",
+  "name": {
+   "zh": "新唐",
+   "en": "Nuvoton Technology"
+  },
+  "market": "TWSE",
+  "ticker": "4919",
+  "country": "TW",
+  "url": "https://www.nuvoton.com"
+ },
+ {
+  "id": "2344",
+  "name": {
+   "zh": "華邦電",
+   "en": "Winbond Electronics"
+  },
+  "market": "TWSE",
+  "ticker": "2344",
+  "country": "TW",
+  "url": "https://www.winbond.com"
+ },
+ {
+  "id": "8299",
+  "name": {
+   "zh": "群聯",
+   "en": "Phison Electronics"
+  },
+  "market": "TPEX",
+  "ticker": "8299",
+  "country": "TW",
+  "url": "https://www.phison.com"
+ },
+ {
+  "id": "6526",
+  "name": {
+   "zh": "達發",
+   "en": "Airoha Technology"
+  },
+  "market": "TWSE",
+  "ticker": "6526",
+  "country": "TW",
+  "url": "https://www.airoha.com"
+ },
+ {
+  "id": "2412",
+  "name": {
+   "zh": "中華電",
+   "en": "Chunghwa Telecom"
+  },
+  "market": "TWSE",
+  "ticker": "2412",
+  "country": "TW",
+  "url": "https://www.cht.com.tw"
+ },
+ {
+  "id": "7765",
+  "name": {
+   "zh": "中華資安",
+   "en": "CHT Security"
+  },
+  "market": "TWSE",
+  "ticker": "7765",
+  "country": "TW",
+  "url": "https://www.chtsecurity.com"
+ },
+ {
+  "id": "6590",
+  "name": {
+   "zh": "普鴻",
+   "en": "ProVision Information"
+  },
+  "market": "TPEX",
+  "ticker": "6590",
+  "country": "TW",
+  "url": "https://www.provision.com.tw"
+ },
+ {
+  "id": "8272",
+  "name": {
+   "zh": "全景軟體",
+   "en": "Changing Information Technology"
+  },
+  "market": "TPEX",
+  "ticker": "8272",
+  "country": "TW",
+  "url": "https://www.changingtec.com"
+ },
+ {
+  "id": "6214",
+  "name": {
+   "zh": "精誠",
+   "en": "SYSTEX"
+  },
+  "market": "TWSE",
+  "ticker": "6214",
+  "country": "TW",
+  "url": "https://www.systex.com"
+ },
+ {
+  "id": "2357",
+  "name": {
+   "zh": "華碩",
+   "en": "ASUS"
+  },
+  "market": "TWSE",
+  "ticker": "2357",
+  "country": "TW",
+  "url": "https://www.asus.com"
+ },
+ {
+  "id": "3704",
+  "name": {
+   "zh": "合勤控",
+   "en": "Zyxel Group"
+  },
+  "market": "TWSE",
+  "ticker": "3704",
+  "country": "TW",
+  "url": "https://www.zyxel.com"
+ },
+ {
+  "id": "6865",
+  "name": {
+   "zh": "偉康科技",
+   "en": "WebComm Technology"
+  },
+  "market": "TPEX",
+  "ticker": "6865",
+  "country": "TW",
+  "url": "https://www.webcomm.com.tw"
+ },
+ {
+  "id": "6245",
+  "name": {
+   "zh": "立端",
+   "en": "Lanner Electronics"
+  },
+  "market": "TPEX",
+  "ticker": "6245",
+  "country": "TW",
+  "url": "https://www.lannerinc.com"
+ },
+ {
+  "id": "sinica",
+  "name": {
+   "zh": "中央研究院",
+   "en": "Academia Sinica"
+  },
+  "market": "OTHER",
+  "ticker": "sinica",
+  "country": "TW",
+  "url": "https://www.sinica.edu.tw"
+ },
+ {
+  "id": "itri",
+  "name": {
+   "zh": "工業技術研究院",
+   "en": "Industrial Technology Research Institute"
+  },
+  "market": "OTHER",
+  "ticker": "itri",
+  "country": "TW",
+  "url": "https://www.itri.org.tw"
+ },
+ {
+  "id": "niar",
+  "name": {
+   "zh": "國家實驗研究院",
+   "en": "National Institutes of Applied Research"
+  },
+  "market": "OTHER",
+  "ticker": "niar",
+  "country": "TW",
+  "url": "https://www.niar.org.tw"
+ },
+ {
+  "id": "tasa",
+  "name": {
+   "zh": "國家太空中心",
+   "en": "Taiwan Space Agency"
+  },
+  "market": "OTHER",
+  "ticker": "tasa",
+  "country": "TW",
+  "url": "https://www.tasa.org.tw"
+ },
+ {
+  "id": "3231",
+  "name": {
+   "zh": "緯創",
+   "en": "Wistron"
+  },
+  "market": "TWSE",
+  "ticker": "3231",
+  "country": "TW",
+  "url": "https://www.wistron.com"
+ },
+ {
+  "id": "1301",
+  "name": {
+   "zh": "台塑",
+   "en": "Formosa Plastics"
+  },
+  "market": "TWSE",
+  "ticker": "1301",
+  "country": "TW",
+  "url": "https://www.fpc.com.tw"
+ },
+ {
+  "id": "2891",
+  "name": {
+   "zh": "中信金",
+   "en": "CTBC Financial Holding"
+  },
+  "market": "TWSE",
+  "ticker": "2891",
+  "country": "TW",
+  "url": "https://www.ctbcholding.com"
+ }
+]

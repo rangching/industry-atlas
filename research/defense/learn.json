@@ -1,0 +1,1686 @@
+{
+ "parts": [
+  {
+   "id": "cockpit",
+   "view": "machine",
+   "name": {
+    "zh": "座艙與航電",
+    "en": "Cockpit and avionics"
+   },
+   "what": {
+    "zh": "飛行員操作飛機的空間。儀表與顯示器呈現姿態、速度、高度與航向，航電系統負責導航、通訊與監看各系統狀態。",
+    "en": "Where the pilot flies the aircraft. Instruments and displays show attitude, speed, altitude and heading, while avionics handle navigation, communication and system monitoring."
+   },
+   "why": {
+    "zh": "飛行員要靠這些資訊判斷飛機狀態，尤其在看不清外界時。把多種儀表整合到螢幕上，可以減少視線來回移動。",
+    "en": "Pilots rely on this information to judge the aircraft state, especially when they cannot see outside. Combining instruments on screens reduces eye movement."
+   },
+   "layer": "electronics",
+   "segments": [
+    "avionics",
+    "radar-comm"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "主要飛行顯示器",
+      "en": "Primary flight display"
+     },
+     "value": {
+      "zh": "把傳統六大儀表的資訊整合在單一螢幕",
+      "en": "Combines the traditional six-pack information on one screen"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "高度表的基準氣壓",
+      "en": "Altimeter reference pressure"
+     },
+     "value": {
+      "zh": "海平面標準氣壓為 29.92 英寸汞柱",
+      "en": "Standard sea-level pressure is 29.92 inches of mercury"
+     },
+     "src": [
+      "b1"
+     ]
+    },
+    {
+     "label": {
+      "zh": "GPS 衛星星系",
+      "en": "GPS constellation"
+     },
+     "value": {
+      "zh": "至少 24 顆可運作衛星，高度約 20,200 公里",
+      "en": "At least 24 operational satellites at about 20,200 km"
+     },
+     "src": [
+      "b2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radome",
+   "view": "machine",
+   "name": {
+    "zh": "機鼻雷達示意",
+    "en": "Nose radar (concept)"
+   },
+   "what": {
+    "zh": "機鼻的整流罩裡放置雷達天線。罩體要讓無線電波穿過，同時保持外形流線、擋住風雨；本館只畫概念示意。",
+    "en": "A fairing at the nose houses a radar antenna. It must let radio waves through while keeping a streamlined shape and keeping out weather; shown here as a concept only."
+   },
+   "why": {
+    "zh": "民航機常用機鼻氣象雷達觀察前方降雨。罩子的材料與狀況會影響訊號，因此損傷修理需要講究。",
+    "en": "Airliners commonly use nose-mounted weather radar to see precipitation ahead. Radome material and condition affect the signal, so repairs need care."
+   },
+   "layer": "electronics",
+   "segments": [
+    "radar-comm",
+    "airframe-part"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "常見罩體材料",
+      "en": "Common radome material"
+     },
+     "value": {
+      "zh": "玻璃纖維常用於雷達罩等次要結構",
+      "en": "Fiberglass is often used for secondary structure such as radomes"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "測距原理",
+      "en": "How range is found"
+     },
+     "value": {
+      "zh": "量測脈衝發出到回波返回的時間，推算距離",
+      "en": "Time between sending a pulse and receiving its echo gives the distance"
+     },
+     "src": [
+      "b4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wing",
+   "view": "machine",
+   "name": {
+    "zh": "機翼與控制面",
+    "en": "Wing and control surfaces"
+   },
+   "what": {
+    "zh": "機翼產生支撐飛機重量的升力，後緣有副翼與襟翼；尾翼上的升降舵與方向舵，負責俯仰和偏航。",
+    "en": "Wings produce the lift that supports the aircraft. Ailerons and flaps sit on the trailing edge, while the elevator and rudder on the tail control pitch and yaw."
+   },
+   "why": {
+    "zh": "升力與速度、翼面積和翼型有關。控制面改變局部氣流，飛行員才能讓飛機滾轉、抬頭低頭與轉向。",
+    "en": "Lift depends on speed, wing area and shape. Control surfaces change the local airflow so the pilot can roll, pitch and yaw the aircraft."
+   },
+   "layer": "aerostructure",
+   "segments": [
+    "airframe-part",
+    "aircraft-maker"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "升力與速度",
+      "en": "Lift and speed"
+     },
+     "value": {
+      "zh": "其他條件相同時，升力與速度平方成正比",
+      "en": "Other things equal, lift grows with the square of speed"
+     },
+     "src": [
+      "b5"
+     ]
+    },
+    {
+     "label": {
+      "zh": "副翼的作用",
+      "en": "Role of ailerons"
+     },
+     "value": {
+      "zh": "讓飛機繞機身縱軸滾轉",
+      "en": "Roll the aircraft about its longitudinal axis"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "方向舵的作用",
+      "en": "Role of the rudder"
+     },
+     "value": {
+      "zh": "讓飛機繞垂直軸偏航",
+      "en": "Yaws the aircraft about its vertical axis"
+     },
+     "src": [
+      "b3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fuselage",
+   "view": "machine",
+   "name": {
+    "zh": "機身結構",
+    "en": "Fuselage structure"
+   },
+   "what": {
+    "zh": "機身連接機翼、尾翼與起落架，內部容納座艙與裝備。常見的半硬殼構造由框架、縱梁與蒙皮一起承受載荷。",
+    "en": "The fuselage joins wings, tail and landing gear and holds the cockpit and equipment. In the common semimonocoque design, frames, stringers and skin share the loads."
+   },
+   "why": {
+    "zh": "結構要夠強又要夠輕。材料選擇、接合方式與緊固件品質，都會影響重量、壽命與日後檢查維修的方式。",
+    "en": "The structure must be strong yet light. Materials, joining methods and fastener quality all affect weight, service life and how it is later inspected and repaired."
+   },
+   "layer": "aerostructure",
+   "segments": [
+    "airframe-part",
+    "fastener"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "常見構造型式",
+      "en": "Common construction type"
+     },
+     "value": {
+      "zh": "現代飛機多採硬殼式或半硬殼式的受力蒙皮構造",
+      "en": "Most modern aircraft use monocoque or semimonocoque stressed-skin structure"
+     },
+     "src": [
+      "b6"
+     ]
+    },
+    {
+     "label": {
+      "zh": "民航客艙高度上限",
+      "en": "Airliner cabin altitude limit"
+     },
+     "value": {
+      "zh": "正常運作時客艙氣壓高度不超過 8,000 英尺（約 2,438 公尺）",
+      "en": "No more than 8,000 ft (about 2,438 m) in normal operation"
+     },
+     "src": [
+      "b7"
+     ]
+    },
+    {
+     "label": {
+      "zh": "民航機複材比例",
+      "en": "Composite share on an airliner"
+     },
+     "value": {
+      "zh": "波音 787 機體複合材料約占重量 50%",
+      "en": "About 50% of the Boeing 787 airframe by weight is composite"
+     },
+     "src": [
+      "b8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intake",
+   "view": "machine",
+   "name": {
+    "zh": "進氣道",
+    "en": "Air intake"
+   },
+   "what": {
+    "zh": "進氣道把外界空氣引到引擎前端。民航次音速進氣口唇緣較厚、外形平順，讓氣流均勻地進入風扇。",
+    "en": "The intake guides outside air to the front of the engine. Subsonic civil inlets have thick, smooth lips so air reaches the fan evenly."
+   },
+   "why": {
+    "zh": "引擎性能取決於送進來的空氣品質。氣流分離或壓力損失太大，會降低推力，也可能讓壓縮機運轉不穩。",
+    "en": "Engine performance depends on the air delivered to it. Flow separation or large pressure loss cuts thrust and can disturb compressor operation."
+   },
+   "layer": "aerostructure",
+   "segments": [
+    "airframe-part"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "次音速進氣口唇緣",
+      "en": "Subsonic inlet lip"
+     },
+     "value": {
+      "zh": "較厚且圓滑；超音速進氣口則較尖",
+      "en": "Relatively thick and rounded; supersonic inlets use sharper lips"
+     },
+     "src": [
+      "b9"
+     ]
+    },
+    {
+     "label": {
+      "zh": "總壓恢復係數",
+      "en": "Total pressure recovery"
+     },
+     "value": {
+      "zh": "壓縮機前平均總壓除以自由流總壓，越高越好",
+      "en": "Average total pressure at the compressor face over free-stream value; higher is better"
+     },
+     "src": [
+      "b9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fan-compressor",
+   "view": "machine",
+   "name": {
+    "zh": "風扇與壓縮機",
+    "en": "Fan and compressor"
+   },
+   "what": {
+    "zh": "風扇吸入大量空氣，一部分繞過核心成為旁通氣流；其餘進入壓縮機，經多級葉片逐步提高壓力。",
+    "en": "The fan draws in a large flow of air. Some bypasses the core; the rest enters the compressor, where many blade stages raise its pressure step by step."
+   },
+   "why": {
+    "zh": "先把空氣壓緊，燃燒後才能有效做功。民航渦扇的旁通氣流提供大部分推力，也有助於降低油耗與噪音。",
+    "en": "Compressing the air first lets combustion do useful work. In civil turbofans the bypass stream gives most of the thrust and helps cut fuel burn and noise."
+   },
+   "layer": "engine",
+   "segments": [
+    "engine-part",
+    "engine-maker",
+    "precision-machining"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "軸流壓縮單級增壓",
+      "en": "Pressure rise per axial stage"
+     },
+     "value": {
+      "zh": "約 1.2 倍；8 級串接約 4.3 倍",
+      "en": "About 1.2 times; eight stages give about 4.3 times"
+     },
+     "src": [
+      "b11"
+     ]
+    },
+    {
+     "label": {
+      "zh": "大型民用渦扇範例",
+      "en": "Large civil turbofan example"
+     },
+     "value": {
+      "zh": "GE9X 旁通比約 10:1，總壓比約 60:1",
+      "en": "GE9X: bypass ratio about 10:1, overall pressure ratio 60:1"
+     },
+     "src": [
+      "b10"
+     ]
+    },
+    {
+     "label": {
+      "zh": "風扇直徑範例",
+      "en": "Fan diameter example"
+     },
+     "value": {
+      "zh": "GE9X 前風扇直徑 134 英寸（約 3.4 公尺）",
+      "en": "GE9X front fan diameter is 134 inches (about 3.4 m)"
+     },
+     "src": [
+      "b10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combustor-turbine",
+   "view": "machine",
+   "name": {
+    "zh": "燃燒室與渦輪",
+    "en": "Combustor and turbine"
+   },
+   "what": {
+    "zh": "壓縮空氣在燃燒室中與燃油混合燃燒，高溫氣體接著推動渦輪。渦輪透過軸帶動前方的風扇與壓縮機。",
+    "en": "Compressed air mixes with fuel and burns in the combustor. The hot gas then drives the turbine, which turns the fan and compressor through shafts."
+   },
+   "why": {
+    "zh": "這裡是引擎中溫度最高的區域。冷卻空氣、隔熱塗層與耐高溫合金一起保護零件，影響效率與壽命。",
+    "en": "This is the hottest region of the engine. Cooling air, thermal coatings and heat-resistant alloys protect the parts and shape efficiency and service life."
+   },
+   "layer": "engine",
+   "segments": [
+    "engine-part",
+    "special-alloy"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "冷卻空氣降溫",
+      "en": "Cooling by secondary air"
+     },
+     "value": {
+      "zh": "燃氣由約 1,900°C 降至接近 800°C",
+      "en": "Gas is cooled from about 3,500°F to near 1,500°F"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "渦輪葉片製法",
+      "en": "Turbine blade casting"
+     },
+     "value": {
+      "zh": "許多葉片以單晶鑄造，提升強度與耐熱性",
+      "en": "Many blades are cast as single crystals for strength and heat resistance"
+     },
+     "src": [
+      "b12"
+     ]
+    },
+    {
+     "label": {
+      "zh": "渦輪帶動壓縮機",
+      "en": "Turbine drives compressor"
+     },
+     "value": {
+      "zh": "單級渦輪可帶動多級壓縮機",
+      "en": "One turbine stage can drive several compressor stages"
+     },
+     "src": [
+      "b13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nozzle",
+   "view": "machine",
+   "name": {
+    "zh": "噴嘴",
+    "en": "Nozzle"
+   },
+   "what": {
+    "zh": "噴嘴是引擎尾端形狀特定的管道，把高溫氣體排回大氣。渦扇引擎常讓核心氣流與風扇氣流分層排出。",
+    "en": "The nozzle is a shaped duct at the back of the engine that returns gas to the atmosphere. Turbofans often exhaust core and fan streams through concentric nozzles."
+   },
+   "why": {
+    "zh": "氣流排出的速度與流量關係到推力。噴嘴面積也決定引擎能通過多少空氣，必須和前面各段配合。",
+    "en": "Exhaust speed and flow determine thrust. Nozzle area also sets how much air can pass through the engine, so it must match the stages upstream."
+   },
+   "layer": "engine",
+   "segments": [
+    "engine-part",
+    "special-alloy"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "噴嘴的三項工作",
+      "en": "Three jobs of a nozzle"
+     },
+     "value": {
+      "zh": "產生推力、導出廢氣、設定引擎質量流率",
+      "en": "Produce thrust, duct exhaust out and set the engine mass flow"
+     },
+     "src": [
+      "b14"
+     ]
+    },
+    {
+     "label": {
+      "zh": "流量壅塞條件",
+      "en": "Choking condition"
+     },
+     "value": {
+      "zh": "流道最窄處馬赫數達 1 時，質量流率達上限",
+      "en": "Mass flow reaches its limit when Mach number equals one at the throat"
+     },
+     "src": [
+      "b15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "landing-gear",
+   "view": "machine",
+   "name": {
+    "zh": "起落架",
+    "en": "Landing gear"
+   },
+   "what": {
+    "zh": "起落架在停放、滑行、起飛與降落時支撐飛機，包含支柱、機輪與煞車，許多飛機飛行中會把它收起。",
+    "en": "Landing gear supports the aircraft when parked, taxiing, taking off and landing. It includes struts, wheels and brakes and is retracted in flight on many aircraft."
+   },
+   "why": {
+    "zh": "落地瞬間的衝擊要由支柱吸收，煞車也要避免輪胎打滑。強度、疲勞與定期檢查是設計重點。",
+    "en": "The struts must absorb the impact of touchdown, and braking must avoid tire skids. Strength, fatigue and regular inspection are key design concerns."
+   },
+   "layer": "aerostructure",
+   "segments": [
+    "airframe-part",
+    "precision-machining"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "油氣減震支柱",
+      "en": "Oleo shock strut"
+     },
+     "value": {
+      "zh": "用壓縮空氣或氮氣配合液壓油吸收衝擊",
+      "en": "Compressed air or nitrogen with hydraulic fluid absorbs shock loads"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "民航設計下沉速度",
+      "en": "Airliner design sink rate"
+     },
+     "value": {
+      "zh": "設計落地重量下限制下沉速度 10 呎／秒（約 3 公尺／秒）",
+      "en": "Limit descent velocity of 10 fps at design landing weight"
+     },
+     "src": [
+      "b16"
+     ]
+    },
+    {
+     "label": {
+      "zh": "防滑煞車",
+      "en": "Anti-skid braking"
+     },
+     "value": {
+      "zh": "偵測到機輪打滑徵兆時自動降低煞車壓力",
+      "en": "Releases brake pressure when a wheel skid is detected or imminent"
+     },
+     "src": [
+      "b3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "machining-hall",
+   "view": "campus",
+   "name": {
+    "zh": "精密加工廠",
+    "en": "Precision machining hall"
+   },
+   "what": {
+    "zh": "用數控工具機把鋁、鈦等材料的鍛件或胚料切削成結構件與引擎零件，再以量測設備確認尺寸與表面。",
+    "en": "CNC machines cut aluminium, titanium and other forgings or billets into structural and engine parts, which are then checked for dimensions and surface quality."
+   },
+   "why": {
+    "zh": "航太零件形狀複雜、公差要求嚴。有些大件切除的材料遠多於成品，加工效率與材料回收很重要。",
+    "en": "Aerospace parts are complex with tight tolerances. Some large pieces remove far more metal than remains, so efficiency and material recovery matter."
+   },
+   "layer": "material-part",
+   "segments": [
+    "precision-machining",
+    "special-alloy"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "鈦零件買飛比範例",
+      "en": "Buy-to-fly example"
+     },
+     "value": {
+      "zh": "波音 787 某機身側接合下弦件約 25.6:1",
+      "en": "A Boeing 787 lower side-of-body chord is about 25.6:1"
+     },
+     "src": [
+      "b17"
+     ]
+    },
+    {
+     "label": {
+      "zh": "鈦的重量特性",
+      "en": "Weight of titanium"
+     },
+     "value": {
+      "zh": "比鋁重約 60%，比不鏽鋼輕約 50%",
+      "en": "About 60% heavier than aluminium and 50% lighter than stainless steel"
+     },
+     "src": [
+      "b18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "composite-shop",
+   "view": "campus",
+   "name": {
+    "zh": "複材廠",
+    "en": "Composite shop"
+   },
+   "what": {
+    "zh": "把浸了樹脂的纖維布依設計方向一層層鋪在模具上，抽真空後加熱固化，大型件常進熱壓爐。",
+    "en": "Resin-impregnated fibre plies are laid on a mould in designed directions, vacuum bagged and heat cured; large parts often go into an autoclave."
+   },
+   "why": {
+    "zh": "複合材料可兼顧輕量與強度，但鋪層角度、氣泡與固化溫度都會影響品質，需要嚴格控管和檢測。",
+    "en": "Composites can be light and strong, but ply angle, trapped air and cure temperature all affect quality, so process control and inspection are essential."
+   },
+   "layer": "aerostructure",
+   "segments": [
+    "airframe-part"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "常見固化溫度",
+      "en": "Common cure temperature"
+     },
+     "value": {
+      "zh": "約 120 至 180°C（250 至 350°F）",
+      "en": "About 120 to 180°C (250 to 350°F)"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "熱壓爐作用",
+      "en": "What an autoclave does"
+     },
+     "value": {
+      "zh": "在壓力容器內按設定的時間、溫度、壓力曲線固化",
+      "en": "Cures material in a pressure vessel following a set time, temperature and pressure profile"
+     },
+     "src": [
+      "b3"
+     ]
+    },
+    {
+     "label": {
+      "zh": "爐內防火",
+      "en": "Fire precaution"
+     },
+     "value": {
+      "zh": "高溫高壓固化宜用氮氣或半氮混合氣",
+      "en": "Nitrogen or a 50/50 air-nitrogen mix is used for hotter, higher-pressure cures"
+     },
+     "src": [
+      "b3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final-assembly",
+   "view": "campus",
+   "name": {
+    "zh": "飛機總裝",
+    "en": "Final assembly"
+   },
+   "what": {
+    "zh": "把機身段、機翼、尾翼、起落架與引擎依序接合，再安裝線束與系統，通電測試後移往試飛準備。",
+    "en": "Fuselage sections, wings, tail, landing gear and engines are joined in sequence, then wiring and systems are installed and powered up before flight test preparation."
+   },
+   "why": {
+    "zh": "總裝匯集各地供應商的部件，任何尺寸或介面不合都會在此顯現，因此追溯紀錄與品管很重要。",
+    "en": "Final assembly gathers parts from many suppliers, and any fit or interface problem shows up here, so traceability and quality control matter."
+   },
+   "layer": "aerostructure",
+   "segments": [
+    "aircraft-maker",
+    "fastener"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "大型民機總裝廠房容積",
+      "en": "Size of an airliner assembly building"
+     },
+     "value": {
+      "zh": "波音 Everett 主廠房約 4.72 億立方英尺（約 1,340 萬立方公尺）",
+      "en": "Boeing Everett main building encloses 472 million cubic feet"
+     },
+     "src": [
+      "b19"
+     ]
+    },
+    {
+     "label": {
+      "zh": "廠房涵蓋面積",
+      "en": "Floor area covered"
+     },
+     "value": {
+      "zh": "約 98.3 英畝（約 40 公頃）",
+      "en": "About 98.3 acres"
+     },
+     "src": [
+      "b19"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "engine-test",
+   "view": "campus",
+   "name": {
+    "zh": "引擎測試間",
+    "en": "Engine test cell"
+   },
+   "what": {
+    "zh": "把引擎固定在試車台上，在隔音且有防護的空間運轉，量測推力、轉速、溫度、壓力與振動。",
+    "en": "An engine is mounted on a test stand inside a shielded, sound-treated cell and run while thrust, speed, temperature, pressure and vibration are measured."
+   },
+   "why": {
+    "zh": "引擎取得認證與翻修出廠前，都要用實際運轉確認表現。民用認證還包含耐久、吸鳥與葉片包容試驗。",
+    "en": "Before certification and after overhaul, engines are run to confirm performance. Civil certification also covers endurance, bird ingestion and blade containment."
+   },
+   "layer": "engine",
+   "segments": [
+    "engine-maker",
+    "engine-part"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "民用引擎耐久試驗",
+      "en": "Civil engine endurance test"
+     },
+     "value": {
+      "zh": "認證要求累計至少 150 小時運轉",
+      "en": "Certification requires at least 150 hours of operation"
+     },
+     "src": [
+      "b20"
+     ]
+    },
+    {
+     "label": {
+      "zh": "葉片包容試驗",
+      "en": "Blade containment test"
+     },
+     "value": {
+      "zh": "關鍵葉片失效後，引擎須能包容損壞且不起火",
+      "en": "After a critical blade fails, the engine must contain the damage without catching fire"
+     },
+     "src": [
+      "b21"
+     ]
+    },
+    {
+     "label": {
+      "zh": "吸鳥試驗",
+      "en": "Bird ingestion test"
+     },
+     "value": {
+      "zh": "小鳥試驗用 85 公克的鳥，數量依進氣口面積決定",
+      "en": "Small-bird tests use 85 g birds, numbered according to inlet area"
+     },
+     "src": [
+      "b22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shipyard",
+   "view": "campus",
+   "name": {
+    "zh": "船塢",
+    "en": "Shipyard dock"
+   },
+   "what": {
+    "zh": "造船廠在船塢或船台建造與維修船舶。可以由龍骨往上建造，也可以先做成模組，再吊運接合成船體。",
+    "en": "Shipyards build and repair vessels in docks or on berths, either from the keel up or as modules that are lifted and joined into a hull."
+   },
+   "why": {
+    "zh": "船體龐大且要在海上長年使用，銲接品質、防蝕與檢驗決定安全。分段施工也能讓多項工作同時進行。",
+    "en": "Hulls are huge and must serve at sea for years, so weld quality, corrosion protection and survey matter. Modular work also lets tasks run in parallel."
+   },
+   "layer": "vehicle-ship",
+   "segments": [
+    "shipbuilding"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "建造方式",
+      "en": "Construction methods"
+     },
+     "value": {
+      "zh": "包含模組化建造與由龍骨起的傳統建造",
+      "en": "Includes modular construction and traditional keel-up construction"
+     },
+     "src": [
+      "b24"
+     ]
+    },
+    {
+     "label": {
+      "zh": "商船結構設計壽命",
+      "en": "Ship design life"
+     },
+     "value": {
+      "zh": "國際標準要求散裝船與油輪設計壽命不少於 25 年",
+      "en": "IMO standards require at least 25 years for bulk carriers and oil tankers"
+     },
+     "src": [
+      "b23"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mro-hangar",
+   "view": "campus",
+   "name": {
+    "zh": "維修棚廠",
+    "en": "Maintenance hangar"
+   },
+   "what": {
+    "zh": "飛機在棚廠內依計畫拆開蓋板、檢查結構與系統、更換零件，完成紀錄並經核可後才重新投入服務。",
+    "en": "In the hangar, panels are opened, structure and systems inspected and parts replaced to a plan; the aircraft returns to service after records and approval."
+   },
+   "why": {
+    "zh": "飛機長年反覆起降，疲勞、腐蝕與磨耗會累積。定期檢查與非破壞檢測能在問題擴大前發現。",
+    "en": "Years of flight cycles build up fatigue, corrosion and wear. Scheduled and non-destructive inspections find problems before they grow."
+   },
+   "layer": "mro",
+   "segments": [
+    "aircraft-mro",
+    "logistics-support"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "美國民航定期檢查",
+      "en": "US civil inspections"
+     },
+     "value": {
+      "zh": "多數小型機每 12 個月年檢，部分收費營運另加 100 小時檢查；大型與渦輪多發機另依檢查計畫",
+      "en": "Annual for most small aircraft, plus 100-hour for some for-hire use; large and multiengine turbine aircraft follow other programs"
+     },
+     "src": [
+      "b25"
+     ]
+    },
+    {
+     "label": {
+      "zh": "渦電流檢測",
+      "en": "Eddy current testing"
+     },
+     "value": {
+      "zh": "可找出表面裂紋、坑蝕與部分表面下裂紋",
+      "en": "Detects surface cracks, pits and some subsurface cracks"
+     },
+     "src": [
+      "b18"
+     ]
+    },
+    {
+     "label": {
+      "zh": "超音波檢測",
+      "en": "Ultrasonic testing"
+     },
+     "value": {
+      "zh": "以聲波通過材料找出內部缺陷",
+      "en": "Uses sound energy through the material to find flaws"
+     },
+     "src": [
+      "b18"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radar-site",
+   "view": "campus",
+   "name": {
+    "zh": "雷達測試場",
+    "en": "Radar test range"
+   },
+   "what": {
+    "zh": "在開闊場地或電波暗室中，用已知條件量測天線與雷達的發射、接收和指向特性；本館僅作概念呈現。",
+    "en": "Antenna and radar transmission, reception and pointing are measured under known conditions on an open range or in an anechoic chamber; concept view only."
+   },
+   "why": {
+    "zh": "雷達方程式給的是理論關係，實際表現還受損耗、雜訊與環境影響，必須靠量測確認與校正。",
+    "en": "The radar equation gives an idealised relation. Losses, noise and surroundings also matter, so measurement is needed to verify and calibrate."
+   },
+   "layer": "electronics",
+   "segments": [
+    "radar-comm",
+    "system-integrator"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "回波功率與距離",
+      "en": "Echo power and range"
+     },
+     "value": {
+      "zh": "其他條件固定時，接收功率與距離四次方成反比",
+      "en": "Received power falls with the fourth power of range, other things equal"
+     },
+     "src": [
+      "b26"
+     ]
+    },
+    {
+     "label": {
+      "zh": "天線遠場距離",
+      "en": "Antenna far-field distance"
+     },
+     "value": {
+      "zh": "常用 2D²/λ 估算（D 為天線尺寸，λ 為波長）",
+      "en": "Commonly estimated as 2D²/λ (D antenna size, λ wavelength)"
+     },
+     "src": [
+      "b27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "training-center",
+   "view": "campus",
+   "name": {
+    "zh": "模擬訓練中心",
+    "en": "Simulator training centre"
+   },
+   "what": {
+    "zh": "全動模擬機複製特定機型的座艙，配上視景、運動平台與電腦模型，讓受訓者在地面練習正常與異常程序。",
+    "en": "A full flight simulator replicates a specific cockpit with visuals, motion and computer models so trainees can practise normal and abnormal procedures on the ground."
+   },
+   "why": {
+    "zh": "有些故障與天候情境在真機上太危險或太昂貴。模擬機可以重複演練並記錄表現，也需定期鑑定。",
+    "en": "Some failures and weather are too risky or costly to practise in real aircraft. Simulators allow repetition and recording, and must be qualified."
+   },
+   "layer": "prime",
+   "segments": [
+    "system-integrator"
+   ],
+   "facts": [
+    {
+     "label": {
+      "zh": "全飛行模擬機定義",
+      "en": "Full flight simulator"
+     },
+     "value": {
+      "zh": "座艙複製品加視景系統，運動提示至少相當於三自由度",
+      "en": "Cockpit replica with visual system and motion cues at least equal to three degrees of freedom"
+     },
+     "src": [
+      "b28"
+     ]
+    },
+    {
+     "label": {
+      "zh": "鑑定等級",
+      "en": "Qualification levels"
+     },
+     "value": {
+      "zh": "美國 FAA 將全飛行模擬機分為 A 至 D 級",
+      "en": "The FAA qualifies full flight simulators at levels A to D"
+     },
+     "src": [
+      "b29"
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "part": "cockpit",
+   "text": {
+    "zh": "旅程從座艙開始。姿態、速度、高度與航向都在這裡呈現，航電把導航和通訊資料交到飛行員眼前。",
+    "en": "We start in the cockpit, where attitude, speed, altitude and heading appear and avionics bring navigation and communication data to the pilot."
+   }
+  },
+  {
+   "part": "wing",
+   "text": {
+    "zh": "往兩側看機翼。速度加倍時，其他條件相同的升力約變四倍；副翼、升降舵與方向舵讓飛機改變姿態。",
+    "en": "Look out to the wings. Other things equal, doubling speed gives about four times the lift. Ailerons, elevator and rudder change attitude."
+   }
+  },
+  {
+   "part": "intake",
+   "text": {
+    "zh": "現在走到引擎前端。厚而圓滑的進氣唇緣引導氣流，目標是把均勻、損失小的空氣交給風扇。",
+    "en": "Now to the front of the engine. A thick, rounded lip guides the flow so the fan receives even air with little loss."
+   }
+  },
+  {
+   "part": "fan-compressor",
+   "text": {
+    "zh": "風扇分出兩股氣流：一股繞過核心，一股進入壓縮機。壓力經過一級又一級葉片逐步升高。",
+    "en": "The fan splits the air: one stream bypasses the core, the other enters the compressor, where pressure climbs stage by stage."
+   }
+  },
+  {
+   "part": "combustor-turbine",
+   "text": {
+    "zh": "燃燒讓氣體升到高溫，冷卻空氣保護襯筒。渦輪取走部分能量，回頭帶動風扇與壓縮機。",
+    "en": "Combustion heats the gas while cooling air protects the liner. The turbine takes some energy back to drive the fan and compressor."
+   }
+  },
+  {
+   "part": "landing-gear",
+   "text": {
+    "zh": "回到地面。起落架的油氣支柱吸收落地衝擊，防滑系統在機輪快要打滑時調整煞車壓力。",
+    "en": "Back to the ground. Oleo struts soak up touchdown loads, and anti-skid eases brake pressure when a wheel is about to skid."
+   }
+  },
+  {
+   "part": "composite-shop",
+   "text": {
+    "zh": "走進園區的複材廠。一層層纖維布依角度鋪好，抽真空、加熱加壓，固化成輕而強的零件。",
+    "en": "Into the composite shop. Fibre plies are laid at set angles, bagged, then cured with heat and pressure into light, strong parts."
+   }
+  },
+  {
+   "part": "engine-test",
+   "text": {
+    "zh": "引擎測試間裡，整具引擎固定在台架上運轉。感測器記錄推力、溫度與振動，確認符合要求。",
+    "en": "In the test cell the whole engine runs on a stand while sensors record thrust, temperature and vibration against requirements."
+   }
+  },
+  {
+   "part": "mro-hangar",
+   "text": {
+    "zh": "最後來到維修棚廠。飛機交付後的多年歲月裡，靠定期檢查、非破壞檢測與完整紀錄維持適航。",
+    "en": "Finally the hangar. Over years of service, scheduled checks, non-destructive testing and full records keep the aircraft airworthy."
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "zh": "民航渦扇引擎的「旁通比」是指什麼？",
+    "en": "What is the bypass ratio of a turbofan?"
+   },
+   "options": [
+    {
+     "zh": "燃油流量與空氣流量的比",
+     "en": "Fuel flow divided by air flow"
+    },
+    {
+     "zh": "旁通氣流與核心氣流的比",
+     "en": "Bypass air flow divided by core flow"
+    },
+    {
+     "zh": "出口壓力與進口壓力的比",
+     "en": "Exit pressure divided by inlet pressure"
+    },
+    {
+     "zh": "推力大小與引擎重量的比",
+     "en": "Thrust divided by engine weight"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "風扇送出的空氣，一部分繞過核心；這股流量除以核心流量就是旁通比。",
+    "en": "Some fan air goes around the core; that flow divided by the core flow is the bypass ratio."
+   }
+  },
+  {
+   "q": {
+    "zh": "其他條件相同，飛行速度變成 2 倍，升力約變成幾倍？",
+    "en": "Other things equal, if speed doubles, lift becomes about how many times larger?"
+   },
+   "options": [
+    {
+     "zh": "大約 1.4 倍",
+     "en": "About 1.4 times"
+    },
+    {
+     "zh": "大約 2 倍",
+     "en": "About 2 times"
+    },
+    {
+     "zh": "大約 8 倍",
+     "en": "About 8 times"
+    },
+    {
+     "zh": "大約 4 倍",
+     "en": "About 4 times"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "升力與速度平方成正比，2 的平方是 4。",
+    "en": "Lift is proportional to speed squared, and two squared is four."
+   }
+  },
+  {
+   "q": {
+    "zh": "渦輪從高溫燃氣取出能量，主要用來做什麼？",
+    "en": "What is the main use of the energy the turbine takes from the hot gas?"
+   },
+   "options": [
+    {
+     "zh": "帶動風扇與壓縮機",
+     "en": "Driving the fan and compressor"
+    },
+    {
+     "zh": "加熱座艙供應的空氣",
+     "en": "Heating the air sent to the cabin"
+    },
+    {
+     "zh": "冷卻燃燒室的外殼",
+     "en": "Cooling the combustor casing"
+    },
+    {
+     "zh": "收放起落架的支柱",
+     "en": "Raising and lowering the gear"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "渦輪透過軸連到前方的風扇與壓縮機，讓引擎能持續吸氣與增壓。",
+    "en": "Shafts connect the turbine to the fan and compressor so the engine keeps drawing and compressing air."
+   }
+  },
+  {
+   "q": {
+    "zh": "雷達方程式中，其他條件不變，要讓最大偵測距離加倍，發射功率要變幾倍？",
+    "en": "In the radar equation, how much more power doubles maximum range, all else fixed?"
+   },
+   "options": [
+    {
+     "zh": "提高為原本的 2 倍",
+     "en": "Twice the original power"
+    },
+    {
+     "zh": "提高為原本的 4 倍",
+     "en": "Four times the original power"
+    },
+    {
+     "zh": "提高為原本的 16 倍",
+     "en": "Sixteen times the original power"
+    },
+    {
+     "zh": "提高為原本的 8 倍",
+     "en": "Eight times the original power"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "距離與功率的四次方根成正比，2 的四次方是 16。",
+    "en": "Range goes with the fourth root of power, and two to the fourth is sixteen."
+   }
+  },
+  {
+   "q": {
+    "zh": "起落架的油氣減震支柱主要靠什麼吸收衝擊？",
+    "en": "What absorbs shock in an oleo landing gear strut?"
+   },
+   "options": [
+    {
+     "zh": "多片鋼板彈簧與橡膠墊",
+     "en": "Steel leaf springs and rubber pads"
+    },
+    {
+     "zh": "壓縮氣體配合液壓油",
+     "en": "Compressed gas with hydraulic fluid"
+    },
+    {
+     "zh": "輪胎內的水與防凍液",
+     "en": "Water and antifreeze in the tires"
+    },
+    {
+     "zh": "電磁線圈產生的斥力",
+     "en": "Repulsion from electric coils"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "支柱內以空氣或氮氣搭配液壓油，吸收並消散落地能量。",
+    "en": "Air or nitrogen together with hydraulic fluid absorbs and dissipates landing energy."
+   }
+  },
+  {
+   "q": {
+    "zh": "民航渦扇引擎燃燒室中的次要空氣，主要功能是什麼？",
+    "en": "What is the main role of secondary air in a turbofan combustor?"
+   },
+   "options": [
+    {
+     "zh": "冷卻燃氣並保護襯筒",
+     "en": "Cooling the gas and protecting the liner"
+    },
+    {
+     "zh": "增加燃油的含氧添加劑",
+     "en": "Adding oxygen compounds to the fuel"
+    },
+    {
+     "zh": "推動起落架的收放機構",
+     "en": "Powering the landing gear mechanism"
+    },
+    {
+     "zh": "清除進氣道上的積冰",
+     "en": "Removing ice from the air intake"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "主要空氣參與燃燒，次要空氣沿襯筒外側流動，再混入燃氣降溫。",
+    "en": "Primary air burns with the fuel; secondary air flows around the liner and then mixes in to cool the gas."
+   }
+  },
+  {
+   "q": {
+    "zh": "複合材料零件常進熱壓爐固化，熱壓爐提供什麼？",
+    "en": "What does an autoclave provide when curing composite parts?"
+   },
+   "options": [
+    {
+     "zh": "低溫與高速噴砂的環境",
+     "en": "Cold and high-speed grit blasting"
+    },
+    {
+     "zh": "強磁場與真空電子束",
+     "en": "Strong magnetism and electron beams"
+    },
+    {
+     "zh": "液態金屬與離心力作用",
+     "en": "Liquid metal and centrifugal force"
+    },
+    {
+     "zh": "受控的溫度與壓力曲線",
+     "en": "Controlled temperature and pressure"
+    }
+   ],
+   "answer": 3,
+   "why": {
+    "zh": "熱壓爐是壓力容器，依設定的時間、溫度與壓力曲線讓樹脂反應固化。",
+    "en": "An autoclave is a pressure vessel that cures resin following a set time, temperature and pressure profile."
+   }
+  },
+  {
+   "q": {
+    "zh": "渦電流檢測在飛機維修中主要用來找什麼？",
+    "en": "What is eddy current testing mainly used to find in aircraft maintenance?"
+   },
+   "options": [
+    {
+     "zh": "燃油中混入的水分與雜質",
+     "en": "Water and dirt mixed into fuel"
+    },
+    {
+     "zh": "輪胎胎面剩餘的花紋深度",
+     "en": "Remaining tread depth on tires"
+    },
+    {
+     "zh": "金屬零件的表面與近表面裂紋",
+     "en": "Surface and near-surface cracks in metal"
+    },
+    {
+     "zh": "座艙儀表顯示器的色彩偏差",
+     "en": "Colour errors on cockpit displays"
+    }
+   ],
+   "answer": 2,
+   "why": {
+    "zh": "渦電流對導電材料的裂紋與腐蝕敏感，是常見的非破壞檢測方法。",
+    "en": "Eddy currents respond to cracks and corrosion in conductive materials, a common non-destructive method."
+   }
+  },
+  {
+   "q": {
+    "zh": "次音速民航引擎的進氣口唇緣，通常是什麼樣子？",
+    "en": "What does the lip of a subsonic airliner inlet usually look like?"
+   },
+   "options": [
+    {
+     "zh": "較厚且圓滑的曲面",
+     "en": "A fairly thick, rounded curve"
+    },
+    {
+     "zh": "極薄而銳利的刀口",
+     "en": "A very thin, knife-like edge"
+    },
+    {
+     "zh": "布滿鋸齒的波浪緣",
+     "en": "A wavy edge full of sawteeth"
+    },
+    {
+     "zh": "可完全封閉的平板",
+     "en": "A flat plate that closes fully"
+    }
+   ],
+   "answer": 0,
+   "why": {
+    "zh": "厚圓的唇緣有助氣流平順貼附；超音速進氣口才常用尖銳唇緣。",
+    "en": "A thick rounded lip keeps flow attached; sharp lips are typical of supersonic inlets."
+   }
+  },
+  {
+   "q": {
+    "zh": "飛行員在模擬機練習引擎故障程序，主要好處是什麼？",
+    "en": "Why practise engine failure procedures in a simulator?"
+   },
+   "options": [
+    {
+     "zh": "可取代所有飛機定期檢修",
+     "en": "It replaces all aircraft maintenance"
+    },
+    {
+     "zh": "可安全重複演練並檢討",
+     "en": "Safe repetition and review are possible"
+    },
+    {
+     "zh": "可讓真機減輕結構重量",
+     "en": "It lets the real aircraft weigh less"
+    },
+    {
+     "zh": "可免除飛行員資格考驗",
+     "en": "It removes the need for pilot checks"
+    }
+   ],
+   "answer": 1,
+   "why": {
+    "zh": "模擬機能在地面重現高風險情境，讓受訓者反覆練習並檢討表現。",
+    "en": "A simulator recreates risky situations on the ground so trainees can repeat and review them."
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "zh": "航電",
+    "en": "Avionics"
+   },
+   "def": {
+    "zh": "飛機上的電子系統總稱，包含導航、通訊、顯示與監控。",
+    "en": "Aircraft electronic systems for navigation, communication, display and monitoring."
+   }
+  },
+  {
+   "term": {
+    "zh": "主要飛行顯示器",
+    "en": "Primary flight display"
+   },
+   "def": {
+    "zh": "把姿態、空速、高度與航向整合呈現的螢幕。",
+    "en": "A screen combining attitude, airspeed, altitude and heading."
+   }
+  },
+  {
+   "term": {
+    "zh": "雷達罩",
+    "en": "Radome"
+   },
+   "def": {
+    "zh": "保護雷達天線、同時讓無線電波通過的罩子。",
+    "en": "A cover that protects a radar antenna while passing radio waves."
+   }
+  },
+  {
+   "term": {
+    "zh": "升力",
+    "en": "Lift"
+   },
+   "def": {
+    "zh": "氣流流過機翼產生、垂直於來流方向的力。",
+    "en": "Force made by air flowing over the wing, perpendicular to the oncoming flow."
+   }
+  },
+  {
+   "term": {
+    "zh": "副翼",
+    "en": "Aileron"
+   },
+   "def": {
+    "zh": "機翼後緣的控制面，左右反向偏轉讓飛機滾轉。",
+    "en": "Trailing-edge surfaces that deflect oppositely to roll the aircraft."
+   }
+  },
+  {
+   "term": {
+    "zh": "襟翼",
+    "en": "Flap"
+   },
+   "def": {
+    "zh": "起降時放下、用來增加升力與阻力的翼面裝置。",
+    "en": "Devices lowered for take-off and landing to raise lift and drag."
+   }
+  },
+  {
+   "term": {
+    "zh": "半硬殼構造",
+    "en": "Semimonocoque"
+   },
+   "def": {
+    "zh": "由蒙皮、框架與縱梁共同承受載荷的結構。",
+    "en": "Structure in which skin, frames and stringers share the loads."
+   }
+  },
+  {
+   "term": {
+    "zh": "渦扇引擎",
+    "en": "Turbofan"
+   },
+   "def": {
+    "zh": "以渦輪帶動大型風扇、部分空氣繞過核心的噴射引擎。",
+    "en": "A jet engine whose turbine drives a large fan, with some air bypassing the core."
+   }
+  },
+  {
+   "term": {
+    "zh": "旁通比",
+    "en": "Bypass ratio"
+   },
+   "def": {
+    "zh": "繞過引擎核心的空氣流量除以通過核心的流量。",
+    "en": "Air flow around the core divided by flow through it."
+   }
+  },
+  {
+   "term": {
+    "zh": "壓力比",
+    "en": "Pressure ratio"
+   },
+   "def": {
+    "zh": "壓縮後的總壓除以壓縮前的總壓。",
+    "en": "Total pressure after compression divided by that before."
+   }
+  },
+  {
+   "term": {
+    "zh": "超合金",
+    "en": "Superalloy"
+   },
+   "def": {
+    "zh": "在高溫下仍能維持強度的合金，常見為鎳基。",
+    "en": "An alloy that stays strong at high temperature, often nickel based."
+   }
+  },
+  {
+   "term": {
+    "zh": "隔熱塗層",
+    "en": "Thermal barrier coating"
+   },
+   "def": {
+    "zh": "塗在高溫零件表面、減少熱量傳入金屬的陶瓷層。",
+    "en": "A ceramic layer that reduces heat flowing into hot metal parts."
+   }
+  },
+  {
+   "term": {
+    "zh": "複合材料",
+    "en": "Composite material"
+   },
+   "def": {
+    "zh": "由纖維與樹脂等不同材料組合而成的材料。",
+    "en": "A material combining constituents such as fibre and resin."
+   }
+  },
+  {
+   "term": {
+    "zh": "熱壓爐",
+    "en": "Autoclave"
+   },
+   "def": {
+    "zh": "能同時控制溫度與壓力、用於固化複材的壓力容器。",
+    "en": "A pressure vessel controlling heat and pressure to cure composites."
+   }
+  },
+  {
+   "term": {
+    "zh": "買飛比",
+    "en": "Buy-to-fly ratio"
+   },
+   "def": {
+    "zh": "購入材料重量與最終飛上天的零件重量之比。",
+    "en": "Weight of material bought over weight of the finished flying part."
+   }
+  },
+  {
+   "term": {
+    "zh": "非破壞檢測",
+    "en": "Non-destructive testing"
+   },
+   "def": {
+    "zh": "不損壞零件就能找出缺陷的檢查方法。",
+    "en": "Inspection that finds flaws without damaging the part."
+   }
+  },
+  {
+   "term": {
+    "zh": "維修、修理與翻修",
+    "en": "MRO"
+   },
+   "def": {
+    "zh": "讓飛機或引擎持續可用的檢查、修理與大修服務。",
+    "en": "Maintenance, repair and overhaul that keep aircraft and engines serviceable."
+   }
+  },
+  {
+   "term": {
+    "zh": "雷達截面積",
+    "en": "Radar cross section"
+   },
+   "def": {
+    "zh": "表示目標把雷達波反射回去程度的量，單位為平方公尺。",
+    "en": "A measure, in square metres, of how strongly a target reflects radar waves back."
+   }
+  },
+  {
+   "term": {
+    "zh": "天線增益",
+    "en": "Antenna gain"
+   },
+   "def": {
+    "zh": "天線在某方向集中功率的能力，相對於均勻輻射。",
+    "en": "How much an antenna concentrates power in a direction versus uniform radiation."
+   }
+  },
+  {
+   "term": {
+    "zh": "全飛行模擬機",
+    "en": "Full flight simulator"
+   },
+   "def": {
+    "zh": "複製特定機型座艙，具視景與運動提示的訓練裝置。",
+    "en": "A training device replicating a specific cockpit with visuals and motion cues."
+   }
+  }
+ ],
+ "sources": {
+  "b1": {
+   "title": "Pilot's Handbook of Aeronautical Knowledge, Chapter 8: Flight Instruments",
+   "publisher": "FAA",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/10_phak_ch8.pdf",
+   "checked": "2026-12-27"
+  },
+  "b2": {
+   "title": "GPS Space Segment",
+   "publisher": "GPS.gov",
+   "url": "https://www.gps.gov/space-segment",
+   "checked": "2026-12-27"
+  },
+  "b3": {
+   "title": "Aviation Maintenance Technician Handbook—Airframe (FAA-H-8083-31B)",
+   "publisher": "FAA",
+   "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf",
+   "checked": "2026-12-27"
+  },
+  "b4": {
+   "title": "How Radar Works (JetStream)",
+   "publisher": "NOAA",
+   "url": "https://www.noaa.gov/jetstream/doppler/how-radar-works",
+   "checked": "2026-12-27"
+  },
+  "b5": {
+   "title": "Lift Equation (Beginners Guide to Aeronautics)",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-equation/",
+   "checked": "2026-12-27"
+  },
+  "b6": {
+   "title": "Pilot's Handbook of Aeronautical Knowledge, Chapter 3: Aircraft Construction",
+   "publisher": "FAA",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/05_phak_ch3.pdf",
+   "checked": "2026-12-27"
+  },
+  "b7": {
+   "title": "14 CFR § 25.841 Pressurized cabins",
+   "publisher": "Cornell Law School LII (US federal regulation)",
+   "url": "https://www.law.cornell.edu/cfr/text/14/25.841",
+   "checked": "2026-12-27"
+  },
+  "b8": {
+   "title": "787 Dreamliner By Design",
+   "publisher": "Boeing",
+   "url": "https://www.boeing.com/commercial/787/by-design",
+   "checked": "2026-12-27"
+  },
+  "b9": {
+   "title": "Inlets (Beginners Guide to Aeronautics)",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/inlet.html",
+   "checked": "2026-12-27"
+  },
+  "b10": {
+   "title": "GE9X Engine",
+   "publisher": "GE Aerospace",
+   "url": "https://www.geaerospace.com/commercial/aircraft-engines/ge9x",
+   "checked": "2026-12-27"
+  },
+  "b11": {
+   "title": "Compressors (Beginners Guide to Aeronautics)",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/compress.html",
+   "checked": "2026-12-27"
+  },
+  "b12": {
+   "title": "Aviation Maintenance Technician Handbook—Powerplant",
+   "publisher": "FAA",
+   "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amt_powerplant_handbook.pdf",
+   "checked": "2026-12-27"
+  },
+  "b13": {
+   "title": "Power Turbine (Beginners Guide to Aeronautics)",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/powturb.html",
+   "checked": "2026-12-27"
+  },
+  "b14": {
+   "title": "Nozzles (Beginners Guide to Aeronautics)",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/nozzle.html",
+   "checked": "2026-12-27"
+  },
+  "b15": {
+   "title": "Mass Flow Choking (Beginners Guide to Aeronautics)",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/mflchk.html",
+   "checked": "2026-12-27"
+  },
+  "b16": {
+   "title": "14 CFR § 25.473 Landing load conditions and assumptions",
+   "publisher": "Cornell Law School LII (US federal regulation)",
+   "url": "https://www.law.cornell.edu/cfr/text/14/25.473",
+   "checked": "2026-12-27"
+  },
+  "b17": {
+   "title": "Custom Engineered Machine: BLUE ARC Machine (TiUSA 2013 presentation)",
+   "publisher": "International Titanium Association",
+   "url": "https://cdn.ymaws.com/titanium.org/resource/resmgr/2010_2014_papers/WalkerScottTiUSA2013TiMachin.pdf",
+   "checked": "2026-12-27"
+  },
+  "b18": {
+   "title": "Aviation Maintenance Technician Handbook—General",
+   "publisher": "FAA",
+   "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amtg_handbook.pdf",
+   "checked": "2026-12-27"
+  },
+  "b19": {
+   "title": "Everett Production Facility",
+   "publisher": "Boeing",
+   "url": "https://www.boeing.com/company/about-bca/everett-production-facility",
+   "checked": "2026-12-27"
+  },
+  "b20": {
+   "title": "14 CFR § 33.87 Endurance test",
+   "publisher": "Cornell Law School LII (US federal regulation)",
+   "url": "https://www.law.cornell.edu/cfr/text/14/33.87",
+   "checked": "2026-12-27"
+  },
+  "b21": {
+   "title": "14 CFR § 33.94 Blade containment and rotor unbalance tests",
+   "publisher": "Cornell Law School LII (US federal regulation)",
+   "url": "https://www.law.cornell.edu/cfr/text/14/33.94",
+   "checked": "2026-12-27"
+  },
+  "b22": {
+   "title": "14 CFR § 33.76 Bird ingestion",
+   "publisher": "Cornell Law School LII (US federal regulation)",
+   "url": "https://www.law.cornell.edu/cfr/text/14/33.76",
+   "checked": "2026-12-27"
+  },
+  "b23": {
+   "title": "Resolution MSC.287(87): Goal-based ship construction standards for bulk carriers and oil tankers",
+   "publisher": "International Maritime Organization",
+   "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/GBS/RESOLUTION%20MSC.287(87).pdf",
+   "checked": "2026-12-27"
+  },
+  "b24": {
+   "title": "Shipyard Employment eTool: Shipbuilding",
+   "publisher": "US Occupational Safety and Health Administration",
+   "url": "https://www.osha.gov/etools/shipyard/shipbuilding/",
+   "checked": "2026-12-27"
+  },
+  "b25": {
+   "title": "14 CFR § 91.409 Inspections",
+   "publisher": "Cornell Law School LII (US federal regulation)",
+   "url": "https://www.law.cornell.edu/cfr/text/14/91.409",
+   "checked": "2026-12-27"
+  },
+  "b26": {
+   "title": "Introduction to Radar Systems, Lecture 2: Radar Equation",
+   "publisher": "MIT Lincoln Laboratory",
+   "url": "https://www.ll.mit.edu/media/6946",
+   "checked": "2026-12-27"
+  },
+  "b27": {
+   "title": "Millimeter-Wave Near-Field Measurements Using Coordinated Robotics",
+   "publisher": "NIST",
+   "url": "https://www.nist.gov/publications/millimeter-wave-near-field-measurements-using-coordinated-robotics",
+   "checked": "2026-12-27"
+  },
+  "b28": {
+   "title": "14 CFR § 1.1 General definitions",
+   "publisher": "Cornell Law School LII (US federal regulation)",
+   "url": "https://www.law.cornell.edu/cfr/text/14/1.1",
+   "checked": "2026-12-27"
+  },
+  "b29": {
+   "title": "National Simulator Program (NSP)",
+   "publisher": "FAA",
+   "url": "https://www.faa.gov/about/initiatives/nsp",
+   "checked": "2026-12-27"
+  }
+ }
+}

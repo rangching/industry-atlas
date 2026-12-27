@@ -1,0 +1,583 @@
+[
+ {
+  "id": "5009",
+  "name": {
+   "zh": "榮剛",
+   "en": "Gloria Material Technology"
+  },
+  "market": "TPEX",
+  "ticker": "5009",
+  "country": "TW",
+  "url": "https://www.gmtc.com.tw"
+ },
+ {
+  "id": "1584",
+  "name": {
+   "zh": "精剛",
+   "en": "S-Tech"
+  },
+  "market": "TPEX",
+  "ticker": "1584",
+  "country": "TW",
+  "url": "https://www.s-tech.com.tw"
+ },
+ {
+  "id": "ATI",
+  "name": {
+   "zh": "ATI",
+   "en": "ATI"
+  },
+  "market": "US",
+  "ticker": "ATI",
+  "country": "US",
+  "url": "https://www.atimaterials.com"
+ },
+ {
+  "id": "CRS",
+  "name": {
+   "zh": "Carpenter Technology",
+   "en": "Carpenter Technology"
+  },
+  "market": "US",
+  "ticker": "CRS",
+  "country": "US",
+  "url": "https://www.carpentertechnology.com"
+ },
+ {
+  "id": "3004",
+  "name": {
+   "zh": "豐達科",
+   "en": "NAFCO"
+  },
+  "market": "TWSE",
+  "ticker": "3004",
+  "country": "TW",
+  "url": "https://www.nafco.com.tw"
+ },
+ {
+  "id": "HWM",
+  "name": {
+   "zh": "Howmet Aerospace",
+   "en": "Howmet Aerospace"
+  },
+  "market": "US",
+  "ticker": "HWM",
+  "country": "US",
+  "url": "https://www.howmet.com"
+ },
+ {
+  "id": "3178",
+  "name": {
+   "zh": "公準",
+   "en": "Gongin Precision"
+  },
+  "market": "TPEX",
+  "ticker": "3178",
+  "country": "TW",
+  "url": "https://www.gongin.com.tw"
+ },
+ {
+  "id": "6829",
+  "name": {
+   "zh": "千附精密",
+   "en": "Chenfull Precision"
+  },
+  "market": "TPEX",
+  "ticker": "6829",
+  "country": "TW",
+  "url": "https://www.cfprec.com.tw"
+ },
+ {
+  "id": "4541",
+  "name": {
+   "zh": "晟田",
+   "en": "Magnate Technology"
+  },
+  "market": "TPEX",
+  "ticker": "4541",
+  "country": "TW",
+  "url": "https://www.maicl.com"
+ },
+ {
+  "id": "4526",
+  "name": {
+   "zh": "東台",
+   "en": "Tongtai Machine & Tool"
+  },
+  "market": "TWSE",
+  "ticker": "4526",
+  "country": "TW",
+  "url": "https://www.tongtaimachinetool.com"
+ },
+ {
+  "id": "8222",
+  "name": {
+   "zh": "寶一",
+   "en": "Aero Win Technology"
+  },
+  "market": "TWSE",
+  "ticker": "8222",
+  "country": "TW",
+  "url": "https://www.aerowin.com"
+ },
+ {
+  "id": "2645",
+  "name": {
+   "zh": "長榮航太",
+   "en": "Evergreen Aviation Technologies"
+  },
+  "market": "TWSE",
+  "ticker": "2645",
+  "country": "TW",
+  "url": "https://www.egat.com.tw"
+ },
+ {
+  "id": "MTX.DE",
+  "name": {
+   "zh": "MTU 航空引擎",
+   "en": "MTU Aero Engines"
+  },
+  "market": "EU",
+  "ticker": "MTX.DE",
+  "country": "DE",
+  "url": "https://www.mtu.de"
+ },
+ {
+  "id": "2634",
+  "name": {
+   "zh": "漢翔",
+   "en": "AIDC"
+  },
+  "market": "TWSE",
+  "ticker": "2634",
+  "country": "TW",
+  "url": "https://www.aidc.com.tw"
+ },
+ {
+  "id": "GE",
+  "name": {
+   "zh": "GE 航太",
+   "en": "GE Aerospace"
+  },
+  "market": "US",
+  "ticker": "GE",
+  "country": "US",
+  "url": "https://www.geaerospace.com"
+ },
+ {
+  "id": "RTX",
+  "name": {
+   "zh": "RTX",
+   "en": "RTX Corporation"
+  },
+  "market": "US",
+  "ticker": "RTX",
+  "country": "US",
+  "url": "https://www.rtx.com"
+ },
+ {
+  "id": "RR.L",
+  "name": {
+   "zh": "勞斯萊斯",
+   "en": "Rolls-Royce"
+  },
+  "market": "OTHER",
+  "ticker": "RR.L",
+  "country": "GB",
+  "url": "https://www.rolls-royce.com"
+ },
+ {
+  "id": "4572",
+  "name": {
+   "zh": "駐龍",
+   "en": "Drewloong Precision"
+  },
+  "market": "TWSE",
+  "ticker": "4572",
+  "country": "TW",
+  "url": "https://www.drewloong.com.tw"
+ },
+ {
+  "id": "5284",
+  "name": {
+   "zh": "jpp-KY",
+   "en": "JPP Holding"
+  },
+  "market": "TWSE",
+  "ticker": "5284",
+  "country": "TW",
+  "url": "https://www.jppholding.com"
+ },
+ {
+  "id": "4536",
+  "name": {
+   "zh": "拓凱",
+   "en": "Topkey"
+  },
+  "market": "TWSE",
+  "ticker": "4536",
+  "country": "TW",
+  "url": "http://www.topkey.com.tw"
+ },
+ {
+  "id": "7011.T",
+  "name": {
+   "zh": "三菱重工",
+   "en": "Mitsubishi Heavy Industries"
+  },
+  "market": "JP",
+  "ticker": "7011.T",
+  "country": "JP",
+  "url": "https://www.mhi.com"
+ },
+ {
+  "id": "AIR.PA",
+  "name": {
+   "zh": "空中巴士",
+   "en": "Airbus"
+  },
+  "market": "EU",
+  "ticker": "AIR.PA",
+  "country": "FR",
+  "url": "https://www.airbus.com"
+ },
+ {
+  "id": "BA",
+  "name": {
+   "zh": "波音",
+   "en": "Boeing"
+  },
+  "market": "US",
+  "ticker": "BA",
+  "country": "US",
+  "url": "https://www.boeing.com"
+ },
+ {
+  "id": "047810.KS",
+  "name": {
+   "zh": "韓國航太工業",
+   "en": "Korea Aerospace Industries"
+  },
+  "market": "KR",
+  "ticker": "047810.KS",
+  "country": "KR",
+  "url": "https://www.koreaaero.com"
+ },
+ {
+  "id": "8033",
+  "name": {
+   "zh": "雷虎",
+   "en": "Thunder Tiger"
+  },
+  "market": "TWSE",
+  "ticker": "8033",
+  "country": "TW",
+  "url": "https://www.thundertiger.com/tw/index.html"
+ },
+ {
+  "id": "HONA",
+  "name": {
+   "zh": "Honeywell 航太",
+   "en": "Honeywell Aerospace"
+  },
+  "market": "US",
+  "ticker": "HONA",
+  "country": "US",
+  "url": "https://www.honeywellaerospace.com"
+ },
+ {
+  "id": "3005",
+  "name": {
+   "zh": "神基",
+   "en": "Getac"
+  },
+  "market": "TWSE",
+  "ticker": "3005",
+  "country": "TW",
+  "url": "https://www.getac.com"
+ },
+ {
+  "id": "3416",
+  "name": {
+   "zh": "融程電",
+   "en": "Winmate"
+  },
+  "market": "TWSE",
+  "ticker": "3416",
+  "country": "TW",
+  "url": "https://www.winmate.com"
+ },
+ {
+  "id": "2364",
+  "name": {
+   "zh": "倫飛",
+   "en": "Twinhead"
+  },
+  "market": "TWSE",
+  "ticker": "2364",
+  "country": "TW",
+  "url": "https://www.twinhead.com.tw"
+ },
+ {
+  "id": "3213",
+  "name": {
+   "zh": "茂訊",
+   "en": "CReTE Systems"
+  },
+  "market": "TPEX",
+  "ticker": "3213",
+  "country": "TW",
+  "url": "http://www.crete.com.tw"
+ },
+ {
+  "id": "4916",
+  "name": {
+   "zh": "事欣科",
+   "en": "Parpro"
+  },
+  "market": "TWSE",
+  "ticker": "4916",
+  "country": "TW",
+  "url": "https://www.parpro.com.tw"
+ },
+ {
+  "id": "6166",
+  "name": {
+   "zh": "凌華",
+   "en": "ADLINK Technology"
+  },
+  "market": "TWSE",
+  "ticker": "6166",
+  "country": "TW",
+  "url": "https://www.adlinktech.com"
+ },
+ {
+  "id": "5222",
+  "name": {
+   "zh": "全訊",
+   "en": "Transcom"
+  },
+  "market": "TWSE",
+  "ticker": "5222",
+  "country": "TW",
+  "url": "https://www.transcominc.com.tw"
+ },
+ {
+  "id": "3491",
+  "name": {
+   "zh": "昇達科",
+   "en": "Universal Microwave Technology"
+  },
+  "market": "TPEX",
+  "ticker": "3491",
+  "country": "TW",
+  "url": "https://www.umt-tw.com"
+ },
+ {
+  "id": "HAG.DE",
+  "name": {
+   "zh": "HENSOLDT",
+   "en": "HENSOLDT"
+  },
+  "market": "EU",
+  "ticker": "HAG.DE",
+  "country": "DE",
+  "url": "https://www.hensoldt.net"
+ },
+ {
+  "id": "LDO.MI",
+  "name": {
+   "zh": "Leonardo",
+   "en": "Leonardo"
+  },
+  "market": "EU",
+  "ticker": "LDO.MI",
+  "country": "IT",
+  "url": "https://www.leonardo.com"
+ },
+ {
+  "id": "LHX",
+  "name": {
+   "zh": "L3Harris",
+   "en": "L3Harris Technologies"
+  },
+  "market": "US",
+  "ticker": "LHX",
+  "country": "US",
+  "url": "https://www.l3harris.com"
+ },
+ {
+  "id": "TDY",
+  "name": {
+   "zh": "Teledyne FLIR",
+   "en": "Teledyne FLIR (Teledyne Technologies)"
+  },
+  "market": "US",
+  "ticker": "TDY",
+  "country": "US",
+  "url": "https://oem.flir.com"
+ },
+ {
+  "id": "2208",
+  "name": {
+   "zh": "台船",
+   "en": "CSBC Corporation, Taiwan"
+  },
+  "market": "TWSE",
+  "ticker": "2208",
+  "country": "TW",
+  "url": "https://www.csbcnet.com.tw"
+ },
+ {
+  "id": "6753",
+  "name": {
+   "zh": "龍德造船",
+   "en": "Lungteh Shipbuilding"
+  },
+  "market": "TWSE",
+  "ticker": "6753",
+  "country": "TW",
+  "url": "https://www.cnyes.com/twstock/6753/company/profile"
+ },
+ {
+  "id": "2644",
+  "name": {
+   "zh": "中信造船",
+   "en": "Jong Shyn Shipbuilding"
+  },
+  "market": "ESB",
+  "ticker": "2644",
+  "country": "TW",
+  "url": "https://www.jongshyn.com"
+ },
+ {
+  "id": "HII",
+  "name": {
+   "zh": "HII",
+   "en": "Huntington Ingalls Industries"
+  },
+  "market": "US",
+  "ticker": "HII",
+  "country": "US",
+  "url": "https://www.hii.com"
+ },
+ {
+  "id": "FCT.MI",
+  "name": {
+   "zh": "Fincantieri",
+   "en": "Fincantieri"
+  },
+  "market": "EU",
+  "ticker": "FCT.MI",
+  "country": "IT",
+  "url": "https://www.fincantieri.com"
+ },
+ {
+  "id": "OSK",
+  "name": {
+   "zh": "Oshkosh",
+   "en": "Oshkosh Corporation"
+  },
+  "market": "US",
+  "ticker": "OSK",
+  "country": "US",
+  "url": "https://www.oshkoshcorp.com"
+ },
+ {
+  "id": "GD",
+  "name": {
+   "zh": "通用動力",
+   "en": "General Dynamics"
+  },
+  "market": "US",
+  "ticker": "GD",
+  "country": "US",
+  "url": "https://www.gd.com"
+ },
+ {
+  "id": "2610",
+  "name": {
+   "zh": "華航",
+   "en": "China Airlines"
+  },
+  "market": "TWSE",
+  "ticker": "2610",
+  "country": "TW",
+  "url": "https://www.china-airlines.com"
+ },
+ {
+  "id": "2630",
+  "name": {
+   "zh": "亞航",
+   "en": "Air Asia"
+  },
+  "market": "TWSE",
+  "ticker": "2630",
+  "country": "TW",
+  "url": "https://www.airasia.com.tw"
+ },
+ {
+  "id": "S63.SI",
+  "name": {
+   "zh": "新科工程",
+   "en": "ST Engineering"
+  },
+  "market": "OTHER",
+  "ticker": "S63.SI",
+  "country": "SG",
+  "url": "https://www.stengg.com"
+ },
+ {
+  "id": "AIR",
+  "name": {
+   "zh": "AAR",
+   "en": "AAR Corp."
+  },
+  "market": "US",
+  "ticker": "AIR",
+  "country": "US",
+  "url": "https://www.aarcorp.com"
+ },
+ {
+  "id": "LMT",
+  "name": {
+   "zh": "洛克希德馬丁",
+   "en": "Lockheed Martin"
+  },
+  "market": "US",
+  "ticker": "LMT",
+  "country": "US",
+  "url": "https://www.lockheedmartin.com"
+ },
+ {
+  "id": "NOC",
+  "name": {
+   "zh": "諾斯洛普格魯曼",
+   "en": "Northrop Grumman"
+  },
+  "market": "US",
+  "ticker": "NOC",
+  "country": "US",
+  "url": "https://www.northropgrumman.com"
+ },
+ {
+  "id": "ncsist",
+  "name": {
+   "zh": "中山科學研究院",
+   "en": "National Chung-Shan Institute of Science and Technology"
+  },
+  "market": "OTHER",
+  "country": "TW",
+  "url": "https://www.ncsist.org.tw"
+ },
+ {
+  "id": "cga-tw",
+  "name": {
+   "zh": "海巡署",
+   "en": "Coast Guard Administration (Taiwan)"
+  },
+  "market": "OTHER",
+  "country": "TW",
+  "url": "https://www.cga.gov.tw"
+ }
+]

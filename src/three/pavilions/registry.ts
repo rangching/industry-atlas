@@ -7,4 +7,6 @@ export const VISUALS: Record<string, PavilionVisual> = {
   'ai-server': { machine: () => import('./ai-server/Machine'), campus: () => import('./ai-server/Campus'), lab: () => import('./ai-server/Lab') },
   optical: { machine: () => import('./optical/Machine'), campus: () => import('./optical/Campus'), lab: () => import('./optical/Lab') },
   'grid-power': { machine: () => import('./grid-power/Machine'), campus: () => import('./grid-power/Campus'), lab: () => import('./grid-power/Lab') },
+  quantum: { machine: () => import('./quantum/Machine'), campus: () => import('./quantum/Campus'), lab: () => import('./quantum/Lab') },
+  defense: { machine: () => import('./defense/Machine'), campus: () => import('./defense/Campus'), lab: () => import('./defense/Lab') },
 }

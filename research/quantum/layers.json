@@ -1,0 +1,1313 @@
+{
+ "title": {
+  "zh": "量子計算館",
+  "en": "Quantum Computing Pavilion"
+ },
+ "tagline": {
+  "zh": "從接近絕對零度的晶片，到抵擋未來解密的新密碼",
+  "en": "From chips near absolute zero to cryptography built for the quantum era"
+ },
+ "intro": {
+  "zh": "量子電腦用量子位元的疊加與糾纏處理特定問題，目前仍在研發與早期使用階段。要讓它運作，需要量子晶片、低溫設備、控制電子、雷射、軟體與雲端，另有量子通訊與後量子密碼這兩條資安路線。本館依此分成七層，台灣公司多出現在周邊硬體、合作開發與後量子密碼，相關營收多半未單獨揭露。內容僅供認識產業，不構成任何投資建議。",
+  "en": "Quantum computers use superposition and entanglement in qubits to tackle certain problems, and remain at the research and early-use stage. Running one takes quantum chips, cryogenics, control electronics, lasers, software and cloud access; quantum communication and post-quantum cryptography form two related security tracks. This pavilion follows seven layers. Taiwanese companies appear mostly in peripheral hardware, joint development and post-quantum cryptography, and rarely disclose related revenue separately. It is educational and not investment advice."
+ },
+ "layers": [
+  {
+   "id": "material-chip",
+   "name": {
+    "zh": "材料與量子晶片",
+    "en": "Materials and quantum chips"
+   },
+   "summary": {
+    "zh": "量子位元可以做在超導電路、被電磁場捕捉的離子、或光子晶片上，各路線的材料與製程不同。這一層包含量子晶片開發商，以及提供製造與封裝能力的半導體業者。",
+    "en": "Qubits can be built as superconducting circuits, trapped ions or photonic chips, each with its own materials and processes. This layer covers quantum chip developers and the semiconductor firms that provide fabrication and packaging."
+   },
+   "segments": [
+    {
+     "id": "superconducting-chip",
+     "name": {
+      "zh": "超導量子晶片",
+      "en": "Superconducting chips"
+     },
+     "note": {
+      "zh": "以超導金屬電路當量子位元，需在極低溫下運作。",
+      "en": "Qubits made from superconducting circuits that must run at very low temperatures."
+     },
+     "companies": [
+      {
+       "id": "quantware",
+       "role": {
+        "zh": "設計、製造超導量子處理器並提供代工",
+        "en": "Designs and fabricates superconducting quantum processors and offers foundry services"
+       },
+       "src": [
+        "a2"
+       ]
+      },
+      {
+       "id": "seeqc",
+       "role": {
+        "zh": "開發把量子控制電路做在超導晶片上的技術",
+        "en": "Develops chip-based quantum control using superconducting digital electronics"
+       },
+       "src": [
+        "a3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "photonic-ion",
+     "name": {
+      "zh": "光子與離子阱晶片",
+      "en": "Photonic and ion-trap chips"
+     },
+     "note": {
+      "zh": "用光子或被捕捉的離子當量子位元，仰賴光學與晶片整合。",
+      "en": "Qubits based on photons or trapped ions, relying on integrated optics."
+     },
+     "companies": [
+      {
+       "id": "psiquantum",
+       "role": {
+        "zh": "以矽光子晶片開發光量子電腦",
+        "en": "Builds photonic quantum computers on silicon photonics chips"
+       },
+       "src": [
+        "a4"
+       ]
+      },
+      {
+       "id": "2317",
+       "role": {
+        "zh": "研究院設離子阱實驗室，開發離子阱晶片",
+        "en": "Its research institute runs an ion-trap lab developing trap chips and systems"
+       },
+       "src": [
+        "a5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "foundry-support",
+     "name": {
+      "zh": "晶圓製造與封裝支援",
+      "en": "Foundry and packaging support"
+     },
+     "note": {
+      "zh": "量子晶片與低溫控制晶片需要半導體製程與特殊封裝。",
+      "en": "Quantum and cryogenic control chips need semiconductor processes and special packaging."
+     },
+     "companies": [
+      {
+       "id": "2330",
+       "role": {
+        "zh": "投入可在低溫運作的互補式金氧半導體製程",
+        "en": "Works on CMOS processes that operate at cryogenic temperatures"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "3711",
+       "role": {
+        "zh": "著手開發量子處理器的低溫散熱封裝技術",
+        "en": "Is developing quantum processor packaging for cryogenic thermal management"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "GFS",
+       "role": {
+        "zh": "為 PsiQuantum 的光量子晶片組提供晶圓製造",
+        "en": "Manufactures PsiQuantum's photonic quantum chipset"
+       },
+       "src": [
+        "a4"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cryogenics",
+   "name": {
+    "zh": "低溫與真空",
+    "en": "Cryogenics and vacuum"
+   },
+   "summary": {
+    "zh": "超導與部分其他量子位元要在接近絕對零度的環境工作。稀釋冷凍機、真空腔體與低溫微波元件，決定系統能否長時間穩定運作。",
+    "en": "Superconducting and some other qubits work near absolute zero. Dilution refrigerators, vacuum chambers and cryogenic microwave parts determine whether a system stays stable."
+   },
+   "segments": [
+    {
+     "id": "dilution-fridge",
+     "name": {
+      "zh": "稀釋冷凍機",
+      "en": "Dilution refrigerators"
+     },
+     "note": {
+      "zh": "利用氦-3 與氦-4 混合液把溫度降到毫克耳文等級。",
+      "en": "They use a helium-3/helium-4 mixture to reach millikelvin temperatures."
+     },
+     "companies": [
+      {
+       "id": "bluefors",
+       "role": {
+        "zh": "製造稀釋冷凍機與大型低溫量測平台",
+        "en": "Makes dilution refrigerators and large cryogenic measurement platforms"
+       },
+       "src": [
+        "a6"
+       ]
+      },
+      {
+       "id": "maybell",
+       "role": {
+        "zh": "製造供量子位元使用的稀釋冷凍機",
+        "en": "Makes dilution refrigerators for quantum hardware"
+       },
+       "src": [
+        "a7"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cryo-component",
+     "name": {
+      "zh": "低溫零組件與真空腔體",
+      "en": "Cryogenic parts and chambers"
+     },
+     "note": {
+      "zh": "真空腔體、低雜訊放大器等放在低溫端的零組件。",
+      "en": "Vacuum chambers, low-noise amplifiers and other parts used at the cold end."
+     },
+     "companies": [
+      {
+       "id": "6829",
+       "role": {
+        "zh": "交付量子電腦用超低溫真空腔體系統",
+        "en": "Delivered ultra-low-temperature vacuum chamber systems for quantum computers"
+       },
+       "src": [
+        "a8"
+       ]
+      },
+      {
+       "id": "lnf",
+       "role": {
+        "zh": "供應低溫低雜訊放大器等微波元件",
+        "en": "Supplies cryogenic low-noise amplifiers and related microwave parts"
+       },
+       "src": [
+        "a9"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "control",
+   "name": {
+    "zh": "控制與讀取",
+    "en": "Control and readout"
+   },
+   "summary": {
+    "zh": "量子位元靠精準的微波脈衝或雷射來操作與讀出。這一層包含室溫與低溫的控制電子、低溫傳輸線纜，以及離子與原子系統使用的雷射。",
+    "en": "Qubits are driven and read with precise microwave pulses or lasers. This layer covers control electronics, cryogenic cabling and the lasers used for ion and atom systems."
+   },
+   "segments": [
+    {
+     "id": "control-electronics",
+     "name": {
+      "zh": "控制電子",
+      "en": "Control electronics"
+     },
+     "note": {
+      "zh": "產生脈衝、擷取讀出訊號並即時回饋的儀器。",
+      "en": "Instruments that generate pulses, capture readout signals and apply feedback."
+     },
+     "companies": [
+      {
+       "id": "2312",
+       "role": {
+        "zh": "與 SEEQC 共同開發常溫量子控制電子系統",
+        "en": "Co-develops room-temperature quantum control electronics with SEEQC"
+       },
+       "src": [
+        "a3"
+       ]
+      },
+      {
+       "id": "quantum-machines",
+       "role": {
+        "zh": "提供量子位元控制硬體與校準軟體",
+        "en": "Provides qubit control hardware and calibration software"
+       },
+       "src": [
+        "a10"
+       ]
+      },
+      {
+       "id": "KEYS",
+       "role": {
+        "zh": "提供量子控制系統，用於超導量子電腦",
+        "en": "Supplies a quantum control system used in superconducting quantum computers"
+       },
+       "src": [
+        "a11"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "microwave-cable",
+     "name": {
+      "zh": "微波線纜",
+      "en": "Microwave cabling"
+     },
+     "note": {
+      "zh": "把訊號送進低溫端，同時要壓低熱量傳入。",
+      "en": "Carries signals into the cold stages while limiting heat load."
+     },
+     "companies": [
+      {
+       "id": "delft-circuits",
+       "role": {
+        "zh": "製造低溫系統用的超導可撓訊號線",
+        "en": "Makes superconducting flexible cabling for cryostats"
+       },
+       "src": [
+        "a12"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "laser-optics",
+     "name": {
+      "zh": "雷射與光學",
+      "en": "Lasers and optics"
+     },
+     "note": {
+      "zh": "離子阱與中性原子系統用雷射冷卻、操控與讀取。",
+      "en": "Ion and neutral-atom systems use lasers to cool, control and read qubits."
+     },
+     "companies": [
+      {
+       "id": "toptica",
+       "role": {
+        "zh": "供應離子與原子量子運算用的雷射系統",
+        "en": "Supplies laser systems for ion and atom quantum computing"
+       },
+       "src": [
+        "a13"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hardware",
+   "name": {
+    "zh": "量子電腦整機",
+    "en": "Quantum computers"
+   },
+   "summary": {
+    "zh": "整機把量子晶片、低溫或真空系統與控制電子組合起來。目前主要分成可執行量子閘線路的通用型機器，以及專注最佳化問題的量子退火機。",
+    "en": "A full system combines the quantum processor with cryogenic or vacuum hardware and control electronics. The main split is gate-based machines and annealers aimed at optimization."
+   },
+   "segments": [
+    {
+     "id": "gate-based",
+     "name": {
+      "zh": "量子閘型電腦",
+      "en": "Gate-based systems"
+     },
+     "note": {
+      "zh": "以一連串量子閘操作量子位元，技術路線多元。",
+      "en": "They run sequences of quantum gates and span several qubit technologies."
+     },
+     "companies": [
+      {
+       "id": "IBM",
+       "role": {
+        "zh": "開發超導量子電腦，提供硬體與軟體",
+        "en": "Develops superconducting quantum computers with hardware and software"
+       },
+       "src": [
+        "a14"
+       ]
+      },
+      {
+       "id": "GOOGL",
+       "role": {
+        "zh": "研發超導量子晶片與量子電腦",
+        "en": "Researches superconducting quantum chips and computers"
+       },
+       "src": [
+        "a15"
+       ]
+      },
+      {
+       "id": "IONQ",
+       "role": {
+        "zh": "製造離子阱量子電腦並提供使用服務",
+        "en": "Builds trapped-ion quantum computers and offers access to them"
+       },
+       "src": [
+        "a16"
+       ]
+      },
+      {
+       "id": "QNT",
+       "role": {
+        "zh": "製造離子阱量子電腦 Helios 等系統",
+        "en": "Builds trapped-ion quantum computers such as Helios"
+       },
+       "src": [
+        "a17"
+       ]
+      },
+      {
+       "id": "IQMX",
+       "role": {
+        "zh": "製造超導量子電腦，供研究與超算中心",
+        "en": "Builds superconducting quantum computers for research and HPC sites"
+       },
+       "src": [
+        "a18",
+        "a19"
+       ]
+      },
+      {
+       "id": "RGTI",
+       "role": {
+        "zh": "自行製造超導晶片與量子運算系統",
+        "en": "Makes its own superconducting chips and quantum systems"
+       },
+       "src": [
+        "a20"
+       ]
+      },
+      {
+       "id": "2382",
+       "role": {
+        "zh": "與量子業者合作開發量子電腦硬體",
+        "en": "Co-develops quantum computing hardware with Rigetti and Quantinuum"
+       },
+       "src": [
+        "a21",
+        "a1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "annealing",
+     "name": {
+      "zh": "量子退火機",
+      "en": "Quantum annealers"
+     },
+     "note": {
+      "zh": "讓系統逐步趨向低能量狀態，用於組合最佳化。",
+      "en": "They settle toward low-energy states to solve combinatorial optimization."
+     },
+     "companies": [
+      {
+       "id": "QBTS",
+       "role": {
+        "zh": "製造量子退火電腦，也開發量子閘型系統",
+        "en": "Makes quantum annealers and is also developing gate-model systems"
+       },
+       "src": [
+        "a22"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "software",
+   "name": {
+    "zh": "軟體與雲端",
+    "en": "Software and cloud"
+   },
+   "summary": {
+    "zh": "使用者透過程式框架設計量子線路，多半經由雲端連到實體機器或模擬器。古典電腦仍負責大部分前後處理。",
+    "en": "Users design circuits with software frameworks and usually reach real machines or simulators through the cloud. Classical computers still do most of the pre- and post-processing."
+   },
+   "segments": [
+    {
+     "id": "quantum-software",
+     "name": {
+      "zh": "量子軟體與開發工具",
+      "en": "Quantum software and tools"
+     },
+     "note": {
+      "zh": "線路設計、編譯、模擬與混合運算的工具。",
+      "en": "Tools for circuit design, compilation, simulation and hybrid computing."
+     },
+     "companies": [
+      {
+       "id": "classiq",
+       "role": {
+        "zh": "提供量子程式設計與線路最佳化平台",
+        "en": "Offers a platform for designing and optimizing quantum programs"
+       },
+       "src": [
+        "a23"
+       ]
+      },
+      {
+       "id": "NVDA",
+       "role": {
+        "zh": "提供 CUDA-Q 平台，整合量子與加速運算",
+        "en": "Provides CUDA-Q for hybrid quantum and accelerated computing"
+       },
+       "src": [
+        "a24"
+       ]
+      },
+      {
+       "id": "2324",
+       "role": {
+        "zh": "開發結合 CUDA-Q 與模擬退火的運算平台",
+        "en": "Develops a platform combining CUDA-Q with simulated annealing"
+       },
+       "src": [
+        "a25"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantum-cloud",
+     "name": {
+      "zh": "量子雲端服務",
+      "en": "Quantum cloud services"
+     },
+     "note": {
+      "zh": "在雲端提供多家量子硬體與模擬器。",
+      "en": "Cloud access to quantum hardware from several vendors and to simulators."
+     },
+     "companies": [
+      {
+       "id": "AMZN",
+       "role": {
+        "zh": "以 Amazon Braket 提供多家量子硬體服務",
+        "en": "Offers access to several quantum devices through Amazon Braket"
+       },
+       "src": [
+        "a26"
+       ]
+      },
+      {
+       "id": "MSFT",
+       "role": {
+        "zh": "以 Azure Quantum 提供量子運算雲端服務",
+        "en": "Offers cloud quantum computing through Azure Quantum"
+       },
+       "src": [
+        "a27"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "name": {
+    "zh": "量子通訊與後量子密碼",
+    "en": "Quantum communication and post-quantum cryptography"
+   },
+   "summary": {
+    "zh": "足夠大的量子電腦可能破解現行公鑰密碼，因此出現兩條路線：量子金鑰分發用量子物理特性傳送金鑰，需要專用光學設備；後量子密碼是在一般電腦上執行的新演算法，本身不需要量子硬體。",
+    "en": "A large enough quantum computer could break today's public-key cryptography. Quantum key distribution sends keys using quantum physics and needs special optics; post-quantum cryptography is new math that runs on ordinary computers."
+   },
+   "segments": [
+    {
+     "id": "qkd",
+     "name": {
+      "zh": "量子金鑰分發",
+      "en": "Quantum key distribution"
+     },
+     "note": {
+      "zh": "透過光纖或衛星傳送金鑰，竊聽會留下可偵測的擾動。",
+      "en": "Keys travel by fibre or satellite, and eavesdropping leaves detectable disturbance."
+     },
+     "companies": [
+      {
+       "id": "idq",
+       "role": {
+        "zh": "供應量子金鑰分發系統，IonQ 宣布併購",
+        "en": "Supplies QKD systems; IonQ announced it would acquire the company"
+       },
+       "src": [
+        "a28",
+        "a29"
+       ]
+      },
+      {
+       "id": "toshiba",
+       "role": {
+        "zh": "開發以光纖傳送的量子金鑰分發系統",
+        "en": "Develops quantum key distribution systems over optical fibre"
+       },
+       "src": [
+        "a30"
+       ]
+      },
+      {
+       "id": "2313",
+       "role": {
+        "zh": "經濟部資料列為布局衛星量子金鑰基礎設施",
+        "en": "Listed by the economy ministry for satellite-based QKD infrastructure"
+       },
+       "src": [
+        "a1"
+       ]
+      },
+      {
+       "id": "3491",
+       "role": {
+        "zh": "經濟部資料列為布局衛星量子金鑰基礎設施",
+        "en": "Listed by the economy ministry for satellite-based QKD infrastructure"
+       },
+       "src": [
+        "a1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pqc",
+     "name": {
+      "zh": "後量子密碼晶片與矽智財",
+      "en": "PQC silicon and IP"
+     },
+     "note": {
+      "zh": "把後量子演算法放進晶片、韌體與硬體信任根。",
+      "en": "Post-quantum algorithms built into chips, firmware and hardware roots of trust."
+     },
+     "companies": [
+      {
+       "id": "3529",
+       "role": {
+        "zh": "旗下熵碼科技提供後量子密碼矽智財",
+        "en": "Its PUFsecurity unit offers post-quantum cryptography IP"
+       },
+       "src": [
+        "a31",
+        "a32",
+        "a1"
+       ]
+      },
+      {
+       "id": "2379",
+       "role": {
+        "zh": "硬體信任根的後量子演算法通過 NIST 驗證",
+        "en": "Its hardware root of trust has NIST-validated post-quantum algorithms"
+       },
+       "src": [
+        "a33"
+       ]
+      },
+      {
+       "id": "5274",
+       "role": {
+        "zh": "推出支援後量子演算法的信任根晶片",
+        "en": "Offers root-of-trust chips supporting post-quantum algorithms"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "4919",
+       "role": {
+        "zh": "伺服器管理晶片與安全微控制器導入 PQC",
+        "en": "Adds PQC to server management chips and secure microcontrollers"
+       },
+       "src": [
+        "a34"
+       ]
+      },
+      {
+       "id": "2344",
+       "role": {
+        "zh": "安全快閃記憶體支援 LMS 後量子簽章",
+        "en": "Its secure flash supports the LMS post-quantum signature scheme"
+       },
+       "src": [
+        "a35"
+       ]
+      },
+      {
+       "id": "8299",
+       "role": {
+        "zh": "推出內建後量子密碼的固態硬碟控制晶片",
+        "en": "Launched SSD controllers with built-in post-quantum cryptography"
+       },
+       "src": [
+        "a36"
+       ]
+      },
+      {
+       "id": "6526",
+       "role": {
+        "zh": "50G-PON 閘道器晶片平台支援後量子密碼",
+        "en": "Its 50G-PON gateway chip platform supports post-quantum cryptography"
+       },
+       "src": [
+        "a37"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pqc-service",
+     "name": {
+      "zh": "後量子加密設備與遷移服務",
+      "en": "PQC products and migration"
+     },
+     "note": {
+      "zh": "盤點舊有加密、更換設備與軟體的產品和服務。",
+      "en": "Products and services that inventory old cryptography and replace it."
+     },
+     "companies": [
+      {
+       "id": "2412",
+       "role": {
+        "zh": "對外服務網站完成後量子加密升級",
+        "en": "Upgraded its public-facing websites to post-quantum encryption"
+       },
+       "src": [
+        "a38"
+       ]
+      },
+      {
+       "id": "7765",
+       "role": {
+        "zh": "規劃後量子遷移服務與網站防火牆防護",
+        "en": "Plans PQC migration services and web application firewall protection"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "6590",
+       "role": {
+        "zh": "提供後量子密碼盤點、金鑰管理與硬體安控",
+        "en": "Offers PQC inventory, key management and hardware security modules"
+       },
+       "src": [
+        "a39"
+       ]
+      },
+      {
+       "id": "8272",
+       "role": {
+        "zh": "以憑證與金鑰管理產品提供後量子導入方案",
+        "en": "Offers PQC adoption using its certificate and key management products"
+       },
+       "src": [
+        "a32"
+       ]
+      },
+      {
+       "id": "6214",
+       "role": {
+        "zh": "旗下智慧資安與池安合作推動後量子遷移",
+        "en": "Its uniXecure unit partners with Chelpis on PQC migration"
+       },
+       "src": [
+        "a40"
+       ]
+      },
+      {
+       "id": "2357",
+       "role": {
+        "zh": "自研後量子密碼演算法通過 NIST 驗證",
+        "en": "Its in-house PQC algorithms passed NIST algorithm validation"
+       },
+       "src": [
+        "a41"
+       ]
+      },
+      {
+       "id": "3704",
+       "role": {
+        "zh": "旗下勤晁提供後量子保密器與單向閘道器",
+        "en": "Its zyell unit offers PQC security gateways and data diodes"
+       },
+       "src": [
+        "a42",
+        "a43"
+       ]
+      },
+      {
+       "id": "6865",
+       "role": {
+        "zh": "提供憑證自動化與密碼資產盤點服務",
+        "en": "Offers certificate automation and cryptographic asset inventory for PQC"
+       },
+       "src": [
+        "a44"
+       ]
+      },
+      {
+       "id": "6245",
+       "role": {
+        "zh": "推出支援後量子密碼的 SD-WAN 網路設備",
+        "en": "Offers SD-WAN appliances with post-quantum cryptography"
+       },
+       "src": [
+        "a32"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecosystem",
+   "name": {
+    "zh": "研究與應用",
+    "en": "Research and applications"
+   },
+   "summary": {
+    "zh": "量子技術多由學研機構打底，再由企業嘗試用在材料、藥物、金融等問題。目前企業端以研究與概念驗證為主，部分使用的是在傳統硬體上執行的量子啟發式方法。",
+    "en": "Research institutes lay the groundwork and companies try the methods on materials, drug and finance problems. Most company work is research or proof of concept, and some uses quantum-inspired methods on classical hardware."
+   },
+   "segments": [
+    {
+     "id": "research-institute",
+     "name": {
+      "zh": "研究機構",
+      "en": "Research institutes"
+     },
+     "note": {
+      "zh": "自製量子晶片、建置驗證平台與太空量子通訊研究。",
+      "en": "They make quantum chips, run test platforms and study space quantum links."
+     },
+     "companies": [
+      {
+       "id": "sinica",
+       "role": {
+        "zh": "自製 20 位元超導量子晶片與電腦系統",
+        "en": "Built its own 20-qubit superconducting quantum chip and computer"
+       },
+       "src": [
+        "a45",
+        "a1"
+       ]
+      },
+      {
+       "id": "itri",
+       "role": {
+        "zh": "開發低溫控制晶片模組並提供量子元件試製",
+        "en": "Develops cryogenic control modules and pilot fabrication of quantum devices"
+       },
+       "src": [
+        "a46",
+        "a3"
+       ]
+      },
+      {
+       "id": "niar",
+       "role": {
+        "zh": "建置超導量子電腦驗證平台與高速運算",
+        "en": "Runs a superconducting quantum test platform and HPC facilities"
+       },
+       "src": [
+        "a46",
+        "a1"
+       ]
+      },
+      {
+       "id": "tasa",
+       "role": {
+        "zh": "研發低軌衛星量子通訊技術",
+        "en": "Researches quantum communication using low-orbit satellites"
+       },
+       "src": [
+        "a1"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "industry-user",
+     "name": {
+      "zh": "產業使用者",
+      "en": "Industry users"
+     },
+     "note": {
+      "zh": "企業把量子或量子啟發式方法用在自身問題上。",
+      "en": "Companies applying quantum or quantum-inspired methods to their own problems."
+     },
+     "companies": [
+      {
+       "id": "3231",
+       "role": {
+        "zh": "規劃購置 32 位元量子電腦做混合運算測試",
+        "en": "Planned a 32-qubit quantum computer to test hybrid computing"
+       },
+       "src": [
+        "a47"
+       ]
+      },
+      {
+       "id": "1301",
+       "role": {
+        "zh": "與中原大學、富士通合設數位退火計算中心",
+        "en": "Set up a digital annealing (quantum-inspired) center with partners"
+       },
+       "src": [
+        "a48"
+       ]
+      },
+      {
+       "id": "2891",
+       "role": {
+        "zh": "完成量子啟發式最佳化演算法概念驗證",
+        "en": "Completed a proof of concept of quantum-inspired optimization"
+       },
+       "src": [
+        "a49"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "observe": [
+  {
+   "title": {
+    "zh": "邏輯量子位元與容錯時程",
+    "en": "Logical qubits and fault tolerance"
+   },
+   "text": {
+    "zh": "可觀察各廠是否按公開藍圖交付。IBM 公布的目標是 2029 年推出 Starling，以 200 個邏輯量子位元執行 1 億個量子閘；這是公司規劃，不是已完成的成果。",
+    "en": "Watch whether vendors deliver on public roadmaps. IBM targets Starling in 2029, running 100 million gates on 200 logical qubits; this is a company plan, not an achieved result."
+   },
+   "src": [
+    "a14"
+   ]
+  },
+  {
+   "title": {
+    "zh": "錯誤率能否隨規模下降",
+    "en": "Error rates as codes grow"
+   },
+   "text": {
+    "zh": "量子糾錯的關鍵指標，是增加實體位元後邏輯錯誤率是否下降。Google 在 2024 年 12 月發表 Willow 晶片時，公布錯誤率隨規模擴大而指數下降的實驗。",
+    "en": "A key test for error correction is whether logical error falls as more physical qubits are added. With Willow in December 2024, Google reported errors falling exponentially as it scaled up."
+   },
+   "src": [
+    "a55"
+   ]
+  },
+  {
+   "title": {
+    "zh": "量子優勢主張與驗證",
+    "en": "Quantum advantage claims"
+   },
+   "text": {
+    "zh": "IBM 在 2026 年 11 月的開發者大會文章指出，研究社群在 2026 年達成可嚴格驗證的量子優勢。可持續觀察其他團隊的檢驗，以及傳統演算法是否追上。",
+    "en": "In November 2026 IBM wrote that the research community reached rigorously verifiable quantum advantage in 2026. Watch for independent checks and whether classical algorithms catch up."
+   },
+   "src": [
+    "a54"
+   ]
+  },
+  {
+   "title": {
+    "zh": "後量子密碼標準",
+    "en": "Post-quantum cryptography standards"
+   },
+   "text": {
+    "zh": "NIST 於 2024 年 8 月發布首批三項後量子密碼標準（FIPS 203、204、205），遷移報告 IR 8547 於 2026 年 10 月定版。可觀察產品取得相關驗證的進度。",
+    "en": "NIST released its first three post-quantum standards (FIPS 203, 204, 205) in August 2024 and finalized the IR 8547 transition report in October 2026. Watch how products obtain validation."
+   },
+   "src": [
+    "a50",
+    "a51",
+    "a52"
+   ]
+  },
+  {
+   "title": {
+    "zh": "台灣金融業遷移時程",
+    "en": "Taiwan financial-sector migration"
+   },
+   "text": {
+    "zh": "金管會 2026 年 6 月 18 日發布金融業後量子密碼遷移參考指引，官員說明 2027 至 2029 年可在部分場域試辦，中長期建議 2035 年前完成遷移。",
+    "en": "Taiwan's FSC issued PQC migration guidance for finance on 18 June 2026. Officials said pilots could run in 2027–2029, with completion recommended by 2035."
+   },
+   "src": [
+    "a53"
+   ]
+  },
+  {
+   "title": {
+    "zh": "台灣量子平台建置",
+    "en": "Taiwan's quantum platforms"
+   },
+   "text": {
+    "zh": "量子國家計畫第二期於 2026 年 3 月啟動；中研院 2026 年 1 月發表 20 位元超導量子電腦。中央社 2026 年 7 月報導，國網中心量子電腦預計次年完成建置。",
+    "en": "The second phase of Taiwan's national quantum programme began in March 2026, and Academia Sinica unveiled a 20-qubit machine in January 2026. In July 2026 CNA reported the NCHC quantum computer was expected the following year."
+   },
+   "src": [
+    "a1",
+    "a45",
+    "a46"
+   ]
+  }
+ ],
+ "sources": {
+  "a1": {
+   "title": "全球量子科技商轉趨勢與臺灣供應鏈佈局",
+   "publisher": "經濟部投資臺灣入口網",
+   "url": "https://investtaiwan.nat.gov.tw/intelNewsPage202606240001?lang=cht&search=202606240001",
+   "checked": "2026-12-27"
+  },
+  "a2": {
+   "title": "About QuantWare",
+   "publisher": "QuantWare",
+   "url": "https://www.quantware.com/about",
+   "checked": "2026-12-27"
+  },
+  "a3": {
+   "title": "SEEQC透過先進電子與半導體製造的策略合作，建立美國－台灣量子科技生態系統",
+   "publisher": "中央社訊息服務（SEEQC 新聞稿）",
+   "url": "https://www.cna.com.tw/postwrite/chi/423702",
+   "checked": "2026-12-27"
+  },
+  "a4": {
+   "title": "PsiQuantum: Building the World's First Useful Quantum Computer",
+   "publisher": "PsiQuantum",
+   "url": "https://www.psiquantum.com/",
+   "checked": "2026-12-27"
+  },
+  "a5": {
+   "title": "鴻海研究院首頁（量子計算研究所、離子阱實驗室）",
+   "publisher": "鴻海研究院",
+   "url": "https://www.hh-ri.com/",
+   "checked": "2026-12-27"
+  },
+  "a6": {
+   "title": "Bluefors: Delivering the Quantum Future",
+   "publisher": "Bluefors",
+   "url": "https://bluefors.com/",
+   "checked": "2026-12-27"
+  },
+  "a7": {
+   "title": "Maybell: The Quantum Infrastructure Company",
+   "publisher": "Maybell Quantum",
+   "url": "https://maybellquantum.com/",
+   "checked": "2026-12-27"
+  },
+  "a8": {
+   "title": "千附精密 成功切入全球量子產業供應鏈",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260327702082-430503",
+   "checked": "2026-12-27"
+  },
+  "a9": {
+   "title": "About Low Noise Factory",
+   "publisher": "Low Noise Factory",
+   "url": "https://lownoisefactory.com/about",
+   "checked": "2026-12-27"
+  },
+  "a10": {
+   "title": "Quantum Machines Reaches a Performance Milestone on Rigetti Hardware",
+   "publisher": "The Quantum Insider",
+   "url": "https://thequantuminsider.com/2026/05/27/quantum-machines-reaches-a-performance-milestone-on-rigetti-hardware/",
+   "checked": "2026-12-27"
+  },
+  "a11": {
+   "title": "Keysight Quantum Control System Embedded within Fujitsu and RIKEN’s 256-Qubit Quantum Computer",
+   "publisher": "The Quantum Insider（Keysight 新聞稿）",
+   "url": "https://thequantuminsider.com/2025/05/16/keysight-quantum-control-system-embedded-within-fujitsu-and-rikens-world-leading-256-qubit-quantum-computer/",
+   "checked": "2026-12-27"
+  },
+  "a12": {
+   "title": "Delft Circuits: Cri/oFlex cryogenic cabling",
+   "publisher": "Delft Circuits",
+   "url": "https://delft-circuits.com/",
+   "checked": "2026-12-27"
+  },
+  "a13": {
+   "title": "Quantum Computing & Simulation",
+   "publisher": "TOPTICA Photonics",
+   "url": "https://www.toptica.com/applications/quantum-computing-and-simulation",
+   "checked": "2026-12-27"
+  },
+  "a14": {
+   "title": "IBM lays out clear path to fault-tolerant quantum computing",
+   "publisher": "IBM",
+   "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc",
+   "checked": "2026-12-27"
+  },
+  "a15": {
+   "title": "Google Quantum AI",
+   "publisher": "Google",
+   "url": "https://quantumai.google/",
+   "checked": "2026-12-27"
+  },
+  "a16": {
+   "title": "IonQ: Trapped Ion Quantum Computing Company",
+   "publisher": "IonQ",
+   "url": "https://ionq.com/",
+   "checked": "2026-12-27"
+  },
+  "a17": {
+   "title": "Quantinuum: Accelerating Quantum Computing",
+   "publisher": "Quantinuum",
+   "url": "https://www.quantinuum.com/",
+   "checked": "2026-12-27"
+  },
+  "a18": {
+   "title": "IQM Quantum Computers",
+   "publisher": "IQM",
+   "url": "https://meetiqm.com/",
+   "checked": "2026-12-27"
+  },
+  "a19": {
+   "title": "IQM Joins Nasdaq as Public Quantum Computing Company",
+   "publisher": "The Quantum Insider",
+   "url": "https://thequantuminsider.com/2026/07/03/iqm-begins-trading-on-nasdaq/",
+   "checked": "2026-12-27"
+  },
+  "a20": {
+   "title": "Building scalable, innovative quantum systems",
+   "publisher": "Rigetti Computing",
+   "url": "https://www.rigetti.com/what",
+   "checked": "2026-12-27"
+  },
+  "a21": {
+   "title": "Quanta Computer and Quantinuum Partner on Scalable Quantum Computing Hardware",
+   "publisher": "The Quantum Insider（雙方新聞稿）",
+   "url": "https://thequantuminsider.com/2026/08/14/quanta-computer-quantinuum-industrial-foundation-large-scale-quantum-computing/",
+   "checked": "2026-12-27"
+  },
+  "a22": {
+   "title": "D-Wave Quantum",
+   "publisher": "D-Wave",
+   "url": "https://www.dwavequantum.com/",
+   "checked": "2026-12-27"
+  },
+  "a23": {
+   "title": "Classiq: Quantum Computing Software",
+   "publisher": "Classiq",
+   "url": "https://www.classiq.io/",
+   "checked": "2026-12-27"
+  },
+  "a24": {
+   "title": "NVIDIA CUDA-Q",
+   "publisher": "NVIDIA",
+   "url": "https://developer.nvidia.com/cuda-q",
+   "checked": "2026-12-27"
+  },
+  "a25": {
+   "title": "IBM成功進入「量子優勢」時代 金寶、仁寶瞄準新趨勢",
+   "publisher": "經濟日報",
+   "url": "https://udn.com/news/story/7240/9666548",
+   "checked": "2026-12-27"
+  },
+  "a26": {
+   "title": "Amazon Braket",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/braket/",
+   "checked": "2026-12-27"
+  },
+  "a27": {
+   "title": "Azure Quantum",
+   "publisher": "Microsoft",
+   "url": "https://azure.microsoft.com/en-us/products/quantum",
+   "checked": "2026-12-27"
+  },
+  "a28": {
+   "title": "Quantum Key Distribution (QKD)",
+   "publisher": "ID Quantique",
+   "url": "https://www.idquantique.com/quantum-safe-security/quantum-key-distribution/",
+   "checked": "2026-12-27"
+  },
+  "a29": {
+   "title": "ID Quantique 首頁（IonQ to acquire IDQ）",
+   "publisher": "ID Quantique",
+   "url": "https://www.idquantique.com/",
+   "checked": "2026-12-27"
+  },
+  "a30": {
+   "title": "Quantum Key Distribution",
+   "publisher": "Toshiba",
+   "url": "https://www.global.toshiba/ww/products-solutions/security-ict/qkd.html",
+   "checked": "2026-12-27"
+  },
+  "a31": {
+   "title": "PUFsecurity: PUF-based PQC",
+   "publisher": "熵碼科技 PUFsecurity",
+   "url": "https://www.pufsecurity.com/",
+   "checked": "2026-12-27"
+  },
+  "a32": {
+   "title": "後量子密碼概念股有哪些？5大環節拆解",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/93373/post-quantum-cryptography-pqc-concept-stocks-taiwan",
+   "checked": "2026-12-27"
+  },
+  "a33": {
+   "title": "CAVP Validation: RealSecuriTEE",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=22113",
+   "checked": "2026-12-27"
+  },
+  "a34": {
+   "title": "資安升級，新唐拓PQC應用",
+   "publisher": "MoneyDJ理財網",
+   "url": "https://m.moneydj.com/news/techTrends/89419d36-0031-421e-8849-86bf72bfffb9",
+   "checked": "2026-12-27"
+  },
+  "a35": {
+   "title": "Winbond extends its secure flash family with PQC support",
+   "publisher": "華邦電子 Winbond",
+   "url": "https://www.winbond.com/hq/about-winbond/news-and-events/news/2024_0327_winbond_pqc_secure_flash_supply_chain_management.html",
+   "checked": "2026-12-27"
+  },
+  "a36": {
+   "title": "Phison Press Releases: PQC SSD Controllers",
+   "publisher": "群聯電子 Phison",
+   "url": "https://www.phison.com/en/category/article/press-releases",
+   "checked": "2026-12-27"
+  },
+  "a37": {
+   "title": "Airoha Exhibits Next-Generation 50G-PON at Network X",
+   "publisher": "PR Newswire（達發新聞稿）",
+   "url": "https://www.prnewswire.com/news-releases/airoha-exhibits-next-generation-50g-pon-at-network-x-delivering-5050-gbps-symmetric-transmission-and-integrated-connectivity-302902075.html",
+   "checked": "2026-12-27"
+  },
+  "a38": {
+   "title": "台灣資安重要里程碑 中華電信對外網站完成後量子加密升級",
+   "publisher": "工商時報（旺得富理財網）",
+   "url": "https://wantrich.chinatimes.com/news/20251222900562-420501",
+   "checked": "2026-12-27"
+  },
+  "a39": {
+   "title": "普鴻資訊發表「PQC inside by ProVision」產品布局",
+   "publisher": "iThome（普鴻新聞稿）",
+   "url": "https://www.ithome.com.tw/pr/180079",
+   "checked": "2026-12-27"
+  },
+  "a40": {
+   "title": "精誠旗下智慧資安攜手 CHELPIS開拓量子資安商機",
+   "publisher": "經濟日報",
+   "url": "https://udn.com/news/story/7240/9472318",
+   "checked": "2026-12-27"
+  },
+  "a41": {
+   "title": "華碩領航資安專利布局 榮獲後量子密碼CAVP認證",
+   "publisher": "華碩新聞中心",
+   "url": "https://press.asus.com/tw/news/press-releases/asus-post-quantum-cryptography-cavp/",
+   "checked": "2026-12-27"
+  },
+  "a42": {
+   "title": "勤晁科技：解決方案",
+   "publisher": "勤晁科技（zyell）",
+   "url": "https://www.zyxel.com/zyell/",
+   "checked": "2026-12-27"
+  },
+  "a43": {
+   "title": "合勤控前進資安展 AI、量子與檢測三軸一次防護",
+   "publisher": "經濟日報",
+   "url": "https://udn.com/news/story/7240/9455117",
+   "checked": "2026-12-27"
+  },
+  "a44": {
+   "title": "全球掀起PQC升級浪潮 偉康科技搶攻後量子數位信任商機",
+   "publisher": "iThome（偉康新聞稿）",
+   "url": "https://www.ithome.com.tw/pr/181436",
+   "checked": "2026-12-27"
+  },
+  "a45": {
+   "title": "中研院發表20位元超導量子電腦",
+   "publisher": "聯合報",
+   "url": "https://udn.com/news/story/6885/9296018",
+   "checked": "2026-12-27"
+  },
+  "a46": {
+   "title": "從矽島邁向量子島 國家隊助台廠搶進關鍵供應鏈",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202607290120.aspx",
+   "checked": "2026-12-27"
+  },
+  "a47": {
+   "title": "廣達、緯創徵召量子電腦人才！台灣電子五哥研發落地加速搶人",
+   "publisher": "經濟日報",
+   "url": "https://udn.com/news/story/7240/9637763",
+   "checked": "2026-12-27"
+  },
+  "a48": {
+   "title": "中原大學結合重量級業者開創量子科技新猷",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20221211700366-431204",
+   "checked": "2026-12-27"
+  },
+  "a49": {
+   "title": "AI Agent、刷臉防詐、RWA齊發 台北金融科技展八大民營金控秀亮點",
+   "publisher": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/6698236",
+   "checked": "2026-12-27"
+  },
+  "a50": {
+   "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+   "publisher": "NIST",
+   "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+   "checked": "2026-12-27"
+  },
+  "a51": {
+   "title": "IR 8547, Transition to Post-Quantum Cryptography Standards",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+   "checked": "2026-12-27"
+  },
+  "a52": {
+   "title": "IR 8547 (Initial Public Draft) 頁面（標示定版日期）",
+   "publisher": "NIST CSRC",
+   "url": "https://csrc.nist.gov/pubs/ir/8547/ipd",
+   "checked": "2026-12-27"
+  },
+  "a53": {
+   "title": "對抗量子電腦 金管會指引助金融業推動新加密機制",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202606180393.aspx",
+   "checked": "2026-12-27"
+  },
+  "a54": {
+   "title": "The year of advantage—and what comes next",
+   "publisher": "IBM",
+   "url": "https://www.ibm.com/quantum/blog/qdc-2026",
+   "checked": "2026-12-27"
+  },
+  "a55": {
+   "title": "Meet Willow, our state-of-the-art quantum chip",
+   "publisher": "Google",
+   "url": "https://blog.google/technology/research/google-willow-quantum-chip/",
+   "checked": "2026-12-27"
+  }
+ }
+}
